@@ -51,9 +51,21 @@ const {
   useRootNavLinks = false,
 } = Astro.props;
 
-const navPrefix = useRootNavLinks ? '/' : '';
+const slotHtml = await Astro.slots.render('default');
+const hasId = (id: string) => new RegExp(`\\bid=["']${id}["']`, 'i').test(slotHtml);
+
 const is404Page = canonical === 'https://www.nkdigitaltech.net/404';
-const faqHref = is404Page ? '/#faq' : '#faq';
+const servicesHref = !useRootNavLinks && hasId('services') ? '#services' : '/#services';
+const locationsHref = !useRootNavLinks && hasId('locations') ? '#locations' : '/#locations';
+const whyUsHref = !useRootNavLinks && hasId('why-us') ? '#why-us' : '/#why-us';
+const clientsHref = !useRootNavLinks && hasId('clients') ? '#clients' : '/#clients';
+const industriesHref = !useRootNavLinks && hasId('industries') ? '#industries' : '/#industries';
+const testimonialsHref = !useRootNavLinks && hasId('testimonials') ? '#testimonials' : '/#testimonials';
+const faqHref = !is404Page && !useRootNavLinks && hasId('faq') ? '#faq' : '/#faq';
+
+const showLocationsNav = !hideLocationsNav && (useRootNavLinks || hasId('locations'));
+const showClientsNav = !hideClientsNav && (useRootNavLinks || hasId('clients'));
+const showTestimonialsNav = !hideTestimonialsNav && (useRootNavLinks || hasId('testimonials'));
 const contactCtaHref = '/contact-us/';
 
 const schemaLocalBusiness = JSON.stringify({
@@ -62,6 +74,8 @@ const schemaLocalBusiness = JSON.stringify({
   "name": "NK Digital Tech",
   "description": "Best digital marketing company in Delhi NCR delivering SEO, AI SEO, AEO, GEO, local SEO and web development for enterprises across Delhi, Noida, Gurgaon and Lucknow.",
   "url": "https://www.nkdigitaltech.net",
+  "telephone": "+91-8052189051",
+  "email": "nkdigitaltech1@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Delhi",
@@ -241,6 +255,52 @@ if (customSchemaBreadcrumb) {
       "name": pageName,
       "item": canonical
     });
+  } else if (urlPath.startsWith('website-development-company-in-') && urlPath.endsWith('-lucknow')) {
+    items.push({
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Lucknow Website Development",
+      "item": "https://www.nkdigitaltech.net/website-development-company-in-lucknow/"
+    });
+    items.push({
+      "@type": "ListItem",
+      "position": 3,
+      "name": pageName,
+      "item": canonical
+    });
+  } else if (urlPath.includes('/')) {
+    const parentSlug = urlPath.split('/')[0];
+    const parentLabelMap: Record<string, string> = {
+      'best-seo-company-in-delhi': 'Delhi SEO',
+      'best-seo-company-in-noida': 'Noida SEO',
+      'best-seo-company-in-gurgaon': 'Gurgaon SEO',
+      'best-seo-company-in-lucknow': 'Lucknow SEO',
+      'best-digital-marketing-agency-in-delhi': 'Delhi Digital Marketing',
+      'best-digital-marketing-agency-in-noida': 'Noida Digital Marketing',
+      'best-digital-marketing-agency-in-gurgaon': 'Gurgaon Digital Marketing',
+      'best-digital-marketing-company-in-lucknow': 'Lucknow Digital Marketing',
+    };
+    if (parentLabelMap[parentSlug]) {
+      items.push({
+        "@type": "ListItem",
+        "position": 2,
+        "name": parentLabelMap[parentSlug],
+        "item": `https://www.nkdigitaltech.net/${parentSlug}/`
+      });
+      items.push({
+        "@type": "ListItem",
+        "position": 3,
+        "name": pageName,
+        "item": canonical
+      });
+    } else {
+      items.push({
+        "@type": "ListItem",
+        "position": 2,
+        "name": pageName,
+        "item": canonical
+      });
+    }
   } else {
     items.push({
       "@type": "ListItem",
@@ -368,12 +428,12 @@ if (customSchemaBreadcrumb) {
 
       <!-- Desktop Navigation -->
       <nav class="hidden lg:flex items-center lg:gap-4 xl:gap-6 text-sm text-slate-300 font-medium whitespace-nowrap">
-        <a href={`${navPrefix}#services`} class="hover:text-brand-400 transition-colors">Services</a>
-        {!hideLocationsNav && <a href={`${navPrefix}#locations`} class="hover:text-brand-400 transition-colors">Locations</a>}
-        <a href={`${navPrefix}#why-us`} class="hover:text-brand-400 transition-colors">Why Us</a>
-        {!hideClientsNav && <a href={`${navPrefix}#clients`} class="hover:text-brand-400 transition-colors">Clients</a>}
-        <a href={`${navPrefix}#industries`} class="hover:text-brand-400 transition-colors">Industries</a>
-        {!hideTestimonialsNav && <a href={`${navPrefix}#testimonials`} class="hover:text-brand-400 transition-colors">Results</a>}
+        <a href={servicesHref} class="hover:text-brand-400 transition-colors">Services</a>
+        {showLocationsNav && <a href={locationsHref} class="hover:text-brand-400 transition-colors">Locations</a>}
+        <a href={whyUsHref} class="hover:text-brand-400 transition-colors">Why Us</a>
+        {showClientsNav && <a href={clientsHref} class="hover:text-brand-400 transition-colors">Clients</a>}
+        <a href={industriesHref} class="hover:text-brand-400 transition-colors">Industries</a>
+        {showTestimonialsNav && <a href={testimonialsHref} class="hover:text-brand-400 transition-colors">Results</a>}
         <a href={faqHref} class="hover:text-brand-400 transition-colors">FAQ</a>
         <a href="/blog/" class="hover:text-brand-400 transition-colors">Blog</a>
         <a href="/contact-us/" class="hover:text-brand-400 transition-colors">Contact us</a>
@@ -409,12 +469,12 @@ if (customSchemaBreadcrumb) {
     <!-- Mobile Menu Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-800 bg-[#050a14]/98 backdrop-blur-2xl px-4 sm:px-5 py-4 sm:py-5 max-h-[84vh] overflow-y-auto shadow-2xl">
       <div class="flex flex-col gap-1 pb-4 border-b border-slate-800/80 text-sm font-medium">
-        <a href={`${navPrefix}#services`} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Services</a>
-        {!hideLocationsNav && <a href={`${navPrefix}#locations`} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Regional Hubs</a>}
-        <a href={`${navPrefix}#why-us`} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Why NK Digital Tech</a>
-        {!hideClientsNav && <a href={`${navPrefix}#clients`} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Our Clients</a>}
-        <a href={`${navPrefix}#industries`} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Industries</a>
-        {!hideTestimonialsNav && <a href={`${navPrefix}#testimonials`} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Client Testimonials</a>}
+        <a href={servicesHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Services</a>
+        {showLocationsNav && <a href={locationsHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Regional Hubs</a>}
+        <a href={whyUsHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Why NK Digital Tech</a>
+        {showClientsNav && <a href={clientsHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Our Clients</a>}
+        <a href={industriesHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Industries</a>
+        {showTestimonialsNav && <a href={testimonialsHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Client Testimonials</a>}
         <a href={faqHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">FAQ</a>
         <a href="/blog/" class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Blog</a>
         <a href="/contact-us/" class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Contact us</a>
@@ -437,7 +497,7 @@ if (customSchemaBreadcrumb) {
   </header>
 
   <main class="flex-grow">
-    <slot />
+    <Fragment set:html={slotHtml} />
   </main>
 
   <!-- Footer -->

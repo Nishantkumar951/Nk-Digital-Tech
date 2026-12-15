@@ -1,0 +1,1438 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/global.css';
+
+const pageTitle = "Best Digital Marketing Company in Nishatganj, Lucknow | NK Digital Tech";
+const pageDescription = "Best Digital Marketing Company in Nishatganj, Lucknow for SEO, Google Maps top 3 rankings, social ads, Google Ads and AI search growth for daily customer calls.";
+const pageCanonical = "https://www.nkdigitaltech.net/best-digital-marketing-company-in-nishatganj-lucknow/";
+
+const clients = [
+  {
+    "name": "Aangan",
+    "sector": "Bridal & Ethnic Showrooms",
+    "region": "Central Lucknow",
+    "logo": "/images/clients/aangan.webp"
+  },
+  {
+    "name": "Propertyways",
+    "sector": "Commercial Leasing & Townships",
+    "region": "Gomti Nagar Belt",
+    "logo": "/images/clients/propertyways.webp"
+  },
+  {
+    "name": "Creative Academy",
+    "sector": "Exam & Skill Coaching",
+    "region": "Aliganj & North Lucknow",
+    "logo": "/images/clients/creative-academy.webp"
+  },
+  {
+    "name": "VP Infra",
+    "sector": "Residential Housing & Civil Works",
+    "region": "Shaheed Path Corridor",
+    "logo": "/images/clients/vp-infra.webp"
+  },
+  {
+    "name": "Vision",
+    "sector": "Eye Care & Optical Centres",
+    "region": "Indira Nagar & Lucknow",
+    "logo": "/images/clients/vision.webp"
+  }
+];
+
+const services = [
+  {
+    "num": "01",
+    "category": "Google Search Rankings",
+    "title": "Search Engine Optimisation (SEO)",
+    "href": "/best-seo-company-in-lucknow/",
+    "cta": "Explore Best SEO Company in Lucknow",
+    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
+    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
+    "badgeColor": "text-brand-600 bg-sky-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
+    "body": "Recognised as a thorough SEO company in Nishatganj, we remove crawl errors, refine metadata and earn steady organic visibility across pin 226007 and Lucknow.",
+    "impact": "Reduced dependency on expensive brokers and paid directory renewals."
+  },
+  {
+    "num": "02",
+    "category": "ChatGPT & Gemini Visibility",
+    "title": "AI SEO & Search Citations",
+    "href": "/ai-seo-company-in-lucknow/",
+    "cta": "Explore AI SEO Company in Lucknow",
+    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
+    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
+    "badgeColor": "text-accent-600 bg-violet-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
+    "body": "Through our AI SEO services in Lucknow, we structure your Nishatganj business facts, local credentials and service summaries so ChatGPT, Gemini, Perplexity and Google AI Overviews cite and suggest your brand.",
+    "impact": "Direct brand mentions when local buyers ask ChatGPT or Gemini who to hire in Nishatganj."
+  },
+  {
+    "num": "03",
+    "category": "Google Map Pack Top 3",
+    "title": "Local SEO & Maps Growth",
+    "href": "/local-seo-services-in-lucknow/",
+    "cta": "Explore Local SEO Services in Lucknow",
+    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
+    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
+    "badgeColor": "text-emerald-700 bg-emerald-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
+    "body": "As a specialist provider of local SEO services in Nishatganj, we verify accurate service tags, local posts and Indian directory mentions that improve Google Maps ranking in Nishatganj.",
+    "impact": "Clean, duplicate free map listings displaying accurate office timings daily."
+  },
+  {
+    "num": "04",
+    "category": "Social & Paid Search",
+    "title": "Social Media & Google Ads",
+    "href": "/contact-us/",
+    "cta": "Start Nishatganj Ad Campaigns",
+    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
+    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
+    "badgeColor": "text-amber-700 bg-amber-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z\"/></svg>",
+    "body": "Serving as a dedicated social media marketing company in Nishatganj and pinpoint Google Ads agency in Nishatganj, we schedule regular social updates while optimising cost per phone call.",
+    "impact": "Easy flow from Instagram or Google ad straight into WhatsApp booking chats."
+  },
+  {
+    "num": "05",
+    "category": "Featured & AI Answers",
+    "title": "Answer & Generative Search (AEO & GEO)",
+    "href": "/aeo-services-in-lucknow/",
+    "cta": "Explore AEO Services in Lucknow",
+    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
+    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
+    "badgeColor": "text-indigo-700 bg-indigo-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
+    "body": "By combining clear tables, FAQPage schema and honest local insights, our team earns trusted citations for corporate offices, coaching centres, clinics, interior studios and retail stores across generative platforms.",
+    "impact": "Clean technical FAQ markup validated directly for Google Rich Results."
+  },
+  {
+    "num": "06",
+    "category": "Fast Mobile Engineering",
+    "title": "Website Design and Development",
+    "href": "/website-development-company-in-lucknow/",
+    "cta": "Visit Website Development Company in Lucknow",
+    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
+    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
+    "badgeColor": "text-cyan-700 bg-cyan-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
+    "body": "Every strong campaign needs a fast digital home. As a trusted website development company in Nishatganj, Lucknow, we build clean mobile first websites designed to turn local visitors into phone enquiries.",
+    "impact": "Under two second mobile load times and higher call conversions in Nishatganj."
+  }
+];
+
+const corridors = [
+  {
+    "hub": "Hub 01",
+    "city": "Nishatganj",
+    "corridor": "Paper Mill Colony & Nearby Blocks",
+    "keyword": "Paper Mill Colony Local Search Visibility",
+    "desc": "Captures high urgency mobile queries, map directions and buyer enquiries originating right inside Paper Mill Colony and central pin 226007 commercial lanes.",
+    "cta": "Audit Paper Mill Colony Reach",
+    "href": "/contact-us/",
+    "accent": "from-brand-500 to-sky-400"
+  },
+  {
+    "hub": "Hub 02",
+    "city": "Pin 226007",
+    "corridor": "Badshah Nagar Belt & New Hyderabad",
+    "keyword": "Badshah Nagar Belt & New Hyderabad Market Reach",
+    "desc": "Positions corporate offices, coaching centres, clinics, interior studios and retail stores cleanly in front of residential families and corporate visitors travelling around Badshah Nagar Belt and New Hyderabad every single week.",
+    "cta": "Reach Badshah Nagar Belt Buyers",
+    "href": "/contact-us/",
+    "accent": "from-accent-500 to-violet-400"
+  },
+  {
+    "hub": "Nearby Hub 03",
+    "city": "Adjacent Belt",
+    "corridor": "Next to Nishatganj",
+    "keyword": "Thakurganj Digital Marketing",
+    "desc": "Extend your customer catchment into neighbouring Thakurganj with matched neighbourhood search and local map visibility.",
+    "cta": "Visit Thakurganj Page",
+    "href": "/best-digital-marketing-company-in-thakurganj-lucknow/",
+    "accent": "from-cyan-500 to-teal-400"
+  },
+  {
+    "hub": "Nearby Hub 04",
+    "city": "Adjacent Belt",
+    "corridor": "Connected Corridor",
+    "keyword": "IT Chauraha Digital Marketing",
+    "desc": "Connect your brand smoothly with buyers commuting between Nishatganj and nearby IT Chauraha for consistent regional phone calls.",
+    "cta": "Visit IT Chauraha Page",
+    "href": "/best-digital-marketing-company-in-it-chauraha-lucknow/",
+    "accent": "from-emerald-500 to-green-400"
+  }
+];
+
+const comparison = [
+  {
+    "metric": "Hands On Expertise",
+    "typical": "Lets sales staff handle SEO questions they cannot answer accurately",
+    "nk": "Clear technical answers given directly by search and web engineers"
+  },
+  {
+    "metric": "Monthly Review Data",
+    "typical": "Offers excuses instead of diagnosing why leads slowed near Paper Mill Colony",
+    "nk": "Honest root cause reviews and rapid adjustments if any keyword lags in pin 226007"
+  },
+  {
+    "metric": "Website & Account Ownership",
+    "typical": "Locks website files, domain renewals or Google Business access under vendor emails",
+    "nk": "You hold 100% admin ownership of your domain, website code, ads and Google listings"
+  },
+  {
+    "metric": "Local Content Strategy",
+    "typical": "Leaves Paper Mill Colony, Badshah Nagar Belt and real customer proof completely unmentioned",
+    "nk": "Hyper local mentions of Paper Mill Colony, Badshah Nagar Belt, New Hyderabad and pin 226007 landmarks"
+  },
+  {
+    "metric": "LLM & Bot Indexing",
+    "typical": "Buries clear Q and A info inside heavy images that search bots skip",
+    "nk": "Plain crawlable HTML copy and bullet answers accessible to every search bot"
+  },
+  {
+    "metric": "Landing Page Readiness",
+    "typical": "Hides local trust proof below the fold where hurried shoppers never scroll",
+    "nk": "Places local client proof, ratings and Paper Mill Colony convenience visibly up top"
+  }
+];
+
+const industries = [
+  {
+    "sector": "Property & Realty",
+    "title": "Real Estate & Property",
+    "href": "/best-digital-marketing-company-in-lucknow/Real-Estate-Business/",
+    "focus": "Custom project microsites, ChatGPT real estate answers and targeted search ads for plot and flat sellers in Nishatganj.",
+    "outcome": "Lower cost direct enquiries replacing shared portal leads in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
+    "accentBorder": "border-t-brand-500",
+    "iconBg": "bg-sky-50 text-brand-600 border-sky-200"
+  },
+  {
+    "sector": "Design & Architecture",
+    "title": "Interior Design & Architecture",
+    "href": "/best-digital-marketing-company-in-lucknow/Interior-Design-Business/",
+    "focus": "Shop, office and villa interior lead campaigns connecting homeowners around Badshah Nagar Belt straight to studio consultants.",
+    "outcome": "Higher quality showroom visits for modular kitchen and full interiors in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>",
+    "accentBorder": "border-t-amber-500",
+    "iconBg": "bg-amber-50 text-amber-600 border-amber-200"
+  },
+  {
+    "sector": "Student Admissions",
+    "title": "Education & Coaching Institutes",
+    "href": "/best-digital-marketing-company-in-lucknow/Educational-Institutes/",
+    "focus": "Course page SEO, parent FAQ snippets and pin 226007 Google Maps placement for coaching classes around Nishatganj.",
+    "outcome": "Higher student counselling calls, demo signups and seasonal admissions in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>",
+    "accentBorder": "border-t-cyan-500",
+    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200"
+  },
+  {
+    "sector": "Industrial B2B",
+    "title": "Manufacturing & Industrial",
+    "href": "/best-digital-marketing-company-in-lucknow/Manufacturing-Businesses/",
+    "focus": "B2B factory website speed upgrades, distributor search rankings and RFQ enquiry forms around pin 226007.",
+    "outcome": "More pan Uttar Pradesh wholesale orders and dealer enquiries in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 12a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
+    "accentBorder": "border-t-emerald-500",
+    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200"
+  },
+  {
+    "sector": "Tech & SaaS Growth",
+    "title": "SaaS & Technology Companies",
+    "href": "/best-digital-marketing-company-in-lucknow/SaaS-Technology-Companies/",
+    "focus": "Clean developer friendly web builds, AI search positioning and SaaS demo funnels serving Nishatganj tech offices.",
+    "outcome": "More inbound software trial bookings from verified decision makers in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
+    "accentBorder": "border-t-indigo-500",
+    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200"
+  },
+  {
+    "sector": "Finance & Tax Firms",
+    "title": "Accounting & Financial Services",
+    "href": "/best-digital-marketing-company-in-lucknow/Accounting-Financial-Firms/",
+    "focus": "Dedicated CA firm SEO, corporate compliance pages and AI readiness built for advisors operating near Badshah Nagar Belt.",
+    "outcome": "Predictable monthly accounting enquiries from genuine founders in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>",
+    "accentBorder": "border-t-rose-500",
+    "iconBg": "bg-rose-50 text-rose-600 border-rose-200"
+  },
+  {
+    "sector": "Legal Advisory",
+    "title": "Legal Services & Law Firms",
+    "href": "/best-digital-marketing-company-in-lucknow/Law-Firms/",
+    "focus": "Dignified informative practice pages, pin 226007 Maps visibility and factual LegalService schema for chambers in Nishatganj.",
+    "outcome": "Direct chamber consultations and corporate advisory retainers in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>",
+    "accentBorder": "border-t-accent-500",
+    "iconBg": "bg-violet-50 text-accent-600 border-violet-200"
+  },
+  {
+    "sector": "Retail & Online Stores",
+    "title": "Retail & Online Stores",
+    "href": "/best-digital-marketing-company-in-lucknow/Ecommerce-Businesses/",
+    "focus": "Fast mobile catalogue pages, Google Map directions and local festive offers driving buyers near Paper Mill Colony.",
+    "outcome": "More WhatsApp catalogue requests and direct store walk ins in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>",
+    "accentBorder": "border-t-pink-500",
+    "iconBg": "bg-pink-50 text-pink-600 border-pink-200"
+  },
+  {
+    "sector": "EPC & Builders",
+    "title": "Construction & Infrastructure",
+    "href": "/best-digital-marketing-company-in-lucknow/Construction-Companies/",
+    "focus": "Commercial construction search positioning, pin 226007 citations and mobile portfolio sites for EPC teams.",
+    "outcome": "Stronger credibility when developers verify contractor track records in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01\"/></svg>",
+    "accentBorder": "border-t-orange-500",
+    "iconBg": "bg-orange-50 text-orange-600 border-orange-200"
+  },
+  {
+    "sector": "Hotels & Dining",
+    "title": "Hospitality & Hotels",
+    "href": "/best-digital-marketing-company-in-lucknow/Hotels-Hospitality/",
+    "focus": "Commission free room reservation flows and local social reels filling tables and event dates around Nishatganj.",
+    "outcome": "Stronger review ratings bringing outstation guests directly in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z\"/></svg>",
+    "accentBorder": "border-t-purple-500",
+    "iconBg": "bg-purple-50 text-purple-600 border-purple-200"
+  },
+  {
+    "sector": "Clinics & Hospitals",
+    "title": "Healthcare & Hospitals",
+    "href": "/best-digital-marketing-company-in-lucknow/Hospitals-Healthcare/",
+    "focus": "Hyper local clinic map pack work, clear doctor profiles and one tap appointment pages around Nishatganj.",
+    "outcome": "Increased daily OPD visits, lab tests and direct patient calls in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z\"/></svg>",
+    "accentBorder": "border-t-red-500",
+    "iconBg": "bg-red-50 text-red-600 border-red-200"
+  },
+  {
+    "sector": "Business Services",
+    "title": "Professional & Business Services",
+    "href": "/best-digital-marketing-company-in-lucknow/Professional-Services-Firms/",
+    "focus": "Conversion focused corporate websites, local maps SEO and B2B lead ads for consultancies around Paper Mill Colony.",
+    "outcome": "More inbound office enquiries from verified company founders in Nishatganj.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
+    "accentBorder": "border-t-teal-500",
+    "iconBg": "bg-teal-50 text-teal-700 border-teal-200"
+  }
+];
+
+const testimonials = [
+  {
+    "name": "Vikramaditya Singh",
+    "title": "Director",
+    "company": "VP Infra",
+    "sector": "Residential Projects, Amar Shaheed Path & Lucknow",
+    "metrics": [
+      "3.8x rise in direct property site visit calls",
+      "Top 3 Google Map Pack position for key housing searches",
+      "Reduced reliance on costly property lead portals"
+    ],
+    "quote": "Rebuilding our web speed and Google Business Profile changed our entire enquiry flow. Families searching flats on their phones now reach VP Infra directly instead of getting bounced around expensive property directories.",
+    "logo": "/images/clients/vp-infra.webp"
+  },
+  {
+    "name": "Ananya Srivastava",
+    "title": "Partner",
+    "company": "Propertyways",
+    "sector": "Commercial Leasing & Property Advisory, Lucknow",
+    "metrics": [
+      "Recommended directly inside ChatGPT and Google AI Overviews",
+      "290% lift in corporate office leasing enquiries",
+      "Page one rankings for major Lucknow commercial terms"
+    ],
+    "quote": "Having our commercial leasing strengths summarised cleanly on Google AI Overviews and Gemini brought serious corporate founders directly to our advisory desk.",
+    "logo": "/images/clients/propertyways.webp"
+  },
+  {
+    "name": "Dr. Alok Mishra",
+    "title": "Academic Head",
+    "company": "Creative Academy",
+    "sector": "Competitive Coaching Institute, North Lucknow",
+    "metrics": [
+      "215% lift in parent counselling visits",
+      "Featured answer visibility for local fee and batch queries",
+      "Strong Google Maps rankings across nearby neighbourhoods"
+    ],
+    "quote": "Parents compare batch sizes, past selections and fee details carefully on phones before visiting any coaching centre. NK Digital Tech turned our slow website into a fast, helpful guide that filled batches organically.",
+    "logo": "/images/clients/creative-academy.webp"
+  },
+  {
+    "name": "Ritu Rastogi",
+    "title": "Merchandising Head",
+    "company": "Aangan",
+    "sector": "Bridal & Ethnic Apparel Flagship, Central Lucknow",
+    "metrics": [
+      "3.4x rise in Google Map direction requests",
+      "Steady bridal showroom bookings via WhatsApp",
+      "Under 1.6 second mobile opening across collections"
+    ],
+    "quote": "Fast collection pages paired with active Google Map updates turned festive browsing into actual family walk ins across central Lucknow.",
+    "logo": "/images/clients/aangan.webp"
+  }
+];
+
+const stages = [
+  {
+    "num": "Step 01",
+    "step": "01",
+    "accent": "from-brand-600 to-sky-500",
+    "title": "Uncovering Quick Wins & Technical Gaps",
+    "body": "We review your analytics history, past ad clicks and map insights around pin 226007 to protect what already works well while flagging pages costing you leads."
+  },
+  {
+    "num": "Step 02",
+    "step": "02",
+    "accent": "from-accent-600 to-violet-500",
+    "title": "Clear 90 Day Keyword, Map & AI Action Plan",
+    "body": "You receive a plain English 90 day action plan with zero buzzwords. We list the priority Nishatganj keywords, service pages, ad themes and FAQ blocks needed to grow both Google traffic and AI citations."
+  },
+  {
+    "num": "Step 03",
+    "step": "03",
+    "accent": "from-cyan-600 to-teal-500",
+    "title": "Technical Upgrades, Copywriting & Local Sync",
+    "body": "Our team publishes original FAQ sections for ChatGPT and Google AI Overviews, connects analytics call events cleanly and launches geo fenced ads around Paper Mill Colony and Badshah Nagar Belt."
+  },
+  {
+    "num": "Step 04",
+    "step": "04",
+    "accent": "from-emerald-600 to-green-500",
+    "title": "Tracking Buyer Enquiries & Adding New Keywords",
+    "body": "Every ad rupee is tracked continuously so winning keywords get priority while underperforming phrases get paused quickly to protect your budget."
+  }
+];
+
+const faqs = [
+  {
+    "q": "Can small shops and clinics hire the Best Digital Marketing Company in Nishatganj, Lucknow?",
+    "a": "Yes. From independent clinics and retail showrooms near Paper Mill Colony to larger offices across Nishatganj, NK Digital Tech scales clear digital marketing plans matched to your exact business priorities and growth timeline."
+  },
+  {
+    "q": "How do Google Maps reviews affect Gemini recommendations in Nishatganj?",
+    "a": "Google Gemini pulls directly from Google Maps and Google Business Profile signals, meaning strong ratings, active photos and accurate categories in pin 226007 strongly boost AI recommendations."
+  },
+  {
+    "q": "What is included in your local SEO services in Nishatganj, Lucknow?",
+    "a": "Our local SEO services in Nishatganj cover full Google Business Profile tuning, primary and secondary category selection, weekly photo and offer updates, local directory citations, review workflows and dedicated Nishatganj service pages."
+  },
+  {
+    "q": "Why does organic SEO take three to six months in competitive Nishatganj categories?",
+    "a": "Search engines evaluate page quality, trusted links, domain consistency and real user engagement over time before promoting a site into long term page one positions across competitive Nishatganj markets."
+  },
+  {
+    "q": "How do you create ad copy and designs for businesses in pin 226007?",
+    "a": "Our creative team writes simple, trustworthy headlines and designs crisp visual posts highlighting your real strengths, pin 226007 location convenience and easy contact options."
+  },
+  {
+    "q": "Do your websites include technical SEO, SSL security and sitemap readiness?",
+    "a": "Every site ships with SSL HTTPS encryption, clean XML sitemaps, validated JSON LD schema markup, robots rules and Search Console readiness right out of the box."
+  },
+  {
+    "q": "How is NK Digital Tech different from a typical online marketing company in Nishatganj?",
+    "a": "Unlike typical agencies that push opaque contracts, junior execution and vanity click PDFs, we operate transparently as a dedicated online marketing company in Nishatganj focused on senior execution, 100% owner asset control and tracked customer enquiries."
+  },
+  {
+    "q": "Are there hidden agency charges or unexpected renewal fees in your plans?",
+    "a": "Never. We define every monthly task, ad platform spend and domain ownership right up front in plain writing so there are zero surprise retainers or hidden charges."
+  }
+];
+
+const trustStrip = [
+  "Nishatganj Pin 226007 Focus",
+  "Organic Google Rankings",
+  "Google Map Pack Top 3",
+  "ChatGPT & Gemini Visibility",
+  "Google AI Overviews",
+  "Social Media & Google Ads",
+  "Fast Mobile Web Builds",
+  "Verified Lead Tracking"
+];
+
+const stats = [
+  {
+    "val": "3.8x",
+    "label": "Rise in Buyer Calls",
+    "sub": "From Google Search & Maps"
+  },
+  {
+    "val": "90 Days",
+    "label": "Clear Action Plan",
+    "sub": "Reviewed every two weeks"
+  },
+  {
+    "val": "Top 3",
+    "label": "Map Pack Priority",
+    "sub": "Visible local placements"
+  },
+  {
+    "val": "100%",
+    "label": "Owner Login Control",
+    "sub": "You hold every account"
+  }
+];
+
+const areaFooterDisciplines = [
+  {
+    "label": "Best Digital Marketing Company in Lucknow",
+    "href": "/best-digital-marketing-company-in-lucknow/"
+  },
+  {
+    "label": "Website Development Company in Nishatganj",
+    "href": "/website-development-company-in-nishatganj-lucknow/"
+  },
+  {
+    "label": "Best SEO Company in Lucknow",
+    "href": "/best-seo-company-in-lucknow/"
+  },
+  {
+    "label": "Local SEO Services in Lucknow",
+    "href": "/local-seo-services-in-lucknow/"
+  },
+  {
+    "label": "AI SEO Company in Lucknow",
+    "href": "/ai-seo-company-in-lucknow/"
+  },
+  {
+    "label": "AEO Services in Lucknow",
+    "href": "/aeo-services-in-lucknow/"
+  },
+  {
+    "label": "Digital Marketing in Thakurganj",
+    "href": "/best-digital-marketing-company-in-thakurganj-lucknow/"
+  },
+  {
+    "label": "Digital Marketing in IT Chauraha",
+    "href": "/best-digital-marketing-company-in-it-chauraha-lucknow/"
+  }
+];
+
+const lucknowAreaSchemaLocalBusiness = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "NK Digital Tech Nishatganj, Lucknow",
+  "url": "https://www.nkdigitaltech.net/best-digital-marketing-company-in-nishatganj-lucknow/",
+  "logo": "https://www.nkdigitaltech.net/images/dm-lucknow/hero-digital-marketing-lucknow.webp",
+  "image": "https://www.nkdigitaltech.net/images/dm-lucknow/hero-digital-marketing-lucknow.webp",
+  "description": "NK Digital Tech is the Best Digital Marketing Company in Nishatganj, Lucknow (Pin 226007) delivering SEO, Google Maps ranking, social media ads, AI search visibility and web development across Paper Mill Colony, Badshah Nagar Belt and New Hyderabad.",
+  "telephone": "+91-8052189051",
+  "email": "nkdigitaltech1@gmail.com",
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Nishatganj, Lucknow",
+    "postalCode": "226007",
+    "addressRegion": "Uttar Pradesh",
+    "addressCountry": "IN"
+  },
+  "areaServed": [
+    "Nishatganj, Lucknow",
+    "Paper Mill Colony",
+    "Badshah Nagar Belt",
+    "New Hyderabad",
+    "Lucknow"
+  ],
+  "serviceType": [
+    "Best Digital Marketing Company in Nishatganj, Lucknow",
+    "SEO Company in Nishatganj",
+    "Local SEO Services in Nishatganj",
+    "Social Media Marketing Company in Nishatganj",
+    "Google Ads Agency in Nishatganj",
+    "AI SEO Services in Lucknow",
+    "Website Development Company in Nishatganj, Lucknow"
+  ]
+});
+
+const lucknowAreaSchemaFAQ = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can small shops and clinics hire the Best Digital Marketing Company in Nishatganj, Lucknow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. From independent clinics and retail showrooms near Paper Mill Colony to larger offices across Nishatganj, NK Digital Tech scales clear digital marketing plans matched to your exact business priorities and growth timeline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do Google Maps reviews affect Gemini recommendations in Nishatganj?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google Gemini pulls directly from Google Maps and Google Business Profile signals, meaning strong ratings, active photos and accurate categories in pin 226007 strongly boost AI recommendations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included in your local SEO services in Nishatganj, Lucknow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our local SEO services in Nishatganj cover full Google Business Profile tuning, primary and secondary category selection, weekly photo and offer updates, local directory citations, review workflows and dedicated Nishatganj service pages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does organic SEO take three to six months in competitive Nishatganj categories?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Search engines evaluate page quality, trusted links, domain consistency and real user engagement over time before promoting a site into long term page one positions across competitive Nishatganj markets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you create ad copy and designs for businesses in pin 226007?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our creative team writes simple, trustworthy headlines and designs crisp visual posts highlighting your real strengths, pin 226007 location convenience and easy contact options."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do your websites include technical SEO, SSL security and sitemap readiness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every site ships with SSL HTTPS encryption, clean XML sitemaps, validated JSON LD schema markup, robots rules and Search Console readiness right out of the box."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is NK Digital Tech different from a typical online marketing company in Nishatganj?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unlike typical agencies that push opaque contracts, junior execution and vanity click PDFs, we operate transparently as a dedicated online marketing company in Nishatganj focused on senior execution, 100% owner asset control and tracked customer enquiries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there hidden agency charges or unexpected renewal fees in your plans?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never. We define every monthly task, ad platform spend and domain ownership right up front in plain writing so there are zero surprise retainers or hidden charges."
+      }
+    }
+  ]
+});
+---
+
+<Layout
+  title={pageTitle}
+  description={pageDescription}
+  canonical={pageCanonical}
+  ogImage="https://www.nkdigitaltech.net/images/dm-lucknow/hero-digital-marketing-lucknow.webp"
+  preloadImage="/images/dm-lucknow/hero-digital-marketing-lucknow.webp"
+  customSchemaLocalBusiness={lucknowAreaSchemaLocalBusiness}
+  customSchemaFAQ={lucknowAreaSchemaFAQ}
+  utilityTagline="Best Digital Marketing Company in Nishatganj, Lucknow • SEO, Maps, Social Ads & AI Visibility"
+  brandSubtitle="Nishatganj, Lucknow • Search & AI"
+  footerBio="NK Digital Tech is the Best Digital Marketing Company in Nishatganj, Lucknow helping corporate offices, coaching centres, clinics, interior studios and retail stores across Paper Mill Colony, Badshah Nagar Belt and New Hyderabad earn higher Google rankings, top Map Pack spots and AI search citations."
+  footerCoreDisciplines={areaFooterDisciplines}
+  footerTagline="Engineered for High Speed Search & AI Visibility in Nishatganj, Lucknow"
+>
+
+  <!-- =====================================================================
+       SECTION 1: HERO (DARK SURFACE WITH HERO IMAGE & JUSTIFIED INTRO)
+  ===================================================================== -->
+  <section class="relative surface-dark overflow-hidden pt-5 pb-10 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
+    <div class="absolute -top-36 -left-36 w-96 h-96 bg-brand-500/20 rounded-full blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-36 w-96 h-96 bg-accent-500/20 rounded-full blur-[130px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Headline & CTA -->
+        <div class="lg:col-span-7 text-left min-w-0">
+          <div class="badge-dark mb-5 sm:mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping"></span>
+            <span>Nishatganj Pin 226007 &bull; Google Maps &bull; ChatGPT &amp; Gemini &bull; Social Ads</span>
+          </div>
+
+          <h1 class="font-display text-[clamp(1.52rem,6.2vw,2.3rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-5 sm:mb-6 text-glow">
+            Best Digital Marketing <br class="hidden sm:inline" />
+            <span class="gradient-text-light">Company in Nishatganj, Lucknow</span>
+          </h1>
+
+          <p class="text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed mb-6 sm:mb-8 font-normal text-left sm:text-justify">
+            Want the <strong class="text-white font-semibold">Best Digital Marketing Company in Nishatganj, Lucknow</strong> to put your clinic, showroom or consultancy in the top three local results? We connect technical SEO, fast web speed and verified business facts so both Google and AI assistants recommend your name.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 mb-8 sm:mb-10">
+            <a href="/contact-us/" class="btn-primary w-full sm:w-auto text-sm sm:text-base px-6 sm:px-8 py-3.5 sm:py-4">
+              <span>Get Free Nishatganj Audit</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+              </svg>
+            </a>
+            <a href="#services" class="btn-secondary-dark w-full sm:w-auto text-sm sm:text-base px-6 sm:px-7 py-3.5 sm:py-4">
+              <span>See Our Six Core Services</span>
+            </a>
+          </div>
+
+          <!-- Trust Verification Strip -->
+          <div class="pt-6 border-t border-slate-800/80">
+            <div class="flex flex-wrap items-center gap-2">
+              {trustStrip.map((item) => (
+                <span class="px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium">
+                  {item}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Designed Image 1 (Hero Banner) -->
+        <div class="lg:col-span-5 min-w-0">
+          <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
+            <img
+              src="/images/dm-lucknow/hero-digital-marketing-lucknow.webp"
+              alt="Best Digital Marketing Company in Nishatganj, Lucknow Search and AI Growth"
+              width="960"
+              height="540"
+              fetchpriority="high"
+              class="w-full h-56 sm:h-72 md:h-[380px] lg:h-[400px] object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050a14] via-transparent to-transparent opacity-80"></div>
+            <div class="absolute bottom-3 sm:bottom-4 left-3 sm:left-4 right-3 sm:right-4 glass-card rounded-xl sm:rounded-2xl p-3 sm:p-4">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-white">Nishatganj Search &amp; AI Authority</span>
+                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  Verified Growth
+                </span>
+              </div>
+              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify leading-relaxed">
+                Built to place your Nishatganj business ahead across Google Search, local map packs, Google AI Overviews, ChatGPT and Gemini.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + IMAGE 2)
+  ===================================================================== -->
+  <section class="relative surface-white py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Concise 2-Paragraph Area Copy -->
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-light mb-4">Nishatganj Growth Partner</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-5 sm:mb-6">
+            Winning Trust on Google and AI Search in Nishatganj <span class="gradient-text-dark">Turns Searches into Calls</span>
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-700 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            <p>
+              Most small business owners around Nishatganj stay busy serving walk in customers and lack hours to chase confusing online trends. What you truly need from a <strong>digital marketing agency in Nishatganj</strong> is a clear plan that brings steady enquiries. As the Best Digital Marketing Company in Nishatganj, Lucknow, we handle technical SEO, local map updates and social campaigns with plain English reporting.
+            </p>
+            <p>
+              Local buyers want quick answers about experience, exact location landmarks and simple contact options on their phones. Drawing directly on the framework of our <a href="/best-digital-marketing-company-in-lucknow/" class="text-brand-700 font-semibold underline decoration-brand-300 hover:text-brand-800">Best Digital Marketing Company in Lucknow</a> division, we structure your Nishatganj pages so visitors reach out within seconds of landing.
+            </p>
+          </div>
+          <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+            <a href="/contact-us/" class="btn-primary w-full sm:w-auto">
+              <span>Speak With a Lucknow Specialist</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+              </svg>
+            </a>
+            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto">
+              <span>See How We Compare</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Designed Image 2 + Localized Stats -->
+        <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
+          <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
+            <img
+              src="/images/dm-lucknow/team-digital-marketing-lucknow.webp"
+              alt="NK Digital Tech Strategy Team Serving Businesses in Nishatganj, Lucknow"
+              width="800"
+              height="533"
+              class="w-full h-52 sm:h-64 lg:h-72 object-cover"
+              loading="lazy"
+            />
+          </div>
+          <div class="grid grid-cols-2 gap-3 sm:gap-4">
+            {stats.map((stat) => (
+              <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4">
+                <div class="font-display font-black text-xl sm:text-2xl text-brand-600 mb-0.5">{stat.val}</div>
+                <div class="text-[11px] sm:text-xs font-bold text-slate-900">{stat.label}</div>
+                <div class="text-[10px] sm:text-[11px] text-slate-500 leading-tight">{stat.sub}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
+  ===================================================================== -->
+  <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Problem Statement Justified Copy -->
+        <div class="lg:col-span-7 min-w-0">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 mb-5">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+            </svg>
+            <span>Where Nishatganj Leads Are Lost</span>
+          </div>
+
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight mb-5 sm:mb-6">
+            Why Slow Websites and Weak Maps Cost You Nishatganj Clients
+          </h2>
+
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            <p>
+              Even the most respected business around Paper Mill Colony or Badshah Nagar Belt often watches newer rivals take away daily phone calls. Why does this happen? That competitor sits inside the top three Google Map pins, answers common buyer questions cleanly and gets named when someone in Nishatganj checks Google AI Overviews, ChatGPT or Gemini.
+            </p>
+            <p>
+              Real buyers want proof they can see in seconds: clear service explanations, nearby landmark details and an easy tap to call or message. Guided by our <a href="/best-seo-company-in-lucknow/" class="text-brand-300 font-semibold underline decoration-brand-400/60 hover:text-white">Best SEO Company in Lucknow</a> standards, we make your Nishatganj web presence clear for both humans and AI crawlers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Diagnostic Comparison Cards -->
+        <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
+          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
+              <span class="text-xs text-slate-400">Traffic Without Calls</span>
+            </div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Unverified Directory &amp; NAP Details</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify">
+              Confuses Google Maps with mismatched phone numbers or old addresses near New Hyderabad, dropping your pin down.
+            </p>
+          </div>
+
+          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">The NK Digital Tech Method</span>
+              <span class="text-xs text-brand-300">Search &amp; AI Ready</span>
+            </div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Tailored Plans Built Around Nishatganj Demand</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify">
+              Adapts service pages, review strategy and local offers to match exact buying habits in your neighbourhood.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + IMAGE 3 + 3x2 GRID)
+  ===================================================================== -->
+  <section id="services" class="relative surface-cool py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <!-- Services Header with Designed Image 3 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center mb-10 sm:mb-16">
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-light mb-3">What We Deliver</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+            Digital Marketing Services in Nishatganj, Lucknow
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            Our dedicated digital marketing services in Nishatganj focus on six core areas that build steady organic and local demand. Combined with structured entity work from our <a href="/ai-seo-company-in-lucknow/" class="text-brand-700 font-semibold underline decoration-brand-300 hover:text-brand-800">AI SEO Company in Lucknow</a> practice, we bring local buyers straight to your phone line.
+          </p>
+        </div>
+        <div class="lg:col-span-5 min-w-0">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
+            <img
+              src="/images/dm-lucknow/services-digital-marketing-lucknow.webp"
+              alt="Digital Marketing Services in Nishatganj, Lucknow Search and Social Team"
+              width="800"
+              height="450"
+              class="w-full h-48 sm:h-56 lg:h-64 object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Columns x 2 Rows Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7">
+        {services.map((s) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between group hover:-translate-y-1 min-w-0">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5 sm:mb-6">
+                <div class={`w-11 h-11 sm:w-12 sm:h-12 rounded-xl border flex items-center justify-center ${s.iconStyle}`}>
+                  <Fragment set:html={s.icon} />
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class={`text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
+                    {s.category}
+                  </span>
+                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
+                </div>
+              </div>
+
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
+                {s.title}
+              </h3>
+
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5 sm:mb-6 text-left sm:text-justify">
+                {s.body}
+              </p>
+            </div>
+
+            <div>
+              <div class={`rounded-xl border p-3.5 sm:p-4 mb-4 sm:mb-5 ${s.impactStyle}`}>
+                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
+                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                  </svg>
+                  <span>Business Impact</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify">
+                  {s.impact}
+                </p>
+              </div>
+
+              <a href={s.href} class="inline-flex items-center gap-2 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
+                <span>{s.cta}</span>
+                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 5: LOCAL REACH & ADJACENT HUBS (DARK NAVY + IMAGE 4 + 1x4 GRID)
+  ===================================================================== -->
+  <section id="locations" class="relative surface-navy py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center mb-10 sm:mb-16">
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-dark mb-3">Local Market Reach</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+            Neighbourhood Search &amp; Maps Visibility Throughout Nishatganj
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            Our neighbourhood marketing framework gives Nishatganj enterprises targeted depth rather than broad guesswork. From main market strips at Paper Mill Colony to residential blocks near New Hyderabad, we align every listing and social ad with real local demand.
+          </p>
+        </div>
+        <div class="lg:col-span-5 min-w-0">
+          <div class="rounded-2xl overflow-hidden border border-slate-700/80 shadow-xl bg-slate-900">
+            <img
+              src="/images/dm-lucknow/locations-digital-marketing-lucknow.webp"
+              alt="Local SEO and Google Maps Ranking in Nishatganj, Lucknow"
+              width="800"
+              height="450"
+              class="w-full h-48 sm:h-56 lg:h-64 object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- 1 Row x 4 Columns Responsive Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        {corridors.map((c) => (
+          <div class="glass-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between group hover:-translate-y-1 min-w-0">
+            <div>
+              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-4 sm:mb-5`}></div>
+
+              <div class="flex items-center justify-between gap-2 mb-3.5 sm:mb-4">
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 border border-slate-700 text-[11px] font-bold uppercase tracking-wider text-brand-300">
+                  {c.hub}
+                </span>
+                <span class="text-xs font-semibold text-slate-400">{c.city}</span>
+              </div>
+
+              <h3 class="font-display font-bold text-base sm:text-lg text-white mb-2.5 sm:mb-3 leading-snug">
+                {c.keyword}
+              </h3>
+
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4 sm:mb-5 text-left sm:text-justify">
+                {c.desc}
+              </p>
+            </div>
+
+            <div class="pt-3.5 sm:pt-4 border-t border-slate-800">
+              <p class="text-[11px] text-slate-400 mb-3 sm:mb-4 leading-normal">
+                <strong class="text-slate-300">Coverage Zone:</strong> {c.corridor}
+              </p>
+              <a href={c.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-400 hover:text-brand-300 group-hover:gap-2.5 transition-all">
+                <span>{c.cta}</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 6: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
+  ===================================================================== -->
+  <section id="why-us" class="relative surface-white py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-14 text-center">
+        <div class="badge-light mb-3">The NK Digital Tech Standard</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          Why Choose NK Digital Tech in Nishatganj, Lucknow
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4 text-left sm:text-justify">
+          Instead of locking your domain or ad account under an agency login, we place 100% ownership in your hands from day one. Guided by our accountable <a href="/local-seo-services-in-lucknow/" class="text-brand-700 font-semibold underline decoration-brand-300 hover:text-brand-800">Local SEO Services in Lucknow</a> blueprint, every asset we build stays permanently yours in Nishatganj.
+        </p>
+        <p class="text-slate-700 font-semibold text-xs sm:text-sm text-left sm:text-justify">
+          Review how an experienced <strong>online marketing company in Nishatganj</strong> protects your leads and logins:
+        </p>
+      </div>
+
+      <!-- Desktop Comparison Matrix -->
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900 text-white">
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
+                Comparison Point
+              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
+                Typical Local Vendor
+              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
+                NK Digital Tech (Nishatganj)
+              </th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            {comparison.map((row, idx) => (
+              <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">
+                  {row.metric}
+                </td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
+                  <div class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                    <span>{row.typical}</span>
+                  </div>
+                </td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
+                  <div class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>{row.nk}</span>
+                  </div>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Comparison Cards -->
+      <div class="md:hidden space-y-3.5 sm:space-y-4">
+        {comparison.map((row) => (
+          <div class="elevated-card rounded-2xl p-4 sm:p-5 space-y-3">
+            <h3 class="font-display font-bold text-slate-900 text-sm sm:text-base">{row.metric}</h3>
+            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3 sm:p-3.5">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Typical Local Vendor</p>
+              <p class="text-xs text-slate-700 leading-relaxed text-left">{row.typical}</p>
+            </div>
+            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3 sm:p-3.5">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">NK Digital Tech (Nishatganj)</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed text-left">{row.nk}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION BELOW WHY US)
+  ===================================================================== -->
+  <section id="clients" class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-14 text-center">
+        <div class="badge-dark mb-3">Verified Lucknow Track Record</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+          Growing Local Brands Powered by Practical Digital Marketing
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          From residential builders and speciality hospitals to coaching centres and showrooms across Lucknow, local brands rely on our hands on search execution to build enquiries near Nishatganj.
+        </p>
+      </div>
+
+      <!-- 5-Column Responsive Client Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-5">
+        {clients.map((client) => (
+          <div class="glass-card rounded-2xl p-3.5 sm:p-5 flex flex-col items-center text-center group hover:-translate-y-1 min-w-0">
+            <div class="w-full h-16 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-3 sm:mb-4 shadow-sm">
+              <img
+                src={client.logo}
+                alt={`${client.name} Logo`}
+                width="130"
+                height="48"
+                class="max-h-9 sm:max-h-12 w-auto object-contain"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
+            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
+            <span class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md">
+              <svg class="w-3 h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              </svg>
+              {client.region}
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 3x4 GRID)
+  ===================================================================== -->
+  <section id="industries" class="relative surface-slate py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-16 text-center">
+        <div class="badge-light mb-3">Industry Expertise</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          Tailored Online Campaigns Built for Pin 226007 Sectors
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Shops, clinics, builders and offices near Paper Mill Colony and Badshah Nagar Belt win buyers through different search journeys. Our sector specific setup turns everyday Nishatganj queries into reliable phone calls.
+        </p>
+      </div>
+
+      <!-- 3 Columns x 4 Rows Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
+        {industries.map((ind) => (
+          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between group hover:-translate-y-1 min-w-0`}>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4 sm:mb-5">
+                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
+                  <Fragment set:html={ind.icon} />
+                </div>
+                <span class="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">
+                  {ind.sector}
+                </span>
+              </div>
+
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
+                <a href={ind.href} class="hover:text-brand-600 no-underline hover:no-underline transition-colors">{ind.title}</a>
+              </h3>
+
+              <div class="mb-4 sm:mb-5">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
+                  What We Deliver
+                </p>
+                <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left sm:text-justify">
+                  {ind.focus}
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4 mb-3.5 sm:mb-4">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
+                  Business Result
+                </p>
+                <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify">
+                  {ind.outcome}
+                </p>
+              </div>
+              <a href={ind.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 sm:py-0 min-h-[44px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline group-hover:gap-3 transition-all">
+                <span>Explore Industry Strategy</span>
+                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
+  ===================================================================== -->
+  <section id="testimonials" class="relative surface-dark py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-16 text-center">
+        <div class="badge-dark mb-3">Client Stories</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+          Client Stories Showing Measurable Google and Map Pack Growth
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          See measurable before and after results achieved across real estate, coaching, commercial property and showroom clients working closely with our Lucknow specialists.
+        </p>
+      </div>
+
+      <!-- 2 Columns x 2 Rows Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-7">
+        {testimonials.map((t) => (
+          <div class="glass-card rounded-2xl p-5 sm:p-8 flex flex-col justify-between hover:-translate-y-1 min-w-0">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-4 sm:mb-5">
+                <div class="flex items-center gap-1">
+                  {[1, 2, 3, 4, 5].map(() => (
+                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                    </svg>
+                  ))}
+                </div>
+                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
+                  Verified Client Result
+                </span>
+              </div>
+
+              <p class="text-slate-200 text-sm sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify">
+                "{t.quote}"
+              </p>
+
+              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
+                  Recorded Impact
+                </p>
+                <ul class="space-y-2">
+                  {t.metrics.map((m) => (
+                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium">
+                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                      </svg>
+                      <span>{m}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
+              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
+                <img
+                  src={t.logo}
+                  alt={`${t.company} Logo`}
+                  width="48"
+                  height="48"
+                  class="max-h-8 sm:max-h-10 w-auto object-contain"
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white text-sm sm:text-base">{t.name}</h3>
+                <p class="text-xs text-slate-300">
+                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
+                </p>
+                <p class="text-[10px] sm:text-[11px] text-slate-400 mt-0.5">{t.sector}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
+  ===================================================================== -->
+  <section id="process" class="relative surface-white py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-16 text-center">
+        <div class="badge-light mb-3">Our 4 Step Process</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          How We Take Your Nishatganj Brand to the Top of Google and AI Search
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Follow our straightforward four step system designed to repair weak local signals rapidly and sustain reliable customer enquiries around Paper Mill Colony and Nishatganj.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-7">
+        {stages.map((s) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-8 relative overflow-hidden group hover:-translate-y-1 min-w-0">
+            <div class="flex items-center justify-between gap-4 mb-4 sm:mb-5">
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
+                {s.num}
+              </span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
+                {s.step}
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
+              {s.title}
+            </h3>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left sm:text-justify">
+              {s.body}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 11: CONCLUSION / PARTNER WITH US (DARK INDIGO ABOVE FAQ)
+  ===================================================================== -->
+  <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Conclusion Paragraphs -->
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-dark mb-4">Build Lasting Local Enquiries</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight mb-5 sm:mb-6">
+            Get Real Customer Calls Across Paper Mill Colony &amp; Nishatganj
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            <p>
+              Winning customer trust around Nishatganj takes more than an old brochure site or an incomplete map pin. Every week, local buyers near Paper Mill Colony and Badshah Nagar Belt check Google Map Packs, Google AI Overviews, ChatGPT and Gemini before making a single phone call. Working with NK Digital Tech, the <strong>Best Digital Marketing Company in Nishatganj, Lucknow</strong>, ensures your business earns that first call.
+            </p>
+            <p>
+              Whether you need fresh local campaigns right away or a complete site overhaul through our <a href="/website-development-company-in-nishatganj-lucknow/" class="text-brand-300 font-semibold underline decoration-brand-400/60 hover:text-white">Website Development Company in Nishatganj, Lucknow</a> experts, request your free pin 226007 audit and see clear next steps.
+            </p>
+          </div>
+          <div class="mt-6 sm:mt-8">
+            <a href="/contact-us/" class="btn-primary w-full sm:w-auto">
+              <span>Request Your Free Nishatganj Plan</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Designed Image 5 (Growth & Enquiries) -->
+        <div class="lg:col-span-5 min-w-0">
+          <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
+            <img
+              src="/images/dm-lucknow/growth-digital-marketing-lucknow.webp"
+              alt="Business Enquiry Growth With Best Digital Marketing Company in Nishatganj, Lucknow"
+              width="800"
+              height="450"
+              class="w-full h-52 sm:h-64 lg:h-72 object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
+  ===================================================================== -->
+  <section id="faq" class="relative surface-cool py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10 sm:mb-14">
+        <div class="badge-light mb-3">Clear Buyer Answers</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          Common Buyer Questions on SEO, Maps and AI Search in Nishatganj
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Plain English answers to the real questions local business owners and AI tools ask before picking a partner in Nishatganj, pin 226007.
+        </p>
+      </div>
+
+      <div class="space-y-3.5 sm:space-y-4">
+        {faqs.map((f, i) => (
+          <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
+            <summary class="flex items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 py-4 sm:py-5 select-none">
+              <div class="flex items-center gap-3 sm:gap-3.5 text-left">
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0">
+                  0{i + 1}
+                </span>
+                <span class="font-display font-bold text-slate-900 text-sm sm:text-base md:text-lg leading-snug">
+                  {f.q}
+                </span>
+              </div>
+              <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="px-4 sm:px-6 pb-5 sm:pb-6 pt-3 text-slate-600 text-xs sm:text-sm md:text-base leading-relaxed border-t border-slate-100 text-left sm:text-justify">
+              {f.a}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 13: FINAL CALL TO ACTION BANNER (LAST SECTION ABOVE FOOTER)
+  ===================================================================== -->
+  <section id="contact" class="relative surface-dark py-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-5xl mx-auto">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <h2 class="font-display font-black text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl md:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+            Take Charge of Your Online Visibility in Nishatganj
+          </h2>
+
+          <p class="text-sky-50 text-xs sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
+            Upgrade your local online growth plan today by booking a quick diagnostic call with experienced specialists serving Nishatganj, Lucknow.
+          </p>
+
+          <a
+            href="/contact-us/"
+            class="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 sm:gap-3 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95"
+          >
+            <span>Request Free Nishatganj Audit</span>
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile Sticky Bottom Quick Action Bar -->
+  <div
+    class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200"
+  >
+    <div class="flex items-center gap-2.5">
+      <a
+        href="/contact-us/"
+        class="btn-primary flex-1 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
+      >
+        <span>Free Nishatganj Audit</span>
+        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+        </svg>
+      </a>
+      <a
+        href="#services"
+        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
+      >
+        <span>Services</span>
+      </a>
+    </div>
+  </div>
+
+</Layout>

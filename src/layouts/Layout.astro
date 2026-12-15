@@ -190,7 +190,7 @@ if (customSchemaBreadcrumb) {
   const isDM = urlPath.includes('digital-marketing');
   const isWebDev = urlPath.includes('website-development') || urlPath.includes('website-designing');
 
-  if (southKeys.some(k => urlPath.includes(k))) {
+  if (urlPath.endsWith('-delhi') && southKeys.some(k => urlPath.includes(k))) {
     items.push({
       "@type": "ListItem",
       "position": 2,
@@ -203,7 +203,7 @@ if (customSchemaBreadcrumb) {
       "name": pageName,
       "item": canonical
     });
-  } else if (northKeys.some(k => urlPath.includes(k))) {
+  } else if (urlPath.endsWith('-delhi') && northKeys.some(k => urlPath.includes(k))) {
     items.push({
       "@type": "ListItem",
       "position": 2,
@@ -216,7 +216,7 @@ if (customSchemaBreadcrumb) {
       "name": pageName,
       "item": canonical
     });
-  } else if (westKeys.some(k => urlPath.includes(k))) {
+  } else if (urlPath.endsWith('-delhi') && westKeys.some(k => urlPath.includes(k))) {
     items.push({
       "@type": "ListItem",
       "position": 2,
@@ -229,7 +229,7 @@ if (customSchemaBreadcrumb) {
       "name": pageName,
       "item": canonical
     });
-  } else if (eastKeys.some(k => urlPath.includes(k))) {
+  } else if (urlPath.endsWith('-delhi') && eastKeys.some(k => urlPath.includes(k))) {
     items.push({
       "@type": "ListItem",
       "position": 2,
@@ -261,6 +261,19 @@ if (customSchemaBreadcrumb) {
       "position": 2,
       "name": "Lucknow Website Development",
       "item": "https://www.nkdigitaltech.net/website-development-company-in-lucknow/"
+    });
+    items.push({
+      "@type": "ListItem",
+      "position": 3,
+      "name": pageName,
+      "item": canonical
+    });
+  } else if (urlPath.startsWith('best-digital-marketing-company-in-') && urlPath.endsWith('-lucknow') && urlPath !== 'best-digital-marketing-company-in-lucknow') {
+    items.push({
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Lucknow Digital Marketing",
+      "item": "https://www.nkdigitaltech.net/best-digital-marketing-company-in-lucknow/"
     });
     items.push({
       "@type": "ListItem",

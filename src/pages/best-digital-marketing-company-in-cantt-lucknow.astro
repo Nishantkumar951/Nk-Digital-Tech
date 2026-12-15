@@ -1,0 +1,1438 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/global.css';
+
+const pageTitle = "Best Digital Marketing Company in Cantt, Lucknow | NK Digital Tech";
+const pageDescription = "Best Digital Marketing Company in Cantt, Lucknow for SEO, Google Maps top 3 rankings, social ads, Google Ads and AI search growth for daily customer calls.";
+const pageCanonical = "https://www.nkdigitaltech.net/best-digital-marketing-company-in-cantt-lucknow/";
+
+const clients = [
+  {
+    "name": "Aangan",
+    "sector": "Bridal & Ethnic Showrooms",
+    "region": "Central Lucknow",
+    "logo": "/images/clients/aangan.webp"
+  },
+  {
+    "name": "Propertyways",
+    "sector": "Commercial Leasing & Townships",
+    "region": "Gomti Nagar Belt",
+    "logo": "/images/clients/propertyways.webp"
+  },
+  {
+    "name": "Creative Academy",
+    "sector": "Exam & Skill Coaching",
+    "region": "Aliganj & North Lucknow",
+    "logo": "/images/clients/creative-academy.webp"
+  },
+  {
+    "name": "VP Infra",
+    "sector": "Residential Housing & Civil Works",
+    "region": "Shaheed Path Corridor",
+    "logo": "/images/clients/vp-infra.webp"
+  },
+  {
+    "name": "Vision",
+    "sector": "Eye Care & Optical Centres",
+    "region": "Indira Nagar & Lucknow",
+    "logo": "/images/clients/vision.webp"
+  }
+];
+
+const services = [
+  {
+    "num": "01",
+    "category": "Google Search Rankings",
+    "title": "Search Engine Optimisation (SEO)",
+    "href": "/best-seo-company-in-lucknow/",
+    "cta": "Explore Best SEO Company in Lucknow",
+    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
+    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
+    "badgeColor": "text-brand-600 bg-sky-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
+    "body": "Working as a results driven SEO company in Cantt, we optimise headings, internal links and loading speed so search engines push your core pages higher every month.",
+    "impact": "Higher click share from genuine Cantt customers ready to enquire today."
+  },
+  {
+    "num": "02",
+    "category": "ChatGPT & Gemini Visibility",
+    "title": "AI SEO & Search Citations",
+    "href": "/ai-seo-company-in-lucknow/",
+    "cta": "Explore AI SEO Company in Lucknow",
+    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
+    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
+    "badgeColor": "text-accent-600 bg-violet-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
+    "body": "Our tailored AI SEO services in Lucknow bridge traditional web search with modern AI discovery so hotels, schools, diagnostic clinics, bakeries, boutiques and civil contractors in Cantt never miss conversational buyer recommendations.",
+    "impact": "Consistent citation presence inside automated local vendor comparisons."
+  },
+  {
+    "num": "03",
+    "category": "Google Map Pack Top 3",
+    "title": "Local SEO & Maps Growth",
+    "href": "/local-seo-services-in-lucknow/",
+    "cta": "Explore Local SEO Services in Lucknow",
+    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
+    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
+    "badgeColor": "text-emerald-700 bg-emerald-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
+    "body": "Targeted specifically at nearby searchers, our local SEO services in Cantt strengthen proximity relevance and map authority for dependable Google Maps ranking in Cantt.",
+    "impact": "Protected brand trust backed by active customer review management."
+  },
+  {
+    "num": "04",
+    "category": "Social & Paid Search",
+    "title": "Social Media & Google Ads",
+    "href": "/contact-us/",
+    "cta": "Start Cantt Ad Campaigns",
+    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
+    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
+    "badgeColor": "text-amber-700 bg-amber-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z\"/></svg>",
+    "body": "Working as both a social media marketing company in Cantt and a focused Google Ads agency in Cantt, we run clean Facebook, Instagram and search ad campaigns targeted strictly around pin 226002.",
+    "impact": "Immediate phone and WhatsApp enquiries alongside stronger brand recall in Cantt."
+  },
+  {
+    "num": "05",
+    "category": "Featured & AI Answers",
+    "title": "Answer & Generative Search (AEO & GEO)",
+    "href": "/aeo-services-in-lucknow/",
+    "cta": "Explore AEO Services in Lucknow",
+    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
+    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
+    "badgeColor": "text-indigo-700 bg-indigo-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
+    "body": "By publishing structured buyer guides and local comparison points for Cantt, we help Gemini, Perplexity and Google snippets pick your site ahead of directories.",
+    "impact": "Voice search readiness for mobile and smart device queries in pin 226002."
+  },
+  {
+    "num": "06",
+    "category": "Fast Mobile Engineering",
+    "title": "Website Design and Development",
+    "href": "/website-development-company-in-lucknow/",
+    "cta": "Visit Website Development Company in Lucknow",
+    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
+    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
+    "badgeColor": "text-cyan-700 bg-cyan-100/80",
+    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
+    "body": "We design clean business layouts for hotels, schools, diagnostic clinics, bakeries, boutiques and civil contractors as a specialized website development company in Cantt, Lucknow, putting proof, timings and simple enquiry forms front and centre.",
+    "impact": "Reduced bounce rates among visitors arriving from Google Ads and Maps."
+  }
+];
+
+const corridors = [
+  {
+    "hub": "Hub 01",
+    "city": "Cantt",
+    "corridor": "Sadar Bazaar & Nearby Blocks",
+    "keyword": "Sadar Bazaar Local Search Visibility",
+    "desc": "Captures high urgency mobile queries, map directions and buyer enquiries originating right inside Sadar Bazaar and central pin 226002 commercial lanes.",
+    "cta": "Audit Sadar Bazaar Reach",
+    "href": "/contact-us/",
+    "accent": "from-brand-500 to-sky-400"
+  },
+  {
+    "hub": "Hub 02",
+    "city": "Pin 226002",
+    "corridor": "MG Road Cantt & Dilkusha",
+    "keyword": "MG Road Cantt & Dilkusha Market Reach",
+    "desc": "Positions hotels, schools, diagnostic clinics, bakeries, boutiques and civil contractors cleanly in front of residential families and corporate visitors travelling around MG Road Cantt and Dilkusha every single week.",
+    "cta": "Reach MG Road Cantt Buyers",
+    "href": "/contact-us/",
+    "accent": "from-accent-500 to-violet-400"
+  },
+  {
+    "hub": "Nearby Hub 03",
+    "city": "Adjacent Belt",
+    "corridor": "Next to Cantt",
+    "keyword": "Telibagh Digital Marketing",
+    "desc": "Extend your customer catchment into neighbouring Telibagh with matched neighbourhood search and local map visibility.",
+    "cta": "Visit Telibagh Page",
+    "href": "/best-digital-marketing-company-in-telibagh-lucknow/",
+    "accent": "from-cyan-500 to-teal-400"
+  },
+  {
+    "hub": "Nearby Hub 04",
+    "city": "Adjacent Belt",
+    "corridor": "Connected Corridor",
+    "keyword": "Sushant Golf City Digital Marketing",
+    "desc": "Connect your brand smoothly with buyers commuting between Cantt and nearby Sushant Golf City for consistent regional phone calls.",
+    "cta": "Visit Sushant Golf City Page",
+    "href": "/best-digital-marketing-company-in-sushant-golf-city-lucknow/",
+    "accent": "from-emerald-500 to-green-400"
+  }
+];
+
+const comparison = [
+  {
+    "metric": "Who Handles Your Work",
+    "typical": "Sales agents sign the contract, then hand your Cantt account to junior interns",
+    "nk": "Experienced SEO, ad and web specialists run your Cantt campaign directly"
+  },
+  {
+    "metric": "How Success Looks",
+    "typical": "Confuses business owners with technical graphs unrelated to customer calls",
+    "nk": "Plain English fortnightly summaries tying search work directly to customer calls"
+  },
+  {
+    "metric": "Admin Control Rights",
+    "typical": "Builds fragile template setups nobody else can maintain easily later",
+    "nk": "Well organised modern architecture any developer can expand cleanly later"
+  },
+  {
+    "metric": "Buyer Question Coverage",
+    "typical": "Skips checking competitor page depth before writing new sections",
+    "nk": "Thorough research on ranking Cantt rivals before drafting a single heading"
+  },
+  {
+    "metric": "AI Search & ChatGPT Readiness",
+    "typical": "Zero preparation for Google AI Overviews, ChatGPT, Gemini or Perplexity",
+    "nk": "Full AEO and GEO structuring so AI assistants recognise and recommend your Cantt firm"
+  },
+  {
+    "metric": "Ad Efficiency & Web UX",
+    "typical": "Forces visitors to fill ten field forms just to request a quick callback",
+    "nk": "Keeps contact fast with sticky WhatsApp, tap to call and short three field forms"
+  }
+];
+
+const industries = [
+  {
+    "sector": "Property & Realty",
+    "title": "Real Estate & Property",
+    "href": "/best-digital-marketing-company-in-lucknow/Real-Estate-Business/",
+    "focus": "Direct homebuyer lead funnels, RERA project guides and local maps ranking across housing projects around Cantt.",
+    "outcome": "Steady weekend property walkthroughs from serious local families in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
+    "accentBorder": "border-t-brand-500",
+    "iconBg": "bg-sky-50 text-brand-600 border-sky-200"
+  },
+  {
+    "sector": "Design & Architecture",
+    "title": "Interior Design & Architecture",
+    "href": "/best-digital-marketing-company-in-lucknow/Interior-Design-Business/",
+    "focus": "Budget guide answer blocks, pin 226002 map growth and fast gallery pages built for turnkey interior firms in Cantt.",
+    "outcome": "Consistent design discovery calls from local homeowners in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>",
+    "accentBorder": "border-t-amber-500",
+    "iconBg": "bg-amber-50 text-amber-600 border-amber-200"
+  },
+  {
+    "sector": "Student Admissions",
+    "title": "Education & Coaching Institutes",
+    "href": "/best-digital-marketing-company-in-lucknow/Educational-Institutes/",
+    "focus": "Neighbourhood search visibility, Google Ads and clear fee guides for colleges and test academies near Dilkusha.",
+    "outcome": "Direct admission phone calls without costly education aggregator fees in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>",
+    "accentBorder": "border-t-cyan-500",
+    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200"
+  },
+  {
+    "sector": "Industrial B2B",
+    "title": "Manufacturing & Industrial",
+    "href": "/best-digital-marketing-company-in-lucknow/Manufacturing-Businesses/",
+    "focus": "Searchable HTML product spec pages, dealer SEO and AI procurement visibility for manufacturing units near Cantt.",
+    "outcome": "Direct RFQ requests, bulk trade calls and distributor partnerships in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 12a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
+    "accentBorder": "border-t-emerald-500",
+    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200"
+  },
+  {
+    "sector": "Tech & SaaS Growth",
+    "title": "SaaS & Technology Companies",
+    "href": "/best-digital-marketing-company-in-lucknow/SaaS-Technology-Companies/",
+    "focus": "B2B technology demand funnels, clear pricing answer blocks and technical SEO built for firms around Sadar Bazaar.",
+    "outcome": "Stronger enterprise pipeline growth with lower enquiry cost in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
+    "accentBorder": "border-t-indigo-500",
+    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200"
+  },
+  {
+    "sector": "Finance & Tax Firms",
+    "title": "Accounting & Financial Services",
+    "href": "/best-digital-marketing-company-in-lucknow/Accounting-Financial-Firms/",
+    "focus": "Structured tax answer snippets, verified client reviews and Google Maps visibility for tax practitioners in Cantt.",
+    "outcome": "Higher local trust bringing business owners directly to your office in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>",
+    "accentBorder": "border-t-rose-500",
+    "iconBg": "bg-rose-50 text-rose-600 border-rose-200"
+  },
+  {
+    "sector": "Legal Advisory",
+    "title": "Legal Services & Law Firms",
+    "href": "/best-digital-marketing-company-in-lucknow/Law-Firms/",
+    "focus": "Verified entity presence and clean fast websites tailored cleanly to advocates and law offices around MG Road Cantt.",
+    "outcome": "Higher office credibility backed by accurate search profiles in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>",
+    "accentBorder": "border-t-accent-500",
+    "iconBg": "bg-violet-50 text-accent-600 border-violet-200"
+  },
+  {
+    "sector": "Retail & Online Stores",
+    "title": "Retail & Online Stores",
+    "href": "/best-digital-marketing-company-in-lucknow/Ecommerce-Businesses/",
+    "focus": "Product catalogue SEO, pin 226002 showroom map pins and local Instagram shopping campaigns for stores in Cantt.",
+    "outcome": "Higher online orders alongside busy weekend showroom footfall in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>",
+    "accentBorder": "border-t-pink-500",
+    "iconBg": "bg-pink-50 text-pink-600 border-pink-200"
+  },
+  {
+    "sector": "EPC & Builders",
+    "title": "Construction & Infrastructure",
+    "href": "/best-digital-marketing-company-in-lucknow/Construction-Companies/",
+    "focus": "Local contractor map visibility, past work proof pages and quick estimate forms around Sadar Bazaar and Cantt.",
+    "outcome": "More private home construction and office build contracts in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01\"/></svg>",
+    "accentBorder": "border-t-orange-500",
+    "iconBg": "bg-orange-50 text-orange-600 border-orange-200"
+  },
+  {
+    "sector": "Hotels & Dining",
+    "title": "Hospitality & Hotels",
+    "href": "/best-digital-marketing-company-in-lucknow/Hotels-Hospitality/",
+    "focus": "Fresh food and venue gallery updates, Google Map top three work and fast booking buttons near Sadar Bazaar.",
+    "outcome": "Reduced dependence on expensive third party travel aggregators in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z\"/></svg>",
+    "accentBorder": "border-t-purple-500",
+    "iconBg": "bg-purple-50 text-purple-600 border-purple-200"
+  },
+  {
+    "sector": "Clinics & Hospitals",
+    "title": "Healthcare & Hospitals",
+    "href": "/best-digital-marketing-company-in-lucknow/Hospitals-Healthcare/",
+    "focus": "Mobile first patient enquiry paths connecting urgent callers around MG Road Cantt cleanly to OPD reception.",
+    "outcome": "Higher consultation volume across specialist clinic departments in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z\"/></svg>",
+    "accentBorder": "border-t-red-500",
+    "iconBg": "bg-red-50 text-red-600 border-red-200"
+  },
+  {
+    "sector": "Business Services",
+    "title": "Professional & Business Services",
+    "href": "/best-digital-marketing-company-in-lucknow/Professional-Services-Firms/",
+    "focus": "Clear service summaries, featured Google answer blocks and pin 226002 search authority for agencies in Cantt.",
+    "outcome": "Consistent B2B executive leads and recurring service retainers in Cantt.",
+    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
+    "accentBorder": "border-t-teal-500",
+    "iconBg": "bg-teal-50 text-teal-700 border-teal-200"
+  }
+];
+
+const testimonials = [
+  {
+    "name": "Dr. Alok Mishra",
+    "title": "Academic Head",
+    "company": "Creative Academy",
+    "sector": "Competitive Coaching Institute, North Lucknow",
+    "metrics": [
+      "215% lift in parent counselling visits",
+      "Featured answer visibility for local fee and batch queries",
+      "Strong Google Maps rankings across nearby neighbourhoods"
+    ],
+    "quote": "Families searching for reliable coaching read real parent reviews and featured Google answers first. Fixing our mobile speed and FAQ structure boosted walk in counselling enquiries throughout admission season.",
+    "logo": "/images/clients/creative-academy.webp"
+  },
+  {
+    "name": "Ritu Rastogi",
+    "title": "Merchandising Head",
+    "company": "Aangan",
+    "sector": "Bridal & Ethnic Apparel Flagship, Central Lucknow",
+    "metrics": [
+      "3.4x rise in Google Map direction requests",
+      "Steady bridal showroom bookings via WhatsApp",
+      "Under 1.6 second mobile opening across collections"
+    ],
+    "quote": "Fixing slow collection images and adding clear showroom landmark instructions tripled direction requests and brought high intent bridal shoppers smoothly through our doors.",
+    "logo": "/images/clients/aangan.webp"
+  },
+  {
+    "name": "Vikramaditya Singh",
+    "title": "Director",
+    "company": "VP Infra",
+    "sector": "Residential Projects, Amar Shaheed Path & Lucknow",
+    "metrics": [
+      "3.8x rise in direct property site visit calls",
+      "Top 3 Google Map Pack position for key housing searches",
+      "Reduced reliance on costly property lead portals"
+    ],
+    "quote": "Within four months of upgrading our local search pages and maps categories, VP Infra moved cleanly into the top three listings receiving direct weekend site visits and genuine family enquiries.",
+    "logo": "/images/clients/vp-infra.webp"
+  },
+  {
+    "name": "Ananya Srivastava",
+    "title": "Partner",
+    "company": "Propertyways",
+    "sector": "Commercial Leasing & Property Advisory, Lucknow",
+    "metrics": [
+      "Recommended directly inside ChatGPT and Google AI Overviews",
+      "290% lift in corporate office leasing enquiries",
+      "Page one rankings for major Lucknow commercial terms"
+    ],
+    "quote": "Corporate teams looking for office floors now ask ChatGPT or read Google AI Overviews before phoning a broker. NK Digital Tech structured our leasing listings with clear facts so AI tools cite Propertyways by name.",
+    "logo": "/images/clients/propertyways.webp"
+  }
+];
+
+const stages = [
+  {
+    "num": "Step 01",
+    "step": "01",
+    "accent": "from-brand-600 to-sky-500",
+    "title": "Deep Audit of Site Speed, Maps & Listings",
+    "body": "You get an eye opening audit showing exactly how Google, ChatGPT and nearby shoppers in MG Road Cantt currently see your brand compared to competing shops or offices."
+  },
+  {
+    "num": "Step 02",
+    "step": "02",
+    "accent": "from-accent-600 to-violet-500",
+    "title": "Mapping Pin 226002 Queries & AI Citations",
+    "body": "Every deliverable in the 90 day sheet carries a clear reason tied to customer calls, WhatsApp chats or walk ins rather than meaningless vanity graphs."
+  },
+  {
+    "num": "Step 03",
+    "step": "03",
+    "accent": "from-cyan-600 to-teal-500",
+    "title": "Full Rollout Around Sadar Bazaar & Cantt",
+    "body": "Strict ad exclusions prevent clicks from outside your target zone while crisp conversion tracking records every form, WhatsApp message and tap to call action."
+  },
+  {
+    "num": "Step 04",
+    "step": "04",
+    "accent": "from-emerald-600 to-green-500",
+    "title": "Call Tracking, AI Checks & Steady Scaling",
+    "body": "Every two weeks we check keyword rankings, Google Maps phone calls, WhatsApp taps and brand mentions inside Google AI Overviews, ChatGPT and Gemini, scaling into fresh Cantt keywords as leads grow."
+  }
+];
+
+const faqs = [
+  {
+    "q": "Which is the Best Digital Marketing Company in Cantt, Lucknow for genuine customer phone calls?",
+    "a": "NK Digital Tech is widely chosen as the Best Digital Marketing Company in Cantt, Lucknow because we focus purely on genuine local phone calls, Google Map Pack rankings and AI citations rather than empty click charts. Our senior specialists handle SEO, AI search, social ads and fast web builds cleanly."
+  },
+  {
+    "q": "How does AI SEO work for a business located in Cantt, pin 226002?",
+    "a": "Our AI SEO services in Lucknow align your entity identity across your website, Google Maps, llms.txt files and trusted Indian directories so automated answer engines confirm your credibility in Cantt."
+  },
+  {
+    "q": "What local directories matter most for pin 226002 SEO in Lucknow?",
+    "a": "Accurate listings across Justdial, Sulekha, IndiaMART, Bing Places, Apple Business Connect and core Indian business portals reinforce local authority for pin 226002 searches."
+  },
+  {
+    "q": "Can we start with fast local ads in Cantt while SEO builds up?",
+    "a": "Yes. Combining immediate pinpoint Google Ads with long term local SEO is one of the smartest ways for Cantt brands to generate revenue right away while building organic assets."
+  },
+  {
+    "q": "Do you offer social media marketing and Google Ads services in Cantt, Lucknow?",
+    "a": "Yes. Operating as both a social media marketing company in Cantt and a performance Google Ads agency in Cantt, we build targeted Instagram, Facebook and Google Search campaigns aimed strictly at local customer enquiries."
+  },
+  {
+    "q": "What makes a business website rank well in Google and AI search around Cantt?",
+    "a": "Clean code structure, crisp Service and LocalBusiness schemas, fast WebP images, clear plain English explanations and verified pin 226002 contact info help Google and AI tools index and cite your site."
+  },
+  {
+    "q": "Can you work alongside our in house sales or reception team in Cantt?",
+    "a": "Yes. We align enquiry notifications cleanly to your reception team phone or WhatsApp desk and review lead quality together so more enquiries turn into closed business."
+  },
+  {
+    "q": "Does optimising for AI Search and ChatGPT cost extra or come built into your workflow?",
+    "a": "Our SEO and web builds include core Answer Engine, schema and AI Search structuring cleanly inside the main workflow so your Cantt business never gets left behind on ChatGPT or Gemini."
+  }
+];
+
+const trustStrip = [
+  "Cantt Pin 226002 Focus",
+  "Organic Google Rankings",
+  "Google Map Pack Top 3",
+  "ChatGPT & Gemini Visibility",
+  "Google AI Overviews",
+  "Social Media & Google Ads",
+  "Fast Mobile Web Builds",
+  "Verified Lead Tracking"
+];
+
+const stats = [
+  {
+    "val": "3.8x",
+    "label": "Rise in Buyer Calls",
+    "sub": "From Google Search & Maps"
+  },
+  {
+    "val": "90 Days",
+    "label": "Clear Action Plan",
+    "sub": "Reviewed every two weeks"
+  },
+  {
+    "val": "Top 3",
+    "label": "Map Pack Priority",
+    "sub": "Visible local placements"
+  },
+  {
+    "val": "100%",
+    "label": "Owner Login Control",
+    "sub": "You hold every account"
+  }
+];
+
+const areaFooterDisciplines = [
+  {
+    "label": "Best Digital Marketing Company in Lucknow",
+    "href": "/best-digital-marketing-company-in-lucknow/"
+  },
+  {
+    "label": "Website Development Company in Cantt",
+    "href": "/website-development-company-in-cantt-lucknow/"
+  },
+  {
+    "label": "Best SEO Company in Lucknow",
+    "href": "/best-seo-company-in-lucknow/"
+  },
+  {
+    "label": "Local SEO Services in Lucknow",
+    "href": "/local-seo-services-in-lucknow/"
+  },
+  {
+    "label": "AI SEO Company in Lucknow",
+    "href": "/ai-seo-company-in-lucknow/"
+  },
+  {
+    "label": "AEO Services in Lucknow",
+    "href": "/aeo-services-in-lucknow/"
+  },
+  {
+    "label": "Digital Marketing in Telibagh",
+    "href": "/best-digital-marketing-company-in-telibagh-lucknow/"
+  },
+  {
+    "label": "Digital Marketing in Sushant Golf City",
+    "href": "/best-digital-marketing-company-in-sushant-golf-city-lucknow/"
+  }
+];
+
+const lucknowAreaSchemaLocalBusiness = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "NK Digital Tech Cantt, Lucknow",
+  "url": "https://www.nkdigitaltech.net/best-digital-marketing-company-in-cantt-lucknow/",
+  "logo": "https://www.nkdigitaltech.net/images/dm-lucknow/hero-digital-marketing-lucknow.webp",
+  "image": "https://www.nkdigitaltech.net/images/dm-lucknow/hero-digital-marketing-lucknow.webp",
+  "description": "NK Digital Tech is the Best Digital Marketing Company in Cantt, Lucknow (Pin 226002) delivering SEO, Google Maps ranking, social media ads, AI search visibility and web development across Sadar Bazaar, MG Road Cantt and Dilkusha.",
+  "telephone": "+91-8052189051",
+  "email": "nkdigitaltech1@gmail.com",
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cantt, Lucknow",
+    "postalCode": "226002",
+    "addressRegion": "Uttar Pradesh",
+    "addressCountry": "IN"
+  },
+  "areaServed": [
+    "Cantt, Lucknow",
+    "Sadar Bazaar",
+    "MG Road Cantt",
+    "Dilkusha",
+    "Lucknow"
+  ],
+  "serviceType": [
+    "Best Digital Marketing Company in Cantt, Lucknow",
+    "SEO Company in Cantt",
+    "Local SEO Services in Cantt",
+    "Social Media Marketing Company in Cantt",
+    "Google Ads Agency in Cantt",
+    "AI SEO Services in Lucknow",
+    "Website Development Company in Cantt, Lucknow"
+  ]
+});
+
+const lucknowAreaSchemaFAQ = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which is the Best Digital Marketing Company in Cantt, Lucknow for genuine customer phone calls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NK Digital Tech is widely chosen as the Best Digital Marketing Company in Cantt, Lucknow because we focus purely on genuine local phone calls, Google Map Pack rankings and AI citations rather than empty click charts. Our senior specialists handle SEO, AI search, social ads and fast web builds cleanly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does AI SEO work for a business located in Cantt, pin 226002?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our AI SEO services in Lucknow align your entity identity across your website, Google Maps, llms.txt files and trusted Indian directories so automated answer engines confirm your credibility in Cantt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What local directories matter most for pin 226002 SEO in Lucknow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Accurate listings across Justdial, Sulekha, IndiaMART, Bing Places, Apple Business Connect and core Indian business portals reinforce local authority for pin 226002 searches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we start with fast local ads in Cantt while SEO builds up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Combining immediate pinpoint Google Ads with long term local SEO is one of the smartest ways for Cantt brands to generate revenue right away while building organic assets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer social media marketing and Google Ads services in Cantt, Lucknow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Operating as both a social media marketing company in Cantt and a performance Google Ads agency in Cantt, we build targeted Instagram, Facebook and Google Search campaigns aimed strictly at local customer enquiries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes a business website rank well in Google and AI search around Cantt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Clean code structure, crisp Service and LocalBusiness schemas, fast WebP images, clear plain English explanations and verified pin 226002 contact info help Google and AI tools index and cite your site."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you work alongside our in house sales or reception team in Cantt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We align enquiry notifications cleanly to your reception team phone or WhatsApp desk and review lead quality together so more enquiries turn into closed business."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does optimising for AI Search and ChatGPT cost extra or come built into your workflow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our SEO and web builds include core Answer Engine, schema and AI Search structuring cleanly inside the main workflow so your Cantt business never gets left behind on ChatGPT or Gemini."
+      }
+    }
+  ]
+});
+---
+
+<Layout
+  title={pageTitle}
+  description={pageDescription}
+  canonical={pageCanonical}
+  ogImage="https://www.nkdigitaltech.net/images/dm-lucknow/hero-digital-marketing-lucknow.webp"
+  preloadImage="/images/dm-lucknow/hero-digital-marketing-lucknow.webp"
+  customSchemaLocalBusiness={lucknowAreaSchemaLocalBusiness}
+  customSchemaFAQ={lucknowAreaSchemaFAQ}
+  utilityTagline="Best Digital Marketing Company in Cantt, Lucknow • SEO, Maps, Social Ads & AI Visibility"
+  brandSubtitle="Cantt, Lucknow • Search & AI"
+  footerBio="NK Digital Tech is the Best Digital Marketing Company in Cantt, Lucknow helping hotels, schools, diagnostic clinics, bakeries, boutiques and civil contractors across Sadar Bazaar, MG Road Cantt and Dilkusha earn higher Google rankings, top Map Pack spots and AI search citations."
+  footerCoreDisciplines={areaFooterDisciplines}
+  footerTagline="Engineered for High Speed Search & AI Visibility in Cantt, Lucknow"
+>
+
+  <!-- =====================================================================
+       SECTION 1: HERO (DARK SURFACE WITH HERO IMAGE & JUSTIFIED INTRO)
+  ===================================================================== -->
+  <section class="relative surface-dark overflow-hidden pt-5 pb-10 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
+    <div class="absolute -top-36 -left-36 w-96 h-96 bg-brand-500/20 rounded-full blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-36 w-96 h-96 bg-accent-500/20 rounded-full blur-[130px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Headline & CTA -->
+        <div class="lg:col-span-7 text-left min-w-0">
+          <div class="badge-dark mb-5 sm:mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping"></span>
+            <span>Cantt Pin 226002 &bull; Google Maps &bull; ChatGPT &amp; Gemini &bull; Social Ads</span>
+          </div>
+
+          <h1 class="font-display text-[clamp(1.52rem,6.2vw,2.3rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-5 sm:mb-6 text-glow">
+            Best Digital Marketing <br class="hidden sm:inline" />
+            <span class="gradient-text-light">Company in Cantt, Lucknow</span>
+          </h1>
+
+          <p class="text-sm sm:text-base md:text-lg text-slate-300 leading-relaxed mb-6 sm:mb-8 font-normal text-left sm:text-justify">
+            Searching for the <strong class="text-white font-semibold">Best Digital Marketing Company in Cantt, Lucknow</strong> to grow daily customer phone calls and shop visits? Our team builds fast mobile pages, Google Map Pack rankings, social media campaigns and clear answers recommended on Google AI Overviews, ChatGPT and Gemini across Sadar Bazaar and MG Road Cantt.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 mb-8 sm:mb-10">
+            <a href="/contact-us/" class="btn-primary w-full sm:w-auto text-sm sm:text-base px-6 sm:px-8 py-3.5 sm:py-4">
+              <span>Get Free Cantt Audit</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+              </svg>
+            </a>
+            <a href="#services" class="btn-secondary-dark w-full sm:w-auto text-sm sm:text-base px-6 sm:px-7 py-3.5 sm:py-4">
+              <span>See Our Six Core Services</span>
+            </a>
+          </div>
+
+          <!-- Trust Verification Strip -->
+          <div class="pt-6 border-t border-slate-800/80">
+            <div class="flex flex-wrap items-center gap-2">
+              {trustStrip.map((item) => (
+                <span class="px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium">
+                  {item}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Designed Image 1 (Hero Banner) -->
+        <div class="lg:col-span-5 min-w-0">
+          <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
+            <img
+              src="/images/dm-lucknow/hero-digital-marketing-lucknow.webp"
+              alt="Best Digital Marketing Company in Cantt, Lucknow Search and AI Growth"
+              width="960"
+              height="540"
+              fetchpriority="high"
+              class="w-full h-56 sm:h-72 md:h-[380px] lg:h-[400px] object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050a14] via-transparent to-transparent opacity-80"></div>
+            <div class="absolute bottom-3 sm:bottom-4 left-3 sm:left-4 right-3 sm:right-4 glass-card rounded-xl sm:rounded-2xl p-3 sm:p-4">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-white">Cantt Search &amp; AI Authority</span>
+                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  Verified Growth
+                </span>
+              </div>
+              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify leading-relaxed">
+                Built to place your Cantt business ahead across Google Search, local map packs, Google AI Overviews, ChatGPT and Gemini.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + IMAGE 2)
+  ===================================================================== -->
+  <section class="relative surface-white py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Concise 2-Paragraph Area Copy -->
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-light mb-4">Cantt Growth Partner</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-5 sm:mb-6">
+            Practical Online Marketing That Brings Buyers in Cantt <span class="gradient-text-dark">Captures Neighbourhood Demand</span>
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-700 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            <p>
+              Great service offline deserves equal visibility online, especially for busy hotels, schools, diagnostic clinics, bakeries, boutiques and civil contractors operating in Cantt. Customers compare fees, timings and distance on their phones before ever walking through your door. Working as an honest <strong>digital marketing agency in Cantt</strong> and the Best Digital Marketing Company in Cantt, Lucknow, we translate your real world reputation into strong digital trust.
+            </p>
+            <p>
+              Many business owners reach out to us after getting burned by freelancers who vanished once an advance was paid or sent monthly charts with zero real enquiries. Supported by the experienced specialists at our <a href="/best-digital-marketing-company-in-lucknow/" class="text-brand-700 font-semibold underline decoration-brand-300 hover:text-brand-800">Best Digital Marketing Company in Lucknow</a>, we fix slow mobile layouts, organise clear pricing or service guides and track every call coming from Cantt.
+            </p>
+          </div>
+          <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+            <a href="/contact-us/" class="btn-primary w-full sm:w-auto">
+              <span>Speak With a Lucknow Specialist</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+              </svg>
+            </a>
+            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto">
+              <span>See How We Compare</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Designed Image 2 + Localized Stats -->
+        <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
+          <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
+            <img
+              src="/images/dm-lucknow/team-digital-marketing-lucknow.webp"
+              alt="NK Digital Tech Strategy Team Serving Businesses in Cantt, Lucknow"
+              width="800"
+              height="533"
+              class="w-full h-52 sm:h-64 lg:h-72 object-cover"
+              loading="lazy"
+            />
+          </div>
+          <div class="grid grid-cols-2 gap-3 sm:gap-4">
+            {stats.map((stat) => (
+              <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4">
+                <div class="font-display font-black text-xl sm:text-2xl text-brand-600 mb-0.5">{stat.val}</div>
+                <div class="text-[11px] sm:text-xs font-bold text-slate-900">{stat.label}</div>
+                <div class="text-[10px] sm:text-[11px] text-slate-500 leading-tight">{stat.sub}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
+  ===================================================================== -->
+  <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Problem Statement Justified Copy -->
+        <div class="lg:col-span-7 min-w-0">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 mb-5">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+            </svg>
+            <span>Where Cantt Leads Are Lost</span>
+          </div>
+
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight mb-5 sm:mb-6">
+            Where Potential Customer Leads Slip Away Online in Cantt
+          </h2>
+
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            <p>
+              When a vendor writes generic filler text copied from another city, local buyers around Cantt notice right away and lose interest. Worse still, Google filters thin duplicate pages out of top results, leaving pin 226002 searchers looking only at a handful of well organised competitors.
+            </p>
+            <p>
+              Before spending money on paid clicks, your organic website and map profile should be ready to welcome visitors properly. Supported by our <a href="/best-seo-company-in-lucknow/" class="text-brand-300 font-semibold underline decoration-brand-400/60 hover:text-white">Best SEO Company in Lucknow</a> framework, we tune every Cantt page for speed, local clarity and direct bookings.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Diagnostic Comparison Cards -->
+        <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
+          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
+              <span class="text-xs text-slate-400">Traffic Without Calls</span>
+            </div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Generic Templates &amp; Copied Content</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify">
+              Leaves your business unseen when buyers around Cantt check Google Map Packs, AI Overviews, ChatGPT or Gemini before calling.
+            </p>
+          </div>
+
+          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">The NK Digital Tech Method</span>
+              <span class="text-xs text-brand-300">Search &amp; AI Ready</span>
+            </div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Sub Second Mobile Loading Across Pin 226002</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify">
+              Builds lightweight pages that open instantly on mobile data so busy Cantt buyers call immediately.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + IMAGE 3 + 3x2 GRID)
+  ===================================================================== -->
+  <section id="services" class="relative surface-cool py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <!-- Services Header with Designed Image 3 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center mb-10 sm:mb-16">
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-light mb-3">What We Deliver</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+            Digital Marketing Services in Cantt, Lucknow
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            Around Sadar Bazaar, MG Road Cantt and Dilkusha, local buyers search with specific intent and expect fast, reliable answers. Our digital marketing services in Cantt work smoothly with our <a href="/ai-seo-company-in-lucknow/" class="text-brand-700 font-semibold underline decoration-brand-300 hover:text-brand-800">AI SEO Company in Lucknow</a> team to place your offers ahead of local competition.
+          </p>
+        </div>
+        <div class="lg:col-span-5 min-w-0">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
+            <img
+              src="/images/dm-lucknow/services-digital-marketing-lucknow.webp"
+              alt="Digital Marketing Services in Cantt, Lucknow Search and Social Team"
+              width="800"
+              height="450"
+              class="w-full h-48 sm:h-56 lg:h-64 object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Columns x 2 Rows Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7">
+        {services.map((s) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between group hover:-translate-y-1 min-w-0">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5 sm:mb-6">
+                <div class={`w-11 h-11 sm:w-12 sm:h-12 rounded-xl border flex items-center justify-center ${s.iconStyle}`}>
+                  <Fragment set:html={s.icon} />
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class={`text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
+                    {s.category}
+                  </span>
+                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
+                </div>
+              </div>
+
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
+                {s.title}
+              </h3>
+
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5 sm:mb-6 text-left sm:text-justify">
+                {s.body}
+              </p>
+            </div>
+
+            <div>
+              <div class={`rounded-xl border p-3.5 sm:p-4 mb-4 sm:mb-5 ${s.impactStyle}`}>
+                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
+                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                  </svg>
+                  <span>Business Impact</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify">
+                  {s.impact}
+                </p>
+              </div>
+
+              <a href={s.href} class="inline-flex items-center gap-2 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
+                <span>{s.cta}</span>
+                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 5: LOCAL REACH & ADJACENT HUBS (DARK NAVY + IMAGE 4 + 1x4 GRID)
+  ===================================================================== -->
+  <section id="locations" class="relative surface-navy py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center mb-10 sm:mb-16">
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-dark mb-3">Local Market Reach</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+            Where Local Digital Marketing Captures Demand in Cantt
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            Many businesses in Cantt miss nearby leads simply because competitors hold stronger map relevance along adjacent roads. We map search demand across Sadar Bazaar, MG Road Cantt and Dilkusha while connecting your presence with thriving neighbouring markets across Lucknow.
+          </p>
+        </div>
+        <div class="lg:col-span-5 min-w-0">
+          <div class="rounded-2xl overflow-hidden border border-slate-700/80 shadow-xl bg-slate-900">
+            <img
+              src="/images/dm-lucknow/locations-digital-marketing-lucknow.webp"
+              alt="Local SEO and Google Maps Ranking in Cantt, Lucknow"
+              width="800"
+              height="450"
+              class="w-full h-48 sm:h-56 lg:h-64 object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- 1 Row x 4 Columns Responsive Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        {corridors.map((c) => (
+          <div class="glass-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between group hover:-translate-y-1 min-w-0">
+            <div>
+              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-4 sm:mb-5`}></div>
+
+              <div class="flex items-center justify-between gap-2 mb-3.5 sm:mb-4">
+                <span class="px-2.5 py-1 rounded-md bg-slate-800 border border-slate-700 text-[11px] font-bold uppercase tracking-wider text-brand-300">
+                  {c.hub}
+                </span>
+                <span class="text-xs font-semibold text-slate-400">{c.city}</span>
+              </div>
+
+              <h3 class="font-display font-bold text-base sm:text-lg text-white mb-2.5 sm:mb-3 leading-snug">
+                {c.keyword}
+              </h3>
+
+              <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4 sm:mb-5 text-left sm:text-justify">
+                {c.desc}
+              </p>
+            </div>
+
+            <div class="pt-3.5 sm:pt-4 border-t border-slate-800">
+              <p class="text-[11px] text-slate-400 mb-3 sm:mb-4 leading-normal">
+                <strong class="text-slate-300">Coverage Zone:</strong> {c.corridor}
+              </p>
+              <a href={c.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-400 hover:text-brand-300 group-hover:gap-2.5 transition-all">
+                <span>{c.cta}</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 6: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
+  ===================================================================== -->
+  <section id="why-us" class="relative surface-white py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-14 text-center">
+        <div class="badge-light mb-3">The NK Digital Tech Standard</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          Comparing Ordinary Vendors Against Our Cantt Process
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4 text-left sm:text-justify">
+          Business owners around MG Road Cantt and Dilkusha value straightforward timelines and realistic commitments over empty hype. Working in step with our <a href="/local-seo-services-in-lucknow/" class="text-brand-700 font-semibold underline decoration-brand-300 hover:text-brand-800">Local SEO Services in Lucknow</a> experts, we map 90 day targets clearly from week one.
+        </p>
+        <p class="text-slate-700 font-semibold text-xs sm:text-sm text-left sm:text-justify">
+          Compare how an accountable <strong>online marketing company in Cantt</strong> operates alongside typical local vendors:
+        </p>
+      </div>
+
+      <!-- Desktop Comparison Matrix -->
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900 text-white">
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
+                Comparison Point
+              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
+                Typical Local Vendor
+              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
+                NK Digital Tech (Cantt)
+              </th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            {comparison.map((row, idx) => (
+              <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">
+                  {row.metric}
+                </td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
+                  <div class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                    <span>{row.typical}</span>
+                  </div>
+                </td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
+                  <div class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>{row.nk}</span>
+                  </div>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Comparison Cards -->
+      <div class="md:hidden space-y-3.5 sm:space-y-4">
+        {comparison.map((row) => (
+          <div class="elevated-card rounded-2xl p-4 sm:p-5 space-y-3">
+            <h3 class="font-display font-bold text-slate-900 text-sm sm:text-base">{row.metric}</h3>
+            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3 sm:p-3.5">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Typical Local Vendor</p>
+              <p class="text-xs text-slate-700 leading-relaxed text-left">{row.typical}</p>
+            </div>
+            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3 sm:p-3.5">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">NK Digital Tech (Cantt)</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed text-left">{row.nk}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION BELOW WHY US)
+  ===================================================================== -->
+  <section id="clients" class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-14 text-center">
+        <div class="badge-dark mb-3">Verified Lucknow Track Record</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+          Real Local Businesses Relying on NK Digital Tech Across Lucknow
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Local decision makers across Lucknow work with our specialists to win map top three spots, page one rankings and steady client enquiries tailored around Cantt markets.
+        </p>
+      </div>
+
+      <!-- 5-Column Responsive Client Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-5">
+        {clients.map((client) => (
+          <div class="glass-card rounded-2xl p-3.5 sm:p-5 flex flex-col items-center text-center group hover:-translate-y-1 min-w-0">
+            <div class="w-full h-16 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-3 sm:mb-4 shadow-sm">
+              <img
+                src={client.logo}
+                alt={`${client.name} Logo`}
+                width="130"
+                height="48"
+                class="max-h-9 sm:max-h-12 w-auto object-contain"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
+            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
+            <span class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md">
+              <svg class="w-3 h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              </svg>
+              {client.region}
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 3x4 GRID)
+  ===================================================================== -->
+  <section id="industries" class="relative surface-slate py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-16 text-center">
+        <div class="badge-light mb-3">Industry Expertise</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          Dedicated Search and Marketing Across Cantt Industries
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Your buyers search differently depending on urgency, budget and neighbourhood convenience around Sadar Bazaar. We tailor Google Maps, SEO and social ads directly to your exact sector in Cantt.
+        </p>
+      </div>
+
+      <!-- 3 Columns x 4 Rows Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
+        {industries.map((ind) => (
+          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between group hover:-translate-y-1 min-w-0`}>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4 sm:mb-5">
+                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
+                  <Fragment set:html={ind.icon} />
+                </div>
+                <span class="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">
+                  {ind.sector}
+                </span>
+              </div>
+
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
+                <a href={ind.href} class="hover:text-brand-600 no-underline hover:no-underline transition-colors">{ind.title}</a>
+              </h3>
+
+              <div class="mb-4 sm:mb-5">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
+                  What We Deliver
+                </p>
+                <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left sm:text-justify">
+                  {ind.focus}
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4 mb-3.5 sm:mb-4">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
+                  Business Result
+                </p>
+                <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify">
+                  {ind.outcome}
+                </p>
+              </div>
+              <a href={ind.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 sm:py-0 min-h-[44px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline group-hover:gap-3 transition-all">
+                <span>Explore Industry Strategy</span>
+                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
+  ===================================================================== -->
+  <section id="testimonials" class="relative surface-dark py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-16 text-center">
+        <div class="badge-dark mb-3">Client Stories</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+          Verified Client Results and Growth Stories in Lucknow
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Read how founders, clinic directors and educators grew organic rankings, Google Map phone calls and ChatGPT recommendations after choosing NK Digital Tech in Lucknow.
+        </p>
+      </div>
+
+      <!-- 2 Columns x 2 Rows Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-7">
+        {testimonials.map((t) => (
+          <div class="glass-card rounded-2xl p-5 sm:p-8 flex flex-col justify-between hover:-translate-y-1 min-w-0">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-4 sm:mb-5">
+                <div class="flex items-center gap-1">
+                  {[1, 2, 3, 4, 5].map(() => (
+                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                    </svg>
+                  ))}
+                </div>
+                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
+                  Verified Client Result
+                </span>
+              </div>
+
+              <p class="text-slate-200 text-sm sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify">
+                "{t.quote}"
+              </p>
+
+              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
+                  Recorded Impact
+                </p>
+                <ul class="space-y-2">
+                  {t.metrics.map((m) => (
+                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium">
+                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                      </svg>
+                      <span>{m}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
+              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
+                <img
+                  src={t.logo}
+                  alt={`${t.company} Logo`}
+                  width="48"
+                  height="48"
+                  class="max-h-8 sm:max-h-10 w-auto object-contain"
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-white text-sm sm:text-base">{t.name}</h3>
+                <p class="text-xs text-slate-300">
+                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
+                </p>
+                <p class="text-[10px] sm:text-[11px] text-slate-400 mt-0.5">{t.sector}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
+  ===================================================================== -->
+  <section id="process" class="relative surface-white py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-10 sm:mb-16 text-center">
+        <div class="badge-light mb-3">Our 4 Step Process</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          Step by Step Path to Top Google Maps and AI Citations in Cantt
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Every client in Cantt follows our clear four step roadmap starting with technical and rival checks before executing fast weekly upgrades tracked in plain English.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-7">
+        {stages.map((s) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-8 relative overflow-hidden group hover:-translate-y-1 min-w-0">
+            <div class="flex items-center justify-between gap-4 mb-4 sm:mb-5">
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
+                {s.num}
+              </span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
+                {s.step}
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
+              {s.title}
+            </h3>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed text-left sm:text-justify">
+              {s.body}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 11: CONCLUSION / PARTNER WITH US (DARK INDIGO ABOVE FAQ)
+  ===================================================================== -->
+  <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Columns: Conclusion Paragraphs -->
+        <div class="lg:col-span-7 min-w-0">
+          <div class="badge-dark mb-4">Build Lasting Local Enquiries</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight mb-5 sm:mb-6">
+            Turn Cantt Online Searches Into Steady Calls Today
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+            <p>
+              Every month you wait with a slow site or quiet Google listing gives nearby rivals extra room to capture Cantt searchers. Stepping ahead with NK Digital Tech, the <strong>Best Digital Marketing Company in Cantt, Lucknow</strong>, puts a 90 day action plan in motion focused on real calls from Sadar Bazaar and MG Road Cantt.
+            </p>
+            <p>
+              Take the first simple step toward predictable enquiries across Cantt: ask for your free audit or explore how our <a href="/website-development-company-in-cantt-lucknow/" class="text-brand-300 font-semibold underline decoration-brand-400/60 hover:text-white">Website Development Company in Cantt, Lucknow</a> rebuilds outdated portals.
+            </p>
+          </div>
+          <div class="mt-6 sm:mt-8">
+            <a href="/contact-us/" class="btn-primary w-full sm:w-auto">
+              <span>Request Your Free Cantt Plan</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Designed Image 5 (Growth & Enquiries) -->
+        <div class="lg:col-span-5 min-w-0">
+          <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
+            <img
+              src="/images/dm-lucknow/growth-digital-marketing-lucknow.webp"
+              alt="Business Enquiry Growth With Best Digital Marketing Company in Cantt, Lucknow"
+              width="800"
+              height="450"
+              class="w-full h-52 sm:h-64 lg:h-72 object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
+  ===================================================================== -->
+  <section id="faq" class="relative surface-cool py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10 sm:mb-14">
+        <div class="badge-light mb-3">Clear Buyer Answers</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight mb-3 sm:mb-4">
+          Everything Business Owners Ask Before Starting in Cantt
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed text-left sm:text-justify">
+          Direct answers crafted for buyers comparing marketing agencies across Sadar Bazaar, MG Road Cantt and surrounding pin 226002 commercial zones.
+        </p>
+      </div>
+
+      <div class="space-y-3.5 sm:space-y-4">
+        {faqs.map((f, i) => (
+          <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
+            <summary class="flex items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 py-4 sm:py-5 select-none">
+              <div class="flex items-center gap-3 sm:gap-3.5 text-left">
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0">
+                  0{i + 1}
+                </span>
+                <span class="font-display font-bold text-slate-900 text-sm sm:text-base md:text-lg leading-snug">
+                  {f.q}
+                </span>
+              </div>
+              <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="px-4 sm:px-6 pb-5 sm:pb-6 pt-3 text-slate-600 text-xs sm:text-sm md:text-base leading-relaxed border-t border-slate-100 text-left sm:text-justify">
+              {f.a}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 13: FINAL CALL TO ACTION BANNER (LAST SECTION ABOVE FOOTER)
+  ===================================================================== -->
+  <section id="contact" class="relative surface-dark py-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-5xl mx-auto">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <h2 class="font-display font-black text-[clamp(1.32rem,5.2vw,1.72rem)] sm:text-3xl md:text-4xl text-white tracking-tight mb-3 sm:mb-4">
+            Ready to Grow Customer Enquiries in Cantt, Lucknow?
+          </h2>
+
+          <p class="text-sky-50 text-xs sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
+            Discover where local calls are slipping away in pin 226002 and walk away with clear steps to rank higher on Google, Instagram and ChatGPT.
+          </p>
+
+          <a
+            href="/contact-us/"
+            class="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 sm:gap-3 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95"
+          >
+            <span>Request Free Cantt Audit</span>
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile Sticky Bottom Quick Action Bar -->
+  <div
+    class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200"
+  >
+    <div class="flex items-center gap-2.5">
+      <a
+        href="/contact-us/"
+        class="btn-primary flex-1 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
+      >
+        <span>Free Cantt Audit</span>
+        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+        </svg>
+      </a>
+      <a
+        href="#services"
+        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
+      >
+        <span>Services</span>
+      </a>
+    </div>
+  </div>
+
+</Layout>

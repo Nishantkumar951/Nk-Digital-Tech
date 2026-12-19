@@ -120,6 +120,49 @@ const services = [
   },
 ];
 
+const lucknowAreasList = [
+  { name: 'Gomti Nagar', slug: 'gomti-nagar' },
+  { name: 'Gomti Nagar Extension', slug: 'gomti-nagar-extension' },
+  { name: 'Hazratganj', slug: 'hazratganj' },
+  { name: 'Alambagh', slug: 'alambagh' },
+  { name: 'Charbagh', slug: 'charbagh' },
+  { name: 'Chinhat', slug: 'chinhat' },
+  { name: 'Indira Nagar', slug: 'indira-nagar' },
+  { name: 'Rajajipuram', slug: 'rajajipuram' },
+  { name: 'Mahanagar', slug: 'mahanagar' },
+  { name: 'Vikas Nagar', slug: 'vikas-nagar' },
+  { name: 'Jankipuram', slug: 'jankipuram' },
+  { name: 'Jankipuram Extension', slug: 'jankipuram-extension' },
+  { name: 'Aliganj', slug: 'aliganj' },
+  { name: 'Kalyanpur', slug: 'kalyanpur' },
+  { name: 'Kursi Road', slug: 'kursi-road' },
+  { name: 'Faizabad Road', slug: 'faizabad-road' },
+  { name: 'Sitapur Road', slug: 'sitapur-road' },
+  { name: 'Ashiyana', slug: 'ashiyana' },
+  { name: 'Krishna Nagar', slug: 'krishna-nagar' },
+  { name: 'Aishbagh', slug: 'aishbagh' },
+  { name: 'Aminabad', slug: 'aminabad' },
+  { name: 'Chowk', slug: 'chowk' },
+  { name: 'Daliganj', slug: 'daliganj' },
+  { name: 'Thakurganj', slug: 'thakurganj' },
+  { name: 'Nishatganj', slug: 'nishatganj' },
+  { name: 'IT Chauraha', slug: 'it-chauraha' },
+  { name: 'Engineering College', slug: 'engineering-college' },
+  { name: 'Dubagga', slug: 'dubagga' },
+  { name: 'Para', slug: 'para' },
+  { name: 'Telibagh', slug: 'telibagh' },
+  { name: 'Cantt', slug: 'cantt' },
+  { name: 'Sushant Golf City', slug: 'sushant-golf-city' },
+  { name: 'Amar Shaheed Path', slug: 'amar-shaheed-path' },
+  { name: 'Bijnor Road', slug: 'bijnor-road' },
+  { name: 'Sarojini Nagar', slug: 'sarojini-nagar' },
+  { name: 'Transport Nagar', slug: 'transport-nagar' },
+  { name: 'Lalkuan', slug: 'lalkuan' },
+  { name: 'Kakori', slug: 'kakori' },
+  { name: 'Malihabad', slug: 'malihabad' },
+  { name: 'Bakshi Ka Talab', slug: 'bakshi-ka-talab' },
+];
+
 const comparison = [
   {
     metric: 'Who Manages Your SEO Work',
@@ -345,28 +388,36 @@ const testimonials = [
 
 const stages = [
   {
-    num: '01',
+    num: 'Month 1',
+    step: '01',
+    accent: 'from-brand-600 to-sky-500',
     phase: 'Month 1',
     title: 'Lucknow Market Audit & Entity Optimization',
     body: 'We audit technical crawl paths, eliminate 404 errors and slow scripts, benchmark Core Web Vitals, and configure structured LocalBusiness, Hospital/Clinic, FAQ and breadcrumb schema graphs.',
     deliverables: 'Technical audit report, UP competitor gap analysis and entity mapping roadmap.',
   },
   {
-    num: '02',
+    num: 'Month 2',
+    step: '02',
+    accent: 'from-indigo-600 to-violet-500',
     phase: 'Month 2',
     title: 'Commercial Silo Architecture & AEO Direct Answers',
     body: 'We construct commercial landing silos targeted at high intent Lucknow and UP keywords, author concise direct answer passages for Position Zero snippet capture, and compress all mobile assets.',
     deliverables: 'Optimized commercial copy, schema deployment and metadata publishing.',
   },
   {
-    num: '03',
+    num: 'Month 3',
+    step: '03',
+    accent: 'from-emerald-600 to-teal-500',
     phase: 'Month 3',
     title: 'Map Pack Placement & Regional Citations',
     body: 'We synchronize Google Business Profile listings across Gomti Nagar, Hazratganj, Aliganj and Indira Nagar, correct directory citations, and deploy standardized llms.txt discovery manifests.',
     deliverables: 'Top 3 Map Pack rankings, review generation strategy and verified trade citations.',
   },
   {
-    num: '04',
+    num: 'Month 4+',
+    step: '04',
+    accent: 'from-amber-500 to-orange-500',
     phase: 'Month 4+',
     title: 'State-Wide Expansion & Inbound Scaling',
     body: 'We secure authoritative regional and national press mentions, track entity citation share across ChatGPT, Gemini and Perplexity, and optimize landing conversion rates for inbound patient and student leads.',
@@ -428,6 +479,7 @@ const seoLucknowSchemaLocalBusiness = JSON.stringify({
   "logo": "https://www.nkdigitaltech.net/images/seo-lucknow/hero-best-seo-company-lucknow.webp",
   "image": "https://www.nkdigitaltech.net/images/seo-lucknow/hero-best-seo-company-lucknow.webp",
   "description": "NK Digital Tech is the Best SEO Company in Lucknow. We deliver organic SEO, AI SEO, AEO, GEO and local map pack rankings to grow daily customer calls and leads.",
+  "telephone": "+91-8052189051",
   "email": "nkdigitaltech1@gmail.com",
   "address": {
     "@type": "PostalAddress",
@@ -437,11 +489,7 @@ const seoLucknowSchemaLocalBusiness = JSON.stringify({
   },
   "areaServed": [
     "Lucknow",
-    "Gomti Nagar",
-    "Hazratganj",
-    "Aliganj",
-    "Indira Nagar",
-    "Amar Shaheed Path"
+    ...lucknowAreasList.map((a) => `${a.name}, Lucknow`)
   ],
   "serviceType": [
     "Search Engine Optimisation (SEO)",
@@ -474,7 +522,6 @@ const seoLucknowSchemaFAQ = JSON.stringify({
   canonical={pageCanonical}
   ogImage="https://www.nkdigitaltech.net/images/seo-lucknow/hero-best-seo-company-lucknow.webp"
   preloadImage="/images/seo-lucknow/hero-best-seo-company-lucknow.webp"
-  hideLocationsNav={true}
   customSchemaLocalBusiness={seoLucknowSchemaLocalBusiness}
   customSchemaFAQ={seoLucknowSchemaFAQ}
   utilityTagline="Best SEO Company in Lucknow • Organic SEO, AI Search, AEO, GEO & Local Map Pack"
@@ -782,7 +829,81 @@ const seoLucknowSchemaFAQ = JSON.stringify({
   </section>
 
   <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
+       SECTION 5: LUCKNOW AREAS DIRECTORY (ATTRACTIVE 5-COLUMN LIGHT CARD GRID)
+  ===================================================================== -->
+  <section
+    id="locations"
+    class="relative surface-slate scroll-mt-16 sm:scroll-mt-20 py-12 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200 overflow-hidden"
+  >
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto text-center mb-8 sm:mb-12">
+        <div class="badge-light mb-3">
+          <span>40 Local Areas Served</span>
+        </div>
+
+        <h2
+          class="font-display font-extrabold text-[clamp(1.4rem,5.2vw,1.95rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3"
+        >
+          Best SEO Company in <span class="gradient-text-dark">Lucknow Areas</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 min-[420px]:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5 sm:gap-3.5 max-w-6xl mx-auto">
+        {
+          lucknowAreasList.map((area) => (
+            <a
+              href={`/best-seo-company-in-${area.slug}-lucknow/`}
+              title={`Best SEO Company in ${area.name}, Lucknow`}
+              class="group flex items-center justify-between gap-2 px-3 sm:px-4 py-2.5 sm:py-3 min-h-[46px] rounded-xl bg-white hover:bg-gradient-to-r hover:from-brand-600 hover:to-accent-600 border border-slate-200/90 hover:border-brand-500 shadow-sm hover:shadow-md hover:-translate-y-0.5 active:scale-[0.99] transition-all duration-200 min-w-0"
+            >
+              <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+                <span class="w-6 h-6 sm:w-8 sm:h-8 rounded-lg bg-sky-50 border border-sky-200/80 text-brand-600 group-hover:bg-white/20 group-hover:border-white/30 group-hover:text-white flex items-center justify-center flex-shrink-0 transition-colors">
+                  <svg
+                    class="w-3 h-3 sm:w-4 sm:h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                </span>
+                <span class="font-display font-bold text-[12px] sm:text-[13.5px] text-slate-800 group-hover:text-white leading-tight sm:leading-snug text-left break-words transition-colors">
+                  {area.name}
+                </span>
+              </div>
+              <svg
+                class="hidden sm:block w-3.5 h-3.5 text-slate-400 group-hover:text-white group-hover:translate-x-0.5 transition-all flex-shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2.2"
+                  d="M9 5l7 7-7 7"
+                />
+              </svg>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SECTION 6: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
   ===================================================================== -->
   <section id="why-us" class="relative surface-white py-12 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">

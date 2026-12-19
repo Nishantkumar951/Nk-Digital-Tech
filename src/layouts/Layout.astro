@@ -23,7 +23,7 @@ export interface Props {
 
 const {
   title = 'Best Digital Marketing Company in Delhi NCR | NK Digital Tech',
-  description = 'Best Digital Marketing Company in Delhi NCR offering SEO, Google Maps ranking, AI search optimization, content marketing & custom website development services.',
+  description = 'Best Digital Marketing Company in Delhi NCR offering SEO, Google Maps ranking, AI search optimization, content marketing and website development services.',
   canonical = 'https://www.nkdigitaltech.net/',
   googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'XCe2XoxSIG0SKpAcnjbAcI7ESuy2KfkstbyrPh9IsA8',
   gaMeasurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-8007L4K5V9',
@@ -342,6 +342,24 @@ if (customSchemaBreadcrumb) {
     "itemListElement": items
   });
 }
+const schemaBreadcrumbItems = schemaBreadcrumb;
+let resolvedLocalBusinessSchema = customSchemaLocalBusiness || schemaLocalBusiness;
+if (customSchemaLocalBusiness) {
+  try {
+    const parsed = JSON.parse(customSchemaLocalBusiness);
+    if (parsed && typeof parsed === 'object') {
+      if ((parsed['@type'] === 'LocalBusiness' || parsed['@type'] === 'ProfessionalService') && !parsed.telephone) {
+        parsed.telephone = '+91-8052189051';
+      }
+      if ('priceRange' in parsed) {
+        delete parsed.priceRange;
+      }
+      resolvedLocalBusinessSchema = JSON.stringify(parsed);
+    }
+  } catch {
+    resolvedLocalBusinessSchema = customSchemaLocalBusiness;
+  }
+}
 ---
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
@@ -374,7 +392,7 @@ if (customSchemaBreadcrumb) {
   <!-- PWA & Theme -->
   <meta name="theme-color" content="#0284c7" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="sitemap" href="/sitemap.xml" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
 
   <!-- Google Search Console Verification -->
   {googleSiteVerification && (
@@ -408,7 +426,7 @@ if (customSchemaBreadcrumb) {
   </noscript>
 
   <!-- Schema JSON-LD -->
-  <script type="application/ld+json" set:html={customSchemaLocalBusiness || schemaLocalBusiness} />
+  <script type="application/ld+json" set:html={resolvedLocalBusinessSchema} />
   <script type="application/ld+json" set:html={customSchemaFAQ || schemaFAQ} />
   {schemaBreadcrumb && (
     <script type="application/ld+json" set:html={schemaBreadcrumb} />

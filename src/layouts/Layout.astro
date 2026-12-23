@@ -603,155 +603,167 @@ if (customSchemaLocalBusiness) {
     <Fragment set:html={slotHtml} />
   </main>
 
-  <!-- Footer -->
+  <!-- Footer (Single Compact Section) -->
   <footer class="border-t border-slate-800/80 bg-[#030710] text-slate-400">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 mb-10 sm:mb-12">
-        <!-- Column 1: Brand -->
-        <div class="lg:col-span-1">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 via-brand-500 to-accent-500 flex items-center justify-center font-display font-black text-lg text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-7 lg:gap-6 mb-8">
+        <!-- Column 1: Brand & Direct Contact -->
+        <div class="sm:col-span-2 lg:col-span-3">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-brand-600 via-brand-500 to-accent-500 flex items-center justify-center font-display font-black text-base text-white flex-shrink-0">
               NK
             </div>
             <div>
-              <span class="font-display font-extrabold text-base text-white block leading-none">NK DIGITAL TECH</span>
+              <span class="font-display font-extrabold text-sm text-white block leading-none">NK DIGITAL TECH</span>
               <span class="text-[10px] uppercase tracking-widest text-brand-400 font-semibold">Delhi NCR &amp; Lucknow</span>
             </div>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed mb-5">
+          <p class="text-xs text-slate-400 leading-relaxed mb-3.5 line-clamp-3">
             {footerBio}
           </p>
-          <div class="flex flex-wrap gap-2">
-            {['Delhi', 'Noida', 'Gurgaon', 'Lucknow'].map((city) => (
-              <span class="text-[11px] font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">
-                {city}
-              </span>
-            ))}
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            <a href="/best-digital-marketing-agency-in-delhi/" class="text-[11px] font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300 hover:text-brand-400 hover:border-brand-500/40 transition-colors no-underline hover:no-underline">Delhi</a>
+            <a href="/best-digital-marketing-agency-in-noida/" class="text-[11px] font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300 hover:text-brand-400 hover:border-brand-500/40 transition-colors no-underline hover:no-underline">Noida</a>
+            <a href="/best-digital-marketing-agency-in-gurgaon/" class="text-[11px] font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300 hover:text-brand-400 hover:border-brand-500/40 transition-colors no-underline hover:no-underline">Gurgaon</a>
+            <a href="/best-digital-marketing-company-in-lucknow/" class="text-[11px] font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300 hover:text-brand-400 hover:border-brand-500/40 transition-colors no-underline hover:no-underline">Lucknow</a>
           </div>
-        </div>
-
-        <!-- Column 2: Core Services -->
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-3.5 sm:mb-4">Core Disciplines</h4>
-          <ul class="space-y-1 sm:space-y-2 text-xs">
-            {footerCoreDisciplines.map((item) => (
-              <li><a href={item.href} class="inline-flex items-center py-1.5 min-h-[36px] sm:min-h-0 sm:py-1 hover:text-brand-400 transition-colors">{item.label}</a></li>
-            ))}
-          </ul>
-        </div>
-
-        <!-- Column 3: Regional Service Centers -->
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-3.5 sm:mb-4">Regional Service Centers</h4>
-          <ul class="space-y-1 sm:space-y-2 text-xs">
-            <li><a href="/best-digital-marketing-agency-in-delhi/" class="inline-flex items-center py-1.5 min-h-[36px] sm:min-h-0 sm:py-1 hover:text-brand-400 transition-colors">Digital Marketing Services in Delhi</a></li>
-            <li><a href="/best-digital-marketing-agency-in-noida/" class="inline-flex items-center py-1.5 min-h-[36px] sm:min-h-0 sm:py-1 hover:text-brand-400 transition-colors">Digital Marketing Services in Noida</a></li>
-            <li><a href="/best-digital-marketing-agency-in-gurgaon/" class="inline-flex items-center py-1.5 min-h-[36px] sm:min-h-0 sm:py-1 hover:text-brand-400 transition-colors">Digital Marketing Services in Gurgaon</a></li>
-            <li><a href="/best-digital-marketing-company-in-lucknow/" class="inline-flex items-center py-1.5 min-h-[36px] sm:min-h-0 sm:py-1 hover:text-brand-400 transition-colors">Digital Marketing Services in Lucknow</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 4: Direct Contact -->
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Connect With Us</h4>
-          <ul class="space-y-3 text-xs">
-            <li>
-              <a href="mailto:nkdigitaltech1@gmail.com" class="hover:text-brand-400 transition-colors inline-flex items-center gap-2.5 py-1 text-slate-300 font-medium break-all">
-                <svg class="w-4 h-4 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                </svg>
-                nkdigitaltech1@gmail.com
-              </a>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 text-brand-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          <div class="space-y-1.5 text-xs">
+            <a href="mailto:nkdigitaltech1@gmail.com" class="hover:text-brand-400 transition-colors inline-flex items-center gap-2 text-slate-300 font-medium break-all no-underline hover:no-underline">
+              <svg class="w-3.5 h-3.5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
               </svg>
-              <span>Serving Delhi, Noida, Gurgaon, Lucknow, Faridabad &amp; Ghaziabad</span>
-            </li>
-          </ul>
-          <div class="mt-5">
-            <a href="#contact" class="inline-flex items-center gap-2 py-2 text-xs font-semibold text-brand-400 hover:text-brand-300">
-              Schedule Your Digital Audit
-              <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-              </svg>
+              nkdigitaltech1@gmail.com
             </a>
-          </div>
-        </div>
-      </div>
-
-
-
-      <!-- Balanced Regional & AI Search Hubs Directory (Crawl Depth <= 2 Site-Wide) -->
-      <div class="border-t border-slate-800/80 pt-6 pb-6 mb-2">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 text-[11.5px]">
-          <div>
-            <span class="font-bold uppercase tracking-wider text-slate-300 block mb-2">Delhi Zonal Hubs</span>
-            <div class="space-y-2 text-slate-400">
-              <div class="flex flex-wrap gap-x-2.5 gap-y-1">
-                <a href="/best-seo-company-in-east-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">East Delhi SEO</a>
-                <a href="/best-seo-company-in-west-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">West Delhi SEO</a>
-                <a href="/best-seo-company-in-north-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">North Delhi SEO</a>
-                <a href="/best-seo-company-in-south-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">South Delhi SEO</a>
-              </div>
-              <div class="flex flex-wrap gap-x-2.5 gap-y-1">
-                <a href="/website-development-company-in-east-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">East Delhi Web Dev</a>
-                <a href="/website-development-company-in-west-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">West Delhi Web Dev</a>
-                <a href="/website-development-company-in-north-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">North Delhi Web Dev</a>
-                <a href="/website-development-company-in-south-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">South Delhi Web Dev</a>
-              </div>
-              <div class="flex flex-wrap gap-x-2.5 gap-y-1">
-                <a href="/digital-marketing-company-in-east-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">East Delhi DM</a>
-                <a href="/digital-marketing-company-in-west-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">West Delhi DM</a>
-                <a href="/digital-marketing-company-in-north-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">North Delhi DM</a>
-                <a href="/digital-marketing-company-in-south-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">South Delhi DM</a>
-              </div>
+            <div>
+              <a href="tel:+918052189051" class="hover:text-brand-400 transition-colors inline-flex items-center gap-2 text-slate-300 font-medium no-underline hover:no-underline">
+                <svg class="w-3.5 h-3.5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+                +91 80521 89051
+              </a>
+            </div>
+            <div>
+              <a href="/contact-us/" class="inline-flex items-center gap-1.5 pt-1 text-xs font-semibold text-brand-400 hover:text-brand-300 no-underline hover:no-underline">
+                <span>Schedule Your Digital Audit</span>
+                <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+                </svg>
+              </a>
             </div>
           </div>
-          <div>
-            <span class="font-bold uppercase tracking-wider text-slate-300 block mb-2">Lucknow Service Hubs</span>
-            <ul class="space-y-1 text-slate-400">
-              <li><a href="/best-seo-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO Company in Lucknow</a></li>
-              <li><a href="/website-development-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Website Development in Lucknow</a></li>
-              <li><a href="/best-digital-marketing-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Digital Marketing in Lucknow</a></li>
-              <li><a href="/ai-seo-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO Company in Lucknow</a></li>
-              <li><a href="/local-seo-services-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local SEO Services in Lucknow</a></li>
-              <li><a href="/aeo-services-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AEO Services in Lucknow</a></li>
-              <li><a href="/geo-services-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO Services in Lucknow</a></li>
-            </ul>
-          </div>
-          <div>
-            <span class="font-bold uppercase tracking-wider text-slate-300 block mb-2">Noida &amp; Gurgaon Hubs</span>
-            <ul class="space-y-1 text-slate-400">
-              <li><a href="/best-seo-company-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO Company in Noida</a></li>
-              <li><a href="/website-development-company-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Website Development in Noida</a></li>
-              <li><a href="/ai-seo-company-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO Company in Noida</a></li>
-              <li><a href="/local-seo-services-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local SEO Services in Noida</a></li>
-              <li><a href="/geo-services-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO Services in Noida</a></li>
-              <li><a href="/best-seo-company-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO Company in Gurgaon</a></li>
-              <li><a href="/website-development-company-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Website Development in Gurgaon</a></li>
-              <li><a href="/ai-seo-company-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO Company in Gurgaon</a></li>
-              <li><a href="/local-seo-services-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local SEO Services in Gurgaon</a></li>
-            </ul>
-          </div>
-          <div>
-            <span class="font-bold uppercase tracking-wider text-slate-300 block mb-2">AI Search &amp; LLM SEO</span>
-            <ul class="space-y-1 text-slate-400">
-              <li><a href="/google-ai-overview-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Google AI Overview SEO Services</a></li>
-              <li><a href="/chatgpt-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">ChatGPT SEO Services Delhi NCR</a></li>
-              <li><a href="/gemini-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Gemini SEO Services Delhi NCR</a></li>
-              <li><a href="/technical-llm-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Technical LLM SEO Services</a></li>
-              <li><a href="/ai-seo-company-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO Company in Delhi NCR</a></li>
-              <li><a href="/aeo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AEO Services in Delhi NCR</a></li>
-              <li><a href="/geo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO Services in Delhi NCR</a></li>
-            </ul>
-          </div>
+        </div>
+
+        <!-- Column 2: Core & AI Search -->
+        <div class="lg:col-span-2">
+          <h4 class="text-[11px] font-bold uppercase tracking-widest text-white mb-3">Core &amp; AI Search</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="/best-seo-company-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO Delhi NCR</a></li>
+            <li><a href="/ai-seo-company-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO Company NCR</a></li>
+            <li><a href="/google-ai-overview-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Google AI Overview SEO</a></li>
+            <li><a href="/chatgpt-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">ChatGPT SEO Services</a></li>
+            <li><a href="/gemini-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Gemini SEO Services</a></li>
+            <li><a href="/technical-llm-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Technical LLM SEO</a></li>
+            <li><a href="/aeo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AEO Services NCR</a></li>
+            <li><a href="/geo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO Services NCR</a></li>
+            <li><a href="/local-seo-services-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local SEO Delhi NCR</a></li>
+            <li><a href="/best-website-development-company-in-delhi-ncr/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Web Development NCR</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Delhi & Zonal Hubs -->
+        <div class="lg:col-span-3">
+          <h4 class="text-[11px] font-bold uppercase tracking-widest text-white mb-3">Delhi &amp; Zonal Hubs</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="/best-seo-company-in-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO Company in Delhi</a></li>
+            <li><a href="/website-development-company-in-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Website Development in Delhi</a></li>
+            <li><a href="/best-digital-marketing-agency-in-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Digital Marketing in Delhi</a></li>
+            <li class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+              <a href="/ai-seo-company-in-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO Delhi</a>
+              <span class="text-slate-700">&middot;</span>
+              <a href="/local-seo-services-in-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local SEO Delhi</a>
+            </li>
+            <li class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+              <a href="/aeo-services-in-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AEO Delhi</a>
+              <span class="text-slate-700">&middot;</span>
+              <a href="/geo-services-in-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO Delhi</a>
+            </li>
+            <li class="pt-1.5 text-[11px] leading-relaxed">
+              <span class="text-slate-300 font-semibold mr-1">Zonal SEO:</span>
+              <a href="/best-seo-company-in-east-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">East</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/best-seo-company-in-west-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">West</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/best-seo-company-in-north-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">North</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/best-seo-company-in-south-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">South</a>
+            </li>
+            <li class="text-[11px] leading-relaxed">
+              <span class="text-slate-300 font-semibold mr-1">Zonal Web:</span>
+              <a href="/website-development-company-in-east-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">East</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/website-development-company-in-west-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">West</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/website-development-company-in-north-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">North</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/website-development-company-in-south-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">South</a>
+            </li>
+            <li class="text-[11px] leading-relaxed">
+              <span class="text-slate-300 font-semibold mr-1">Zonal DM:</span>
+              <a href="/digital-marketing-company-in-east-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">East</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/digital-marketing-company-in-west-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">West</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/digital-marketing-company-in-north-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">North</a>
+              <span class="text-slate-700 mx-0.5">&middot;</span>
+              <a href="/digital-marketing-company-in-south-delhi/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">South</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Lucknow Hubs -->
+        <div class="lg:col-span-2">
+          <h4 class="text-[11px] font-bold uppercase tracking-widest text-white mb-3">Lucknow Hubs</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="/best-seo-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO in Lucknow</a></li>
+            <li><a href="/website-development-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Web Development Lucknow</a></li>
+            <li><a href="/best-digital-marketing-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Digital Marketing Lucknow</a></li>
+            <li><a href="/ai-seo-company-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO in Lucknow</a></li>
+            <li><a href="/local-seo-services-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local SEO in Lucknow</a></li>
+            <li><a href="/aeo-services-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AEO Services Lucknow</a></li>
+            <li><a href="/geo-services-in-lucknow/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO Services Lucknow</a></li>
+            <li><a href="/contact-us/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Contact Lucknow Office</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 5: Noida & Gurgaon Hubs -->
+        <div class="lg:col-span-2">
+          <h4 class="text-[11px] font-bold uppercase tracking-widest text-white mb-3">Noida &amp; Gurgaon</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="/best-seo-company-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO in Noida</a></li>
+            <li><a href="/website-development-company-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Web Development Noida</a></li>
+            <li><a href="/best-digital-marketing-agency-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Digital Marketing Noida</a></li>
+            <li class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px]">
+              <a href="/ai-seo-company-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO</a>
+              <span class="text-slate-700">&middot;</span>
+              <a href="/local-seo-services-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local</a>
+              <span class="text-slate-700">&middot;</span>
+              <a href="/geo-services-in-noida/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO</a>
+            </li>
+            <li class="pt-1.5"><a href="/best-seo-company-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Best SEO in Gurgaon</a></li>
+            <li><a href="/website-development-company-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Web Development Gurgaon</a></li>
+            <li><a href="/best-digital-marketing-agency-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Digital Marketing Gurgaon</a></li>
+            <li class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px]">
+              <a href="/ai-seo-company-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">AI SEO</a>
+              <span class="text-slate-700">&middot;</span>
+              <a href="/local-seo-services-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Local</a>
+              <span class="text-slate-700">&middot;</span>
+              <a href="/geo-services-in-gurgaon/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">GEO</a>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="border-t border-slate-800/80 pt-8 pb-20 sm:pb-0 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-xs text-slate-500">
+      <div class="border-t border-slate-800/80 pt-5 pb-20 sm:pb-0 sm:pr-32 lg:pr-36 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left text-xs text-slate-500">
         <div>
           &copy; <span id="footer-year"></span> <strong class="text-slate-300 font-semibold">NK Digital Tech</strong>. All rights reserved.
         </div>

@@ -70,6 +70,15 @@ const showClientsNav = !hideClientsNav && (useRootNavLinks || hasId('clients'));
 const showTestimonialsNav = !hideTestimonialsNav && (useRootNavLinks || hasId('testimonials'));
 const contactCtaHref = '/contact-us/';
 
+const LUCKNOW_HQ_ADDRESS = {
+  "@type": "PostalAddress",
+  "streetAddress": "Khazana Complex, Aashiana Colony",
+  "addressLocality": "Lucknow",
+  "addressRegion": "Uttar Pradesh",
+  "postalCode": "226012",
+  "addressCountry": "IN"
+};
+
 const schemaLocalBusiness = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -78,13 +87,8 @@ const schemaLocalBusiness = JSON.stringify({
   "url": "https://www.nkdigitaltech.net",
   "telephone": "+91-8052189051",
   "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Delhi",
-    "addressRegion": "Delhi NCR",
-    "addressCountry": "IN"
-  },
-  "areaServed": ["Delhi", "Noida", "Gurgaon", "Lucknow", "Faridabad", "Ghaziabad"],
+  "address": LUCKNOW_HQ_ADDRESS,
+  "areaServed": ["Lucknow", "Delhi", "Noida", "Gurgaon", "Faridabad", "Ghaziabad"],
   "serviceType": [
     "Search Engine Optimisation",
     "AI SEO & AI Search Visibility",
@@ -391,11 +395,31 @@ if (customSchemaLocalBusiness) {
   try {
     const parsed = JSON.parse(customSchemaLocalBusiness);
     if (parsed && typeof parsed === 'object') {
-      if ((parsed['@type'] === 'LocalBusiness' || parsed['@type'] === 'ProfessionalService') && !parsed.telephone) {
+      const t = parsed['@type'];
+      const isOrg = t === 'LocalBusiness' || t === 'ProfessionalService' || t === 'Organization';
+      if (isOrg && !parsed.telephone) {
         parsed.telephone = '+91-8052189051';
       }
       if ('priceRange' in parsed) {
         delete parsed.priceRange;
+      }
+      if (isOrg || parsed.address) {
+        const oldLoc = parsed.address && typeof parsed.address === 'object' ? parsed.address.addressLocality : '';
+        if (oldLoc && String(oldLoc).toLowerCase() !== 'lucknow') {
+          const list = Array.isArray(parsed.areaServed)
+            ? parsed.areaServed.map((x: unknown) => String(x))
+            : parsed.areaServed
+              ? [String(parsed.areaServed)]
+              : [];
+          if (!list.some((x) => x.toLowerCase() === String(oldLoc).toLowerCase())) {
+            list.unshift(String(oldLoc));
+          }
+          parsed.areaServed = list;
+        }
+        parsed.address = LUCKNOW_HQ_ADDRESS;
+      }
+      if (parsed.provider && typeof parsed.provider === 'object' && parsed.provider.address) {
+        parsed.provider.address = LUCKNOW_HQ_ADDRESS;
       }
       resolvedLocalBusinessSchema = JSON.stringify(parsed);
     }

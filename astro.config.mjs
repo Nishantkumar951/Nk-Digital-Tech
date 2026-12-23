@@ -25,7 +25,6 @@ const utilityPaths = new Set([
   '/contact-us/',
   '/privacy-policy/',
   '/terms-and-conditions/',
-  '/blog/',
 ]);
 
 export default defineConfig({
@@ -34,7 +33,7 @@ export default defineConfig({
   integrations: [
     tailwind(),
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => !page.includes('/404') && !page.includes('/blog'),
       serialize(item) {
         const pathname = new URL(item.url).pathname;
         let priority = 0.8;

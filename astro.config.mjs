@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
@@ -33,6 +36,7 @@ export default defineConfig({
   integrations: [
     tailwind(),
     sitemap({
+      entryLimit: 50000,
       filter: (page) => !page.includes('/404') && !page.includes('/blog'),
       serialize(item) {
         const pathname = new URL(item.url).pathname;
@@ -43,12 +47,34 @@ export default defineConfig({
 
         return {
           ...item,
-          lastmod: '2026-12-19T00:00:00.000Z',
+          lastmod: '2026-12-23T00:00:00.000Z',
           changefreq: 'weekly',
           priority,
         };
       },
     }),
+    {
+      name: 'single-flat-sitemap',
+      hooks: {
+        'astro:build:done': async ({ dir }) => {
+          const outDir = fileURLToPath(dir);
+          const sm0 = path.join(outDir, 'sitemap-0.xml');
+          const smIdx = path.join(outDir, 'sitemap-index.xml');
+          const smFlat = path.join(outDir, 'sitemap.xml');
+          if (fs.existsSync(sm0)) {
+            const raw = fs.readFileSync(sm0, 'utf8');
+            const formatted = raw
+              .replace(/><url>/g, '>\n  <url>')
+              .replace(/<\/url><\/urlset>/g, '</url>\n</urlset>');
+            fs.writeFileSync(smFlat, formatted + '\n', 'utf8');
+            fs.unlinkSync(sm0);
+          }
+          if (fs.existsSync(smIdx)) {
+            fs.unlinkSync(smIdx);
+          }
+        },
+      },
+    },
   ],
   output: 'static',
 });

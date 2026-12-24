@@ -435,12 +435,13 @@ if (customSchemaLocalBusiness) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
   <meta name="description" content={description} />
-  <link rel="canonical" href={canonical} />
+  <!-- Canonical (self-referencing on localhost dev, production domain on build) -->
+  <link rel="canonical" href={import.meta.env.DEV ? canonical.replace('https://www.nkdigitaltech.net', Astro.url.origin) : canonical} />
   <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content={canonical} />
+  <meta property="og:url" content={import.meta.env.DEV ? canonical.replace('https://www.nkdigitaltech.net', Astro.url.origin) : canonical} />
   <meta property="og:site_name" content="NK Digital Tech" />
   <meta property="og:image" content={ogImage} />
   <meta property="og:image:width" content="1200" />
@@ -546,6 +547,7 @@ if (customSchemaLocalBusiness) {
         <a href={industriesHref} class="hover:text-brand-400 transition-colors">Industries</a>
         {showTestimonialsNav && <a href={testimonialsHref} class="hover:text-brand-400 transition-colors">Results</a>}
         <a href={faqHref} class="hover:text-brand-400 transition-colors no-underline hover:no-underline">FAQ</a>
+        <a href="/blog/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Blog</a>
         <a href="/contact-us/" class="hover:text-brand-400 transition-colors no-underline hover:no-underline">Contact us</a>
       </nav>
 
@@ -586,6 +588,7 @@ if (customSchemaLocalBusiness) {
         <a href={industriesHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Industries</a>
         {showTestimonialsNav && <a href={testimonialsHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors">Client Testimonials</a>}
         <a href={faqHref} class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors no-underline hover:no-underline">FAQ</a>
+        <a href="/blog/" class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors no-underline hover:no-underline">Blog</a>
         <a href="/contact-us/" class="text-slate-200 hover:text-brand-300 active:bg-slate-900/90 hover:bg-slate-900/80 px-3.5 py-3 min-h-[44px] flex items-center rounded-xl transition-colors no-underline hover:no-underline">Contact us</a>
       </div>
       <div class="pt-4 flex flex-col gap-3">

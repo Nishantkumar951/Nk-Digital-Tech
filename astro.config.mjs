@@ -37,17 +37,18 @@ export default defineConfig({
     tailwind(),
     sitemap({
       entryLimit: 50000,
-      filter: (page) => !page.includes('/404') && !page.includes('/blog'),
+      filter: (page) => !page.includes('/404'),
       serialize(item) {
         const pathname = new URL(item.url).pathname;
         let priority = 0.8;
         if (pathname === '/') priority = 1.0;
+        else if (pathname === '/blog/') priority = 0.85;
         else if (primaryHubPaths.has(pathname)) priority = 0.9;
         else if (utilityPaths.has(pathname)) priority = 0.7;
 
         return {
           ...item,
-          lastmod: '2026-12-23T00:00:00.000Z',
+          lastmod: '2026-12-24T00:00:00.000Z',
           changefreq: 'weekly',
           priority,
         };

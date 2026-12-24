@@ -2,41 +2,1075 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = 'Resources & Archive | NK Digital Tech';
-const pageDescription = 'Explore NK Digital Tech digital marketing, SEO, AI search visibility, Google Maps ranking and website development services across Delhi NCR and Lucknow.';
-const pageCanonical = 'https://www.nkdigitaltech.net/blog/';
+const baseOrigin = import.meta.env.DEV ? Astro.url.origin : (Astro.site?.origin || 'https://www.nkdigitaltech.net');
+const pageTitle = 'SEO, AI Search & Google Visibility Blog | NK Digital Tech';
+const pageDescription = 'Practical guides on SEO, Google AI Overviews, AEO, GEO, Local Maps, and technical indexing fixes for Indian business owners by NK Digital Tech.';
+const pageCanonical = `${baseOrigin}/blog/`;
+const ogImg = `${baseOrigin}/images/blog/website-not-showing-up-on-google/hero-website-not-showing-up-on-google.webp`;
+
+const posts = [
+  {
+    slug: 'why-is-my-website-traffic-dropping',
+    title: 'Why Is My Website Traffic Dropping? How Google AI Overviews Changed Search (And How to Recover)',
+    excerpt: 'Asking why is my website traffic dropping? Learn how to compare Search Console impressions against clicks in 10 minutes and apply 8 proven fixes for Google AI Overviews, Core Updates, and lost leads.',
+    category: 'Google AI Overviews & Traffic Recovery',
+    categorySlug: 'ai-overviews',
+    date: '24 December 2026',
+    readTime: '10 min read',
+    authorName: 'Nishant Kumar',
+    authorRole: 'Founder, NK Digital Tech',
+    image: '/images/blog/why-is-my-website-traffic-dropping/hero-why-is-my-website-traffic-dropping.webp',
+    featured: true,
+  },
+  {
+    slug: 'website-not-showing-up-on-google',
+    title: 'Why Is My Website Not Showing Up on Google? (9 Fixes for Business Owners)',
+    excerpt: 'Is your website not showing up on Google? Discover 9 simple fixes for indexing errors, forgotten noindex tags, XML sitemaps, Google Maps visibility, and citations in Google AI Overviews and ChatGPT.',
+    category: 'Technical SEO & AI Visibility',
+    categorySlug: 'technical-seo',
+    date: '24 December 2026',
+    readTime: '10 min read',
+    authorName: 'Nishant Kumar',
+    authorRole: 'Founder, NK Digital Tech',
+    image: '/images/blog/website-not-showing-up-on-google/hero-website-not-showing-up-on-google.webp',
+    featured: false,
+  },
+];
+
+const customSchemaBreadcrumb = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseOrigin}/` },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: pageCanonical },
+  ],
+});
+
+const schemaBlogCollection = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': ['Blog', 'CollectionPage'],
+  '@id': `${pageCanonical}#blog`,
+  url: pageCanonical,
+  name: pageTitle,
+  description: pageDescription,
+  publisher: {
+    '@type': 'Organization',
+    name: 'NK Digital Tech',
+    url: `${baseOrigin}/`,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'Khazana Complex, Aashiana Colony',
+      addressLocality: 'Lucknow',
+      addressRegion: 'Uttar Pradesh',
+      postalCode: '226012',
+      addressCountry: 'IN',
+    },
+  },
+  blogPost: posts.map((p) => ({
+    '@type': 'BlogPosting',
+    headline: p.title,
+    url: `${baseOrigin}/blog/${p.slug}/`,
+    datePublished: '2026-12-24',
+    author: { '@type': 'Person', name: p.authorName },
+  })),
+});
+
+const featuredPost = posts[0];
+const latestPosts = posts.slice(1);
 ---
 
 <Layout
   title={pageTitle}
   description={pageDescription}
   canonical={pageCanonical}
-  noindex={true}
+  ogImage={ogImg}
+  customSchemaBreadcrumb={customSchemaBreadcrumb}
   useRootNavLinks={true}
 >
-  <section class="relative surface-dark overflow-hidden py-16 sm:py-24 px-4 sm:px-6 border-b border-slate-800/80">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="relative z-10 max-w-3xl mx-auto text-center">
-      <h1 class="font-display text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight mb-4">
-        Explore Our Core <span class="gradient-text-light">Service Hubs</span>
-      </h1>
-      <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-8">
-        All articles previously published here have been removed. Explore our dedicated SEO, Digital Marketing, AI Search and Website Development pages below.
-      </p>
-      <div class="flex flex-wrap items-center justify-center gap-3">
-        <a href="/best-seo-company-in-delhi-ncr/" class="btn-primary no-underline hover:no-underline">
-          <span>Best SEO Company in Delhi NCR</span>
-        </a>
-        <a href="/best-seo-company-in-lucknow/" class="btn-secondary-dark no-underline hover:no-underline">
-          <span>Best SEO Company in Lucknow</span>
-        </a>
-        <a href="/website-development-company-in-lucknow/" class="btn-secondary-dark no-underline hover:no-underline">
-          <span>Website Development in Lucknow</span>
-        </a>
-        <a href="/contact-us/" class="btn-secondary-dark no-underline hover:no-underline">
-          <span>Contact NK Digital Tech</span>
-        </a>
+  <script type="application/ld+json" set:html={schemaBlogCollection} />
+
+  <style>
+    .bl-page {
+      --bl-accent: #0284c7;
+      --bl-accent-light: #0ea5e9;
+      --bl-accent-dark: #0369a1;
+      --bl-navy: #0a1628;
+      --bl-navy-mid: #0f172a;
+      --bl-navy-light: #1e293b;
+      --bl-bg: #f8fafc;
+      --bl-white: #ffffff;
+      --bl-border: #e2e8f0;
+      --bl-text: #0f172a;
+      --bl-muted: #475569;
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+      background: var(--bl-bg);
+      color: var(--bl-text);
+    }
+    .bl-container {
+      width: 100%;
+      max-width: 1200px;
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* MMC Convert Style Dark Navy Hero */
+    .bl-hero {
+      position: relative;
+      background: var(--bl-navy);
+      overflow: hidden;
+      padding: 58px 0 64px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .bl-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 78% 45%, rgba(14, 165, 233, 0.16) 0%, transparent 62%);
+      pointer-events: none;
+    }
+    .bl-hero__inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 40px;
+    }
+    .bl-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.62);
+      margin: 0 0 18px;
+    }
+    .bl-breadcrumb a {
+      color: rgba(255, 255, 255, 0.68);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .bl-breadcrumb a:hover { color: var(--bl-accent-light); }
+    .bl-breadcrumb__cur { color: rgba(255, 255, 255, 0.92); font-weight: 600; }
+    .bl-hero__title {
+      font-family: 'Outfit', 'Inter', sans-serif;
+      font-size: clamp(30px, 4.2vw, 46px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
+    }
+    .bl-hero__title span {
+      background: linear-gradient(90deg, #38bdf8, #7dd3fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .bl-hero__desc {
+      font-size: 15.5px;
+      line-height: 1.68;
+      color: rgba(255, 255, 255, 0.76);
+      max-width: 560px;
+      margin: 0;
+    }
+
+    /* Right Hero Visual Hub Card */
+    .bl-hub-card {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 18px;
+      padding: 22px 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
+    .bl-hub-card__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #38bdf8;
+      background: rgba(14, 165, 233, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 4px 11px;
+      border-radius: 100px;
+      margin-bottom: 14px;
+    }
+    .bl-hub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .bl-hub-pill {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 11px;
+      padding: 11px 13px;
+    }
+    .bl-hub-pill__title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+    .bl-hub-pill__sub {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Stats Bar */
+    .bl-stats {
+      background: #fff;
+      border-bottom: 1px solid var(--bl-border);
+      padding: 16px 0;
+    }
+    .bl-stats__inner {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      text-align: center;
+    }
+    .bl-stats__num {
+      font-family: 'Outfit', 'Inter', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--bl-navy);
+      line-height: 1.2;
+    }
+    .bl-stats__label {
+      font-size: 12px;
+      color: var(--bl-muted);
+      font-weight: 500;
+    }
+
+    /* Category Pills + Search Filter Bar */
+    .bl-filters {
+      background: #fff;
+      border-bottom: 1px solid var(--bl-border);
+      padding: 16px 0;
+    }
+    .bl-filters__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .bl-tags {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .bl-tags__label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--bl-muted);
+      margin-right: 4px;
+    }
+    .bl-tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 38px;
+      padding: 7px 14px;
+      border-radius: 100px;
+      border: 1px solid var(--bl-border);
+      background: var(--bl-bg);
+      color: var(--bl-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+    .bl-tag-pill:hover {
+      border-color: var(--bl-accent);
+      color: var(--bl-accent-dark);
+    }
+    .bl-tag-pill.active {
+      background: var(--bl-accent);
+      border-color: var(--bl-accent);
+      color: #fff;
+    }
+    .bl-search-wrap {
+      position: relative;
+      min-width: 240px;
+      flex: 0 1 280px;
+    }
+    .bl-search-input {
+      width: 100%;
+      min-height: 40px;
+      padding: 8px 14px 8px 36px;
+      border-radius: 10px;
+      border: 1px solid var(--bl-border);
+      background: var(--bl-bg);
+      font-size: 13px;
+      color: var(--bl-text);
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .bl-search-input:focus {
+      border-color: var(--bl-accent);
+      background: #fff;
+    }
+    .bl-search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94a3b8;
+      pointer-events: none;
+    }
+
+    /* Main Content 2-Column Grid */
+    .bl-content {
+      padding: 40px 0 64px;
+    }
+    .bl-grid-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 32px;
+      align-items: start;
+    }
+    .bl-section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--bl-accent-dark);
+      margin-bottom: 14px;
+    }
+    .bl-section-label svg { width: 15px; height: 15px; color: var(--bl-accent); }
+
+    /* Featured Article Card matching MMC Convert */
+    .bl-featured-card {
+      background: #fff;
+      border: 1px solid var(--bl-border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.07);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .bl-featured-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.11);
+      border-color: rgba(2, 132, 199, 0.35);
+    }
+    .bl-featured-card__img-wrap {
+      display: block;
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background: var(--bl-navy);
+    }
+    .bl-featured-card__img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .bl-featured-card:hover .bl-featured-card__img-wrap img {
+      transform: scale(1.025);
+    }
+    .bl-featured-card__tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: rgba(10, 22, 40, 0.88);
+      backdrop-filter: blur(8px);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 100px;
+    }
+    .bl-featured-card__body {
+      padding: 28px 30px 30px;
+    }
+    .bl-featured-card__meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--bl-muted);
+      margin-bottom: 12px;
+    }
+    .bl-featured-card__meta-tag {
+      font-weight: 700;
+      color: var(--bl-accent-dark);
+      background: rgba(2, 132, 199, 0.1);
+      padding: 3px 10px;
+      border-radius: 100px;
+      font-size: 11.5px;
+    }
+    .bl-featured-card__dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #cbd5e1;
+    }
+    .bl-featured-card__title {
+      font-family: 'Outfit', 'Inter', sans-serif;
+      font-size: clamp(21px, 2.6vw, 27px);
+      font-weight: 800;
+      line-height: 1.28;
+      color: var(--bl-navy);
+      margin: 0 0 12px;
+    }
+    .bl-featured-card__title a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .bl-featured-card__title a:hover { color: var(--bl-accent); }
+    .bl-featured-card__excerpt {
+      font-size: 15px;
+      line-height: 1.68;
+      color: var(--bl-muted);
+      margin: 0 0 22px;
+    }
+    .bl-featured-card__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 18px;
+      border-top: 1px solid var(--bl-border);
+      flex-wrap: wrap;
+    }
+    .bl-author {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .bl-author__avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--bl-navy), var(--bl-accent));
+      color: #fff;
+      font-weight: 800;
+      font-size: 13.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .bl-author__name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--bl-navy);
+      line-height: 1.25;
+    }
+    .bl-author__role {
+      font-size: 11.5px;
+      color: var(--bl-muted);
+    }
+    .bl-btn-read {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      background: var(--bl-accent);
+      color: #fff !important;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .bl-btn-read:hover {
+      background: var(--bl-accent-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(2, 132, 199, 0.32);
+    }
+
+    /* Latest Articles Section & Cards matching MMC Convert */
+    .bl-latest-wrap { margin-top: 38px; }
+    .bl-latest-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .bl-latest-head h2 {
+      font-family: 'Outfit', 'Inter', sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--bl-navy);
+      margin: 0;
+      white-space: nowrap;
+    }
+    .bl-latest-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--bl-border);
+    }
+    .bl-latest-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .bl-card {
+      background: #fff;
+      border: 1px solid var(--bl-border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .bl-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+      border-color: rgba(2, 132, 199, 0.35);
+    }
+    .bl-card__img-wrap {
+      display: block;
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--bl-navy);
+    }
+    .bl-card__img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .bl-card:hover .bl-card__img-wrap img { transform: scale(1.03); }
+    .bl-card__tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(10, 22, 40, 0.88);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+    .bl-card__body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .bl-card__meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--bl-muted);
+      margin-bottom: 9px;
+    }
+    .bl-card__title {
+      font-family: 'Outfit', 'Inter', sans-serif;
+      font-size: 17.5px;
+      font-weight: 800;
+      line-height: 1.32;
+      color: var(--bl-navy);
+      margin: 0 0 10px;
+    }
+    .bl-card__title a { color: inherit; text-decoration: none; }
+    .bl-card__title a:hover { color: var(--bl-accent); }
+    .bl-card__excerpt {
+      font-size: 13.8px;
+      line-height: 1.62;
+      color: var(--bl-muted);
+      margin: 0 0 18px;
+      flex: 1;
+    }
+    .bl-card__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--bl-border);
+    }
+    .bl-card__author {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--bl-navy);
+    }
+    .bl-card__avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--bl-navy), var(--bl-accent));
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .bl-card__link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--bl-accent);
+      text-decoration: none;
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .bl-card__link:hover { color: var(--bl-accent-dark); }
+    @media (max-width: 768px) {
+      .bl-latest-grid { grid-template-columns: 1fr; gap: 18px; }
+    }
+
+    /* Empty Filter State */
+    .bl-no-results {
+      display: none;
+      background: #fff;
+      border: 1px solid var(--bl-border);
+      border-radius: 16px;
+      padding: 36px 24px;
+      text-align: center;
+    }
+    .bl-no-results h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--bl-navy);
+      margin: 0 0 8px;
+    }
+    .bl-no-results p {
+      font-size: 14px;
+      color: var(--bl-muted);
+      margin: 0 0 16px;
+    }
+
+    /* Right Sidebar */
+    .bl-sidebar {
+      position: sticky;
+      top: 88px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .bl-widget {
+      background: #fff;
+      border: 1px solid var(--bl-border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+    .bl-widget--dark {
+      background: linear-gradient(155deg, var(--bl-navy), var(--bl-navy-light));
+      border-color: rgba(255, 255, 255, 0.1);
+      color: #fff;
+    }
+    .bl-widget__badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #38bdf8;
+      margin-bottom: 8px;
+    }
+    .bl-widget__head {
+      font-size: 17px;
+      font-weight: 800;
+      color: #fff;
+      margin: 0 0 8px;
+      line-height: 1.3;
+    }
+    .bl-widget__desc {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.78);
+      margin: 0 0 16px;
+    }
+    .bl-widget__cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      padding: 11px 16px;
+      border-radius: 8px;
+      background: var(--bl-accent-light);
+      color: var(--bl-navy) !important;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-decoration: none;
+      margin-bottom: 10px;
+      transition: background 0.2s;
+    }
+    .bl-widget__cta:hover { background: #38bdf8; }
+    .bl-widget__subcta {
+      display: block;
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      padding: 6px;
+    }
+    .bl-widget__subcta:hover { color: #38bdf8; }
+    .bl-widget__title {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--bl-navy);
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid var(--bl-accent);
+    }
+    .bl-topics {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .bl-topics a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 7px 9px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--bl-muted);
+      text-decoration: none;
+      transition: all 0.18s;
+    }
+    .bl-topics a::before {
+      content: "\2192";
+      color: var(--bl-accent);
+      font-weight: 700;
+    }
+    .bl-topics a:hover {
+      background: var(--bl-bg);
+      color: var(--bl-accent-dark);
+    }
+
+    /* Responsive Mobile Optimisation */
+    @media (max-width: 1060px) {
+      .bl-hero__inner { grid-template-columns: 1fr; gap: 26px; }
+      .bl-grid-layout { grid-template-columns: 1fr; gap: 24px; }
+      .bl-sidebar { position: static; }
+    }
+    @media (max-width: 768px) {
+      .bl-container { padding-inline: 16px; }
+      .bl-hero { padding: 38px 0 40px; }
+      .bl-stats__inner { grid-template-columns: 1fr; gap: 12px; text-align: left; }
+      .bl-stats__item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 6px 12px;
+        background: var(--bl-bg);
+        border-radius: 8px;
+      }
+      .bl-filters__inner { flex-direction: column; align-items: stretch; gap: 12px; }
+      .bl-tags {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 4px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .bl-tag-pill { white-space: nowrap; flex-shrink: 0; min-height: 40px; }
+      .bl-search-wrap { flex: 1 1 auto; width: 100%; }
+      .bl-search-input { min-height: 44px; font-size: 14px; }
+      .bl-content { padding: 24px 0 48px; }
+      .bl-featured-card { border-radius: 16px; }
+      .bl-featured-card__body { padding: 20px 18px 22px; }
+      .bl-featured-card__footer { flex-direction: column; align-items: stretch; }
+      .bl-btn-read { width: 100%; min-height: 48px; font-size: 14px; }
+      .bl-topics a { min-height: 44px; font-size: 13.5px; }
+      .bl-widget__cta { min-height: 48px; font-size: 14px; }
+    }
+    @media (max-width: 480px) {
+      .bl-container { padding-inline: 12px; }
+      .bl-hero { padding: 30px 0 32px; }
+      .bl-hub-grid { grid-template-columns: 1fr; }
+      .bl-featured-card__body { padding: 18px 15px 20px; }
+    }
+  </style>
+
+  <div class="bl-page">
+    <section class="bl-hero" aria-labelledby="blog-hero-title">
+      <div class="bl-container">
+        <div class="bl-hero__inner">
+          <div>
+            <nav class="bl-breadcrumb" aria-label="Breadcrumb">
+              <a href="/">Home</a>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              <span class="bl-breadcrumb__cur" aria-current="page">Blog</span>
+            </nav>
+            <h1 class="bl-hero__title" id="blog-hero-title">
+              SEO, AI Search &amp; <span>Google Visibility</span> Guides
+            </h1>
+            <p class="bl-hero__desc">
+              Practical, jargon free tutorials created for Indian business owners to fix indexing errors, rank on page one of Google, and get cited inside Google AI Overviews, ChatGPT, and Gemini.
+            </p>
+          </div>
+
+          <div class="bl-hub-card" aria-hidden="true">
+            <span class="bl-hub-card__badge">Search &amp; AI Knowledge Hub</span>
+            <div class="bl-hub-grid">
+              <div class="bl-hub-pill">
+                <div class="bl-hub-pill__title">Technical SEO</div>
+                <div class="bl-hub-pill__sub">Indexing, Sitemaps &amp; Crawl Fixes</div>
+              </div>
+              <div class="bl-hub-pill">
+                <div class="bl-hub-pill__title">Google AI Overviews</div>
+                <div class="bl-hub-pill__sub">Direct Answer Snapshots</div>
+              </div>
+              <div class="bl-hub-pill">
+                <div class="bl-hub-pill__title">ChatGPT &amp; Gemini</div>
+                <div class="bl-hub-pill__sub">AEO, GEO &amp; Entity Citations</div>
+              </div>
+              <div class="bl-hub-pill">
+                <div class="bl-hub-pill__title">Local Maps SEO</div>
+                <div class="bl-hub-pill__sub">GBP &amp; Near Me Enquiries</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bl-stats" aria-label="Blog highlights">
+      <div class="bl-container">
+        <div class="bl-stats__inner">
+          <div class="bl-stats__item">
+            <div class="bl-stats__num">100% Practical</div>
+            <div class="bl-stats__label">Built for Business Owners</div>
+          </div>
+          <div class="bl-stats__item">
+            <div class="bl-stats__num">Google + AI</div>
+            <div class="bl-stats__label">SEO, AEO &amp; GEO Playbooks</div>
+          </div>
+          <div class="bl-stats__item">
+            <div class="bl-stats__num">Delhi NCR &amp; Lucknow</div>
+            <div class="bl-stats__label">Indian Market Benchmarks</div>
+          </div>
+        </div>
       </div>
     </div>
-  </section>
+
+    <section class="bl-filters" aria-label="Blog filters">
+      <div class="bl-container">
+        <div class="bl-filters__inner">
+          <div class="bl-tags">
+            <span class="bl-tags__label">Topics:</span>
+            <button type="button" class="bl-tag-pill active" data-cat="all">All Posts ({posts.length})</button>
+            <button type="button" class="bl-tag-pill" data-cat="ai-overviews">Google AI Overviews (1)</button>
+            <button type="button" class="bl-tag-pill" data-cat="technical-seo">Technical SEO &amp; Indexing (1)</button>
+            <button type="button" class="bl-tag-pill" data-cat="aeo-geo">AEO &amp; GEO</button>
+            <button type="button" class="bl-tag-pill" data-cat="local-seo">Local SEO</button>
+          </div>
+          <div class="bl-search-wrap">
+            <svg class="bl-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="search" id="bl-search" class="bl-search-input" placeholder="Search articles by keyword..." aria-label="Search blog articles" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bl-content">
+      <div class="bl-container">
+        <div class="bl-grid-layout">
+          <div>
+            <div id="bl-featured-wrap">
+              <div class="bl-section-label">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                Featured Article
+              </div>
+
+              <article
+                class="bl-featured-card blog-filter-item"
+                data-category={featuredPost.categorySlug}
+                data-search={`${featuredPost.title} ${featuredPost.excerpt} ${featuredPost.category} ai overviews aeo geo local seo`.toLowerCase()}
+              >
+                <a href={`/blog/${featuredPost.slug}/`} class="bl-featured-card__img-wrap">
+                  <img
+                    src={featuredPost.image}
+                    alt={featuredPost.title}
+                    width="1200"
+                    height="675"
+                    fetchpriority="high"
+                    loading="eager"
+                    decoding="async"
+                  />
+                  <span class="bl-featured-card__tag">{featuredPost.category}</span>
+                </a>
+                <div class="bl-featured-card__body">
+                  <div class="bl-featured-card__meta">
+                    <span class="bl-featured-card__meta-tag">{featuredPost.category}</span>
+                    <span>{featuredPost.date}</span>
+                    <span class="bl-featured-card__dot" aria-hidden="true"></span>
+                    <span>{featuredPost.readTime}</span>
+                  </div>
+                  <h2 class="bl-featured-card__title">
+                    <a href={`/blog/${featuredPost.slug}/`}>{featuredPost.title}</a>
+                  </h2>
+                  <p class="bl-featured-card__excerpt">{featuredPost.excerpt}</p>
+                  <div class="bl-featured-card__footer">
+                    <div class="bl-author">
+                      <div class="bl-author__avatar" aria-hidden="true">NK</div>
+                      <div>
+                        <div class="bl-author__name">{featuredPost.authorName}</div>
+                        <div class="bl-author__role">{featuredPost.authorRole}</div>
+                      </div>
+                    </div>
+                    <a href={`/blog/${featuredPost.slug}/`} class="bl-btn-read">Read Article &rarr;</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            {latestPosts.length > 0 && (
+              <div class="bl-latest-wrap" id="bl-latest-wrap">
+                <div class="bl-latest-head">
+                  <h2>Latest Articles</h2>
+                  <div class="bl-latest-rule"></div>
+                </div>
+                <div class="bl-latest-grid">
+                  {latestPosts.map((post) => (
+                    <article
+                      class="bl-card blog-filter-item"
+                      data-category={post.categorySlug}
+                      data-search={`${post.title} ${post.excerpt} ${post.category} ai overviews aeo geo local seo`.toLowerCase()}
+                    >
+                      <a href={`/blog/${post.slug}/`} class="bl-card__img-wrap">
+                        <img src={post.image} alt={post.title} width="600" height="338" loading="lazy" decoding="async" />
+                        <span class="bl-card__tag">{post.category}</span>
+                      </a>
+                      <div class="bl-card__body">
+                        <div class="bl-card__meta">
+                          <span>{post.date}</span>
+                          <span class="bl-featured-card__dot" aria-hidden="true"></span>
+                          <span>{post.readTime}</span>
+                        </div>
+                        <h3 class="bl-card__title">
+                          <a href={`/blog/${post.slug}/`}>{post.title}</a>
+                        </h3>
+                        <p class="bl-card__excerpt">{post.excerpt}</p>
+                        <div class="bl-card__footer">
+                          <div class="bl-card__author">
+                            <span class="bl-card__avatar" aria-hidden="true">NK</span>
+                            <span>{post.authorName}</span>
+                          </div>
+                          <a href={`/blog/${post.slug}/`} class="bl-card__link">Read more &rarr;</a>
+                        </div>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            <div class="bl-no-results" id="bl-empty">
+              <h3>No Matching Articles Yet</h3>
+              <p>Try clearing your search filter or view our featured Technical SEO &amp; AI Visibility guide.</p>
+              <button type="button" id="bl-reset-btn" class="bl-btn-read" style="border:none;cursor:pointer;">Show All Articles</button>
+            </div>
+          </div>
+
+          <aside class="bl-sidebar" aria-label="Blog sidebar">
+            <div class="bl-widget bl-widget--dark">
+              <span class="bl-widget__badge">Free Technical Audit</span>
+              <h3 class="bl-widget__head">Website Invisible on Google or ChatGPT?</h3>
+              <p class="bl-widget__desc">
+                Get a direct Search Console, sitemap, and AI citation diagnosis from our Delhi NCR and Lucknow search engineers.
+              </p>
+              <a href="/contact-us/" class="bl-widget__cta">Book Free Website Audit &rarr;</a>
+              <a href="https://wa.me/919140677070" target="_blank" rel="noopener noreferrer" class="bl-widget__subcta">Or WhatsApp +91 91406 77070</a>
+            </div>
+
+            <div class="bl-widget">
+              <div class="bl-widget__title">Explore Core Services</div>
+              <nav class="bl-topics" aria-label="Core service hubs">
+                <a href="/best-seo-company-in-delhi-ncr/">Best SEO Company in Delhi NCR</a>
+                <a href="/google-ai-overview-seo-services-in-delhi-ncr/">Google AI Overview SEO Services</a>
+                <a href="/ai-seo-company-in-delhi-ncr/">AI SEO Company in Delhi NCR</a>
+                <a href="/aeo-services-in-delhi-ncr/">AEO Services in Delhi NCR</a>
+                <a href="/geo-services-in-delhi-ncr/">GEO Services in Delhi NCR</a>
+                <a href="/technical-llm-seo-services-in-delhi-ncr/">Technical LLM SEO Services</a>
+                <a href="/local-seo-services-in-delhi-ncr/">Local SEO Services in Delhi NCR</a>
+                <a href="/best-website-development-company-in-delhi-ncr/">Website Development Delhi NCR</a>
+              </nav>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    const pills = Array.from(document.querySelectorAll('.bl-tag-pill'));
+    const searchInput = document.getElementById('bl-search');
+    const items = Array.from(document.querySelectorAll('.blog-filter-item'));
+    const featuredWrap = document.getElementById('bl-featured-wrap');
+    const latestWrap = document.getElementById('bl-latest-wrap');
+    const emptyState = document.getElementById('bl-empty');
+    const resetBtn = document.getElementById('bl-reset-btn');
+    let activeCat = 'all';
+
+    function applyBlogFilters() {
+      const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      let shown = 0;
+      let latestShown = 0;
+      let featuredShown = 0;
+      items.forEach((el) => {
+        const cat = el.getAttribute('data-category') || '';
+        const hay = el.getAttribute('data-search') || '';
+        const catOk = activeCat === 'all' || cat === activeCat || hay.includes(activeCat.replace('-', ' '));
+        const qOk = !q || hay.includes(q);
+        const vis = catOk && qOk;
+        el.style.display = vis ? '' : 'none';
+        if (vis) {
+          shown++;
+          if (el.classList.contains('bl-featured-card')) featuredShown++;
+          else latestShown++;
+        }
+      });
+      if (featuredWrap) featuredWrap.style.display = featuredShown > 0 ? '' : 'none';
+      if (latestWrap) latestWrap.style.display = latestShown > 0 ? '' : 'none';
+      if (emptyState) emptyState.style.display = shown === 0 ? 'block' : 'none';
+    }
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        activeCat = pill.getAttribute('data-cat') || 'all';
+        pills.forEach((p) => p.classList.toggle('active', p === pill));
+        applyBlogFilters();
+      });
+    });
+    if (searchInput) searchInput.addEventListener('input', applyBlogFilters);
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        activeCat = 'all';
+        if (searchInput) searchInput.value = '';
+        pills.forEach((p) => p.classList.toggle('active', p.getAttribute('data-cat') === 'all'));
+        applyBlogFilters();
+      });
+    }
+  </script>
 </Layout>

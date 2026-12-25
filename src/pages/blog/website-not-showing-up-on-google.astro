@@ -990,7 +990,7 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
     .sw--toc:not(.is-open) #toc-nav { display: none; }
     .toc-ol { gap: 4px; }
     .toc-a {
-      min-height: 42px;
+      min-height: 44px;
       padding: 9px 10px;
       font-size: 13.5px;
       align-items: center;
@@ -1049,7 +1049,8 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
     }
     .ph-meta { gap: 12px; }
     .ph-sep { display: none; }
-    .ph-share-btn { width: 38px; height: 38px; }
+    .ph-share-btn { width: 44px; height: 44px; }
+    .ph-breadcrumb a { padding: 4px 2px; }
     .ph-divider { margin-top: 20px; }
     .pc-wrap { padding: 20px 0 44px; }
     .pc-article { border-radius: 16px; }
@@ -1162,7 +1163,7 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
     }
 
     /* Why Cards & 48px Touch CTAs */
-    .blog-post__content .why-grid { gap: 12px !important; }
+    .blog-post__content .why-grid { grid-template-columns: 1fr !important; gap: 12px !important; }
     .blog-post__content .why-card { padding: 16px !important; gap: 12px !important; }
     .blog-post__content .why-card__num { font-size: 22px; min-width: 28px; }
     .blog-post__content .mid-cta-box { flex-direction: column; padding: 20px 18px; margin: 24px 0; gap: 12px; }
@@ -1233,6 +1234,17 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
     }
     .blog-post__content .process-step__num { width: 32px !important; height: 32px !important; font-size: 12.5px !important; }
   }
+
+  @media (max-width: 639px) {
+    body { padding-bottom: 74px; }
+    #floating-whatsapp { bottom: 84px !important; }
+    .mobile-sticky-cta.is-hidden {
+      transform: translateY(110%);
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+
 </style>
 
   <div class="rp-bar" id="rp-bar" aria-hidden="true"></div>
@@ -1851,5 +1863,33 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
       } catch (_) {}
     });
   }
+
+  // 4. One-tap Contents button opens collapsible TOC drawer on mobile
+  const stickyTocBtn = document.querySelector('.mobile-sticky-cta a[href="#toc-widget"]');
+  if (stickyTocBtn && tocWidget && tocToggle) {
+    stickyTocBtn.addEventListener('click', () => {
+      if (window.innerWidth <= 1060) {
+        tocWidget.dataset.userToggled = '1';
+        tocWidget.classList.add('is-open');
+        tocToggle.setAttribute('aria-expanded', 'true');
+      }
+    });
+  }
+
+  // 5. Hide mobile sticky CTA bar when final CTA box or footer enters view
+  const mobSticky = document.querySelector('.mobile-sticky-cta');
+  const endTargets = [document.querySelector('.final-cta-box'), document.querySelector('.mmc-footer'), document.querySelector('footer')].filter(Boolean);
+  if (mobSticky && endTargets.length > 0 && 'IntersectionObserver' in window) {
+    const visibleSet = new Set();
+    const ctaObs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) visibleSet.add(e.target);
+        else visibleSet.delete(e.target);
+      });
+      mobSticky.classList.toggle('is-hidden', visibleSet.size > 0);
+    }, { threshold: 0.1 });
+    endTargets.forEach((t) => ctaObs.observe(t));
+  }
+
 </script>
 </Layout>

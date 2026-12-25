@@ -48,7 +48,7 @@ export default defineConfig({
 
         return {
           ...item,
-          lastmod: '2026-12-24T00:00:00.000Z',
+          lastmod: '2026-12-25T00:00:00.000Z',
           changefreq: 'weekly',
           priority,
         };

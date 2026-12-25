@@ -805,7 +805,11 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
   /* Sticky Right Sidebar (.pc-sidebar) */
   .pc-sidebar {
     position: sticky;
-    top: 86px;
+    top: 88px;
+    align-self: start;
+    max-height: calc(100vh - 104px);
+    overflow-y: auto;
+    scrollbar-width: thin;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -867,9 +871,9 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
     border-left-color: var(--brand-accent);
   }
   .toc-a--active {
-    background: rgba(2, 132, 199, 0.09);
+    background: rgba(2, 132, 199, 0.14);
     color: var(--brand-accent-dark);
-    border-left-color: var(--brand-accent);
+    border-left: 3px solid var(--brand-accent);
     font-weight: 700;
   }
   .sl-nav { display: flex; flex-direction: column; gap: 2px; }
@@ -965,7 +969,7 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
   /* Responsive Breakpoints matching MMC Convert + full mobile polish */
   @media (max-width: 1060px) {
     .pc-layout { display: flex; flex-direction: column; gap: 18px; }
-    .pc-sidebar { display: contents; }
+    .pc-sidebar { display: contents; position: static; max-height: none; overflow-y: visible; }
     .sw--toc { order: -1; width: 100%; margin-bottom: 0; padding: 14px 16px; }
     .pc-article { order: 1; width: 100%; }
     .sw:not(.sw--toc) { order: 2; width: 100%; }
@@ -1776,18 +1780,61 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
     });
     tocNav.appendChild(ol);
 
-    if ('IntersectionObserver' in window) {
-      const obs = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            linksById.forEach((el) => el.classList.remove('toc-a--active'));
-            const active = linksById.get(entry.target.id);
-            if (active) active.classList.add('toc-a--active');
-          }
-        });
-      }, { rootMargin: '-95px 0px -65% 0px', threshold: 0 });
-      headings.forEach((h) => obs.observe(h));
+    let activeId = null;
+    let rafPending = false;
+    const sidebarEl = document.querySelector('.pc-sidebar');
+
+    function setActiveToc(id) {
+      if (!id || id === activeId) return;
+      activeId = id;
+      linksById.forEach((el, key) => {
+        const isActive = key === id;
+        el.classList.toggle('toc-a--active', isActive);
+        if (isActive) el.setAttribute('aria-current', 'location');
+        else el.removeAttribute('aria-current');
+      });
+      const activeEl = linksById.get(id);
+      if (activeEl && sidebarEl && window.innerWidth > 1060 && sidebarEl.scrollHeight > sidebarEl.clientHeight) {
+        const sbRect = sidebarEl.getBoundingClientRect();
+        const elRect = activeEl.getBoundingClientRect();
+        if (elRect.top < sbRect.top + 16 || elRect.bottom > sbRect.bottom - 16) {
+          activeEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      }
     }
+
+    function updateActiveToc() {
+      rafPending = false;
+      const atBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 40);
+      if (atBottom) {
+        setActiveToc(headings[headings.length - 1].id);
+        return;
+      }
+      let current = headings[0].id;
+      for (const h of headings) {
+        if (h.getBoundingClientRect().top <= 135) {
+          current = h.id;
+        } else {
+          break;
+        }
+      }
+      setActiveToc(current);
+    }
+
+    function onTocScroll() {
+      if (!rafPending) {
+        rafPending = true;
+        requestAnimationFrame(updateActiveToc);
+      }
+    }
+
+    linksById.forEach((a, id) => {
+      a.addEventListener('click', () => setActiveToc(id));
+    });
+
+    window.addEventListener('scroll', onTocScroll, { passive: true });
+    window.addEventListener('resize', onTocScroll, { passive: true });
+    updateActiveToc();
   }
 
   // 3. Copy-link share button feedback

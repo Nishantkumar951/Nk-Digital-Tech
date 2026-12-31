@@ -1,4 +1,6 @@
 ---
+import { isIndexablePath, normalizePathname } from '../data/indexablePaths.mjs';
+
 export interface Props {
   title?: string;
   description?: string;
@@ -57,6 +59,8 @@ const slotHtml = await Astro.slots.render('default');
 const hasId = (id: string) => new RegExp(`\\bid=["']${id}["']`, 'i').test(slotHtml);
 
 const is404Page = canonical === 'https://www.nkdigitaltech.net/404';
+const canonicalPath = normalizePathname(canonical);
+const effectiveNoindex = noindex || is404Page || !isIndexablePath(canonicalPath);
 const servicesHref = !useRootNavLinks && hasId('services') ? '#services' : '/#services';
 const locationsHref = !useRootNavLinks && hasId('locations') ? '#locations' : '/#locations';
 const whyUsHref = !useRootNavLinks && hasId('why-us') ? '#why-us' : '/#why-us';
@@ -79,14 +83,36 @@ const LUCKNOW_HQ_ADDRESS = {
   "addressCountry": "IN"
 };
 
+const VERIFIED_SAME_AS = [
+  "https://www.youtube.com/@Digitalmarketingagency-delhi"
+];
+
+const FOUNDER_ENTITY = {
+  "@type": "Person",
+  "name": "Nishant Kumar",
+  "jobTitle": "Founder & Lead Search Strategist",
+  "url": "https://www.nkdigitaltech.net/"
+};
+
 const schemaLocalBusiness = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "NK Digital Tech",
   "description": "Best digital marketing company in Delhi NCR delivering SEO, AI SEO, AEO, GEO, local SEO and web development for enterprises across Delhi, Noida, Gurgaon and Lucknow.",
   "url": "https://www.nkdigitaltech.net",
+  "logo": "https://www.nkdigitaltech.net/favicon.svg",
+  "image": "https://www.nkdigitaltech.net/images/hero-best-digital-marketing-company-delhi-ncr.webp",
   "telephone": "+91-8052189051",
   "email": "nkdigitaltech1@gmail.com",
+  "founder": FOUNDER_ENTITY,
+  "sameAs": VERIFIED_SAME_AS,
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-8052189051",
+    "contactType": "customer service",
+    "areaServed": "IN",
+    "availableLanguage": ["en", "hi"]
+  },
   "address": LUCKNOW_HQ_ADDRESS,
   "areaServed": ["Lucknow", "Delhi", "Noida", "Gurgaon", "Faridabad", "Ghaziabad"],
   "serviceType": [
@@ -400,6 +426,11 @@ if (customSchemaLocalBusiness) {
       if (isOrg && !parsed.telephone) {
         parsed.telephone = '+91-8052189051';
       }
+      if (isOrg) {
+        if (!parsed.founder) parsed.founder = FOUNDER_ENTITY;
+        if (!parsed.logo) parsed.logo = 'https://www.nkdigitaltech.net/favicon.svg';
+        if (!parsed.sameAs) parsed.sameAs = VERIFIED_SAME_AS;
+      }
       if ('priceRange' in parsed) {
         delete parsed.priceRange;
       }
@@ -427,6 +458,7 @@ if (customSchemaLocalBusiness) {
     resolvedLocalBusinessSchema = customSchemaLocalBusiness;
   }
 }
+const resolvedFaqSchema = customSchemaFAQ || (canonicalPath === '/' ? schemaFAQ : '');
 ---
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
@@ -437,7 +469,7 @@ if (customSchemaLocalBusiness) {
   <meta name="description" content={description} />
   <!-- Canonical (self-referencing on localhost dev, production domain on build) -->
   <link rel="canonical" href={import.meta.env.DEV ? canonical.replace('https://www.nkdigitaltech.net', Astro.url.origin) : canonical} />
-  <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
+  <meta name="robots" content={effectiveNoindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
@@ -495,7 +527,9 @@ if (customSchemaLocalBusiness) {
 
   <!-- Schema JSON-LD -->
   <script type="application/ld+json" set:html={resolvedLocalBusinessSchema} />
-  <script type="application/ld+json" set:html={customSchemaFAQ || schemaFAQ} />
+  {resolvedFaqSchema && (
+    <script type="application/ld+json" set:html={resolvedFaqSchema} />
+  )}
   {schemaBreadcrumb && (
     <script type="application/ld+json" set:html={schemaBreadcrumb} />
   )}

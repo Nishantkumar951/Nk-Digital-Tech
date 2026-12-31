@@ -1245,6 +1245,75 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
     }
   }
 
+
+  /* Related Search & AI Guides (.rg-box) */
+  .rg-box {
+    background: var(--off-white);
+    border-top: 1px solid var(--border);
+    padding: 28px 40px 30px;
+  }
+  .rg-box__label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--brand-accent);
+    margin-bottom: 6px;
+  }
+  .rg-box__title {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--navy);
+    margin: 0 0 16px;
+    line-height: 1.3;
+  }
+  .rg-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .rg-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    text-decoration: none !important;
+    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+  }
+  .rg-card:hover {
+    border-color: var(--brand-accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .rg-card__tag {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--brand-accent);
+  }
+  .rg-card__title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.42;
+    margin: 4px 0 0;
+  }
+  .rg-card__more {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--brand-accent-dark);
+  }
+  @media (max-width: 768px) {
+    .rg-box { padding: 22px 18px; }
+    .rg-grid { grid-template-columns: 1fr; gap: 12px; }
+  }
+
 </style>
 
   <div class="rp-bar" id="rp-bar" aria-hidden="true"></div>
@@ -1665,6 +1734,34 @@ const schemaBlogPosting = "{\"@context\":\"https://schema.org\",\"@type\":\"Blog
 </div>
             </div>
           </div>
+
+                    <section class="rg-box" id="related-guides" aria-labelledby="rg-heading">
+            <div class="rg-box__label">Keep Learning</div>
+            <h2 class="rg-box__title" id="rg-heading">Related Search &amp; AI Guides</h2>
+            <div class="rg-grid">
+              <a href="/blog/seo-not-working/" class="rg-card">
+                <div>
+                  <div class="rg-card__tag">Campaign Reset</div>
+                  <div class="rg-card__title">SEO Not Working? 7 Warning Signs to Check</div>
+                </div>
+                <span class="rg-card__more">Read Guide &rarr;</span>
+              </a>
+              <a href="/blog/how-to-get-on-first-page-of-google/" class="rg-card">
+                <div>
+                  <div class="rg-card__tag">First Page SEO</div>
+                  <div class="rg-card__title">How to Get on First Page of Google Without Ads</div>
+                </div>
+                <span class="rg-card__more">Read Guide &rarr;</span>
+              </a>
+              <a href="/blog/seo-vs-google-ads/" class="rg-card">
+                <div>
+                  <div class="rg-card__tag">Search ROI</div>
+                  <div class="rg-card__title">SEO vs Google Ads: Which Brings Better ROI?</div>
+                </div>
+                <span class="rg-card__more">Read Guide &rarr;</span>
+              </a>
+            </div>
+          </section>
 
           <div class="ab-card" id="author-bio">
             <div class="ab-avatar" aria-hidden="true">NK</div>

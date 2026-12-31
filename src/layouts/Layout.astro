@@ -1,5 +1,5 @@
 ---
-import { isIndexablePath, normalizePathname } from '../data/indexablePaths.mjs';
+import { normalizePathname } from '../data/indexablePaths.mjs';
 
 export interface Props {
   title?: string;
@@ -60,7 +60,7 @@ const hasId = (id: string) => new RegExp(`\\bid=["']${id}["']`, 'i').test(slotHt
 
 const is404Page = canonical === 'https://www.nkdigitaltech.net/404';
 const canonicalPath = normalizePathname(canonical);
-const effectiveNoindex = noindex || is404Page || !isIndexablePath(canonicalPath);
+const effectiveNoindex = noindex || is404Page;
 const servicesHref = !useRootNavLinks && hasId('services') ? '#services' : '/#services';
 const locationsHref = !useRootNavLinks && hasId('locations') ? '#locations' : '/#locations';
 const whyUsHref = !useRootNavLinks && hasId('why-us') ? '#why-us' : '/#why-us';

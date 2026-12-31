@@ -4,7 +4,6 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
-import { isIndexablePath } from './src/data/indexablePaths.mjs';
 
 const primaryHubPaths = new Set([
   '/best-seo-company-in-delhi-ncr/',
@@ -38,13 +37,13 @@ export default defineConfig({
     tailwind(),
     sitemap({
       entryLimit: 50000,
-      filter: (page) => !page.includes('/404') && isIndexablePath(page),
+      filter: (page) => !page.includes('/404'),
       serialize(item) {
         const pathname = new URL(item.url).pathname;
-        let priority = 0.8;
+        let priority = 0.7;
         if (pathname === '/') priority = 1.0;
-        else if (pathname === '/blog/') priority = 0.85;
         else if (primaryHubPaths.has(pathname)) priority = 0.9;
+        else if (pathname === '/blog/' || pathname.startsWith('/blog/')) priority = 0.85;
         else if (utilityPaths.has(pathname)) priority = 0.7;
 
         return {

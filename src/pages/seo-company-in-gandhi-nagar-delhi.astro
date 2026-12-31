@@ -3,531 +3,339 @@ import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
 const pageTitle = 'Best SEO Company in Gandhi Nagar Delhi | NK Digital Tech';
-const pageDescription = 'SEO Company in Gandhi Nagar, Delhi offering keyword research, on page SEO, Google Maps ranking, local content writing and AI search optimization.';
+const pageDescription = 'SEO Company in Gandhi Nagar Delhi driving wholesale garment, denim jeans, fabric roll and private-label export dealer orders with B2B lookbooks and AI visibility.';
 const pageCanonical = 'https://www.nkdigitaltech.net/seo-company-in-gandhi-nagar-delhi/';
 
-const clients = [
+const bazaarSearchRows = [
   {
-    name: 'Aangan',
-    sector: 'Readymade Garment & Kurti Factory',
-    region: 'Ashok Bazar & Subhash Road',
-    logo: '/images/clients/aangan.webp',
+    term: 'wholesale stretch jeans factory Ashok Bazar 110031',
+    buyer: 'Bulk Bale Order',
+    pin: '110031',
+    deficit: 'Most denim makers hide wash types, size ratios and carton MOQs inside WhatsApp forwards instead of indexable web pages.',
+    aiHook: 'HTML GSM/fabric breakdowns, set-wise packing data and Product JSON-LD place your factory directly in ChatGPT sourcing lists.',
   },
   {
-    name: 'VP Infra',
-    sector: 'Showroom & Godown Space Brokers',
-    region: 'Pusta Road & Shastri Park Link',
-    logo: '/images/clients/vp-infra.webp',
+    term: 'cotton kurti manufacturer bulk MOQ Gandhi Nagar',
+    buyer: 'Boutique Buyer',
+    pin: '110031',
+    deficit: 'Listing directories rank above original stitchers, splitting every outstation retailer call among ten competing gaddis.',
+    aiHook: 'Fast WebP festive lookbooks paired with wholesale pricing slabs earn direct dealer inquiries from tier-2 and tier-3 cities.',
   },
   {
-    name: 'Vision',
-    sector: 'Market Eye Care & Optical Shop',
-    region: 'Main Gandhi Nagar Market',
-    logo: '/images/clients/vision.webp',
+    term: 'rayon printed fabric roll supplier Subhash Road Delhi',
+    buyer: 'Textile Mill',
+    pin: '110031',
+    deficit: 'Cloth merchants omit weave width, shrinkage %, dyed color cards and per-meter roll rates on mobile pages.',
+    aiHook: 'Tabular mill specifications and GST/MSME trust markers let garment cutters shortlist your godown immediately.',
   },
   {
-    name: 'Propertyways',
-    sector: 'Commercial Shop & Gaddi Leasing',
-    region: 'Ram Nagar & Nehru Gali Belt',
-    logo: '/images/clients/propertyways.webp',
+    term: 'private label apparel stitching low MOQ East Delhi',
+    buyer: 'D2C / Export',
+    pin: '110031',
+    deficit: 'Emerging online clothing brands struggle to find transparent sampling lead times, woven-tag options and export compliance.',
+    aiHook: '45-word OEM workflow blocks and IEC credential signals win international buying desks and Instagram fashion labels.',
   },
   {
-    name: 'Creative Academy',
-    sector: 'Apparel CAD, Tally & GST Training',
-    region: 'Jheel Chowk & Geeta Colony Link',
-    logo: '/images/clients/creative-academy.webp',
+    term: 'readymade garment transport bilty booking Ram Nagar',
+    buyer: 'Parcel Dispatch',
+    pin: '110031',
+    deficit: 'Outstation traders visiting Nehru Gali cannot verify railway-parcel cut-off times or state transport destinations online.',
+    aiHook: 'Route-indexed dispatch tables and verified Pin 110031 map pins turn visiting buyers into steady bilty shippers.',
   },
 ];
 
-const services = [
+const apparelCapabilities = [
   {
-    num: '01',
-    category: 'Garment Catalogue SEO',
-    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>`,
-    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
-    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
-    badgeColor: 'text-brand-600 bg-sky-100/80',
-    title: 'Readymade Garment & Wholesale Textile SEO',
-    body: 'Working as a practical B2B apparel SEO agency, we deliver garment wholesale SEO Delhi, readymade garment manufacturer SEO and textile B2B SEO Gandhi Nagar by building fast product pages for jeans, shirts, kurtis and kids wear so bulk buyers across India find your factory on Google page one.',
-    impact: 'Daily wholesale carton inquiries from retailers in UP, Bihar, Rajasthan, MP and South India.',
-    cta: 'Website Development Company in Delhi',
+    id: 'W1',
+    label: 'B2B Lookbooks',
+    badgeClass: 'bg-sky-100/80 text-brand-700',
+    iconClass: 'bg-sky-50 border-sky-200 text-brand-700',
+    noteClass: 'bg-sky-50/70 border-sky-200/80',
+    title: 'Fast WebP Catalogues & Size-Ratio Silos',
+    explain: 'Heavy camera dumps stall inside crowded market lanes. We organize denim washes, kurti sets, shirts and kids’ garments into blazing WebP galleries with clean size-ratio tables built for impatient mobile wholesale buyers.',
+    result: 'Direct showroom calls from store owners browsing trains into Old Delhi and Anand Vihar.',
+    linkWord: 'Apparel Web Builds',
     href: '/website-development-company-in-delhi/',
   },
   {
-    num: '02',
-    category: 'AI Wholesale Citations',
-    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
-    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
-    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
-    badgeColor: 'text-accent-600 bg-violet-100/80',
-    title: 'ChatGPT, Gemini & AI Overview Mentions',
-    body: 'Store owners and garment distributors now ask AI tools which jeans factory, cotton fabric dealer or kurti wholesaler in Gandhi Nagar gives the best quality and MOQ rates. Through jeans manufacturer SEO Delhi, we add clear rate tables, GSM specs and JSON LD schema so AI tools name your brand.',
-    impact: 'Direct supplier mentions when outstation traders ask ChatGPT or Gemini for Gandhi Nagar factories.',
-    cta: 'AI SEO Company in Delhi',
+    id: 'W2',
+    label: 'AI Buyer Chats',
+    badgeClass: 'bg-violet-100/80 text-accent-700',
+    iconClass: 'bg-violet-50 border-violet-200 text-accent-700',
+    noteClass: 'bg-violet-50/70 border-violet-200/80',
+    title: 'Structured MOQ Data for ChatGPT & Gemini',
+    explain: 'Outstation shopkeepers increasingly prompt AI tools for reliable Pin 110031 jeans mills or fabric stockists. Exposing MOQ thresholds, fabric GSM and dispatch timelines in structured JSON-LD keeps your gaddi quotable.',
+    result: 'Organic brand mentions when out-of-state buyers plan Delhi sourcing trips.',
+    linkWord: 'AI Search Desk',
     href: '/ai-seo-company-in-delhi/',
   },
   {
-    num: '03',
-    category: 'Gaddi & Showroom Map Top 3',
-    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>`,
-    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
-    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
-    badgeColor: 'text-emerald-700 bg-emerald-100/80',
-    title: 'Local SEO in Gandhi Nagar & Bazar Map Pins',
-    body: 'Through focused local SEO in Gandhi Nagar, we verify your Google Business Profile with exact gali and gaddi numbers across Ashok Bazar, Subhash Road and Ram Nagar, match Pin 110031 citations and grow genuine wholesale buyer reviews.',
-    impact: 'Steady direction clicks and calls from outstation buyers arriving at Seelampur and Shastri Park Metro.',
-    cta: 'Local SEO Services in Delhi',
+    id: 'W3',
+    label: 'Gali Map Pins',
+    badgeClass: 'bg-emerald-100/80 text-emerald-700',
+    iconClass: 'bg-emerald-50 border-emerald-200 text-emerald-700',
+    noteClass: 'bg-emerald-50/70 border-emerald-200/80',
+    title: 'Ashok Bazar, Subhash Road & Seelampur Axis',
+    explain: 'Buyers exiting Shastri Park or Seelampur Metro hunt exact gali numbers on foot. Verified landmark descriptions, showroom photos and accurate Pin 110031 business listings drive direct footfall straight past brokers.',
+    result: 'Higher walking directions and direct phone checks during peak festive seasons.',
+    linkWord: 'Bazaar Map SEO',
     href: '/local-seo-services-in-delhi/',
   },
   {
-    num: '04',
-    category: 'MOQ & Fabric Answer Boxes',
-    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
-    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
-    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
-    badgeColor: 'text-amber-700 bg-amber-100/80',
-    title: 'Quick Answer Boxes & Voice Search Setup',
-    body: 'We write clear 40 to 60 word answers right below trader questions about minimum order quantities, set wise packing, fabric GSM, private label stitching and transport bilty dispatch, backed by FAQPage schema.',
-    impact: 'Instant trust when wholesale buyers check MOQ rules and dispatch times on mobile phones.',
-    cta: 'AEO Services in Delhi',
+    id: 'W4',
+    label: 'MOQ Snippets',
+    badgeClass: 'bg-amber-100/80 text-amber-700',
+    iconClass: 'bg-amber-50 border-amber-200 text-amber-700',
+    noteClass: 'bg-amber-50/70 border-amber-200/80',
+    title: 'Set-Wise Packing & Bilty Dispatch FAQs',
+    explain: 'Crisp short answers addressing minimum cartons, mixed-size sets, cash/credit terms and transport bilty booking wrap cleanly inside FAQPage markup—winning quick answer boxes on mobile search.',
+    result: 'Serious wholesale callers already aligned with your minimum order rules.',
+    linkWord: 'Answer Optimization',
     href: '/aeo-services-in-delhi/',
   },
   {
-    num: '05',
-    category: 'Fabric & Export Trust',
-    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
-    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
-    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
-    badgeColor: 'text-indigo-700 bg-indigo-100/80',
-    title: 'Fabric Supplier SEO Delhi & B2B Entity Signals',
-    body: 'Combining fabric supplier SEO Delhi with strong B2B apparel marketing Gandhi Nagar manufacturers need, we add GST, MSME and IEC export details, llms.txt files and trusted Indian textile directory citations.',
-    impact: 'Higher visibility when fashion brands and export houses search for verified textile suppliers.',
-    cta: 'GEO Services in Delhi',
+    id: 'W5',
+    label: 'Export Proof',
+    badgeClass: 'bg-indigo-100/80 text-indigo-700',
+    iconClass: 'bg-indigo-50 border-indigo-200 text-indigo-700',
+    noteClass: 'bg-indigo-50/70 border-indigo-200/80',
+    title: 'GST, IEC & Mill-Entity Verification',
+    explain: 'Distributors and overseas buying houses avoid unverified stalls. Linking GST registration context, IEC export credentials, llms.txt summaries and textile trade citations establishes real manufacturer trust.',
+    result: 'Greater confidence from large-ticket D2C labels and export houses.',
+    linkWord: 'Entity SEO Guide',
     href: '/geo-services-in-delhi/',
   },
   {
-    num: '06',
-    category: 'B2B & D2C Online Orders',
-    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>`,
-    iconStyle: 'bg-cyan-50 border-cyan-200 text-cyan-700',
-    impactStyle: 'bg-cyan-50/80 border-cyan-200/80 text-slate-800',
-    badgeColor: 'text-cyan-700 bg-cyan-100/80',
-    title: 'Ecommerce SEO Gandhi Nagar & WhatsApp Catalogues',
-    body: 'More than a typical digital marketing agency Gandhi Nagar traders outgrow, we run ecommerce SEO Gandhi Nagar by building fast set wise wholesale cart pages, WhatsApp catalogue links and Product schema.',
-    impact: 'Direct online bulk orders and repeat WhatsApp bookings without paying marketplace commissions.',
-    cta: 'Best SEO Company in East Delhi',
+    id: 'W6',
+    label: 'Dealer Portals',
+    badgeClass: 'bg-cyan-100/80 text-cyan-700',
+    iconClass: 'bg-cyan-50 border-cyan-200 text-cyan-700',
+    noteClass: 'bg-cyan-50/70 border-cyan-200/80',
+    title: 'Wholesale Reorder Carts & Export Collections',
+    explain: 'Clean filter URLs for Shopify or custom B2B dealer storefronts capture repeat seasonal bookings and WhatsApp catalogue requests directly—trimming commission dependence on third-party portals.',
+    result: 'Higher repeat carton frequency across India before wedding and Diwali cycles.',
+    linkWord: 'East Delhi Hub',
     href: '/best-seo-company-in-east-delhi/',
   },
 ];
 
-const comparison = [
+const tradeComparison = [
   {
-    metric: 'Bazar & Wholesale Intent',
-    typical: 'Retail style blog pages that never rank when a distributor searches for bulk jeans or fabric rolls',
-    nk: 'Dedicated B2B pages crafted for Ashok Bazar, Subhash Road, Ram Nagar and Nehru Gali wholesale categories',
+    criterion: 'Catalogue Format',
+    oldRoute: 'Sends raw unindexed photos inside broadcast chats that Google can never discover.',
+    newRoute: 'Publishes fast HTML lookbooks indexed by wash, fabric, GSM, age-group and set size.',
   },
   {
-    metric: 'People Working on Your Site',
-    typical: 'Junior trainees send monthly PDF reports while your slow product photos and catalogue links stay broken',
-    nk: 'Senior B2B search engineers and apparel writers update your website speed, copy and map pin directly',
+    criterion: 'Buyer Quality',
+    oldRoute: 'Single-piece retail bargain hunters clog phone lines meant for carton traders.',
+    newRoute: 'Clear MOQ tiers and set-wise packing labels filter out retail time-wasters early.',
   },
   {
-    metric: 'ChatGPT & Gemini Supplier Citations',
-    typical: 'Thin pages with no GSM specs, set sizes or MOQ rates that AI tools skip during buyer searches',
-    nk: 'Clear 50 word answers, MOQ and fabric spec tables, Product and Organization schema and llms.txt',
+    criterion: 'Commission Burden',
+    oldRoute: 'Middlemen and B2B portals skim percentage cuts or resell leads to rival stalls.',
+    newRoute: 'Direct WhatsApp and call inquiries land exclusively at your Subhash Road desk.',
   },
   {
-    metric: 'Mobile Lookbook Speed',
-    typical: 'Heavy catalogue pages taking seven seconds to open on mobile data inside crowded market lanes',
-    nk: 'Fast WebP product galleries loading in under two seconds on any smartphone across India',
+    criterion: 'Lane Navigation',
+    oldRoute: 'Vague market pins mislead visiting traders down crowded wrong-turn galis.',
+    newRoute: 'Exact Ashok Bazar, Ram Nagar and Nehru Gali directions tied to Pin 110031 maps.',
   },
   {
-    metric: 'Textile Directory Quality',
-    typical: 'Basic spam backlinks that hurt your Google ranking right before festive and wedding dispatch seasons',
-    nk: 'Clean Indian apparel, textile and B2B trade directories with matching Pin 110031 address records',
+    criterion: 'Export Readiness',
+    oldRoute: 'Zero IEC proof, sampling timeline or stitch-capacity details visible online.',
+    newRoute: 'Clear OEM capability sheets attracting private-label brands and buying agents.',
   },
   {
-    metric: 'Website & Map Ownership',
-    typical: 'Vendor keeps admin control of your domain, catalogue website or Google Business Profile',
-    nk: 'You hold 100% owner login control of your website code, product photos, analytics and map listing',
+    criterion: 'Asset Ownership',
+    oldRoute: 'External agency locks domain names, photo banks or wholesale map profiles.',
+    newRoute: 'Full administrative control over product catalogues, analytics and search logins.',
   },
 ];
 
-const eastCorridors = [
+const neighbourMarkets = [
   {
-    hub: 'Area 01',
-    area: 'Laxmi Nagar',
-    focus: 'SEO Company in Laxmi Nagar',
-    pincode: 'Pin 110092',
-    desc: 'Home to premier CA, CS and CMA entrance institutes, tax consultancies and IT training centres. We rank fee structures, syllabus pages and local Google Business Profiles ahead of every exam admission cycle.',
-    cta: 'Best SEO Company in Laxmi Nagar Delhi',
-    href: '/seo-company-in-laxmi-nagar-delhi/',
-    accent: 'from-brand-500 to-sky-400',
-  },
-  {
-    hub: 'Area 02',
-    area: 'Preet Vihar',
-    focus: 'SEO Company in Preet Vihar',
-    pincode: 'Pin 110092',
-    desc: 'Lining the commercial Vikas Marg corridor, speciality eye and dental clinics, diagnostic labs, architectural practices and bridal flagships count on our search campaigns for high ticket consultations.',
-    cta: 'Best SEO Company in Preet Vihar Delhi',
-    href: '/seo-company-in-preet-vihar-delhi/',
-    accent: 'from-accent-500 to-violet-400',
-  },
-  {
-    hub: 'Area 03',
-    area: 'Mayur Vihar',
-    focus: 'SEO Company in Mayur Vihar',
-    pincode: 'Pin 110091',
-    desc: 'Covering Phases 1, 2 and 3, we help real estate consultants, diagnostic centres, preschools and aesthetic clinics win local three pack positions and inbound phone inquiries across dense residential pockets.',
-    cta: 'Best SEO Company in Mayur Vihar Delhi',
-    href: '/seo-company-in-mayur-vihar-delhi/',
-    accent: 'from-cyan-500 to-teal-400',
-  },
-  {
-    hub: 'Area 04',
-    area: 'Patparganj Industrial Area',
-    focus: 'SEO Company in Patparganj',
-    pincode: 'Pin 110092',
-    desc: 'We turn engineering catalogues and machinery specifications for packaging, electronics, printing and export units in FIE Patparganj into organic landing pages that pull verified commercial purchase orders.',
-    cta: 'Best SEO Company in Patparganj Delhi',
-    href: '/seo-company-in-patparganj-delhi/',
-    accent: 'from-emerald-500 to-green-400',
-  },
-  {
-    hub: 'Area 05',
-    area: 'Karkardooma',
-    focus: 'SEO Company in Karkardooma',
-    pincode: 'Pin 110092',
-    desc: 'Centered around Karkardooma District Courts and Community Centre, we position law chambers, corporate leasing advisories, commercial developers and financial consultants for targeted searches.',
-    cta: 'Best SEO Company in Karkardooma Delhi',
-    href: '/seo-company-in-karkardooma-delhi/',
-    accent: 'from-indigo-500 to-blue-400',
-  },
-  {
-    hub: 'Area 06',
-    area: 'Nirman Vihar',
-    focus: 'SEO Company in Nirman Vihar',
-    pincode: 'Pin 110092',
-    desc: 'Along the bustling V3S commercial stretch, we help high end jewellery showrooms, couture designers, wellness clinics and private consultancies win local footfall and premium walk in enquiries.',
-    cta: 'Best SEO Company in Nirman Vihar Delhi',
-    href: '/seo-company-in-nirman-vihar-delhi/',
-    accent: 'from-violet-500 to-purple-400',
-  },
-  {
-    hub: 'Area 07',
-    area: 'Shakarpur',
-    focus: 'SEO Company in Shakarpur',
-    pincode: 'Pin 110092',
-    desc: 'Bordering Laxmi Nagar, we structure fast mobile pages and local citations for government exam academies, computer training schools, legal documentation offices and accounting practices.',
-    cta: 'Best SEO Company in Shakarpur Delhi',
-    href: '/seo-company-in-shakarpur-delhi/',
-    accent: 'from-amber-500 to-orange-400',
-  },
-  {
-    hub: 'Area 08',
-    area: 'IP Extension',
-    focus: 'SEO Company in IP Extension',
-    pincode: 'Pin 110092',
-    desc: 'Surrounded by large group housing societies, our search campaigns build top map placement for family dental clinics, pathology labs, interior studios and property dealers across Patparganj.',
-    cta: 'Best SEO Company in IP Extension Delhi',
-    href: '/seo-company-in-ip-extension-delhi/',
-    accent: 'from-teal-500 to-emerald-400',
-  },
-  {
-    hub: 'Area 09',
-    area: 'Gandhi Nagar',
-    focus: 'SEO Company in Gandhi Nagar',
-    pincode: 'Pin 110031',
-    desc: 'In Asia’s largest readymade garment and textile wholesale market, we build B2B discovery systems for apparel manufacturers, fabric suppliers and bulk traders seeking buyers across India.',
-    cta: 'Best SEO Company in Gandhi Nagar Delhi',
-    href: '/seo-company-in-gandhi-nagar-delhi/',
-    accent: 'from-rose-500 to-pink-400',
-  },
-  {
-    hub: 'Area 10',
+    link: 'Retail Fashion Belt',
     area: 'Krishna Nagar',
-    focus: 'SEO Company in Krishna Nagar',
-    pincode: 'Pin 110051',
-    desc: 'Focusing on the high footfall Lal Quarter retail hub, we drive shoppers and phone calls to ethnic apparel stores, optical retail chains, jewellery studios and specialist clinics.',
-    cta: 'Best SEO Company in Krishna Nagar Delhi',
-    href: '/seo-company-in-krishna-nagar-delhi/',
-    accent: 'from-sky-500 to-cyan-400',
+    code: '110051',
+    summary: 'Lal Quarter ethnic boutiques and retail showrooms sourcing stock straight from Pin 110031.',
+    url: '/seo-company-in-krishna-nagar-delhi/',
+    label: 'Krishna Nagar SEO',
   },
   {
-    hub: 'Area 11',
+    link: 'Metal & Cable Link',
+    area: 'Shahdara',
+    code: '110032',
+    summary: 'Wholesale traders and Jhilmil industrial buyers connected via Pusta and GT Road corridors.',
+    url: '/seo-company-in-shahdara-delhi/',
+    label: 'Shahdara SEO',
+  },
+  {
+    link: 'Commercial Enclave',
     area: 'Vivek Vihar',
-    focus: 'SEO Company in Vivek Vihar',
-    pincode: 'Pin 110095',
-    desc: 'For elite builder floor promoters, chartered accountancy firms, private aesthetic centres and interior designers, we deliver selective search visibility matched to high net worth clients.',
-    cta: 'Best SEO Company in Vivek Vihar Delhi',
-    href: '/seo-company-in-vivek-vihar-delhi/',
-    accent: 'from-blue-500 to-indigo-400',
+    code: '110095',
+    summary: 'Textile promoters, chartered accountants and brand-owner offices bordering northern East Delhi.',
+    url: '/seo-company-in-vivek-vihar-delhi/',
+    label: 'Vivek Vihar SEO',
   },
   {
-    hub: 'Area 12',
-    area: 'Shahdara & Jhilmil',
-    focus: 'SEO Company in Shahdara',
-    pincode: 'Pin 110032',
-    desc: 'Targeting Jhilmil Industrial Area and Shahdara commercial belts, we generate inbound corporate leads for cable makers, metal engineering plants, wholesale distributors and trading firms.',
-    cta: 'Best SEO Company in Shahdara Delhi',
-    href: '/seo-company-in-shahdara-delhi/',
-    accent: 'from-fuchsia-500 to-rose-400',
+    link: 'East Transit Node',
+    area: 'Shakarpur',
+    code: '110092',
+    summary: 'Accounting desks, GST filers and design staff servicing garment traders south of Geeta Colony.',
+    url: '/seo-company-in-shakarpur-delhi/',
+    label: 'Shakarpur SEO',
+  },
+  {
+    link: 'Tax & Trademark Hub',
+    area: 'Laxmi Nagar',
+    code: '110092',
+    summary: 'CA firms handling Class 25 apparel trademarks, e-way billing and MSME loans.',
+    url: '/seo-company-in-laxmi-nagar-delhi/',
+    label: 'Laxmi Nagar SEO',
+  },
+  {
+    link: 'Showroom Axis',
+    area: 'Preet Vihar',
+    code: '110092',
+    summary: 'Bridal outlets and family retailers linking Vikas Marg demand with wholesale mills.',
+    url: '/seo-company-in-preet-vihar-delhi/',
+    label: 'Preet Vihar SEO',
   },
 ];
 
-const industries = [
+const garmentTrades = [
   {
-    sector: 'Denim & Jeans Factories',
-    title: 'Wholesale Jeans & Trouser Makers',
-    focus: 'Through targeted garment manufacturer SEO Delhi, we build wash wise denim pages, size chart tables and MOQ inquiry forms that rank on page one when distributors search for bulk jeans.',
-    outcome: 'Steady daily carton and bale orders from tier two and tier three clothing stores.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>`,
-    accentBorder: 'border-t-brand-500',
-    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
+    cluster: 'Denim Mills',
+    title: 'Stretch Jeans & Trouser Manufacturers',
+    edge: 'border-t-brand-500',
+    tagStyle: 'bg-sky-50 text-brand-700 border-sky-200',
+    method: 'Wash-specific denim pages covering enzyme finish, ankle/straight fits, GSM weight and carton MOQs built for regional distributors.',
+    outcome: 'Predictable bale dispatches to tier-2 and tier-3 clothing towns year-round.',
   },
   {
-    sector: 'Kurti & Ethnic Wholesalers',
-    title: 'Cotton Kurti, Suit & Gown Traders',
-    focus: 'Working as a focused readymade garment SEO company, we rank festive kurti catalogues, rayon three piece sets and boutique co ord sets so shop owners book video calls and WhatsApp PDFs.',
-    outcome: 'Year round wholesale orders from women wear boutiques across India.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>`,
-    accentBorder: 'border-t-pink-500',
-    iconBg: 'bg-pink-50 text-pink-600 border-pink-200',
+    cluster: 'Women’s Ethnic',
+    title: 'Kurtis, Three-Piece Sets & Co-Ords',
+    edge: 'border-t-rose-500',
+    tagStyle: 'bg-rose-50 text-rose-700 border-rose-200',
+    method: 'Season-ready festive lookbooks in compressed WebP displaying fabric blends, size sets and direct video-call booking buttons.',
+    outcome: 'Repeat seasonal stocking from boutiques across North, West and South India.',
   },
   {
-    sector: 'Fabric & Textile Mills',
-    title: 'Cotton, Rayon, Lycra & Denim Rolls',
-    focus: 'Our fabric supplier SEO Delhi and wholesale textile SEO Gandhi Nagar campaigns rank GSM, width, weave and per meter wholesale rate pages for garment factories and institutional buyers.',
-    outcome: 'Direct bulk fabric roll orders from apparel cutters and export houses.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>`,
-    accentBorder: 'border-t-indigo-500',
-    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    cluster: 'Cloth Rolls',
+    title: 'Cotton, Rayon & Lycra Fabric Dealers',
+    edge: 'border-t-indigo-500',
+    tagStyle: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+    method: 'Searchable weave, width, print-lot and per-meter pricing grids aimed at cutting masters and garment exporters shopping Subhash Road.',
+    outcome: 'Bulk roll purchase orders directly from stitching floors without brokers.',
   },
   {
-    sector: 'Men Shirts & T Shirts',
-    title: 'Casual Shirts, Polo & Hosiery Makers',
-    focus: 'Using clean B2B apparel marketing Gandhi Nagar factories trust, we optimise formal shirt, printed casual shirt and cotton t shirt pages with box packing details and wholesale price tiers.',
-    outcome: 'Consistent seasonal and festive bulk orders from pan India dealers.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
-    accentBorder: 'border-t-cyan-500',
-    iconBg: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+    cluster: 'Youth & Uniform',
+    title: 'Kids’ Wear & School Uniform Makers',
+    edge: 'border-t-emerald-500',
+    tagStyle: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+    method: 'Age-bracket catalogues plus school blazer and winter-uniform tender sheets tailored for Raghubarpura and Nehru Gali suppliers.',
+    outcome: 'Stable institutional uniform contracts cushioning off-peak retail months.',
   },
   {
-    sector: 'Kids Wear & Uniforms',
-    title: 'Children Apparel & School Uniforms',
-    focus: 'We build age wise kids wear catalogues, school blazer and uniform tender pages so retailers and school societies find your Raghubarpura or Nehru Gali unit on Google.',
-    outcome: 'High volume institutional uniform contracts and festive kids wear sales.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
-    accentBorder: 'border-t-emerald-500',
-    iconBg: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    cluster: 'OEM & Export',
+    title: 'Private-Label Stitching & Buying Desks',
+    edge: 'border-t-purple-500',
+    tagStyle: 'bg-purple-50 text-purple-700 border-purple-200',
+    method: 'Sampling turnaround FAQs, custom neck-label options, IEC export readiness and dyeing capacity sheets targeting D2C founders.',
+    outcome: 'Higher-margin custom production runs free from wholesale price wars.',
   },
   {
-    sector: 'Private Label & OEM Apparel',
-    title: 'Third Party Garment Manufacturing',
-    focus: 'D2C clothing startups and online fashion brands search Google for low MOQ private label garment makers in Delhi. We rank your custom stitching, washing and tagging services.',
-    outcome: 'Recurring monthly production contracts from D2C brands and exporters.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>`,
-    accentBorder: 'border-t-purple-500',
-    iconBg: 'bg-purple-50 text-purple-600 border-purple-200',
-  },
-  {
-    sector: 'Trims, Zippers & Packaging',
-    title: 'Labels, Buttons, Polybags & Boxes',
-    focus: 'Garment factories across East Delhi search for woven labels, metal jeans buttons, zippers, hang tags and printed corrugated boxes. We rank your accessory catalogue on page one.',
-    outcome: 'Daily B2B supply orders from local and NCR garment units.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>`,
-    accentBorder: 'border-t-amber-500',
-    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
-  },
-  {
-    sector: 'Embroidery & Printing Units',
-    title: 'Computerized Embroidery & Sublimation',
-    focus: 'We rank multi head sequence embroidery, DTF printing, laser denim distressing and garment dyeing units so apparel makers book job work slots directly.',
-    outcome: 'Full machine shift bookings from Gandhi Nagar and Noida garment exporters.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
-    accentBorder: 'border-t-teal-500',
-    iconBg: 'bg-teal-50 text-teal-700 border-teal-200',
-  },
-  {
-    sector: 'B2B & D2C Fashion Portals',
-    title: 'Online Wholesale & Retail Clothing Stores',
-    focus: 'Through ecommerce SEO Gandhi Nagar, we optimise Shopify and custom online store apparel stores with clean category filters, fast WebP images and Product schema.',
-    outcome: 'Higher organic checkout orders and lower cost per acquisition.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
-    accentBorder: 'border-t-accent-500',
-    iconBg: 'bg-violet-50 text-accent-600 border-violet-200',
-  },
-  {
-    sector: 'Transport & Bilty Logistics',
-    title: 'Parcel Booking & Full Truck Transporters',
-    focus: 'Outstation buyers need safe bale dispatch to railway stations and state transport hubs. We rank your Gandhi Nagar transport booking office on Google Maps.',
-    outcome: 'Steady daily garment bale and carton dispatch bookings.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/></svg>`,
-    accentBorder: 'border-t-orange-500',
-    iconBg: 'bg-orange-50 text-orange-600 border-orange-200',
-  },
-  {
-    sector: 'CA, GST & Trademark Offices',
-    title: 'Apparel Brand Trademark & Tax Advisors',
-    focus: 'Textile traders in Gandhi Nagar need Class 25 clothing trademark registration, GST e way bill support, MSME loans and audit filing. We rank your firm in top local spots.',
-    outcome: 'Recurring monthly GST retainers and clothing brand registration clients.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>`,
-    accentBorder: 'border-t-rose-500',
-    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
-  },
-  {
-    sector: 'Showroom & Godown Brokers',
-    title: 'Gaddi, Shop & Factory Space Advisors',
-    focus: 'Growing garment brands search online for main road showrooms in Ashok Bazar, gaddis in Ram Nagar and stitching floors in Raghubarpura. We rank your commercial listings.',
-    outcome: 'Direct landlord mandates and commercial lease closures across Pin 110031.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>`,
-    accentBorder: 'border-t-red-500',
-    iconBg: 'bg-red-50 text-red-600 border-red-200',
+    cluster: 'Trims & Dispatch',
+    title: 'Buttons, Zippers & Bilty Logistics',
+    edge: 'border-t-amber-500',
+    tagStyle: 'bg-amber-50 text-amber-700 border-amber-200',
+    method: 'Accessory SKU specs for metal rivets, woven tags and polybags alongside Ram Nagar parcel booking offices with verified map timings.',
+    outcome: 'Daily repeat B2B orders and parcel dispatches across the market belt.',
   },
 ];
 
-const testimonials = [
+const executionBlocks = [
   {
-    name: 'Mukesh Jain',
-    title: 'Managing Partner',
-    company: 'Aangan',
-    sector: 'Wholesale Kurti & Ethnic Factory, Ashok Bazar Gandhi Nagar',
-    metrics: [
-      '340% jump in direct wholesale carton inquiries from outstation retailers',
-      'Page one Google rankings for 45 Gandhi Nagar wholesale kurti and suit terms',
-      'Named on ChatGPT for Delhi wholesale readymade garment supplier prompts',
-    ],
-    quote: 'Retail shopkeepers from UP, Bihar and Maharashtra now check Google and ChatGPT on their phones before coming to Gandhi Nagar. NK Digital Tech built fast set wise catalogue pages with MOQ tables and fixed our Ashok Bazar map pin. Now buyers call our gaddi directly without middlemen.',
-    logo: '/images/clients/aangan.webp',
+    phase: 'Block 01',
+    counter: '01',
+    title: 'Market Speed & Catalogue Audit',
+    details: 'We review image bloat, missing set-size data, Pin 110031 map inaccuracies and competing B2B portal rankings across Ashok Bazar and Subhash Road.',
+    ribbon: 'from-brand-600 to-sky-500',
   },
   {
-    name: 'Praveen Goel',
-    title: 'Director',
-    company: 'VP Infra',
-    sector: 'Godown & Commercial Property Advisory, Pusta Road & Gandhi Nagar',
-    metrics: [
-      '2.9x increase in garment factory and showroom lease calls',
-      'Top 3 Google Map Pack placement across Pin 110031',
-      'Direct inquiries from expanding apparel brands and fabric mills',
-    ],
-    quote: 'Garment manufacturers looking for bigger stitching floors or main road showrooms in Gandhi Nagar search online first. NK Digital Tech created clear commercial property pages that bring us direct calls from factory owners every week.',
-    logo: '/images/clients/vp-infra.webp',
+    phase: 'Block 02',
+    counter: '02',
+    title: 'Wholesale Category & MOQ Mapping',
+    details: 'Every garment line, fabric GSM term, export OEM query and bilty dispatch route gets sequenced into a practical 90-day rollout plan.',
+    ribbon: 'from-accent-600 to-violet-500',
   },
   {
-    name: 'Dr. Vipin Bansal',
-    title: 'Chief Optometrist',
-    company: 'Vision',
-    sector: 'Eye Care & Optical Store, Jheel Chowk & Main Gandhi Nagar Link',
-    metrics: [
-      '3.1x growth in daily eye checkup and progressive lens bookings',
-      'Top three map visibility across Gandhi Nagar and Geeta Colony border',
-      'Steady walk ins from textile traders, stitching masters and families',
-    ],
-    quote: 'Thousands of traders and families work in Gandhi Nagar every day, yet our optical clinic was hidden below aggregator listings. NK Digital Tech cleaned up our Pin 110031 citations and sped up our mobile site. Daily walk ins tripled inside three months.',
-    logo: '/images/clients/vision.webp',
+    phase: 'Block 03',
+    counter: '03',
+    title: 'Lookbook Coding & Trade Citations',
+    details: 'In-house developers compress photos, ship Product/Organization schema, attach llms.txt notes and verify Indian apparel directory listings.',
+    ribbon: 'from-cyan-600 to-teal-500',
   },
   {
-    name: 'Harish Aggarwal',
-    title: 'Leasing Partner',
-    company: 'Propertyways',
-    sector: 'Wholesale Shop & Gaddi Leasing, Subhash Road & Ram Nagar',
-    metrics: [
-      '280% rise in main bazar shop and wholesale gaddi inquiries',
-      'First page rankings for Gandhi Nagar commercial shop searches',
-      'Zero paid portal dependency for new textile tenant closures',
-    ],
-    quote: 'Finding verified tenants for prime shops in Subhash Road and Ram Nagar used to rely only on local word of mouth. NK Digital Tech ranked our commercial inventory on Google page one, bringing us steady calls from serious wholesale traders.',
-    logo: '/images/clients/propertyways.webp',
+    phase: 'Block 04',
+    counter: '04',
+    title: 'Buyer Call & AI Mention Tracking',
+    details: 'Fortnightly check-ins track wholesale WhatsApp taps, dealer reorder carts, map direction clicks and generative sourcing recommendations.',
+    ribbon: 'from-emerald-600 to-green-500',
   },
 ];
 
-const stages = [
+const gnFaqs = [
   {
-    num: 'Phase 01',
-    step: '01',
-    title: 'Catalogue Speed Check & Gandhi Nagar Competitor Audit',
-    body: 'We test your mobile loading speed, image sizes and Google Business Profile while checking which garment factories, fabric wholesalers and B2B portals currently rank across Ashok Bazar, Subhash Road and Ram Nagar.',
-    accent: 'from-brand-600 to-sky-500',
+    q: 'How does wholesale B2B SEO filter out single-piece retail shoppers?',
+    a: 'Explicit page titles, bold MOQ thresholds, carton-ratio tables and clear set-wise pricing immediately signal wholesale intent. Retail bargain hunters bounce early while serious shopkeepers and distributors request WhatsApp lookbooks.',
   },
   {
-    num: 'Phase 02',
-    step: '02',
-    title: 'Six Sprint Wholesale Keyword, Category & Answer Plan',
-    body: 'You get a simple 90 day work plan divided into six two week sprints. Every B2B garment keyword, fabric spec page, 50 word MOQ answer block and Product or Organization schema script is planned to bring bulk calls.',
-    accent: 'from-accent-600 to-violet-500',
+    q: 'Can Gandhi Nagar garment makers win outstation buyers without relying on WhatsApp groups alone?',
+    a: 'Yes. Broadcast groups only reach people already inside your phonebook. Fast, indexable web lookbooks attract brand-new clothing store owners from UP, Bihar, Maharashtra and South India searching Google before visiting Delhi.',
   },
   {
-    num: 'Phase 03',
-    step: '03',
-    title: 'Direct Code Speedups, Clear Specs & Pin 110031 Citations',
-    body: 'Our in house developers and writers handle everything directly. We compress heavy lookbook photos, write clear wholesale copy, add Product and FAQPage schema, upload llms.txt and align Indian B2B textile directories.',
-    accent: 'from-cyan-600 to-teal-500',
+    q: 'What monthly retainer suits a Pin 110031 gaddi or multi-floor factory?',
+    a: 'Engagements generally run between ₹16,000 and ₹45,000 monthly depending on SKU categories, ecommerce reorder cart integration and whether targeting covers domestic wholesale markets or international private-label export buyers.',
   },
   {
-    num: 'Phase 04',
-    step: '04',
-    title: 'Biweekly Buyer Call Reviews & AI Supplier Checks',
-    body: 'Every two weeks we review your Search Console clicks, Google Map call logs, WhatsApp catalogue requests and live supplier mentions on ChatGPT, Gemini and Google AI Overviews to grow your best selling categories.',
-    accent: 'from-emerald-600 to-green-500',
-  },
-];
-
-const faqs = [
-  {
-    q: 'Why do garment factories and wholesalers pick NK Digital Tech as their SEO Company in Gandhi Nagar Delhi?',
-    a: 'Apparel manufacturers and fabric traders pick NK Digital Tech as their SEO Company in Gandhi Nagar Delhi because we turn B2B search traffic into real wholesale buyer calls, WhatsApp catalogue requests and showroom visits. Our senior team handles technical SEO, Google Map Pack rankings, AEO and GEO across Ashok Bazar, Subhash Road, Ram Nagar and Nehru Gali.',
+    q: 'How fast can visiting traders find our showroom pin inside busy lanes?',
+    a: 'Cleaning up exact Ashok Bazar, Subhash Road or Nehru Gali address markers alongside fresh interior photos and verified trader reviews typically lifts mobile map calls inside four to eight weeks.',
   },
   {
-    q: 'How much do monthly SEO services in Gandhi Nagar cost?',
-    a: 'Our SEO services in Gandhi Nagar range between ₹16,000 and ₹45,000 per month depending on your product category count, catalogue size and pan India B2B competition. A single gaddi or fabric dealer fits easily in a starter plan, while multi floor jeans or kurti factories shipping nationwide choose wider B2B and ecommerce campaigns.',
+    q: 'Why do compressed WebP lookbooks matter so much in Gandhi Nagar?',
+    a: 'Outstation dealers often browse catalogues over fluctuating mobile data while walking between Pusta Road and Seelampur Metro. Heavy uncompressed camera shots abandon visitors fast, whereas lightweight WebP galleries load instantaneously.',
   },
   {
-    q: 'How do garment manufacturer SEO Delhi and wholesale textile SEO Gandhi Nagar bring bulk buyers?',
-    a: 'Retail store owners and distributors across India search Google for specific items like wholesale stretchable jeans, cotton kurti sets, kids party wear or poplin fabric rolls before visiting Delhi. We build fast category pages with clear MOQ rules, size ratios, GSM tables and WhatsApp inquiry buttons so bulk buyers contact your factory directly.',
+    q: 'Can our textile mill or export desk appear inside ChatGPT sourcing replies?',
+    a: 'AI engines cite garment houses whose sites clearly state fabric GSM, blend ratios, sampling lead times, IEC/GST credibility, Product schema and llms.txt documentation—precisely the signals we engineer.',
   },
   {
-    q: 'How fast can our showroom or gaddi rank in the top three Google Map pins in Gandhi Nagar?',
-    a: 'Speeding up your mobile pages, aligning Pin 110031 directory citations and updating your Google Business Profile with exact bazar and gali details usually lifts map calls within four to eight weeks. Strong page one nationwide wholesale rankings and AI mentions build across twelve to twenty weeks.',
-  },
-  {
-    q: 'Why is own website SEO better than relying only on B2B listing portals?',
-    a: 'On B2B listing portals, the same buyer inquiry is sold to ten competing traders at once, forcing a price war. Ranking your own website through a dedicated readymade garment SEO company brings exclusive inquiries straight to your sales desk with zero commission.',
-  },
-  {
-    q: 'How can our Gandhi Nagar factory get recommended by ChatGPT and Gemini?',
-    a: 'AI tools recommend garment manufacturers and fabric suppliers whose websites load fast, answer buyer questions in simple 40 to 60 word blocks, publish clear MOQ and fabric spec tables, list verified GST and MSME details, use JSON LD schema and host an llms.txt file.',
-  },
-  {
-    q: 'Do you also handle ecommerce SEO Gandhi Nagar for B2B and D2C clothing websites?',
-    a: 'Yes. Alongside B2B apparel marketing Gandhi Nagar wholesalers use for bulk orders, we optimise Shopify and custom online store clothing stores so you capture both set wise wholesale buyers and direct online shoppers.',
-  },
-  {
-    q: 'Do we keep 100% ownership of our website, product photos and Google Business Profile?',
-    a: 'Yes, 100 percent. Your domain, website code, garment catalogue pages, Search Console data and Google Business Profile stay under your own primary owner login at all times.',
+    q: 'Do we keep full administrative control over product photos and domain accounts?',
+    a: 'Completely. Your factory owns every domain login, catalogue photo bank, analytics property, website repository and Google Business Profile listing at all times.',
   },
 ];
 
-const trustStrip = [
-  'Ashok Bazar & Subhash Road Focus',
-  'Page One B2B Google Rankings',
-  'Gandhi Nagar Map Pack Top 3',
-  'Cited on ChatGPT & Gemini',
-  'Garment & Fabric Product Schema',
-  'Simple MOQ & Rate Answer Boxes',
-  'Under Two Second Mobile Load',
-  '100% Client Admin Ownership',
+const marketBadges = [
+  'Asia’s Largest Garment Hub',
+  'MOQ & Set-Ratio Catalogues',
+  'Denim, Kurti & Fabric SEO',
+  'Private-Label Export Reach',
+  'Ashok Bazar & Ram Nagar Pins',
+  'Bilty Transport Visibility',
+  'Sub-2s WebP Lookbooks',
+  'Zero Portal Commission',
 ];
 
 const seoGandhiNagarSchemaLocalBusiness = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "NK Digital Tech Best SEO Company in Gandhi Nagar Delhi",
+  "name": "NK Digital Tech SEO Company in Gandhi Nagar Delhi",
   "url": "https://www.nkdigitaltech.net/seo-company-in-gandhi-nagar-delhi/",
   "telephone": "+91-8052189051",
   "logo": "https://www.nkdigitaltech.net/images/seo-gandhi-nagar/hero-seo-company-gandhi-nagar.webp",
   "image": "https://www.nkdigitaltech.net/images/seo-gandhi-nagar/hero-seo-company-gandhi-nagar.webp",
-  "description": "NK Digital Tech is the Best SEO Company in Gandhi Nagar Delhi delivering B2B garment manufacturer SEO, wholesale textile rankings, ecommerce SEO, Google Map Pack visibility, AEO and GEO across Pin 110031.",
+  "description": "NK Digital Tech is a B2B SEO Company in Gandhi Nagar Delhi helping wholesale garment factories, denim makers, fabric merchants and apparel exporters generate direct dealer orders.",
   "email": "nkdigitaltech1@gmail.com",
   "address": {
     "@type": "PostalAddress",
@@ -539,32 +347,32 @@ const seoGandhiNagarSchemaLocalBusiness = JSON.stringify({
   },
   "areaServed": [
     "Gandhi Nagar",
-    "Ashok Bazar Gandhi Nagar",
-    "Subhash Road Gandhi Nagar",
-    "Ram Nagar Gandhi Nagar",
+    "Ashok Bazar",
+    "Subhash Road",
+    "Ram Nagar",
+    "Nehru Gali",
     "Raghubarpura",
     "Shastri Park",
     "East Delhi"
   ],
   "serviceType": [
-    "SEO Services in Gandhi Nagar",
-    "Garment Manufacturer SEO Delhi",
-    "Wholesale Textile SEO Gandhi Nagar",
-    "B2B Apparel Marketing Gandhi Nagar",
-    "Fabric Supplier SEO Delhi",
-    "Ecommerce SEO Gandhi Nagar"
+    "Wholesale Garment B2B SEO",
+    "Denim & Jeans Factory Search Optimization",
+    "Fabric Roll Supplier SEO 110031",
+    "Private-Label Apparel Export SEO",
+    "Dealer Lookbook & Map Pack Optimization"
   ]
 });
 
 const seoGandhiNagarSchemaFAQ = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
+  "mainEntity": gnFaqs.map((f) => ({
     "@type": "Question",
-    "name": item.q,
+    "name": f.q,
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": item.a
+      "text": f.a
     }
   }))
 });
@@ -577,82 +385,73 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/seo-gandhi-nagar/hero-seo-company-gandhi-nagar.webp"
   preloadImage="/images/seo-gandhi-nagar/hero-seo-company-gandhi-nagar.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={seoGandhiNagarSchemaLocalBusiness}
   customSchemaFAQ={seoGandhiNagarSchemaFAQ}
-  utilityTagline="Best SEO Company in Gandhi Nagar Delhi • Ashok Bazar, Subhash Road & Textile Hub"
-  brandSubtitle="Gandhi Nagar • B2B Apparel & AI Search"
-  footerBio="Trusted SEO Company in Gandhi Nagar Delhi helping readymade garment manufacturers, denim factories, kurti wholesalers and fabric suppliers win page one Google rankings, map calls and AI citations."
+  utilityTagline="Gandhi Nagar 110031 • Wholesale Garments, Fabric Rolls & Apparel Exports"
+  brandSubtitle="Gandhi Nagar • Wholesale Apparel SEO"
+  footerBio="B2B search partners for Gandhi Nagar jeans mills, ethnic kurti houses, Subhash Road fabric dealers and private-label exporters capturing direct pan-India dealer orders."
   footerCoreDisciplines={[
-    { label: 'Best SEO Company in East Delhi', href: '/best-seo-company-in-east-delhi/' },
-    { label: 'Best SEO Company in Delhi', href: '/best-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'GEO Services in Delhi', href: '/geo-services-in-delhi/' },
-    { label: 'Website Designing Company in Gandhi Nagar', href: '/website-designing-company-in-gandhi-nagar-delhi/' },
-    { label: 'Website Development Company in East Delhi', href: '/website-development-company-in-east-delhi/' },
+    { label: 'East Delhi Hub Guide', href: '/best-seo-company-in-east-delhi/' },
+    { label: 'Delhi Search Hub', href: '/best-seo-company-in-delhi/' },
+    { label: 'Bazaar Map Optimization', href: '/local-seo-services-in-delhi/' },
+    { label: 'AI Sourcing Visibility', href: '/ai-seo-company-in-delhi/' },
+    { label: 'MOQ Answer Markup', href: '/aeo-services-in-delhi/' },
+    { label: 'Exporter Entity SEO', href: '/geo-services-in-delhi/' },
+    { label: 'Gandhi Nagar Web Design', href: '/website-designing-company-in-gandhi-nagar-delhi/' },
+    { label: 'East Delhi Web Builds', href: '/website-development-company-in-east-delhi/' },
   ]}
-  footerTagline="Best SEO Company in Gandhi Nagar Delhi • Pin 110031 Garment & Textile Search Growth"
+  footerTagline="Gandhi Nagar Apparel SEO • Pin 110031"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE GANDHI NAGAR SEO HERO IMAGE)
-  ===================================================================== -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
-    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-12 items-center">
         <div class="lg:col-span-7 text-left min-w-0">
-          <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
+          <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-3">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Ashok Bazar &bull; Subhash Road &bull; Ram Nagar &bull; Nehru Gali</span>
+            <span class="min-w-0 break-words">Pin 110031 &bull; Ashok Bazar &bull; Subhash Road &bull; Ram Nagar &bull; Nehru Gali</span>
           </div>
 
-          <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow">
-            Best SEO Company in <br class="hidden sm:inline" />
+          <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-4 sm:mb-6 text-glow">
+            SEO Company in <br class="hidden sm:inline" />
             <span class="gradient-text-light">Gandhi Nagar Delhi</span>
           </h1>
 
-          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-justify hyphens-auto [text-align-last:left]">
-            Partnering with a B2B <strong class="text-white font-semibold">SEO Company in Gandhi Nagar Delhi</strong> connects readymade garment manufacturers, denim factories, wholesale textile houses and fabric suppliers with bulk buyers across India. We build fast B2B catalogues, secure top Google Map rankings and earn ChatGPT citations.
+          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8">
+            Gandhi Nagar drives Asia’s largest readymade garment, denim and fabric wholesale trade. We replace buried WhatsApp PDF dumps with blazing B2B lookbooks, MOQ-clear category pages and Pin 110031 map pins that connect your factory directly with pan-India dealers and export buyers.
           </p>
 
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
-            <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Get Your Free Gandhi Nagar SEO Audit</span>
-              <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-              </svg>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mb-6 sm:mb-10">
+            <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-5 sm:px-8 py-3.5">
+              <span>Get Free Market Audit</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>View Gandhi Nagar SEO Services</span>
+            <a href="#search-intent" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-5 sm:px-7 py-3.5">
+              <span>Inspect 110031 Trade Terms</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
-            <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
-              {trustStrip.map((item) => (
-                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">
-                  {item}
+            <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2">
+              {marketBadges.map((b) => (
+                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium text-center sm:text-left leading-tight">
+                  {b}
                 </span>
               ))}
             </div>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Gandhi Nagar SEO Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/seo-gandhi-nagar/hero-seo-company-gandhi-nagar.webp"
-                alt="Best SEO Company in Gandhi Nagar Delhi Strategist Reviewing B2B Garment Rankings"
+                alt="B2B strategists planning wholesale garment visibility in Gandhi Nagar"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -664,14 +463,14 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Wholesale Garment &amp; Textile SEO</span>
+                <span class="text-xs font-bold text-white">Wholesale Dealer Ordering Engine</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Bulk Buyer Calls
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  Pin 110031
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-justify hyphens-auto [text-align-last:left] leading-relaxed">
-                Helping Gandhi Nagar garment factories, denim makers and fabric traders win pan India B2B orders.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Built for jeans mills, ethnic kurti houses, Subhash Road fabric dealers and apparel exporters.
               </p>
             </div>
           </div>
@@ -680,45 +479,37 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110031 Wholesale Apparel Hub</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Apparel Makers Pick the Best SEO Company in Gandhi Nagar Delhi <span class="gradient-text-dark">for Bulk Buyer Calls</span>
+          <div class="badge-light mb-3.5">Direct Mill-to-Dealer Search</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-5">
+            Capture Outstation Buyers <span class="gradient-text-dark">Before They Step Off the Train</span>
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          <div class="space-y-4 text-slate-700 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              NK Digital Tech works as the <strong>Best SEO Company in Gandhi Nagar Delhi</strong> for readymade garment factories, jeans manufacturers, kurti wholesalers and fabric dealers across Ashok Bazar, Subhash Road and Ram Nagar. We build fast wholesale catalogues, verified map pins and clear MOQ tables so pan India buyers call your gaddi first.
+              Shopkeepers traveling from Bihar, Rajasthan, Madhya Pradesh and South India no longer walk blind through Ashok Bazar asking for stock. Days ahead of boarding, they compare denim washes, kurti MOQs and fabric GSM rates across Google Search and AI assistants.
             </p>
             <p>
-              Rather than paying B2B portals that sell one inquiry to ten traders, your factory gets direct support from our regional hub as the <a href="/best-seo-company-in-east-delhi/" class="text-brand-600 font-semibold">Best SEO Company in East Delhi</a> backed by our citywide team at the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Best SEO Company in Delhi</a> and <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO Services in Delhi</a> for steady carton orders.
+              Working closely with our <a href="/best-seo-company-in-east-delhi/" class="text-brand-600 font-semibold">East Delhi hub</a>, <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Delhi search engineers</a> and <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">bazaar map specialists</a> ensures direct showroom inquiries arrive without broker cuts.
             </p>
           </div>
-          <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Talk to a Gandhi Nagar SEO Specialist</span>
-              <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-              </svg>
+              <span>Talk Wholesale Growth</span>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>See How We Differ</span>
+              <span>Compare vs Portal Selling</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Gandhi Nagar SEO Team Image + Stats -->
-        <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
+        <div class="lg:col-span-5 space-y-4 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/seo-gandhi-nagar/seo-agency-team-gandhi-nagar.webp"
-              alt="Readymade Garment SEO Company Team Planning Gandhi Nagar Wholesale Textile Campaigns"
+              alt="Team organizing Gandhi Nagar textile and wholesale garment SEO strategy"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -727,17 +518,17 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
               decoding="async"
             />
           </div>
-          <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
+          <div class="grid grid-cols-2 gap-3">
             {[
-              { val: '340%', label: 'Bulk Inquiry Lift', sub: 'Across Ashok Bazar & Subhash Road' },
-              { val: '6 Sprints', label: '90 Day Work Plan', sub: 'Reviewed every fourteen days' },
-              { val: 'Top 3', label: 'Wholesale Map Focus', sub: 'Pin 110031 & Bazar Lanes' },
-              { val: '100%', label: 'Client Ownership', sub: 'Your code, photos & data' },
+              { tag: 'WebP', label: 'Fast Lookbooks', note: 'Under 2s mobile load' },
+              { tag: 'MOQ', label: 'Wholesale Filter', note: 'Blocks single-piece noise' },
+              { tag: '110031', label: 'Exact Galis', note: 'Ashok Bazar to Ram Nagar' },
+              { tag: 'IEC', label: 'Export Ready', note: 'OEM & D2C proof' },
             ].map((stat) => (
-              <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
-                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
-                <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{stat.label}</div>
-                <div class="text-[10.5px] sm:text-[11px] text-slate-500 leading-snug mt-0.5">{stat.sub}</div>
+              <div class="elevated-card rounded-xl p-3 sm:p-4">
+                <div class="font-display font-black text-lg sm:text-2xl text-brand-600 leading-tight">{stat.tag}</div>
+                <div class="text-xs font-bold text-slate-900 mt-0.5">{stat.label}</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">{stat.note}</div>
               </div>
             ))}
           </div>
@@ -746,57 +537,40 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <div class="lg:col-span-7 min-w-0">
-          <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
-            <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-            </svg>
-            <span>Why Factories Lose Bulk Buyers</span>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-amber-500/10 border border-amber-500/30 text-amber-300 mb-4">
+            <span>Hidden Wholesale Revenue</span>
           </div>
-
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Established Gandhi Nagar Garment Makers Lose Orders to Middlemen
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight mb-5">
+            WhatsApp Broadcasts Reach Yesterday’s Buyers—Not Tomorrow’s Dealers
           </h2>
-
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          <div class="space-y-4 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              In Ashok Bazar, Subhash Road and Ram Nagar, many third generation garment manufacturers and textile wholesalers produce top quality stock yet have no fast website or verified map pin. Because their catalogues only live in WhatsApp groups, big B2B directories rank above them on Google and sell every retailer lead to ten traders at once.
+              Third-generation stitching houses on Raghubarpura lanes hold unmatched production capacity, yet remain invisible outside existing broker lists. When catalogue photos stay locked inside private chat groups, nationwide aggregators capture search demand and push margins razor-thin by routing buyers through bidding platforms.
             </p>
             <p>
-              Using our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO Company in Delhi</a> and <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO Services in Delhi</a> systems, we build fast wholesale pages, add Product and Organization schema and write clear MOQ answers so outstation shopkeepers call your factory directly.
+              Pairing our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI commerce strategy</a> with <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">MOQ answer formatting</a> exposes wash varieties, GSM blends and dispatch specs to buyers actively searching right now.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Diagnostic Comparison Cards -->
-        <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
-          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Shared Portal Leads</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Slow Pages, Missing MOQ Details &amp; Unverified Map Pins</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Never shows up when a clothing store owner in Bihar, UP or Rajasthan searches Google or asks ChatGPT for a Gandhi Nagar supplier.
+        <div class="lg:col-span-5 space-y-4 min-w-0">
+          <div class="glass-card rounded-2xl p-5 border-l-4 border-l-rose-500">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-rose-400 mb-1.5">Broker-Only Ceiling</div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Private Chat Photos &amp; Shared Portal Leads</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              New pan-India retailers never discover your stitch unit unless someone forwards your contact card.
             </p>
           </div>
-
-          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Direct Carton Orders</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Fast Wholesale Catalogues, Clear Rate Tables &amp; Top 3 Maps</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Unites fast WebP lookbooks, verified Pin 110031 citations, Product schema and 50 word MOQ answers that bring direct buyer calls.
+          <div class="glass-card rounded-2xl p-5 border-l-4 border-l-emerald-400">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 mb-1.5">Indexable Market Front</div>
+            <h3 class="font-display font-bold text-base text-white mb-2">WebP Lookbooks, Set Rates &amp; Exact Lane Pins</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Filters directly for bulk carton dealers, D2C labels and export buying desks without brokerage fees.
             </p>
           </div>
         </div>
@@ -804,26 +578,83 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <section id="search-intent" class="relative surface-slate scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
+        <div class="badge-light mb-3">Pin 110031 Trade Intelligence</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3">
+          Gandhi Nagar Wholesale Search Intent &amp; AI Sourcing Gaps
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Five realistic B2B queries inside Pin 110031—mapping where chat-only sellers miss out and how structured lookbooks earn AI citations.
+        </p>
+      </div>
+
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg bg-white">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900 text-white text-xs uppercase tracking-wider">
+              <th class="py-4 px-5 w-[24%]">Wholesale Trade Query</th>
+              <th class="py-4 px-4 w-[10%]">PIN / Order</th>
+              <th class="py-4 px-5 w-[33%] border-l border-slate-800 text-rose-300">Current Market SERP Gap</th>
+              <th class="py-4 px-5 w-[33%] border-l border-slate-800 text-emerald-300">AI Overview &amp; Sourcing Angle</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            {bazaarSearchRows.map((r, idx) => (
+              <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/70'}>
+                <td class="py-4 px-5 font-display font-bold text-slate-900">{r.term}</td>
+                <td class="py-4 px-4">
+                  <span class="block text-xs font-bold text-brand-700">{r.pin}</span>
+                  <span class="text-[11px] text-slate-500">{r.buyer}</span>
+                </td>
+                <td class="py-4 px-5 text-slate-600 border-l border-slate-200 leading-relaxed">{r.deficit}</td>
+                <td class="py-4 px-5 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/35 leading-relaxed">{r.aiHook}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {bazaarSearchRows.map((r) => (
+          <div class="elevated-card rounded-2xl p-4 space-y-2.5">
+            <div class="flex items-start justify-between gap-2 pb-2 border-b border-slate-100">
+              <h3 class="font-display font-bold text-[15px] text-slate-900 leading-snug">{r.term}</h3>
+              <span class="px-2 py-0.5 rounded bg-sky-50 border border-sky-200 text-[10px] font-bold text-brand-700 flex-shrink-0">{r.pin}</span>
+            </div>
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">{r.buyer}</p>
+            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-700 mb-1">Market Gap</p>
+              <p class="text-xs text-slate-700 leading-relaxed">{r.deficit}</p>
+            </div>
+            <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 mb-1">AI Sourcing Angle</p>
+              <p class="text-xs text-slate-900 font-medium leading-relaxed">{r.aiHook}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-10 sm:mb-14">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Wholesale &amp; B2B Pillars</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Complete SEO Services in Gandhi Nagar
+          <div class="badge-light mb-3">Six Apparel Growth Pillars</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3">
+            B2B Search Engineering Built for Readymade Garments &amp; Textiles
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-            Our <strong>SEO services in Gandhi Nagar</strong> combine fast wholesale catalogue pages, Google Business Profile updates, simple MOQ answer blocks and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO Services in Delhi</a> in one clear schedule. Every task pushes your products higher on Google while earning supplier mentions on ChatGPT, Gemini and AI Overviews.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Compressed lookbooks, gali-accurate maps, MOQ snippets and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">exporter entity signals</a> orchestrated to bring serious wholesale buyers straight to your gaddi.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/seo-gandhi-nagar/technical-ai-seo-services-gandhi-nagar.webp"
-              alt="SEO Services in Gandhi Nagar Engineer Optimising Wholesale Garment Catalogue and Product Schema"
+              alt="Specialist optimizing Gandhi Nagar wholesale apparel lookbook schema"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -835,50 +666,29 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {services.map((s) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7">
+        {apparelCapabilities.map((cap) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between">
             <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-6">
-                <div class={`w-11 h-11 sm:w-12 sm:h-12 rounded-xl border flex items-center justify-center flex-shrink-0 ${s.iconStyle}`}>
-                  <Fragment set:html={s.icon} />
-                </div>
-                <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
-                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
-                </div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class={`w-10 h-10 rounded-xl border flex items-center justify-center font-display font-black text-sm ${cap.iconClass}`}>
+                  {cap.id}
+                </span>
+                <span class={`text-[11px] font-semibold px-2.5 py-1 rounded-md ${cap.badgeClass}`}>
+                  {cap.label}
+                </span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5 leading-snug">{cap.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-5">{cap.explain}</p>
             </div>
-
             <div>
-              <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
-                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                  </svg>
-                  <span>Gandhi Nagar Impact</span>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">
-                  {s.impact}
-                </p>
+              <div class={`rounded-xl border p-3.5 mb-4 ${cap.noteClass}`}>
+                <div class="text-[10.5px] font-bold uppercase tracking-wider text-slate-800 mb-1">Showroom Impact</div>
+                <p class="text-xs text-slate-700 font-medium leading-relaxed">{cap.result}</p>
               </div>
-
-              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
-                <span>{s.cta}</span>
-                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
+              <a href={cap.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700">
+                <span>{cap.linkWord}</span>
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
@@ -887,90 +697,50 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Built for Garment &amp; Textile Trade</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Why the Best SEO Company in Gandhi Nagar Beats Generic Agencies
+        <div class="badge-light mb-3">Trade Economics Check</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3">
+          Why Direct Mill SEO Outperforms Chat Groups &amp; Aggregators
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">
-          Picking the <strong>best SEO company in Gandhi Nagar</strong> comes down to wholesale buyer intent and fast execution. At NK Digital Tech, senior engineers and writers build your B2B category pages, fabric tables and map listing directly while you keep full control of your accounts.
-        </p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">
-          Side by side look at how we work in Gandhi Nagar:
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Six wholesale realities distinguishing Pin 110031 manufacturer growth from retail-style template agencies.
         </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
-            <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Comparison Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Local Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Gandhi Nagar
-              </th>
+            <tr class="bg-slate-900 text-white text-xs uppercase tracking-wider">
+              <th class="py-4 px-6 w-1/4">Wholesale Factor</th>
+              <th class="py-4 px-6 w-[37.5%] border-l border-slate-800 text-rose-300">Old Chat / Portal Approach</th>
+              <th class="py-4 px-6 w-[37.5%] border-l border-slate-800 text-brand-300 bg-slate-950">Direct Dealer Engine</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
-            {comparison.map((row, idx) => (
-              <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+            {tradeComparison.map((row, idx) => (
+              <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/75'}>
+                <td class="py-4 px-6 font-display font-bold text-slate-900">{row.criterion}</td>
+                <td class="py-4 px-6 text-slate-600 border-l border-slate-200">{row.oldRoute}</td>
+                <td class="py-4 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.newRoute}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
-      <div class="md:hidden space-y-3.5">
-        {comparison.map((row) => (
-          <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
-            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Local Vendor</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
+      <div class="md:hidden space-y-3">
+        {tradeComparison.map((row) => (
+          <div class="elevated-card rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-display font-bold text-slate-900 text-[15px] pb-2 border-b border-slate-100">{row.criterion}</h3>
+            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3 text-xs text-slate-700 leading-relaxed">
+              <strong class="block text-[10px] uppercase text-rose-600 mb-0.5">Old Route</strong>
+              {row.oldRoute}
             </div>
-            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Gandhi Nagar</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
+            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3 text-xs text-slate-900 font-medium leading-relaxed">
+              <strong class="block text-[10px] uppercase text-brand-700 mb-0.5">Direct Engine</strong>
+              {row.newRoute}
             </div>
           </div>
         ))}
@@ -978,158 +748,68 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: KEY BUSINESS DISTRICTS & COMMERCIAL HUBS WE COVER IN EAST DELHI
-  ===================================================================== -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve Commercial Corridors &amp; Industrial Zones</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Key Business Districts &amp; Commercial Hubs We Cover in East Delhi
+        <div class="badge-light mb-3">Supporting East Delhi Hubs</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3">
+          Neighboring Markets Linked to Gandhi Nagar Apparel Trade
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Connecting Asia’s largest apparel wholesale manufacturers, fabric mills and bulk garment exporters in Gandhi Nagar with Krishna Nagar, Shahdara and Laxmi Nagar.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Six surrounding East Delhi zones feeding retail stockists, trademark counsel and transit demand into Pin 110031.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {eastCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {neighbourMarkets.map((mkt) => (
+          <div class="elevated-card rounded-2xl p-5 flex flex-col justify-between">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
+                <span class="px-2 py-0.5 rounded bg-sky-50 border border-sky-200 text-[10.5px] font-bold uppercase tracking-wider text-brand-700">
+                  {mkt.link}
                 </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-500">{mkt.code}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-1.5">{mkt.area}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{mkt.summary}</p>
             </div>
-            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 inline-flex items-center justify-between sm:justify-start gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700 group/link">
-                <span>{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        ))}
-      </div>
-
-      <div class="mt-8 text-center">
-        <a href="/best-seo-company-in-east-delhi/" class="inline-flex items-center gap-2 text-sm font-bold text-brand-600 hover:text-brand-700">
-          <span>Explore Complete East Delhi Regional Directory &amp; Strategy</span>
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Market Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Gandhi Nagar Manufacturers &amp; Traders Growing With Organic Search
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          From kurti and shirt factories in Ashok Bazar and Subhash Road to godown brokers on Pusta Road and optical clinics near Jheel Chowk, local founders count on our search work.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+            <a href={mkt.url} class="mt-4 pt-3 border-t border-slate-100 inline-flex items-center justify-between text-xs font-bold text-brand-600 hover:text-brand-700">
+              <span>{mkt.label}</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Plans</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Twelve Gandhi Nagar Garment &amp; Trade Sectors We Rank
+      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
+        <div class="badge-light mb-3">True Market Composition</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3">
+          Six Core Garment &amp; Textile Trades We Rank in 110031
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          A denim jeans factory on Subhash Road needs very different pages than a kurti wholesaler in Ram Nagar or a fabric godown on Pusta Road. We build custom plans across twelve active Gandhi Nagar categories.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Dedicated wholesale playbooks built exclusively around the real stitching floors, cloth godowns and dispatch desks of Gandhi Nagar.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {industries.map((ind) => (
-          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7">
+        {garmentTrades.map((tr) => (
+          <div class={`elevated-card rounded-2xl p-5 sm:p-7 border-t-4 ${tr.edge} flex flex-col justify-between`}>
             <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
-                  <Fragment set:html={ind.icon} />
-                </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
+              <div class="mb-4">
+                <span class={`px-2.5 py-1 rounded-lg border text-[11px] font-bold uppercase tracking-wider ${tr.tagStyle}`}>
+                  {tr.cluster}
                 </span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-3 leading-snug">{tr.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-5">{tr.method}</p>
             </div>
-
-            <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {ind.outcome}
-              </p>
+            <div class="rounded-xl bg-emerald-50/75 border border-emerald-200/80 p-3.5">
+              <div class="text-[10.5px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Dealer Outcome</div>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{tr.outcome}</p>
             </div>
           </div>
         ))}
@@ -1137,155 +817,58 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Market Results</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          What Gandhi Nagar Garment Makers &amp; Advisors Say
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Real wholesale inquiry growth, top three map rankings and AI supplier mentions shared by founders across Ashok Bazar, Subhash Road and Pusta Road.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Gandhi Nagar Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Phase Sprint Plan</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Our Step by Step Process for Ranking Gandhi Nagar Websites
+      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
+        <div class="badge-light mb-3">90-Day Wholesale Plan</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3">
+          Four Blocks Taking Your Gaddi From Offline to Pan-India
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          We start by speeding up your mobile product catalogues, win top three Google Map spots in Gandhi Nagar, and build lasting supplier mentions on ChatGPT and Gemini.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear sprints paced around upcoming wedding, festive, summer and school-uniform dispatch calendars.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7">
-        {stages.map((s) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
-            <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-7">
+        {executionBlocks.map((blk) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-8">
+            <div class="flex items-center justify-between mb-4">
+              <span class={`inline-flex px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${blk.ribbon}`}>
+                {blk.phase}
               </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class="font-display font-black text-3xl text-slate-200">{blk.counter}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5 leading-snug">{blk.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{blk.details}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: PARTNER WITH THE SEO COMPANY IN GANDHI NAGAR DELHI (CONCLUSION)
-  ===================================================================== -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Steady Wholesale &amp; Export Orders</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Grow Bulk Orders With the Best SEO Company in Gandhi Nagar Delhi
+          <div class="badge-dark mb-3.5">Direct Carton Economics</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight mb-4">
+            Ship Full Bales Without Middleman Margin Erosion
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          <div class="space-y-4 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              Winning steady wholesale buyers across Pin 110031 takes more than waiting for commission agents or paying B2B portals that share your lead with ten other gaddis. Every day, retail store owners, garment distributors and D2C founders check Google Search, Maps and AI answers before placing bulk orders in Gandhi Nagar.
+              Season after season, Gandhi Nagar factories lose repeat distributor accounts simply because visiting buyers cannot confirm updated designs, GSM blends or showroom coordinates quickly on their phones. Fast, structured lookbooks remove every hurdle between discovery and dispatch.
             </p>
             <p>
-              When you hire NK Digital Tech as your <strong>SEO Company in Gandhi Nagar Delhi</strong>, our senior search team and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> developers speed up your mobile catalogue, build category and fabric pages, clean up directory listings and add schema markup directly. Request your free Gandhi Nagar audit today for a clear 90 day plan.
+              Partnering with our <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">dedicated web crew</a> gives denim mills, kurti wholesalers and export houses permanent online demand independent of rented directory algorithms.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Unique Gandhi Nagar Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/seo-gandhi-nagar/organic-search-growth-gandhi-nagar.webp"
-              alt="SEO Company in Gandhi Nagar Delhi Partnering With Garment Factory and Wholesale Textile Owners"
+              alt="Gandhi Nagar garment factory founders examining pan-India dealer inquiries"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1299,41 +882,34 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Gandhi Nagar Trader Questions</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Common Questions About Hiring an SEO Partner in Gandhi Nagar
+        <div class="badge-light mb-3">Market FAQs</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-tight mb-3">
+          Questions Asked by Gandhi Nagar Factory &amp; Gaddi Owners
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Simple answers about monthly retainers, ranking timelines, B2B garment and textile SEO, and ChatGPT visibility across Gandhi Nagar.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Honest answers covering MOQ filtering, WebP lookbook speed, bilty maps and AI visibility across Pin 110031.
         </p>
       </div>
 
-      <div class="space-y-3 sm:space-y-4">
-        {faqs.map((f, i) => (
-          <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
-            <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
-              <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
+      <div class="space-y-3">
+        {gnFaqs.map((faq, idx) => (
+          <details class="elevated-card rounded-2xl group overflow-hidden" open={idx === 0}>
+            <summary class="flex items-start sm:items-center justify-between gap-3 px-4 sm:px-6 py-4 min-h-[56px] select-none cursor-pointer">
+              <div class="flex items-start sm:items-center gap-3 text-left min-w-0">
+                <span class="w-7 h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0">
+                  0{idx + 1}
                 </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-snug">
+                  {faq.q}
                 </span>
               </div>
-              <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
-                </svg>
-              </span>
+              <span class="faq-icon w-7 h-7 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0">+</span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-justify hyphens-auto [text-align-last:left]">
-              {f.a}
+            <div class="px-4 sm:px-6 pb-5 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-relaxed border-t border-slate-100">
+              {faq.a}
             </div>
           </details>
         ))}
@@ -1341,94 +917,73 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
-  <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
+  <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
-        <div class="min-w-0">
-          <div class="badge-light mb-2">Gandhi Nagar Growth Services</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Digital Marketing, Web Design &amp; Industry SEO in Gandhi Nagar
+        <div>
+          <div class="badge-light mb-2">Trade Guides</div>
+          <h2 class="font-display font-extrabold text-[1.25rem] sm:text-2xl text-slate-900 tracking-tight">
+            Companion Apparel, Design &amp; B2B Growth Pages
           </h2>
         </div>
-        <a href="/best-seo-company-in-east-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Best SEO Company in East Delhi &rarr;</a>
+        <a href="/best-seo-company-in-east-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700">East Delhi Directory &rarr;</a>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/digital-marketing-company-in-gandhi-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing Company in Gandhi Nagar, Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <a href="/digital-marketing-company-in-gandhi-nagar-delhi/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Gandhi Nagar Digital Marketing</span>
+          <span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/website-designing-company-in-gandhi-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Gandhi Nagar, Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/website-designing-company-in-gandhi-nagar-delhi/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Gandhi Nagar Web Designing</span>
+          <span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Hospitals-Healthcare/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Hospitals & Healthcare in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Ecommerce-Businesses/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Ecommerce Apparel Store SEO</span>
+          <span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Hotels-Hospitality/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Hotels & Hospitality in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Garment Factory B2B SEO</span>
+          <span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Interior-Design-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Interior Design Studios in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Accounting-Financial-Firms/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Trademark &amp; Textile GST SEO</span>
+          <span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Law-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Law Firms & Advocates in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Real-Estate-Business/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Showroom &amp; Godown Leasing SEO</span>
+          <span class="text-brand-500">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
-        <div class="relative z-10 max-w-2xl mx-auto">
-          <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Book Your Free Audit With the Best SEO Company in Gandhi Nagar Delhi
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15">
+        <div class="max-w-2xl mx-auto">
+          <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-snug mb-3">
+            Claim Your Pin 110031 Lookbook &amp; Map Review
           </h2>
-
-          <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Get a simple, clear review of your wholesale catalogue speed, Google Map Pack rankings and ChatGPT supplier mentions across Ashok Bazar, Subhash Road, Ram Nagar and Nehru Gali.
+          <p class="text-sky-50 text-[13px] sm:text-base leading-relaxed mb-6 sm:mb-8">
+            Find out exactly why outstation traders miss your catalogues today and get a clear action sheet for Ashok Bazar, Subhash Road and Ram Nagar visibility.
           </p>
-
-          <a
-            href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
-          >
-            <span>Request Gandhi Nagar SEO Audit</span>
-            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-            </svg>
+          <a href="/contact-us/" class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 px-6 sm:px-8 py-3.5 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all active:scale-95">
+            <span>Request Market Review</span>
+            <span class="text-brand-600" aria-hidden="true">&rarr;</span>
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
-  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
+  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)]">
     <div class="flex items-center gap-2.5">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
-      >
-        <span class="truncate">Free Gandhi Nagar SEO Audit</span>
-        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-        </svg>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap">
+        <span class="truncate">Market Review</span>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Capabilities</span>
       </a>
     </div>
   </div>
@@ -1439,21 +994,14 @@ const seoGandhiNagarSchemaFAQ = JSON.stringify({
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
       }
+      #search-intent,
       #locations,
       #why-us,
-      #clients,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;
         contain-intrinsic-size: auto 720px;
-      }
-      a,
-      button,
-      summary {
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
       }
     }
   </style>

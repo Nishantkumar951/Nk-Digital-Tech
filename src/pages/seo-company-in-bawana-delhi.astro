@@ -2,616 +2,392 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = 'Best SEO Company in Bawana Delhi | NK Digital Tech';
-const pageDescription = 'SEO Company in Bawana, Delhi offering keyword research, on page SEO, Google Maps ranking, local content writing and AI search optimization for daily calls.';
+const pageTitle = 'Bawana Industrial SEO Company (Pin 110039) | NK Digital Tech';
+const pageDescription = 'Industrial B2B SEO agency for DSIIDC Bawana Sectors 1 to 5 plastic moulding, cable/switchgear, die casting and corrugation plants. Rank HTML spec sheets and earn AI citations.';
 const pageCanonical = 'https://www.nkdigitaltech.net/seo-company-in-bawana-delhi/';
 
-const clients = [
-  {
-    "name": "VP Infra",
-    "sector": "Industrial Factory Construction & PEB Sheds",
-    "region": "DSIIDC Bawana Sector 3",
-    "logo": "/images/clients/vp-infra.webp"
-  },
-  {
-    "name": "Aangan",
-    "sector": "Plant Admin Block & Corporate Office Interiors",
-    "region": "DSIIDC Bawana Sector 1",
-    "logo": "/images/clients/aangan.webp"
-  },
-  {
-    "name": "Creative Academy",
-    "sector": "CNC, Tool Room & Die Mould Training Institute",
-    "region": "Bawana Industrial Complex",
-    "logo": "/images/clients/creative-academy.webp"
-  },
-  {
-    "name": "Vision Associates",
-    "sector": "Factory Cost Audit, MSME & GST Chartered Accountants",
-    "region": "DSIIDC Bawana Sector 2",
-    "logo": "/images/clients/vision.webp"
-  },
-  {
-    "name": "PropertyWays",
-    "sector": "DSIIDC Bawana Plot Leasing & Factory Transfers",
-    "region": "Bawana Sectors 1 to 5 Corridor",
-    "logo": "/images/clients/propertyways.webp"
-  }
+const trustHighlights = [
+  'DSIIDC Sectors 1–5 Coverage',
+  'HTML Moulding & Cable Matrices',
+  'Pin 110039 Map Pack Accuracy',
+  'AI Shortlist Readiness (llms.txt)',
+  'BIS & IATF Schema Graphs',
+  'Sub-Second Spec Sheet Speed',
+  'Zero Shared Portal Leads',
+  'Full Client Code Ownership',
 ];
 
-const services = [
-  {
-    "num": "01",
-    "category": "HTML OEM Spec Hubs",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Technical Catalog Engineering & Core Web Vitals",
-    "body": "Serving as your technical SEO company in Bawana, we replace unindexed PDF catalogues with fast HTML specification pages featuring machine tonnages, material grades, BIS standards and instant RFQ forms.",
-    "impact": "First page Google rankings for exact OEM component and bulk manufacturing queries.",
-    "cta": "Website Development Company in Delhi",
-    "href": "/website-development-company-in-delhi/"
-  },
-  {
-    "num": "02",
-    "category": "AI Vendor Discovery",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "ChatGPT, Perplexity & Gemini OEM Shortlisting",
-    "body": "OEM procurement teams increasingly query AI engines to shortlist ISO and IATF certified suppliers in Delhi NCR. We structure your tool room capacities, quality lab specs and certifications so LLMs recommend your plant.",
-    "impact": "Direct citations in AI generated vendor shortlists for national industrial buyers.",
-    "cta": "AI SEO Company in Delhi",
-    "href": "/ai-seo-company-in-delhi/"
-  },
-  {
-    "num": "03",
-    "category": "Pin 110039 Sector Map",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-700 bg-emerald-100/80",
-    "title": "DSIIDC Sectors 1 to 5 Google Map Pack Dominance",
-    "body": "Through precision local SEO services in Bawana, we verify your exact plot coordinates across Sectors 1 to 5, optimize manufacturing categories and synchronize your NAP across Indian engineering directories.",
-    "impact": "Steady plant audit bookings and direct calls from wholesale distributors.",
-    "cta": "Local SEO Services in Delhi",
-    "href": "/local-seo-services-in-delhi/"
-  },
-  {
-    "num": "04",
-    "category": "Technical Spec Snippets",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-700 bg-amber-100/80",
-    "title": "Answer Engine Optimization for Industrial Standards",
-    "body": "We publish concise 45 word technical answers covering polymer shrinkage rates, cable current ratings, die casting tolerances and FAQPage schema so your domain captures featured snippets.",
-    "impact": "Position zero authority when design and purchase engineers verify component standards.",
-    "cta": "AEO Services in Delhi",
-    "href": "/aeo-services-in-delhi/"
-  },
-  {
-    "num": "05",
-    "category": "Manufacturing Entity Graph",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-700 bg-indigo-100/80",
-    "title": "Generative Engine Optimization & Trade Citations",
-    "body": "We reinforce your factory digital entity by publishing engineering whitepapers, deploying llms.txt files and building verified citations across national plastic, electrical and auto component associations.",
-    "impact": "Stronger entity trust across Google Knowledge Graph and enterprise AI platforms.",
-    "cta": "GEO Services in Delhi",
-    "href": "/geo-services-in-delhi/"
-  },
-  {
-    "num": "06",
-    "category": "Dealer & OEM Funnels",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
-    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
-    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
-    "badgeColor": "text-cyan-700 bg-cyan-100/80",
-    "title": "National Distributor & Contract Manufacturing Funnels",
-    "body": "Operating as your B2B growth unit in Bawana, we build state wise dealer recruitment pages, CAD drawing upload portals and Product schema that convert corporate visitors into contract manufacturing clients.",
-    "impact": "Predictable pipeline of bulk production runs without paying directory commissions.",
-    "cta": "Best SEO Company in North Delhi",
-    "href": "/best-seo-company-in-north-delhi/"
-  }
+const heroStats = [
+  { val: '1–5', label: 'DSIIDC Sectors Mapped', sub: 'Plot-level NAP & map verification' },
+  { val: 'HTML', label: 'Datasheet Conversion', sub: 'Clamping tons, gauges & alloys' },
+  { val: '14-Day', label: 'Sprint Cadence', sub: 'Direct repo & schema deployments' },
+  { val: '100%', label: 'Exclusive Inquiries', sub: 'Direct STEP/CAD RFQ capture' },
 ];
 
-const comparison = [
+const searchIntentClusters = [
   {
-    "metric": "Product Catalog Format",
-    "typical": "Leaves part numbers, dimensions and tolerances trapped inside unindexed PDF downloads",
-    "nk": "Transforms every product line and machine capacity into fast, crawlable HTML tables with Product schema"
+    pin: '110039',
+    cluster: 'injection moulding job work dsiidc bawana',
+    serpGap: 'Marketplace directories dominate with unverified trader profiles; real clamping tonnage (80T–1,200T) and resin capabilities are missing from page one.',
+    aiAngle: 'Publish a structured press-capacity table listing shot weight, polymer compatibility (ABS, PP, Nylon-66), and mould-trial lead times so AI Overviews shortlist your floor.',
+    target: 'Appliance & Auto OEM Buyers',
   },
   {
-    "metric": "Primary Campaign Goal",
-    "typical": "Chases broad consumer traffic that never submits a CAD drawing or wholesale RFQ",
-    "nk": "Tracks verified OEM RFQ submissions, CAD upload inquiries and distributor applications"
+    pin: '110039',
+    cluster: 'armoured lt power cable manufacturer north delhi',
+    serpGap: 'PDF price lists fail mobile indexing, leaving IS-1554/IS-7098 conductor sizes and voltage-drop specifications invisible to electrical consultants.',
+    aiAngle: 'Deploy crisp HTML core-gauge tables paired with BIS licence identifiers and FAQ schema answering current-carrying ratings for instant ChatGPT citation.',
+    target: 'EPC & Panel Builders',
   },
   {
-    "metric": "AI Supplier Readiness",
-    "typical": "Vague company descriptions ignored when purchase officers ask ChatGPT for DSIIDC Bawana OEMs",
-    "nk": "Structured machine tonnage lists, BIS and ISO schema, 45 word spec blocks and llms.txt indexing"
+    pin: '110039',
+    cluster: 'adc12 aluminium die casting supplier delhi',
+    serpGap: 'Existing SERPs show generic casting aggregators lacking wall-thickness tolerances, leak-test procedures, or CNC post-machining disclosures.',
+    aiAngle: 'Pair alloy chemistry blocks with machine-locking force specs and IATF quality lab summaries inside schema.org Product markup for vendor AI prompts.',
+    target: 'LED, Telecom & EV Hardware',
   },
   {
-    "metric": "Mobile Speed in Industrial Zones",
-    "typical": "Heavy themes that fail to load on mobile connections inside factory floors and industrial sectors",
-    "nk": "Sub second static HTML and WebP product hubs engineered by our in house development team"
+    pin: '110039',
+    cluster: '5 ply 7 ply corrugated box manufacturer bawana',
+    serpGap: 'Competitors list plain contact forms with no burst factor (BF), GSM liner combinations, or flute-strength comparisons for FMCG buyers.',
+    aiAngle: 'Add an interactive GSM/ECT specification summary and minimum pallet order notes that Perplexity and Gemini extract verbatim during sourcing.',
+    target: 'FMCG & Pharma Packaging Heads',
   },
   {
-    "metric": "Directory & Link Authority",
-    "typical": "Low grade automated links that expose your corporate domain to Google ranking penalties",
-    "nk": "Verified Indian industrial chambers, engineering councils and clean Pin 110039 sector citations"
+    pin: '110039',
+    cluster: 'dsiidc bawana industrial switchgear control panel oem',
+    serpGap: 'High-ticket LT/MCC panel queries return outdated directory listings missing CPRI test-certificate references and IP54/IP65 enclosure ratings.',
+    aiAngle: 'Structure CPRI certification entities, busbar ampacity ranges, and wiring standards in concise 45-word answer snippets for generative procurement engines.',
+    target: 'Factory Project Consultants',
   },
-  {
-    "metric": "Lead & Code Exclusivity",
-    "typical": "B2B marketplace portals own the catalog pages and sell your buyer inquiry to ten rival factories",
-    "nk": "You retain 100% ownership of your domain, HTML specification hubs and exclusive buyer RFQs"
-  }
 ];
 
-const northCorridors = [
+const seoPillars = [
   {
-    "hub": "Area 01",
-    "area": "Netaji Subhash Place",
-    "focus": "SEO Company in Netaji Subhash Place",
-    "pincode": "Pin 110034",
-    "desc": "We rank CA practices, SaaS firms, wealth managers and tower leasing brokers on Google Search and Maps.",
-    "cta": "Best SEO Company in Netaji Subhash Place",
-    "href": "/seo-company-in-netaji-subhash-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    num: '01',
+    tag: 'Catalog Engineering',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h10"/></svg>',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    badgeColor: 'text-brand-700 bg-sky-100/80',
+    title: 'PDF-to-HTML Spec Hub Migration',
+    body: 'Plant brochures trapped in 25 MB downloads cannot rank for tolerance, sq.mm, or alloy searches. We rebuild every SKU family as ultra-fast semantic HTML tables wired to STEP/PDF drawing upload forms.',
+    outcome: 'Crawlers index clamping force, conductor class, and box ply ratings across every product line.',
+    linkLabel: 'Web Development Hub',
+    href: '/website-development-company-in-delhi/',
   },
   {
-    "hub": "Area 02",
-    "area": "Pitampura",
-    "focus": "SEO Company in Pitampura",
-    "pincode": "Pin 110034",
-    "desc": "We rank commercial offices, builder floor developers, turnkey architects and CA chambers across Pitampura.",
-    "cta": "Best SEO Company in Pitampura Delhi",
-    "href": "/seo-company-in-pitampura-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    num: '02',
+    tag: 'LLM Shortlisting',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v3m0 12v3M3 12h3m12 0h3m-2.636-6.364l-2.122 2.122M8.758 15.242l-2.122 2.122m0-12.728l2.122 2.122m6.484 6.484l2.122 2.122"/></svg>',
+    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    badgeColor: 'text-accent-700 bg-violet-100/80',
+    title: 'AI Supplier Recommendations & llms.txt',
+    body: 'When sourcing teams ask ChatGPT or Perplexity for ISO/IATF-certified plants in North Delhi, vague homepages get skipped. We encode tooling capacity, QC equipment, and compliance proofs inside machine-readable llms.txt and JSON-LD.',
+    outcome: 'Your factory earns direct mentions inside AI-compiled domestic vendor lists.',
+    linkLabel: 'AI SEO Capabilities',
+    href: '/ai-seo-company-in-delhi/',
   },
   {
-    "hub": "Area 03",
-    "area": "Rohini",
-    "focus": "SEO Company in Rohini",
-    "pincode": "Pin 110085",
-    "desc": "Spanning Sectors 1 to 24, we help Court advocates, builders, IT studios and academies win top map spots.",
-    "cta": "Best SEO Company in Rohini Delhi",
-    "href": "/seo-company-in-rohini-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    num: '03',
+    tag: 'Sector Coordinates',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    badgeColor: 'text-emerald-700 bg-emerald-100/80',
+    title: 'DSIIDC Sectors 1–5 Local Map Pack',
+    body: 'Heavy industrial plots often have mispinned addresses or duplicate listings across Sectors 1 through 5. We tighten category taxonomy, geotagged plant-floor imagery, and citation parity across Indian engineering associations.',
+    outcome: 'Consistent audit-visit directions and calls from buyers touring Bawana Road.',
+    linkLabel: 'Local SEO Architecture',
+    href: '/local-seo-services-in-delhi/',
   },
   {
-    "hub": "Area 04",
-    "area": "Model Town",
-    "focus": "SEO Company in Model Town",
-    "pincode": "Pin 110009",
-    "desc": "Across Model Town Phases 1 to 3, we rank kothi builders, interior studios, wealth advisors and corporate firms.",
-    "cta": "Best SEO Company in Model Town Delhi",
-    "href": "/seo-company-in-model-town-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    num: '04',
+    tag: 'Zero-Click Specs',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    badgeColor: 'text-amber-700 bg-amber-100/80',
+    title: 'Technical Q&A & Featured Snippet Capture',
+    body: 'Design engineers frequently check polymer shrinkage, copper insulation grades, draft angles, or ECT box formulas before floating RFQs. We craft verified 40–50 word technical briefs formatted for position-zero boxes.',
+    outcome: 'Early-stage authority with product designers before tenders are even drafted.',
+    linkLabel: 'AEO Framework',
+    href: '/aeo-services-in-delhi/',
   },
   {
-    "hub": "Area 05",
-    "area": "Shalimar Bagh",
-    "focus": "SEO Company in Shalimar Bagh",
-    "pincode": "Pin 110088",
-    "desc": "Around Central Market and Ring Road, we rank CA offices, floor builders, kitchen studios and banquet halls.",
-    "cta": "Best SEO Company in Shalimar Bagh Delhi",
-    "href": "/seo-company-in-shalimar-bagh-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    num: '05',
+    tag: 'Entity Authority',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    badgeColor: 'text-indigo-700 bg-indigo-100/80',
+    title: 'Generative Engine & Trade-Body Signals',
+    body: 'We reinforce brand trust through original shop-floor case briefs, plastic and electrical council mentions, and consistent entity linking across Knowledge Graph properties and BIS/NSIC registry references.',
+    outcome: 'Durable domain authority that shields rankings through core search updates.',
+    linkLabel: 'GEO Solutions',
+    href: '/geo-services-in-delhi/',
   },
   {
-    "hub": "Area 06",
-    "area": "Ashok Vihar",
-    "focus": "SEO Company in Ashok Vihar",
-    "pincode": "Pin 110052",
-    "desc": "Covering Phases 1 to 4 and Deep Market, we rank corporate offices, kothi architects and tax consultants.",
-    "cta": "Best SEO Company in Ashok Vihar Delhi",
-    "href": "/seo-company-in-ashok-vihar-delhi/",
-    "accent": "from-violet-500 to-purple-400"
+    num: '06',
+    tag: 'OEM Pipeline',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5"/></svg>',
+    iconStyle: 'bg-cyan-50 border-cyan-200 text-cyan-700',
+    impactStyle: 'bg-cyan-50/80 border-cyan-200/80 text-slate-800',
+    badgeColor: 'text-cyan-700 bg-cyan-100/80',
+    title: 'Multi-State Contract Manufacturing Funnels',
+    body: 'Rather than stuffing generic location pages, we build buyer-focused landing pages for regional OEM hubs (Manesar, Noida, Pune, Haridwar) tied to dispatch timelines, freight capability, and MOQ pricing tiers.',
+    outcome: 'Long-term contract production runs routed directly to your estimating desk.',
+    linkLabel: 'North Delhi SEO Hub',
+    href: '/best-seo-company-in-north-delhi/',
   },
-  {
-    "hub": "Area 07",
-    "area": "Wazirpur Industrial Area",
-    "focus": "SEO Company in Wazirpur",
-    "pincode": "Pin 110052",
-    "desc": "We turn stainless steel rolling, sheet metal and CNC grade lists into fast HTML B2B specification catalogues.",
-    "cta": "Best SEO Company in Wazirpur Delhi",
-    "href": "/seo-company-in-wazirpur-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Mukherjee Nagar",
-    "focus": "SEO Company in Mukherjee Nagar",
-    "pincode": "Pin 110009",
-    "desc": "Across Mukherjee Nagar and GTB Nagar, we rank UPSC, IAS, PCS and judiciary academies for student calls.",
-    "cta": "Best SEO Company in Mukherjee Nagar Delhi",
-    "href": "/seo-company-in-mukherjee-nagar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Narela Industrial Area",
-    "focus": "SEO Company in Narela",
-    "pincode": "Pin 110040",
-    "desc": "In DSIIDC Narela Industrial Area, we rank food processing plants, plastics, packaging and machinery factories.",
-    "cta": "Best SEO Company in Narela Delhi",
-    "href": "/seo-company-in-narela-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Civil Lines",
-    "focus": "SEO Company in Civil Lines",
-    "pincode": "Pin 110054",
-    "desc": "Near Tis Hazari Courts, we rank Bar Council compliant law chambers, luxury bungalow advisors and family offices.",
-    "cta": "Best SEO Company in Civil Lines Delhi",
-    "href": "/seo-company-in-civil-lines-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Bawana Industrial Area",
-    "focus": "SEO Company in Bawana",
-    "pincode": "Pin 110039",
-    "desc": "Across DSIIDC Sectors 1 to 5, we generate pan India B2B enquiries for plastic, moulding and packaging plants.",
-    "cta": "Best SEO Company in Bawana Delhi",
-    "href": "/seo-company-in-bawana-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Azadpur",
-    "focus": "SEO Company in Azadpur",
-    "pincode": "Pin 110033",
-    "desc": "Along GT Karnal Road and Azadpur Complex, we rank cold chain units, fleet logistics and wholesale exporters.",
-    "cta": "Best SEO Company in Azadpur Delhi",
-    "href": "/seo-company-in-azadpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
 ];
 
-const industries = [
+const vendorComparison = [
   {
-    "sector": "DSIIDC Factory & Plot SEO",
-    "title": "Real Estate & Property",
-    "focus": "Ranking industrial plot advisors, factory building lessors and PEB shed developers across DSIIDC Bawana Sectors 1, 2, 3, 4 and 5.",
-    "outcome": "Direct factory lease agreements, DSIIDC plot transfers and built to suit industrial mandates.",
-    "accentBorder": "border-t-brand-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    dimension: 'Specification Discoverability',
+    legacy: 'Uploads scanned brochures that neither smartphone visitors nor search bots can parse accurately.',
+    ours: 'Publishes lightweight HTML parameter grids carrying Product, Material, and Certification JSON-LD.',
   },
   {
-    "sector": "Industrial Plant & Office SEO",
-    "title": "Interior Design & Architecture",
-    "focus": "Positioning factory structural architects, cleanroom contractors and turnkey administrative block designers serving Bawana and Rohini.",
-    "outcome": "Turnkey plant office fitouts, laboratory layouts and industrial structural approvals.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
+    dimension: 'Success Measurement',
+    legacy: 'Reports inflated blog impressions driven by students searching textbook definitions.',
+    ours: 'Logs verified drawing uploads, RFQ form completions, and tracked procurement phone calls.',
   },
   {
-    "sector": "Tool Room & Vocational SEO",
-    "title": "Education & Coaching Institutes",
-    "focus": "Structuring course pages for CNC tool room academies, plastic technology institutes and industrial safety training centres near Bawana.",
-    "outcome": "Steady technical student admissions and factory workforce upskilling contracts.",
-    "accentBorder": "border-t-cyan-500",
-    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
+    dimension: 'AI Sourcing Presence',
+    legacy: 'Leaves machine counts, tonnage brackets, and lab tests buried in unlabelled paragraphs.',
+    ours: 'Structures press specs, BIS standards, and llms.txt references for ChatGPT and AI Overview extraction.',
   },
   {
-    "sector": "Moulding, Cable & Auto OEM SEO",
-    "title": "Manufacturing & Industrial Businesses",
-    "focus": "Building HTML parameter hubs for injection moulding units, wire and cable OEMs, auto ancillary plants and packaging presses in DSIIDC Bawana.",
-    "outcome": "High volume OEM vendor approvals, pan India wholesale RFQs and dealer signups.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 12a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>"
+    dimension: 'Shop-Floor Page Speed',
+    legacy: 'Ships bloated page-builder themes that stall on fluctuating cellular coverage in outer sectors.',
+    ours: 'Delivers static-first HTML and compressed WebP assets tuned to load cleanly on mid-range handsets.',
   },
   {
-    "sector": "MES, ERP & Plant IoT SEO",
-    "title": "SaaS & Technology Companies",
-    "focus": "Ranking production monitoring IoT vendors, discrete manufacturing ERP firms and barcode automation integrators serving North Delhi plants.",
-    "outcome": "Qualified factory floor software demos and multi unit enterprise deployments.",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    dimension: 'Backlink Integrity',
+    legacy: 'Spams unrelated blog comments and paid guest posts risking manual domain penalties.',
+    ours: 'Secures genuine citations across industrial chambers, BIS/CPRI mentions, and Pin 110039 directories.',
   },
   {
-    "sector": "Cost Audit & MSME Finance SEO",
-    "title": "Accounting & Financial Services",
-    "focus": "Positioning Chartered Accountants, cost and works auditors, machinery subsidy advisors and GST litigation firms serving DSIIDC Bawana.",
-    "outcome": "Annual factory audit retainers, CGTMSE loan mandates and export tax advisory deals.",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    dimension: 'Inquiry Exclusivity',
+    legacy: 'Depends on directory portals that resell one buyer requirement to ten competing sheds.',
+    ours: 'Builds ranking equity on your domain so every enquiry lands exclusively with your sales team.',
   },
-  {
-    "sector": "Industrial & Environmental Law SEO",
-    "title": "Legal Services & Law Firms",
-    "focus": "Creating authoritative legal hubs for factory act compliance counsel, DPCC pollution board advisors and MSME Samadhaan recovery advocates.",
-    "outcome": "Retained corporate counsel agreements from DSIIDC Sectors 1 to 5 manufacturers.",
-    "accentBorder": "border-t-accent-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  },
-  {
-    "sector": "Factory Canteen & Event SEO",
-    "title": "Hospitality, Banquets & Catering",
-    "focus": "Optimizing industrial canteen contractors, bulk corporate meal kitchens and conference banquet venues along the Bawana and Rohini link road.",
-    "outcome": "Multi year factory workforce catering contracts and corporate dealer meets.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200"
-  },
-  {
-    "sector": "Industrial Freight & 3PL SEO",
-    "title": "Logistics, Warehousing & Transport",
-    "focus": "Ranking container transport operators, part truckload industrial carriers and bonded warehouses serving Bawana, Narela and ICD hubs.",
-    "outcome": "Recurring factory dispatch tenders and pan India B2B freight contracts.",
-    "accentBorder": "border-t-teal-500",
-    "iconBg": "bg-teal-50 text-teal-600 border-teal-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0\"/></svg>"
-  },
-  {
-    "sector": "Technical Staffing & Compliance SEO",
-    "title": "HR, Staffing & Corporate Services",
-    "focus": "Building B2B staffing funnels for injection moulding operators, tool room engineers, contract labour compliance and industrial security agencies.",
-    "outcome": "Long term technical workforce supply contracts across DSIIDC Bawana plants.",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-sky-600 border-sky-200"
-  },
-  {
-    "sector": "Industrial Shed Solar EPC SEO",
-    "title": "Solar, Green Energy & EV Infrastructure",
-    "focus": "Publishing industrial tariff saving calculators and accelerated depreciation guides for solar EPC contractors targeting Bawana factory roofs.",
-    "outcome": "High kilowatt industrial rooftop solar installations and power backup EPC orders.",
-    "accentBorder": "border-t-lime-500",
-    "iconBg": "bg-lime-50 text-lime-600 border-lime-200"
-  },
-  {
-    "sector": "Hardware & Electrical Export SEO",
-    "title": "B2B Wholesale & Industrial Exporters",
-    "focus": "Structuring international catalog pages for electrical switchgear exporters, architectural hardware manufacturers and plastic houseware OEMs.",
-    "outcome": "Direct international buyer RFQs and national super stockist appointments.",
-    "accentBorder": "border-t-orange-500",
-    "iconBg": "bg-orange-50 text-orange-600 border-orange-200"
-  }
 ];
 
-const testimonials = [
+const adjacentHubs = [
   {
-    "name": "Sandeep Mittal",
-    "title": "Managing Director",
-    "company": "Mittal Precision Moulds & Plastics",
-    "sector": "Custom Injection Moulding & Automotive Components, DSIIDC Sector 2 Bawana",
-    "metrics": [
-      "360% increase in direct OEM contract manufacturing RFQs",
-      "Page one Google rankings for custom plastic injection moulding Delhi NCR",
-      "Onboarded 4 tier one automotive and appliance clients organically"
-    ],
-    "quote": "OEM purchase teams need to verify our machine clamping tonnages, tool room CNC capacities and IATF certifications before sending drawings. NK Digital Tech converted our static PDF brochure into fast HTML capability pages with Product schema, transforming our Bawana plant into a magnet for direct OEM contracts.",
-    "logo": "/images/clients/vp-infra.webp"
+    code: 'Link 01',
+    zone: 'Narela Industrial Area',
+    pin: '110040',
+    note: 'Sister DSIIDC belt covering polymer compounding, footwear EVA, packaging machinery, and highway freight links.',
+    cta: 'Narela SEO Strategy',
+    href: '/seo-company-in-narela-delhi/',
+    bar: 'from-brand-500 to-sky-400',
   },
   {
-    "name": "Nitin Bhargava",
-    "title": "Director",
-    "company": "Bhargava Wires & Switchgear OEM",
-    "sector": "BIS Certified Industrial Cables & Control Panels, DSIIDC Sector 4 Bawana",
-    "metrics": [
-      "295% growth in state wise wholesale distributor applications",
-      "Top 3 Google Map Pack placement across DSIIDC Bawana Industrial Area",
-      "Cited by ChatGPT and Perplexity for BIS certified cable manufacturer Delhi"
-    ],
-    "quote": "Electrical contractors and project consultants search by exact conductor sq mm gauges, armoured specs and IS standards. NK Digital Tech built crawlable HTML specification matrices for all 90 cable variants, eliminating our reliance on shared B2B portal leads.",
-    "logo": "/images/clients/aangan.webp"
+    code: 'Link 02',
+    zone: 'Rohini Sectors',
+    pin: '110085',
+    note: 'Immediate workforce, engineering talent, and B2B office corridor connecting Bawana owners to outer ring access.',
+    cta: 'Rohini SEO Overview',
+    href: '/seo-company-in-rohini-delhi/',
+    bar: 'from-cyan-500 to-teal-400',
   },
   {
-    "name": "Harish Chawla",
-    "title": "Partner",
-    "company": "Chawla Die Casting & Hardware",
-    "sector": "Aluminium & Zinc Pressure Die Casting, DSIIDC Sector 1 Bawana",
-    "metrics": [
-      "3.3x surge in custom die casting and CNC machining inquiries",
-      "Dominant page one rankings for aluminium pressure die casting manufacturer India",
-      "Position zero snippets for ADC12 alloy tolerance and tonnage tables"
-    ],
-    "quote": "NK Digital Tech understood our engineering parameters from day one. By publishing structured alloy composition tables, tonnage charts and CAD upload forms, we now receive qualified RFQs directly from lighting, telecom and hardware brands across India.",
-    "logo": "/images/clients/vision.webp"
+    code: 'Link 03',
+    zone: 'Wazirpur Industrial Area',
+    pin: '110052',
+    note: 'Upstream stainless steel rolling, coil slitting, and precision sheet-metal fabrication partners for OEM builds.',
+    cta: 'Wazirpur SEO Hub',
+    href: '/seo-company-in-wazirpur-delhi/',
+    bar: 'from-amber-500 to-orange-400',
   },
   {
-    "name": "Gaurav Taneja",
-    "title": "Executive Director",
-    "company": "Taneja Heavy Corrugation & Mono Cartons",
-    "sector": "Automated B2B Packaging Plant, DSIIDC Sector 5 Bawana",
-    "metrics": [
-      "260% increase in recurring B2B packaging supply contracts",
-      "Top 3 Map Pack visibility for corrugated box manufacturer North Delhi",
-      "Signed annual supply agreements with 18 NCR manufacturing units"
-    ],
-    "quote": "Our 5 ply and 7 ply automated corrugation line in Sector 5 needed steady bulk orders from neighbouring industrial estates. NK Digital Tech optimized our local industrial citations and built interactive GSM and burst strength calculators that bring factory purchase heads straight to our sales desk.",
-    "logo": "/images/clients/propertyways.webp"
-  }
+    code: 'Link 04',
+    zone: 'Netaji Subhash Place',
+    pin: '110034',
+    note: 'Corporate HQ towers, statutory auditors, ERP vendors, and industrial finance desks serving factory directors.',
+    cta: 'NSP Corporate SEO',
+    href: '/seo-company-in-netaji-subhash-place-delhi/',
+    bar: 'from-accent-500 to-violet-400',
+  },
+  {
+    code: 'Link 05',
+    zone: 'Azadpur Transport Belt',
+    pin: '110033',
+    note: 'GT Karnal freight consolidation, crate manufacturing, and interstate dispatch yards moving finished goods.',
+    cta: 'Azadpur Freight SEO',
+    href: '/seo-company-in-azadpur-delhi/',
+    bar: 'from-emerald-500 to-green-400',
+  },
+  {
+    code: 'Link 06',
+    zone: 'Pitampura Business Zone',
+    pin: '110034',
+    note: 'Commercial trading offices, electrical wholesalers, and packaging stockists purchasing from Sector 4–5 lines.',
+    cta: 'Pitampura SEO Page',
+    href: '/seo-company-in-pitampura-delhi/',
+    bar: 'from-indigo-500 to-blue-400',
+  },
 ];
 
-const stages = [
+const bawanaIndustries = [
   {
-    "num": "Sprint 01",
-    "step": "01",
-    "title": "Plant Capability Audit & OEM Keyword Mapping",
-    "body": "We audit your current website and PDF brochures, resolve technical crawl bottlenecks and map high intent procurement keywords across machine tonnages, material grades and BIS standards.",
-    "accent": "from-brand-600 to-sky-500"
+    tag: 'Sectors 1–3 • Polymers',
+    title: 'Plastic Injection & Blow Moulding',
+    blueprint: 'Index tonnage brackets (80T–1,200T), resin lists (PP, ABS, HDPE, Nylon), multi-cavity tool room readiness, and CAD upload quotes.',
+    result: 'Repeat contract moulding schedules from appliance, electrical, and automotive brands.',
+    border: 'border-t-brand-500',
+    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>',
   },
   {
-    "num": "Sprint 02",
-    "step": "02",
-    "title": "HTML Specification Matrices & Schema Engineering",
-    "body": "Our engineers design a 90 day roadmap to convert static datasheets into indexable HTML parameter tables paired with Product, Organization and ISO certification JSON LD.",
-    "accent": "from-accent-600 to-violet-500"
+    tag: 'Sector 4 • Electricals',
+    title: 'Cables, Wires & Switchgear OEMs',
+    blueprint: 'Organize conductor cross-sections, armoured/unarmoured variants, FRLS/ZHFR jackets, CPRI/BIS codes, and panel IP ratings as clean HTML.',
+    result: 'High-ticket EPC tender invites and regional electrical dealer applications.',
+    border: 'border-t-amber-500',
+    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>',
   },
   {
-    "num": "Sprint 03",
-    "step": "03",
-    "title": "Codebase Deployment & Sector 1 to 5 Map Alignment",
-    "body": "Working directly in your repository, we publish sub second WebP catalog hubs, embed CAD upload and RFQ forms, and verify your Pin 110039 plot coordinates across Indian industrial directories.",
-    "accent": "from-cyan-600 to-teal-500"
+    tag: 'Sectors 1 & 2 • Foundry',
+    title: 'Aluminium & Zinc Die Casting',
+    blueprint: 'Surface alloy grades (ADC12, LM6, Zamak-3/5), shot-weight ceilings, powder-coating lines, and pressure-testing standards.',
+    result: 'Direct RFQs from LED lighting, telecom enclosure, and EV subsystem engineers.',
+    border: 'border-t-indigo-500',
+    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
   },
   {
-    "num": "Sprint 04",
-    "step": "04",
-    "title": "Biweekly RFQ Attribution & AI Supplier Positioning",
-    "body": "Every fourteen days, we report Search Console keyword climbs, direct RFQ submissions and supplier citations on ChatGPT and Perplexity, scaling your highest margin product lines.",
-    "accent": "from-emerald-600 to-green-500"
-  }
+    tag: 'Sector 5 • Packaging',
+    title: 'Corrugation & Mono-Carton Plants',
+    blueprint: 'Publish 3/5/7-ply flute charts, kraft GSM options, burst-strength testing specs, and automated flexo-printing MOQ guides.',
+    result: 'Annual packaging supply retainers with neighboring NCR factories.',
+    border: 'border-t-emerald-500',
+    iconBg: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>',
+  },
+  {
+    tag: 'Precision Metal • Auto',
+    title: 'Auto Ancillaries & Press Tool Rooms',
+    blueprint: 'Highlight progressive dies, EDM wire-cut tolerances, surface heat treatments, and PPAP documentation readiness.',
+    result: 'Vendor onboarding requests from Tier-1 and Tier-2 automotive buyers.',
+    border: 'border-t-cyan-500',
+    iconBg: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>',
+  },
+  {
+    tag: 'Plot & Utility Infra',
+    title: 'DSIIDC Shed Leasing & Solar EPC',
+    blueprint: 'Target industrial plot size queries (100/150/250 sq.m), built-to-suit PEB sheds, and commercial kW rooftop tariff-offset pages.',
+    result: 'Direct factory lease enquiries and high-capacity solar installation audits.',
+    border: 'border-t-rose-500',
+    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>',
+  },
+];
+
+const sprintStages = [
+  {
+    label: 'Sprint A',
+    no: '01',
+    title: 'Technical Crawl & Tooling Keyword Inventory',
+    body: 'We inspect Core Web Vitals, uncover PDF-only spec gaps, and cluster buyer search queries around press tonnages, voltage classes, alloys, and BIS codes.',
+    grad: 'from-brand-600 to-sky-500',
+  },
+  {
+    label: 'Sprint B',
+    no: '02',
+    title: 'HTML Spec Blueprint & Schema Modeling',
+    body: 'Our architects map clean table templates for your highest-margin product families alongside Product, Organization, and FAQPage JSON-LD specifications.',
+    grad: 'from-accent-600 to-violet-500',
+  },
+  {
+    label: 'Sprint C',
+    no: '03',
+    title: 'Repository Commits & Sector Map Clean-Up',
+    body: 'We ship mobile-first HTML matrices, wire drawing-upload RFQ triggers, publish llms.txt, and synchronize exact DSIIDC plot listings across industrial directories.',
+    grad: 'from-cyan-600 to-teal-500',
+  },
+  {
+    label: 'Sprint D',
+    no: '04',
+    title: 'RFQ Attribution & AI Citation Expansion',
+    body: 'Biweekly reviews measure non-branded impressions, qualified RFQ counts, and brand mentions inside ChatGPT, Perplexity, and Google AI Overviews.',
+    grad: 'from-emerald-600 to-green-500',
+  },
 ];
 
 const faqs = [
   {
-    "q": "Why should a DSIIDC Bawana factory invest in dedicated SEO over third party B2B portals?",
-    "a": "Paid B2B marketplace portals own the ranking web pages and sell the exact same buyer inquiry to ten competing factories. NK Digital Tech builds fast HTML specification catalogs, Product schema and top Google Map rankings directly on your own domain so OEM buyers send exclusive RFQs straight to your engineering team."
+    q: 'Can SEO really outperform paid listing portals for a DSIIDC Bawana plant?',
+    a: 'Listing portals retain the search rankings and push every buyer enquiry to multiple rival units simultaneously. By hosting fast HTML specification matrices, BIS schema, and verified map coordinates on your own domain, buyers evaluate your real manufacturing capabilities and send exclusive RFQs straight to your estimators.',
   },
   {
-    "q": "What is the monthly retainer for industrial B2B SEO services in Bawana?",
-    "a": "Industrial SEO retainers in Bawana typically range from ₹16,000 to ₹44,000 per month depending on the number of product lines, technical datasheets and national OEM keyword targets. Single category job shops often start with a focused regional sprint, while multi sector OEMs and exporters invest ₹44,000 upward."
+    q: 'What monthly budget should a Bawana moulding or cable factory expect for industrial SEO?',
+    a: 'Focused single-line units typically start between ₹18,000 and ₹28,000 monthly, while multi-division OEMs needing dozens of HTML spec sheets, national region hubs, and ongoing AI citation work usually allocate ₹32,000 to ₹48,000 per month.',
   },
   {
-    "q": "How long does it take for a Bawana manufacturing unit to receive organic B2B RFQs?",
-    "a": "Converting static PDF catalogues into indexed HTML specification tables and verifying your DSIIDC Bawana Google Business Profile usually generates initial map calls and regional procurement inquiries within five to eight weeks. National page one rankings for competitive moulding, cable and machinery keywords compound over three to six months."
+    q: 'We only have printed brochures and WhatsApp PDFs—can you turn those into ranking pages?',
+    a: 'Yes. Extracting tables from PDF brochures is our most common first sprint in Pin 110039. We structure clamping forces, alloy specs, core sizes, and tolerances into crisp mobile HTML pages that load rapidly and carry schema markup search bots understand.',
   },
   {
-    "q": "How do you get DSIIDC Bawana manufacturers recommended by ChatGPT and Perplexity?",
-    "a": "When OEM purchase engineers ask AI tools to shortlist certified vendors, LLMs scan structured technical data. We publish 45 word capability summaries, machine tonnage and tolerance tables, BIS and ISO schema markup and llms.txt files so generative engines cite your Bawana factory as a trusted manufacturer."
+    q: 'How do procurement managers discover Bawana manufacturers inside ChatGPT or Perplexity?',
+    a: 'Large language models synthesize concise, verifiable technical facts. We publish structured capacity tables, CPRI/BIS/IATF certification metadata, 45-word answer snippets, and an llms.txt index so generative engines confidently include your plant in supplier shortlists.',
   },
   {
-    "q": "Do you cover all DSIIDC Bawana Sectors 1, 2, 3, 4, 5 and the Prahladpur belt?",
-    "a": "Yes. Whether your manufacturing plant, tool room or warehouse is located in DSIIDC Bawana Sector 1, Sector 2, Sector 3, Sector 4, Sector 5, Puth Khurd or along the Bawana Road corridor in Pin 110039, we configure exact plot coordinates and verified industrial citations."
+    q: 'How soon do phone calls and sample enquiries start rising after launch?',
+    a: 'Cleaned Google Business Profile pins and newly indexed product tables generally lift map calls and local job-work enquiries within five to eight weeks. Competitive pan-India OEM terms like armoured cables or custom die casting compound steadily between months three and six.',
   },
   {
-    "q": "Our component specifications are currently locked in PDF files. Can you rank them?",
-    "a": "Yes. PDF brochures load poorly on mobile networks and cannot carry granular Product schema. Our in house developers extract your part dimensions, material grades, clamping tonnages and compliance standards into fast, responsive HTML tables that rank on page one and convert visitors into RFQs."
+    q: 'Which pockets around Bawana are included in your local citation work?',
+    a: 'We optimize plot-level accuracy across DSIIDC Bawana Sectors 1, 2, 3, 4, and 5, Bawana Road, Puth Khurd, and the Prahladpur industrial strip so logistics drivers and visiting purchase auditors reach the exact gate.',
   },
   {
-    "q": "What mistakes should Bawana factory directors avoid when hiring an SEO vendor?",
-    "a": "Avoid generalist consumer agencies that write shallow blog posts or build spammy backlinks. Industrial procurement officers search by exact grades, tolerances and certifications. Always choose an engineering led SEO team that understands manufacturing catalogs and provides transparent biweekly sprint reports."
+    q: 'Does our company keep full ownership of every table, schema block, and page created?',
+    a: 'Completely. All HTML templates, WebP assets, JSON-LD graphs, and Search Console properties live under your accounts and stay permanently yours with zero lock-in.',
   },
-  {
-    "q": "Do we retain 100% ownership of the HTML product catalogs and code you build?",
-    "a": "Yes, 100%. Every HTML specification table, schema graph, WebP image asset and analytics profile we engineer is deployed directly on your domain and belongs permanently to your company from day one, with flexible month to month retainers."
-  }
-];
-
-const trustStrip = [
-  "DSIIDC Bawana Sectors 1 to 5",
-  "HTML Moulding & OEM Spec Tables",
-  "Pin 110039 Factory Map Top 3",
-  "Cited by ChatGPT & Perplexity",
-  "Technical Tolerance Snippet Wins",
-  "Product, BIS & ISO Schema Markup",
-  "Sub Second Mobile Catalog Speed",
-  "100% Permanent Asset Ownership"
 ];
 
 const schemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech Best SEO Company in Bawana",
-  "url": "https://www.nkdigitaltech.net/seo-company-in-bawana-delhi/",
-  "telephone": "+91-8052189051",
-  "logo": "https://www.nkdigitaltech.net/images/seo-bawana/hero-seo-company-bawana.webp",
-  "image": "https://www.nkdigitaltech.net/images/seo-bawana/hero-seo-company-bawana.webp",
-  "description": "NK Digital Tech is the Best SEO Company in Bawana Delhi delivering industrial B2B SEO, HTML specification catalogs, Google Map Pack rankings, AEO, GEO and ChatGPT supplier citations across DSIIDC Bawana Sectors 1 to 5.",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech — Bawana Industrial SEO',
+  url: pageCanonical,
+  telephone: '+91-8052189051',
+  logo: 'https://www.nkdigitaltech.net/images/seo-bawana/hero-seo-company-bawana.webp',
+  image: 'https://www.nkdigitaltech.net/images/seo-bawana/hero-seo-company-bawana.webp',
+  description: pageDescription,
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN',
   },
-  "areaServed": [
-    "Bawana Industrial Area",
-    "DSIIDC Bawana Sectors 1 to 5",
-    "Puth Khurd",
-    "Prahladpur Industrial Belt",
-    "North Delhi",
-    "Delhi NCR"
-  ]
+  areaServed: [
+    'Bawana Industrial Area',
+    'DSIIDC Bawana Sectors 1 to 5',
+    'Puth Khurd',
+    'Prahladpur Industrial Belt',
+    'North Delhi',
+    'Delhi NCR',
+  ],
 });
 
 const schemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Why should a DSIIDC Bawana factory invest in dedicated SEO over third party B2B portals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Paid B2B marketplace portals own the ranking web pages and sell the exact same buyer inquiry to ten competing factories. NK Digital Tech builds fast HTML specification catalogs, Product schema and top Google Map rankings directly on your own domain so OEM buyers send exclusive RFQs straight to your engineering team."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the monthly retainer for industrial B2B SEO services in Bawana?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Industrial SEO retainers in Bawana typically range from ₹16,000 to ₹44,000 per month depending on the number of product lines, technical datasheets and national OEM keyword targets. Single category job shops often start with a focused regional sprint, while multi sector OEMs and exporters invest ₹44,000 upward."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does it take for a Bawana manufacturing unit to receive organic B2B RFQs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Converting static PDF catalogues into indexed HTML specification tables and verifying your DSIIDC Bawana Google Business Profile usually generates initial map calls and regional procurement inquiries within five to eight weeks. National page one rankings for competitive moulding, cable and machinery keywords compound over three to six months."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you get DSIIDC Bawana manufacturers recommended by ChatGPT and Perplexity?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "When OEM purchase engineers ask AI tools to shortlist certified vendors, LLMs scan structured technical data. We publish 45 word capability summaries, machine tonnage and tolerance tables, BIS and ISO schema markup and llms.txt files so generative engines cite your Bawana factory as a trusted manufacturer."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you cover all DSIIDC Bawana Sectors 1, 2, 3, 4, 5 and the Prahladpur belt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Whether your manufacturing plant, tool room or warehouse is located in DSIIDC Bawana Sector 1, Sector 2, Sector 3, Sector 4, Sector 5, Puth Khurd or along the Bawana Road corridor in Pin 110039, we configure exact plot coordinates and verified industrial citations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Our component specifications are currently locked in PDF files. Can you rank them?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. PDF brochures load poorly on mobile networks and cannot carry granular Product schema. Our in house developers extract your part dimensions, material grades, clamping tonnages and compliance standards into fast, responsive HTML tables that rank on page one and convert visitors into RFQs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What mistakes should Bawana factory directors avoid when hiring an SEO vendor?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Avoid generalist consumer agencies that write shallow blog posts or build spammy backlinks. Industrial procurement officers search by exact grades, tolerances and certifications. Always choose an engineering led SEO team that understands manufacturing catalogs and provides transparent biweekly sprint reports."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do we retain 100% ownership of the HTML product catalogs and code you build?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, 100%. Every HTML specification table, schema graph, WebP image asset and analytics profile we engineer is deployed directly on your domain and belongs permanently to your company from day one, with flexible month to month retainers."
-      }
-    }
-  ]
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
 });
 ---
 
@@ -622,27 +398,27 @@ const schemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/seo-bawana/hero-seo-company-bawana.webp"
   preloadImage="/images/seo-bawana/hero-seo-company-bawana.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={schemaLocalBusiness}
   customSchemaFAQ={schemaFAQ}
-  utilityTagline="Best SEO Company in Bawana Delhi • DSIIDC Industrial Area Sectors 1, 2, 3, 4 & 5"
-  brandSubtitle="Bawana • DSIIDC Sectors 1 to 5 Industrial SEO"
-  footerBio="Dedicated SEO Company in Bawana Delhi helping DSIIDC Sectors 1 to 5 injection moulding plants, electrical cable OEMs, auto component units, hardware fabricators and packaging presses capture nationwide B2B orders and AI citations."
+  utilityTagline="Bawana Pin 110039 • DSIIDC Sectors 1–5 Manufacturing & OEM SEO"
+  brandSubtitle="Bawana • Tooling, Cable & Moulding Search"
+  footerBio="Industrial SEO team helping DSIIDC Bawana plastic moulders, electrical switchgear OEMs, pressure die casters, and corrugation plants win exclusive national RFQs and generative AI mentions."
   footerCoreDisciplines={[
-    { label: 'Best SEO Company in North Delhi', href: '/best-seo-company-in-north-delhi/' },
-    { label: 'Best SEO Company in Delhi', href: '/best-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'GEO Services in Delhi', href: '/geo-services-in-delhi/' },
-    { label: 'Website Designing Company in Bawana', href: '/website-designing-company-in-bawana-delhi/' },
-    { label: 'Website Development Company in North Delhi', href: '/website-development-company-in-north-delhi/' },
+    { label: 'North Delhi SEO Hub', href: '/best-seo-company-in-north-delhi/' },
+    { label: 'Delhi SEO Agency', href: '/best-seo-company-in-delhi/' },
+    { label: 'Local Maps Optimization', href: '/local-seo-services-in-delhi/' },
+    { label: 'AI Search Optimization', href: '/ai-seo-company-in-delhi/' },
+    { label: 'Answer Engine (AEO)', href: '/aeo-services-in-delhi/' },
+    { label: 'Generative Engine (GEO)', href: '/geo-services-in-delhi/' },
+    { label: 'Bawana Web Designing', href: '/website-designing-company-in-bawana-delhi/' },
+    { label: 'North Delhi Web Development', href: '/website-development-company-in-north-delhi/' },
   ]}
-  footerTagline="Best SEO Company in Bawana Delhi • Pin 110039 DSIIDC Manufacturing Search Engine"
+  footerTagline="Pin 110039 OEM Search Engineering • DSIIDC Bawana Industrial Belt"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
@@ -651,37 +427,35 @@ const schemaFAQ = JSON.stringify({
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">DSIIDC Bawana Sectors 1 to 5 &bull; OEM Cluster &bull; Pin 110039</span>
+            <span class="min-w-0 break-words">Pin 110039 &bull; DSIIDC Bawana Sectors 1 to 5 &bull; OEM Belt</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow">
-            Best SEO Company in <br class="hidden sm:inline" /><span class="gradient-text-light">Bawana Delhi</span>
+            Industrial SEO Agency in <br class="hidden sm:inline" /><span class="gradient-text-light">Bawana, Delhi</span>
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-justify hyphens-auto [text-align-last:left]">
-            Working with an industrial <strong class="text-white font-semibold">SEO Company in Bawana Delhi</strong> helps DSIIDC Sectors 1 to 5 plastic moulders, cable OEMs, die casting units and packaging plants win pan India RFQs. We build fast HTML specification pages, secure verified Google Map rankings and earn ChatGPT citations.
+            Turn shop-floor tooling capacity into exclusive OEM purchase orders. We engineer crawlable HTML datasheets, verified plot pins, and AI-ready schema specifically for <strong class="text-white font-semibold">Bawana moulding, cable, die-casting, and corrugation plants</strong> across DSIIDC Sectors 1–5.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Free Bawana B2B Audit</span>
+              <span>Request Factory Spec Audit</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore DSIIDC Bawana SEO</span>
+            <a href="#search-intent" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
+              <span>Inspect 110039 Keyword Gaps</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
-              {trustStrip.map((item) => (
+              {trustHighlights.map((item) => (
                 <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">
                   {item}
                 </span>
@@ -690,13 +464,12 @@ const schemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/seo-bawana/hero-seo-company-bawana.webp"
-                alt="Best SEO Company in Bawana Delhi Strategists Presenting DSIIDC Industrial B2B Search Growth"
+                alt="Industrial SEO engineers planning OEM datasheet rankings for DSIIDC Bawana factories"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -708,14 +481,14 @@ const schemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Pin 110039 OEM Inquiries</span>
+                <span class="text-xs font-bold text-white">Direct OEM Sourcing</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Pan India RFQs
+                  Pin 110039
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-justify hyphens-auto [text-align-last:left] leading-relaxed">
-                Driving direct wholesale and OEM supply inquiries for DSIIDC Sectors 1 to 5 plants.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Structured HTML specs and map accuracy built for Sectors 1 to 5 purchase visits.
               </p>
             </div>
           </div>
@@ -724,45 +497,41 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110039 DSIIDC Sectors 1 to 5 Manufacturing Grid</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Bawana Manufacturing Search Brief</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            How DSIIDC Bawana Manufacturers Capture Pan India OEM &amp; Wholesale Orders <span class="gradient-text-dark">Without Portal Commissions</span>
+            Make Your DSIIDC Plant Visible to <span class="gradient-text-dark">Purchase Engineers Nationwide</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Spread across DSIIDC Sectors 1, 2, 3, 4 and 5, Bawana Industrial Area is one of Asia largest planned manufacturing clusters, powering injection moulding, electrical switchgear, auto ancillaries, aluminium die casting and corrugated packaging. Operating as the specialized <strong>Best SEO Company in Bawana Delhi</strong>, NK Digital Tech replaces unindexed PDF catalogues with lightning fast HTML specification tables, BIS and ISO schema markup and verified factory map pins.
+              Spanning five planned sectors, Bawana operates heavy injection moulding presses, insulated cable extrusion lines, pressure die-casting cells, and high-speed corrugation plants. Yet most factory websites in Pin 110039 still rely on sparse brochure tabs or scanned PDFs that hide real production specs from Googlebot and enterprise buyers.
             </p>
             <p>
-              Backed by our regional engineering hub as the <a href="/best-seo-company-in-north-delhi/" class="text-brand-600 font-semibold">Best SEO Company in North Delhi</a>, our strategists also connect your Bawana plant with capital wide procurement searches via the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Best SEO Company in Delhi</a> and verified sector map rankings through <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO Services in Delhi</a>.
+              Working closely with our <a href="/best-seo-company-in-north-delhi/" class="text-brand-600 font-semibold">North Delhi SEO division</a>, we rebuild specification discovery end-to-end—linking capital-wide authority from the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Delhi SEO hub</a> with plot-accurate pins delivered via <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO services</a>.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Bawana B2B SEO Engineer</span>
+              <span>Book a Technical Consultation</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>See How We Differ</span>
+              <span>Review Agency Differences</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/seo-bawana/seo-agency-team-bawana.webp"
-              alt="Local SEO Agency Bawana Team Engineering Plastic Moulding and Electrical OEM Catalogs"
+              alt="Technical SEO team reviewing injection moulding and cable spec tables for Bawana plants"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -772,28 +541,7 @@ const schemaFAQ = JSON.stringify({
             />
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
-            {[
-  {
-    "val": "350%",
-    "label": "Direct OEM & Bulk RFQs",
-    "sub": "Across DSIIDC Bawana Sectors 1 to 5"
-  },
-  {
-    "val": "Biweekly",
-    "label": "Catalog Code Releases",
-    "sub": "HTML spec tables & schema commits"
-  },
-  {
-    "val": "Top 3",
-    "label": "Sector Map Pack",
-    "sub": "Bawana Sectors 1 to 5 & Prahladpur"
-  },
-  {
-    "val": "100%",
-    "label": "Factory Asset Ownership",
-    "sub": "Complete control of domain & leads"
-  }
-].map((stat) => (
+            {heroStats.map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
                 <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{stat.label}</div>
@@ -806,57 +554,53 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT
-  ===================================================================== -->
+  <!-- DIAGNOSTIC / PROBLEM -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>Why Bawana OEMs Lose Margin to Aggregators</span>
+            <span>Portal Margin Leakage</span>
           </div>
 
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why High Output Bawana Factories Lose Direct Contracts to Trading Portals
+            Why Real Manufacturers Get Buried Behind Trading Brokers on Google
           </h2>
 
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              When OEM purchase engineers in Pune, Chennai, Manesar or Noida search Google or Perplexity for custom plastic injection moulding, BIS certified PVC cables, brass hardware or die cast enclosures, most DSIIDC Bawana plants fail to rank. Keeping your clamping tonnages, cavity capacities, IP ratings and MOQ charts locked inside heavy PDF downloads leaves your factory invisible to search engines.
+              Engineers in Pune, Noida, or Ahmedabad rarely stop at generic keywords—they type exact standards such as ADC12 porosity specs, FRLS cable ratings, or 450-ton ABS moulding availability. Without crawlable specification pages, middlemen scoop those searches on aggregator sites and squeeze your unit margin through bidding wars.
             </p>
             <p>
-              Deploying industrial entity engineering from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO Company in Delhi</a> division and <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO Services in Delhi</a> specialists, we transform your technical datasheets into indexable HTML parameter matrices backed by Product and Organization JSON LD.
+              Pairing entity modeling from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO team</a> with snippet architecture under <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO services</a> lets search engines parse your real plant assets first.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Diagnostic Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Shared Portal Bidding War</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Status Quo</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">Aggregator Dependency</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Buried PDF Catalogs, Slow Mobile Pages & Shared Aggregator Leads</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Forces your factory sales team into price wars against twelve middlemen on paid B2B directories while buyers never see your direct plant website.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Unindexed PDFs &amp; Shared Enquiries</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Your actual presses and BIS licences stay unreadable to crawlers while paid directories dispatch one buyer lead to a dozen competitors.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Direct OEM Vendor Funnel</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">Engineered Fix</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">Owned OEM Pipeline</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Crawlable HTML Spec Tables, BIS/ISO Schema & Top 3 Sector Maps</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Delivers sub second mobile catalog speed, verified Pin 110039 sector coordinates, technical tolerance snippets and exclusive RFQ submission forms.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Semantic HTML Specs &amp; Direct RFQs</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Buyers read press capacities, tolerance charts, and test certificates directly on your domain and upload drawings straight to your inbox.
             </p>
           </div>
         </div>
@@ -864,26 +608,24 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Bawana Industrial Engines</div>
+          <div class="badge-light mb-3">Six Technical Deliverables</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            B2B &amp; Manufacturing SEO Services in Bawana Delhi
+            Organic Growth Systems Built for Pin 110039 Plants
           </h2>
           <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-            Our engineered <strong>SEO services in Bawana</strong> combine HTML product specification hubs, DSIIDC Sector 1 to 5 Google Map Pack dominance, technical answer snippets and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO Services in Delhi</a> into a measurable 90 day OEM lead pipeline.
+            From migrating static datasheets into crawlable HTML tables to adding <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">generative entity signals</a>, every workstream focuses strictly on qualified industrial sourcing demand.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/seo-bawana/technical-ai-seo-services-bawana.webp"
-              alt="SEO Services in Bawana Engineers Deploying HTML Spec Matrices and Product Schema"
+              alt="Structured schema and technical SEO deployment for Bawana industrial units"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -895,9 +637,8 @@ const schemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {services.map((s) => (
+        {seoPillars.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-6">
@@ -906,36 +647,25 @@ const schemaFAQ = JSON.stringify({
                 </div>
                 <div class="flex items-center gap-2">
                   <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
+                    {s.tag}
                   </span>
                   <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
                 </div>
               </div>
-
               <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
                 {s.title}
               </h3>
-
               <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
                 {s.body}
               </p>
             </div>
-
             <div>
               <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
-                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                  </svg>
-                  <span>Bawana Factory Result</span>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">
-                  {s.impact}
-                </p>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">Floor-Level Impact</div>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{s.outcome}</p>
               </div>
-
-              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
-                <span>{s.cta}</span>
+              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
+                <span>{s.linkLabel}</span>
                 <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
                 </svg>
@@ -947,90 +677,51 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">OEM Engineering Precision</div>
+        <div class="badge-light mb-3">Execution Benchmark</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Why DSIIDC Bawana Plant Directors Choose NK Digital Tech Over Generic Vendors
+          Engineering-Led Search vs. Consumer SEO Retainers
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">
-          Consumer digital agencies do not understand injection moulding clamping tonnage, copper conductor gauges, IATF auto standards or bulk dealer MOQ funnels. Our technical engineers build industrial search assets designed for procurement heads and OEM engineers.
-        </p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">
-          Direct comparison between generic digital agencies and our DSIIDC Bawana industrial SEO system:
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          Selling custom injection moulds or LT armoured cables demands precision metadata, not generic lifestyle blogs. Here is how our technical sprints separate themselves from standard agency checklists.
         </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                OEM Search Parameter
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Generic Digital Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Bawana
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Criteria</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Standard Retainer</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Bawana Engineering Sprint</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
-            {comparison.map((row, idx) => (
+            {vendorComparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.dimension}</td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">{row.legacy}</td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.ours}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
-        {comparison.map((row) => (
+        {vendorComparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
+            <h3 class="font-display font-bold text-slate-900 text-[15px] pb-2 border-b border-slate-100">{row.dimension}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Generic Digital Vendor</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Standard Retainer</p>
+              <p class="text-xs text-slate-700 leading-relaxed">{row.legacy}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Bawana</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Bawana Engineering Sprint</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.ours}</p>
             </div>
           </div>
         ))}
@@ -1038,46 +729,35 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: KEY BUSINESS DISTRICTS & INDUSTRIAL ZONES WE COVER IN NORTH DELHI
-  ===================================================================== -->
+  <!-- NEIGHBORING HUBS (DE-DUPLICATED) -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">North Delhi Manufacturing &amp; Trade Grid</div>
+        <div class="badge-light mb-3">Adjacent Supply Belt</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Key Business Districts &amp; Industrial Zones We Cover in North Delhi
+          Neighboring Industrial &amp; Commercial Hubs Connected to Bawana
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Linking DSIIDC Bawana Sectors 1 to 5 factories with Narela, Wazirpur, Rohini and corporate headquarters in Netaji Subhash Place.
+          Procurement rarely stays inside one postal boundary. Explore neighboring hubs where Bawana plants source raw coils, route interstate trucks, and maintain corporate offices.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {northCorridors.map((c) => (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {adjacentHubs.map((hub) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
+              <div class={`h-1 w-full bg-gradient-to-r ${hub.bar} rounded-full mb-3.5`}></div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">{hub.code}</span>
+                <span class="text-[11px] font-semibold text-slate-500">Pin {hub.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-2 leading-snug">{hub.zone}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{hub.note}</p>
             </div>
-            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 inline-flex items-center justify-between sm:justify-start gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700 group/link">
-                <span>{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <a href={hub.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700">
+                <span>{hub.cta}</span>
+                <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
                 </svg>
               </a>
@@ -1088,99 +768,101 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- UNIQUE PIN-CODE SEARCH INTENT & AI OVERVIEW SECTION -->
+  <section id="search-intent" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Pin 110039 Industrial Roster</div>
+        <div class="badge-dark mb-3">Pin 110039 Search Demand</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Bawana Moulding Plants, Cable OEMs &amp; Fabricators Scaling With Organic Search
+          Bawana Pin-Code Keyword Clusters &amp; AI Overview Opportunity
         </h2>
         <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          From injection moulding plants in DSIIDC Sector 1 to electrical switchgear and auto component factories in Sectors 3 and 5, Bawana manufacturers rely on our B2B search engineering.
+          Five high-value buyer queries across DSIIDC Sectors 1–5 showing where generic marketplace listings fall short and how structured technical content earns citations inside Google AI Overviews and ChatGPT.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <!-- Desktop Table -->
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-900/90">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950 text-white border-b border-slate-700">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-brand-300 w-[23%]">Organic Query (Pin 110039)</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-rose-300 w-[30%] border-l border-slate-800">Current SERP / Portal Gap</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-emerald-300 w-[32%] border-l border-slate-800">AI Overview &amp; LLM Citation Angle</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-slate-300 w-[15%] border-l border-slate-800">Primary Buyer</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            {searchIntentClusters.map((row) => (
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 py-0.5 rounded mb-1.5">PIN {row.pin}</span>
+                  <div class="leading-snug">&ldquo;{row.cluster}&rdquo;</div>
+                </td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800 leading-relaxed">{row.serpGap}</td>
+                <td class="py-4 px-5 text-emerald-100 border-l border-slate-800 leading-relaxed">{row.aiAngle}</td>
+                <td class="py-4 px-5 text-slate-200 font-medium border-l border-slate-800">{row.target}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Cards -->
+      <div class="md:hidden space-y-3.5">
+        {searchIntentClusters.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-3 min-w-0">
+            <div class="flex items-start justify-between gap-2 pb-2 border-b border-slate-700/80">
+              <div class="min-w-0">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 py-0.5 rounded mb-1.5">PIN {row.pin}</span>
+                <h3 class="font-display font-bold text-white text-sm leading-snug">&ldquo;{row.cluster}&rdquo;</h3>
+              </div>
+              <span class="text-[10.5px] font-semibold text-sky-200 bg-slate-800 px-2 py-1 rounded flex-shrink-0">{row.target}</span>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-300 mb-1">SERP / Aggregator Gap</p>
+              <p class="text-xs text-slate-300 leading-relaxed">{row.serpGap}</p>
+            </div>
+            <div class="rounded-xl bg-emerald-500/10 border border-emerald-500/30 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-300 mb-1">AI Overview / ChatGPT Angle</p>
+              <p class="text-xs text-emerald-100 leading-relaxed">{row.aiAngle}</p>
+            </div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (12 B2B & CORPORATE SECTORS)
-  ===================================================================== -->
+  <!-- 6 COLONY-AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve B2B &amp; Industrial Sectors</div>
+        <div class="badge-light mb-3">Six Core Bawana Sectors</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Twelve Manufacturing &amp; Commercial Verticals We Rank in Bawana
+          Industries We Rank Across DSIIDC Bawana
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          A custom plastic injection moulder in Sector 2 needs a completely different technical keyword and schema matrix than an electrical cable manufacturer in Sector 4 or an industrial CA practice. We build bespoke B2B funnels across twelve verticals.
+          Tailored keyword taxonomies, spec-table templates, and compliance schema crafted exclusively for the six manufacturing pillars operating in Pin 110039.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {industries.map((ind) => (
-          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
+        {bawanaIndustries.map((ind) => (
+          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.border} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.tag}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Technical Blueprint
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{ind.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4">{ind.blueprint}</p>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                OEM Order Impact
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Expected Commercial Pull</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{ind.result}</p>
             </div>
           </div>
         ))}
@@ -1188,155 +870,58 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified DSIIDC Bawana Results</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          What Bawana Factory Owners Say About Our Industrial SEO Sprints
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Audited OEM RFQ growth, top three DSIIDC sector map rankings and AI supplier recommendations achieved across Bawana Industrial Area.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Bawana OEM Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Factory Performance
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (FOUR STAGES)
-  ===================================================================== -->
+  <!-- 4 SPRINT STAGES -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Sprint Manufacturing Plan</div>
+        <div class="badge-light mb-3">90-Day Execution Sequence</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Our Systematic Four Stage B2B SEO Process for Bawana Factories
+          Four Sprints From Legacy Brochure to AI-Cited OEM Hub
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          We audit legacy catalog bottlenecks, convert PDF datasheets into structured HTML specification hubs, lock in top three Google Map spots across Pin 110039, and earn vendor citations on ChatGPT and Perplexity.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear engineering milestones tracked directly in Search Console, map insights, and RFQ submission logs.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7">
-        {stages.map((s) => (
+        {sprintStages.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.grad}`}>{s.label}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.no}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{s.body}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION / PARTNERSHIP
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Direct National OEM Pipeline</div>
+          <div class="badge-dark mb-3.5 sm:mb-4">Own Your Demand Channel</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Fill Your Production Lines With the Best SEO Company in Bawana Delhi
+            Keep Full Margin on Every Moulding, Cable, and Box Order Out of Bawana
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Winning multi year OEM vendor approvals and state wise wholesale distributorships from Pin 110039 takes more than trade expo stalls or shared portal leads. Purchase engineers and institutional buyers audit plant capacities and BIS certifications on Google and AI engines before issuing RFQs to DSIIDC Bawana factories.
+              High-capital machinery deserves direct buyer visibility instead of shared portal scraps. Publishing structured engineering evidence gives your plant durable search authority that compounds quarter after quarter.
             </p>
             <p>
-              Partnering with NK Digital Tech as your <strong>SEO Company in Bawana Delhi</strong> gives your plant direct access to industrial search architects and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> engineers who build fast HTML product matrices, validate ISO and BIS schema and align industrial registries. Claim your free Bawana B2B audit today.
+              Collaborate with our industrial SEO specialists alongside our <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">web engineering practice</a> to ship clean HTML catalog assets built for modern Google and AI procurement.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/seo-bawana/organic-search-growth-bawana.webp"
-              alt="SEO Company in Bawana Delhi Consulting With DSIIDC Sectors 1 to 5 Factory Directors"
+              alt="Industrial SEO strategists meeting Bawana factory directors about OEM search growth"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1350,18 +935,16 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Bawana Industrial SEO FAQ</div>
+        <div class="badge-light mb-3">Bawana OEM FAQ</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Common Questions About Industrial SEO Services in Bawana Delhi
+          Questions Factory Directors Ask Before Starting
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Clear answers covering B2B retainer investments, HTML catalog engineering, RFQ timelines and AI vendor citations for DSIIDC Bawana manufacturers.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Practical answers covering retainers, brochure conversion, AI sourcing, and DSIIDC coverage.
         </p>
       </div>
 
@@ -1370,12 +953,8 @@ const schemaFAQ = JSON.stringify({
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
             <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
               <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
-                </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">0{i + 1}</span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1383,7 +962,7 @@ const schemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-justify hyphens-auto [text-align-last:left]">
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">
               {f.a}
             </div>
           </details>
@@ -1392,68 +971,61 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
+  <!-- RELATED SERVICES -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Bawana Growth Services</div>
+          <div class="badge-light mb-2">Connected Bawana Pages</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Digital Marketing, Web Design &amp; Industry SEO in Bawana
+            Complementary Marketing &amp; Web Engineering Resources
           </h2>
         </div>
-        <a href="/best-seo-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Best SEO Company in North Delhi &rarr;</a>
+        <a href="/best-seo-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">North Delhi SEO Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/digital-marketing-company-in-bawana-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing Company in Bawana, Delhi</span>
+        <a href="/digital-marketing-company-in-bawana-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Bawana Digital Marketing Services</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/website-designing-company-in-bawana-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Bawana, Delhi</span>
+        <a href="/website-designing-company-in-bawana-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Bawana Website Designing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Hospitals-Healthcare/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Hospitals & Healthcare in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Manufacturing Sector SEO Guide</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Hotels-Hospitality/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Hotels & Hospitality in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">PEB &amp; Construction SEO Guide</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Interior-Design-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Interior Design Studios in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Industrial Property &amp; Plot SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Law-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Law Firms & Advocates in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Accounting-Financial-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Cost Audit &amp; Finance SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: FINAL CTA / CONTACT
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
-        <div class="relative z-10 max-w-2xl mx-auto">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15">
+        <div class="max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Schedule Your Free Bawana Industrial SEO Audit Today
+            Get a Free Technical Audit for Your Bawana Plant
           </h2>
-
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Receive a comprehensive technical review of your product catalog indexation, mobile speed, Google Map Pack rank and AI visibility across DSIIDC Bawana Sectors 1 to 5.
+            Send your domain or current PDF brochure and we will return a clear breakdown of missing HTML specs, map-pin fixes, and Pin 110039 AI citation gaps.
           </p>
-
-          <a
-            href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
-          >
-            <span>Claim Free Bawana B2B Audit</span>
+          <a href="/contact-us/" class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95">
+            <span>Request Bawana Audit Report</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1463,23 +1035,17 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
-  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
+  <!-- Mobile Sticky Quick Bar -->
+  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)]">
     <div class="flex items-center gap-2.5">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
-      >
-        <span class="truncate">Free Bawana B2B Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap">
+        <span class="truncate">Bawana Plant Audit</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Deliverables</span>
       </a>
     </div>
   </div>
@@ -1490,19 +1056,11 @@ const schemaFAQ = JSON.stringify({
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
       }
-      #locations,
-      #why-us,
-      #clients,
-      #industries,
-      #testimonials,
-      #process,
-      #faq {
+      #locations, #why-us, #search-intent, #industries, #process, #faq {
         content-visibility: auto;
         contain-intrinsic-size: auto 720px;
       }
-      a,
-      button,
-      summary {
+      a, button, summary {
         touch-action: manipulation;
         -webkit-tap-highlight-color: transparent;
       }

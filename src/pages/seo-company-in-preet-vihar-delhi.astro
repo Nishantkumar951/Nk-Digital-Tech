@@ -3,520 +3,346 @@ import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
 const pageTitle = 'Best SEO Company in Preet Vihar Delhi | NK Digital Tech';
-const pageDescription = 'SEO Company in Preet Vihar, Delhi offering keyword research, on page SEO, Google Maps ranking, local content writing and AI search optimization for daily calls.';
+const pageDescription = 'Technical, local Maps, and AI-ready SEO in Preet Vihar (110092) tailored for Vikas Marg showrooms, Metro Hospital diagnostics, dental/skin clinics, coaching, and car dealers.';
 const pageCanonical = 'https://www.nkdigitaltech.net/seo-company-in-preet-vihar-delhi/';
 
-const clients = [
+const pinKeywordClusters = [
   {
-    name: 'Vision',
-    sector: 'Optical & Lasik Consultation Chain',
-    region: 'Preet Vihar Block C & Vikas Marg',
-    logo: '/images/clients/vision.webp',
+    cluster: 'Dental & Skin Care',
+    pin: '110092',
+    query: 'dental implant specialist near preet vihar metro',
+    serpGap: 'Top slots dominated by aggregator listing cards lacking surgeon MDS credentials, CBCT details, or realistic crown pricing.',
+    aiAngle: 'Physician schema, author-reviewed recovery FAQs, and transparent implant brackets let AI Overviews quote your clinic verbatim.',
   },
   {
-    name: 'Aangan',
-    sector: 'Bridal Lehengas & Couture Studio',
-    region: 'Vikas Marg Flagship Stretch',
-    logo: '/images/clients/aangan.webp',
+    cluster: 'Diagnostics & Hospital Belt',
+    pin: '110092',
+    query: 'mri ct scan centre vikas marg preet vihar',
+    serpGap: 'Lab booking portals outrank standalone radiology units because local sites hide turnaround hours and NABL certification proofs.',
+    aiAngle: 'Structured MedicalTest tables covering prep rules, report delivery speed, and doctor referrals earn ChatGPT shortlist mentions.',
   },
   {
-    name: 'VP Infra',
-    sector: 'Luxury Builder Floor Redevelopment',
-    region: 'Swasthya Vihar & Gagan Vihar',
-    logo: '/images/clients/vp-infra.webp',
+    cluster: 'Vikas Marg Auto Dealers',
+    pin: '110092',
+    query: 'authorised car showroom preet vihar vikas marg',
+    serpGap: 'National classified sites intercept test-drive intent while dealer sites publish slow image carousels with thin stock URLs.',
+    aiAngle: 'Clean Vehicle inventory markup, on-road EMI explainers, and verified showroom hours trigger direct Gemini route cards.',
   },
   {
-    name: 'Propertyways',
-    sector: 'Showroom & Clinic Space Advisory',
-    region: 'Preet Vihar Community Centre',
-    logo: '/images/clients/propertyways.webp',
+    cluster: 'Exam Coaching Hubs',
+    pin: '110092',
+    query: 'neet jee commerce coaching preet vihar gate 2',
+    serpGap: 'Outdated PDF brochures mask batch timings, faculty ratios, and past East Delhi percentile records from search crawlers.',
+    aiAngle: 'HTML syllabus matrices, concise fee snippets, and Course schema position academies inside conversational parent comparisons.',
   },
   {
-    name: 'Creative Academy',
-    sector: 'CUET & Commerce Mentorship Wing',
-    region: 'Near Preet Vihar Metro Gate 2',
-    logo: '/images/clients/creative-academy.webp',
+    cluster: 'Flagship Retail Showrooms',
+    pin: '110092',
+    query: 'modular wardrobe bridal showroom vikas marg',
+    serpGap: 'Directory galleries show generic thumbnails with zero measurement specs, warranty terms, or private trial scheduling cues.',
+    aiAngle: 'Lightweight WebP lookbooks paired with Product offer ranges and store parking notes win zero-click map and AI recommendations.',
   },
 ];
 
 const services = [
   {
     num: '01',
-    category: 'High Ticket Page One',
+    category: 'Arterial Intent Architecture',
     icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>`,
     iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
     impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
     badgeColor: 'text-brand-600 bg-sky-100/80',
-    title: 'Procedure Silos & Technical SEO in Preet Vihar',
-    body: 'Operating as a detail driven SEO agency in Preet Vihar, we execute deep technical SEO in Preet Vihar by clearing render blocking scripts, structuring surgery, bridal and interior landing pages and earning page one Google positions.',
-    impact: 'Qualified OPD consultations and showroom appointments from Preet Vihar, Madhuban and Defence Enclave.',
-    cta: 'Website Development Company in Delhi',
+    title: 'Procedure & Showroom URL Engineering',
+    body: 'Rather than cramming ten departments onto one brochure URL, we map dedicated landing hubs for implant dentistry, dermatology lasers, diagnostic panels, coaching streams, and showroom categories—backed by crawl-clean canonicals and sub-two-second mobile delivery.',
+    impact: 'Captures commercial searches stretching from Swasthya Vihar and Gagan Vihar down the full Vikas Marg arterial belt.',
+    cta: 'Web Engineering Capabilities',
     href: '/website-development-company-in-delhi/',
   },
   {
     num: '02',
-    category: 'AI Specialist Citations',
+    category: 'Generative Citation Layer',
     icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
     iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
     impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
     badgeColor: 'text-accent-600 bg-violet-100/80',
-    title: 'ChatGPT, Perplexity & Gemini Recommendations',
-    body: 'Affluent families in Swasthya Vihar and Gagan Vihar ask AI engines which dental surgeon, eye specialist or interior studio has verified credentials. We format doctor bios, transparent tariff tables and JSON LD schema for direct AI citations.',
-    impact: 'Consistent brand mentions when upper middle class households shortlist trusted Vikas Marg specialists.',
-    cta: 'AI SEO Company in Delhi',
+    title: 'Answer-Engine Readiness & Entity Proof',
+    body: 'Households shortlisting a specialist near Metro Hospital increasingly prompt Perplexity, Gemini, or ChatGPT before calling reception. We supply llms.txt manifests, verifiable registration numbers, structured tariff summaries, and clinician-attributed guidance.',
+    impact: 'Elevates your brand name inside side-by-side AI recommendations across high-ticket East Delhi buyer prompts.',
+    cta: 'Explore AI Search Frameworks',
     href: '/ai-seo-company-in-delhi/',
   },
   {
     num: '03',
-    category: 'Vikas Marg Map Top 3',
+    category: 'Block-Level Map Precision',
     icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>`,
     iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
     impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
     badgeColor: 'text-emerald-700 bg-emerald-100/80',
-    title: 'Google Map Ranking Preet Vihar & Colony NAP',
-    body: 'Through specialised local SEO services in Preet Vihar, we sharpen Google Map ranking Preet Vihar performance with clean Block A to G address citations, clinical or showroom service menus and authentic patient and shopper review workflows.',
-    impact: 'Daily tap to call bookings and car route clicks along Vikas Marg and New Rajdhani Enclave.',
-    cta: 'Local SEO Services in Delhi',
+    title: 'Google Business Profile & PIN 110092 Signals',
+    body: 'Multiple clinics, coaching towers, and car outlets share identical street buildings in Blocks A through G. We untangle duplicate map pins, enforce exact suite-level NAP symmetry, deploy service-menu attributes, and script compliant review velocity workflows.',
+    impact: 'Lifts tap-to-call actions and driving-direction requests from Defence Enclave, Madhuban, and New Rajdhani Enclave.',
+    cta: 'View Local Maps Methodology',
     href: '/local-seo-services-in-delhi/',
   },
   {
     num: '04',
-    category: 'Treatment & Cost Snippets',
+    category: 'Zero-Click Snippet Capture',
     icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
     iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
     impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
     badgeColor: 'text-amber-700 bg-amber-100/80',
-    title: 'Direct Answer Summaries & Voice Search SEO',
-    body: 'We write concise 40 to 60 word clinical and design answers under question headings, add clear implant, aligner or per sq ft interior cost tables, and attach FAQPage markup so Google answer boxes quote your domain.',
-    impact: 'Immediate trust when families check consultation charges, recovery timelines and visiting hours.',
-    cta: 'AEO Services in Delhi',
+    title: 'Featured Snippets & Voice-Query Formatting',
+    body: 'Prospective patients and shoppers ask concrete questions—fasting hours before blood tests, root-canal downtime, valet availability, or test-drive booking documents. Crisp 45-word answer blocks paired with nested FAQPage JSON-LD claim prominent SERP real estate.',
+    impact: 'Builds immediate authority before competitors can intercept high-converting mobile question queries.',
+    cta: 'See AEO Architecture',
     href: '/aeo-services-in-delhi/',
   },
   {
     num: '05',
-    category: 'Clinical & Brand Authority',
+    category: 'Core Web Vitals & Media',
     icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
     iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
     impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
     badgeColor: 'text-indigo-700 bg-indigo-100/80',
-    title: 'Practitioner Entity Proof & Medical Directory Trust',
-    body: 'Generative engines cross check doctor qualifications, architectural registrations and brand reviews across reputable portals. We publish llms.txt files, author verified guides and clean Indian healthcare and lifestyle citations.',
-    impact: 'Strong placement inside comparison prompts across Gemini, ChatGPT and Google AI Overviews.',
-    cta: 'GEO Services in Delhi',
+    title: 'Image Payload Trimming & Crawl Efficiency',
+    body: 'High-resolution car brochures, before-after dermatology carousels, and showroom banners regularly bloat mobile LCP beyond five seconds. We convert galleries to sized WebP, prune unused JavaScript, fix redirect chains, and tighten internal link equity.',
+    impact: 'Higher mobile engagement scores, faster indexation of seasonal offers, and stronger Core Web Vitals standing.',
+    cta: 'Read GEO Positioning Guide',
     href: '/geo-services-in-delhi/',
   },
   {
     num: '06',
-    category: 'Showroom & Lookbook SEO',
+    category: 'Regional Trust Graph',
     icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>`,
     iconStyle: 'bg-cyan-50 border-cyan-200 text-cyan-700',
     impactStyle: 'bg-cyan-50/80 border-cyan-200/80 text-slate-800',
     badgeColor: 'text-cyan-700 bg-cyan-100/80',
-    title: 'Bridal Couture, Jewellery & Optical Store SEO',
-    body: 'As an experienced Vikas Marg SEO company, we structure designer bridal lookbooks, diamond collection categories, Product schema and private trial booking pages that attract wedding buyers from East Delhi and Ghaziabad.',
-    impact: 'Booked weekend showroom trials alongside pan India ecommerce orders for premium retail brands.',
-    cta: 'Best SEO Company in East Delhi',
+    title: 'Medical, Auto & Retail Authority Building',
+    body: 'Algorithm updates punish paid link networks while rewarding authentic third-party corroboration. We secure credible citations across Indian healthcare portals, automotive listings, education roundups, and local East Delhi editorial publications.',
+    impact: 'Durable authority resisting volatility while pulling qualified buyers beyond Preet Vihar into Ghaziabad and Noida.',
+    cta: 'East Delhi Hub Overview',
     href: '/best-seo-company-in-east-delhi/',
   },
 ];
 
 const comparison = [
   {
-    metric: 'Practitioner Handling Your Domain',
-    typical: 'Junior account coordinators paste generic text that ignores medical or luxury brand compliance',
-    nk: 'A senior SEO consultant in Preet Vihar directs your code speed, clinical or studio copy and map listings',
+    criteria: 'Sector Depth Along Vikas Marg',
+    conventional: 'Recycled citywide copy overlooking hospital-belt compliance, dealer inventory rules, or coaching calendars',
+    blueprint: 'Vertical-specific templates engineered for specialist clinics, diagnostic labs, showrooms, academies, and car dealers',
   },
   {
-    metric: 'Primary Growth Yardstick',
-    typical: 'Inflated impression charts for broad terms that never ring your clinic or showroom reception',
-    nk: 'Verified OPD appointment calls, bridal trial bookings, WhatsApp chats and Google Map route taps',
+    criteria: 'Execution Ownership',
+    conventional: 'Account coordinators relay PDF checklists while technical bottlenecks sit unresolved for months',
+    blueprint: 'Senior search engineers directly ship HTML refinements, JSON-LD deployments, and Google Business Profile fixes',
   },
   {
-    metric: 'AI Overview & ChatGPT Setup',
-    typical: 'Superficial 400 word blog posts with zero doctor credentials, cost tables or structured schema',
-    nk: 'Crisp 40 to 60 word expert answers, Physician and LocalBusiness JSON LD markup plus llms.txt files',
+    criteria: 'Performance Reporting',
+    conventional: 'Vanity impression screenshots disconnected from reception phone rings or showroom bookings',
+    blueprint: 'Call-click tracking, WhatsApp inquiry attribution, Search Console query deltas, and map-route logs reviewed fortnightly',
   },
   {
-    metric: 'High Resolution Mobile Speed',
-    typical: 'Uncompressed bridal photos and clinic sliders that stall for six seconds on smartphones',
-    nk: 'Next gen WebP media and fast HTML achieving green Core Web Vitals on mobile networks',
+    criteria: 'Generative Engine Visibility',
+    conventional: 'Keyword-stuffed blog filler stripped of verifiable pricing, credentials, or structured answer blocks',
+    blueprint: 'Entity-backed Q&A formatting, llms.txt discovery, and corroborated schema built for ChatGPT and AI Overviews',
   },
   {
-    metric: 'Local Colony Authority',
-    typical: 'Random foreign backlink directories that trigger ranking drops during Google core updates',
-    nk: 'Verified Indian medical, design and retail portals paired with Swasthya Vihar and Vikas Marg signals',
+    criteria: 'Backlink Hygiene',
+    conventional: 'Automated foreign blog-comment packages that erode domain trust during core ranking refreshes',
+    blueprint: 'Vetted Indian medical, automotive, education, and regional chamber citations paired with clean editorial outreach',
   },
   {
-    metric: 'Code & Profile Ownership',
-    typical: 'Agency holds your Google Business Profile or Search Console inside their own master account',
-    nk: 'You retain 100% primary owner access to your website, content, analytics and map listings',
+    criteria: 'Administrative Custody',
+    conventional: 'Agency holds master logins to Search Console, analytics containers, or map verification assets',
+    blueprint: 'Direct owner permissions stay permanently with your internal team from kick-off onward',
   },
 ];
 
-const eastCorridors = [
+const nearbyHubs = [
   {
-    hub: 'Area 01',
-    area: 'Laxmi Nagar',
-    focus: 'SEO Company in Laxmi Nagar',
-    pincode: 'Pin 110092',
-    desc: 'Home to premier CA, CS and CMA entrance institutes, tax consultancies and IT training centres. We rank fee structures, syllabus pages and local Google Business Profiles ahead of every exam admission cycle.',
-    cta: 'Best SEO Company in Laxmi Nagar Delhi',
-    href: '/seo-company-in-laxmi-nagar-delhi/',
-    accent: 'from-brand-500 to-sky-400',
-  },
-  {
-    hub: 'Area 02',
-    area: 'Preet Vihar',
-    focus: 'SEO Company in Preet Vihar',
-    pincode: 'Pin 110092',
-    desc: 'Lining the commercial Vikas Marg corridor, speciality eye and dental clinics, diagnostic labs, architectural practices and bridal flagships count on our search campaigns for high ticket consultations.',
-    cta: 'Best SEO Company in Preet Vihar Delhi',
-    href: '/seo-company-in-preet-vihar-delhi/',
-    accent: 'from-accent-500 to-violet-400',
-  },
-  {
-    hub: 'Area 03',
-    area: 'Mayur Vihar',
-    focus: 'SEO Company in Mayur Vihar',
-    pincode: 'Pin 110091',
-    desc: 'Covering Phases 1, 2 and 3, we help real estate consultants, diagnostic centres, preschools and aesthetic clinics win local three pack positions and inbound phone inquiries across dense residential pockets.',
-    cta: 'Best SEO Company in Mayur Vihar Delhi',
-    href: '/seo-company-in-mayur-vihar-delhi/',
-    accent: 'from-cyan-500 to-teal-400',
-  },
-  {
-    hub: 'Area 04',
-    area: 'Patparganj Industrial Area',
-    focus: 'SEO Company in Patparganj',
-    pincode: 'Pin 110092',
-    desc: 'We turn engineering catalogues and machinery specifications for packaging, electronics, printing and export units in FIE Patparganj into organic landing pages that pull verified commercial purchase orders.',
-    cta: 'Best SEO Company in Patparganj Delhi',
-    href: '/seo-company-in-patparganj-delhi/',
-    accent: 'from-emerald-500 to-green-400',
-  },
-  {
-    hub: 'Area 05',
-    area: 'Karkardooma',
-    focus: 'SEO Company in Karkardooma',
-    pincode: 'Pin 110092',
-    desc: 'Centered around Karkardooma District Courts and Community Centre, we position law chambers, corporate leasing advisories, commercial developers and financial consultants for targeted searches.',
-    cta: 'Best SEO Company in Karkardooma Delhi',
-    href: '/seo-company-in-karkardooma-delhi/',
-    accent: 'from-indigo-500 to-blue-400',
-  },
-  {
-    hub: 'Area 06',
-    area: 'Nirman Vihar',
-    focus: 'SEO Company in Nirman Vihar',
-    pincode: 'Pin 110092',
-    desc: 'Along the bustling V3S commercial stretch, we help high end jewellery showrooms, couture designers, wellness clinics and private consultancies win local footfall and premium walk in enquiries.',
-    cta: 'Best SEO Company in Nirman Vihar Delhi',
+    code: 'Adjacent 01',
+    name: 'Nirman Vihar',
+    pin: '110092',
+    summary: 'Immediate western neighbour anchoring V3S Mall retail traffic, CA firms, salons, and orthopaedic clinics along the same Blue Line stretch.',
+    linkLabel: 'Nirman Vihar Search Hub',
     href: '/seo-company-in-nirman-vihar-delhi/',
-    accent: 'from-violet-500 to-purple-400',
+    bar: 'from-violet-500 to-purple-400',
   },
   {
-    hub: 'Area 07',
-    area: 'Shakarpur',
-    focus: 'SEO Company in Shakarpur',
-    pincode: 'Pin 110092',
-    desc: 'Bordering Laxmi Nagar, we structure fast mobile pages and local citations for government exam academies, computer training schools, legal documentation offices and accounting practices.',
-    cta: 'Best SEO Company in Shakarpur Delhi',
-    href: '/seo-company-in-shakarpur-delhi/',
-    accent: 'from-amber-500 to-orange-400',
+    code: 'Adjacent 02',
+    name: 'Laxmi Nagar',
+    pin: '110092',
+    summary: 'Dense student and commerce coaching ecosystem feeding Preet Vihar admission searches and professional tax advisories.',
+    linkLabel: 'Laxmi Nagar Search Hub',
+    href: '/seo-company-in-laxmi-nagar-delhi/',
+    bar: 'from-brand-500 to-sky-400',
   },
   {
-    hub: 'Area 08',
-    area: 'IP Extension',
-    focus: 'SEO Company in IP Extension',
-    pincode: 'Pin 110092',
-    desc: 'Surrounded by large group housing societies, our search campaigns build top map placement for family dental clinics, pathology labs, interior studios and property dealers across Patparganj.',
-    cta: 'Best SEO Company in IP Extension Delhi',
-    href: '/seo-company-in-ip-extension-delhi/',
-    accent: 'from-teal-500 to-emerald-400',
+    code: 'Adjacent 03',
+    name: 'Karkardooma',
+    pin: '110092',
+    summary: 'Judicial and corporate community centre driving cross-referrals for advocates, diagnostic centres, and upscale dining.',
+    linkLabel: 'Karkardooma Search Hub',
+    href: '/seo-company-in-karkardooma-delhi/',
+    bar: 'from-indigo-500 to-blue-400',
   },
   {
-    hub: 'Area 09',
-    area: 'Gandhi Nagar',
-    focus: 'SEO Company in Gandhi Nagar',
-    pincode: 'Pin 110031',
-    desc: 'In Asia’s largest readymade garment and textile wholesale market, we build B2B discovery systems for apparel manufacturers, fabric suppliers and bulk traders seeking buyers across India.',
-    cta: 'Best SEO Company in Gandhi Nagar Delhi',
-    href: '/seo-company-in-gandhi-nagar-delhi/',
-    accent: 'from-rose-500 to-pink-400',
-  },
-  {
-    hub: 'Area 10',
-    area: 'Krishna Nagar',
-    focus: 'SEO Company in Krishna Nagar',
-    pincode: 'Pin 110051',
-    desc: 'Focusing on the high footfall Lal Quarter retail hub, we drive shoppers and phone calls to ethnic apparel stores, optical retail chains, jewellery studios and specialist clinics.',
-    cta: 'Best SEO Company in Krishna Nagar Delhi',
-    href: '/seo-company-in-krishna-nagar-delhi/',
-    accent: 'from-sky-500 to-cyan-400',
-  },
-  {
-    hub: 'Area 11',
-    area: 'Vivek Vihar',
-    focus: 'SEO Company in Vivek Vihar',
-    pincode: 'Pin 110095',
-    desc: 'For elite builder floor promoters, chartered accountancy firms, private aesthetic centres and interior designers, we deliver selective search visibility matched to high net worth clients.',
-    cta: 'Best SEO Company in Vivek Vihar Delhi',
+    code: 'Adjacent 04',
+    name: 'Vivek Vihar',
+    pin: '110095',
+    summary: 'Affluent kothi residential pocket supplying high-ticket aesthetic, interior, and luxury automobile showroom visitors.',
+    linkLabel: 'Vivek Vihar Search Hub',
     href: '/seo-company-in-vivek-vihar-delhi/',
-    accent: 'from-blue-500 to-indigo-400',
+    bar: 'from-cyan-500 to-teal-400',
   },
   {
-    hub: 'Area 12',
-    area: 'Shahdara & Jhilmil',
-    focus: 'SEO Company in Shahdara',
-    pincode: 'Pin 110032',
-    desc: 'Targeting Jhilmil Industrial Area and Shahdara commercial belts, we generate inbound corporate leads for cable makers, metal engineering plants, wholesale distributors and trading firms.',
-    cta: 'Best SEO Company in Shahdara Delhi',
-    href: '/seo-company-in-shahdara-delhi/',
-    accent: 'from-fuchsia-500 to-rose-400',
+    code: 'Adjacent 05',
+    name: 'Krishna Nagar',
+    pin: '110051',
+    summary: 'Historic Lal Quarter shopping hub overlapping on bridal jewellery, optical frames, and specialist outpatient demand.',
+    linkLabel: 'Krishna Nagar Search Hub',
+    href: '/seo-company-in-krishna-nagar-delhi/',
+    bar: 'from-emerald-500 to-green-400',
+  },
+  {
+    code: 'Adjacent 06',
+    name: 'IP Extension',
+    pin: '110092',
+    summary: 'Group-housing belt across Patparganj Road where residents routinely search toward Vikas Marg for tertiary care and showrooms.',
+    linkLabel: 'IP Extension Search Hub',
+    href: '/seo-company-in-ip-extension-delhi/',
+    bar: 'from-amber-500 to-orange-400',
   },
 ];
 
 const industries = [
   {
-    sector: 'Dental & Eye Clinic SEO',
-    title: 'Speciality Clinics & Diagnostics',
-    focus: 'Our dedicated clinic SEO in Preet Vihar builds clinician reviewed procedure pages, Physician schema and top three map profiles for dental implant centres, eye surgeons, IVF units and skin clinics.',
-    outcome: 'Steady daily OPD phone calls, diagnostic bookings and high value treatment consultations.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>`,
-    accentBorder: 'border-t-red-500',
-    iconBg: 'bg-red-50 text-red-600 border-red-200',
-  },
-  {
-    sector: 'Couture & Jewellery SEO',
-    title: 'Bridal Showrooms & Fine Jewellers',
-    focus: 'We optimise bridal lehenga collections, polki and diamond catalogues, Product schema and store map listings along Vikas Marg so wedding families from Delhi and Western UP book trials directly.',
-    outcome: 'Busy weekend bridal trial calendars alongside high order value online enquiries.',
+    tag: 'Retail Flagships',
+    title: 'Vikas Marg Showrooms & Lifestyle Stores',
+    focus: 'Multi-storey bridal couture, home furnishings, electronics, and luxury sanitaryware outlets along main Vikas Marg need crisp category taxonomies, Product schema, and instant store-directions signals.',
+    outcome: 'Stronger weekend showroom appointments and reduced reliance on high-burn social boost ads.',
     icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>`,
     accentBorder: 'border-t-pink-500',
     iconBg: 'bg-pink-50 text-pink-600 border-pink-200',
   },
   {
-    sector: 'Architecture & Turnkey SEO',
-    title: 'Interior Studios & Architects',
-    focus: 'We create fast loading portfolio galleries, per square foot turnkey renovation guides and local map visibility for architects redesigning kothis in Gagan Vihar, Swasthya Vihar and Madhuban.',
-    outcome: 'Qualified residential renovation consultations and commercial showroom interior projects.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>`,
-    accentBorder: 'border-t-amber-500',
-    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
+    tag: 'Tertiary Care Belt',
+    title: 'Hospitals & Diagnostic Imaging Labs',
+    focus: 'Practices surrounding the Metro Hospital corridor compete directly against aggregators for MRI, CT, ECG, cardiology, and preventive health checkup queries. We structure NABL proofs, panel preparation FAQs, and doctor directory pages.',
+    outcome: 'Higher direct OPD bookings and faster lab slot utilisation without middleman commissions.',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>`,
+    accentBorder: 'border-t-red-500',
+    iconBg: 'bg-red-50 text-red-600 border-red-200',
   },
   {
-    sector: 'Luxury Builder Floor SEO',
-    title: 'Real Estate & Kothi Redevelopment',
-    focus: 'We rank independent floor builders and property consultants handling 3 BHK and 4 BHK luxury floors across Preet Vihar, Defence Enclave, New Rajdhani Enclave and Bharti Artist Colony.',
-    outcome: 'Direct HNI buyer phone calls, weekend site walkthroughs and joint venture plot leads.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>`,
-    accentBorder: 'border-t-brand-500',
-    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
-  },
-  {
-    sector: 'Laser & Aesthetic SEO',
-    title: 'Dermatology, Hair & Makeup Studios',
-    focus: 'We structure dermatologist reviewed skin and hair restoration pages, bridal makeup packages and verified review signals for luxury wellness studios in Preet Vihar Block C and F.',
-    outcome: 'Consistent high margin aesthetic session bookings and wedding season makeup contracts.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>`,
+    tag: 'Elective Healthcare',
+    title: 'Dental Implant & Dermatology Clinics',
+    focus: 'Clear aligners, full-mouth implants, laser hair removal, and acne-scar protocols demand E-E-A-T rigor. We craft clinician-verified treatment hubs, recovery timelines, and authentic patient review workflows across Blocks A to G.',
+    outcome: 'Consistent high-margin procedure consultations from Swasthya Vihar, Madhuban, and Preet Vihar families.',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>`,
     accentBorder: 'border-t-purple-500',
     iconBg: 'bg-purple-50 text-purple-600 border-purple-200',
   },
   {
-    sector: 'Wealth & Tax Advisory SEO',
-    title: 'CA Firms & Portfolio Advisors',
-    focus: 'We write clear NRI taxation, business audit, estate planning and mutual fund advisory pages for Chartered Accountants and wealth planners in Preet Vihar Community Centre.',
-    outcome: 'Long term retainers from business families, doctors and showroom owners in East Delhi.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>`,
-    accentBorder: 'border-t-rose-500',
-    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
-  },
-  {
-    sector: 'Optical & Hearing Care SEO',
-    title: 'Eyewear Chains & Audiology Clinics',
-    focus: 'We rank progressive lens boutiques, pediatric myopia clinics and digital hearing aid centres along Vikas Marg with clear brand catalogues and instant test booking funnels.',
-    outcome: 'Daily family walk ins and higher conversion on premium lens and hearing aid fittings.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
-    accentBorder: 'border-t-teal-500',
-    iconBg: 'bg-teal-50 text-teal-700 border-teal-200',
-  },
-  {
-    sector: 'Civil & Matrimonial Law SEO',
-    title: 'Advocates & Legal Chambers',
-    focus: 'Located five minutes from Karkardooma Courts, Preet Vihar houses senior legal chambers. We publish Bar Council compliant property dispute, arbitration and family law pages.',
-    outcome: 'Verified chamber consultation calls from residents and business owners across Pin 110092.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>`,
-    accentBorder: 'border-t-accent-500',
-    iconBg: 'bg-violet-50 text-accent-600 border-violet-200',
-  },
-  {
-    sector: 'Fine Dining & Cafe SEO',
-    title: 'Restaurants, Bakeries & Lounges',
-    focus: 'We boost Google Map pack visibility, menu schema and private party reservation pages for family restaurants, speciality coffee houses and custom cake studios in Preet Vihar.',
-    outcome: 'Higher direct table bookings, kitty party reservations and zero commission takeaway calls.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg>`,
-    accentBorder: 'border-t-orange-500',
-    iconBg: 'bg-orange-50 text-orange-600 border-orange-200',
-  },
-  {
-    sector: 'Boutique Education SEO',
-    title: 'CUET, IELTS & Preschool Centres',
-    focus: 'We rank selective small batch NEET, JEE, CUET, study abroad and Montessori preschools serving families in Preet Vihar, Swasthya Vihar and New Rajdhani Enclave.',
-    outcome: 'Steady parent school tours, counselling calls and full seasonal batch admissions.',
+    tag: 'Test-Prep Corridor',
+    title: 'JEE, NEET, CUET & Commerce Coaching',
+    focus: 'Metro Gate 2 draws thousands of students daily. Replacing scanned PDF timetables with crawlable batch schedules, faculty bios, scholarship test dates, and Course JSON-LD moves institutes above generic listing boards.',
+    outcome: 'Full classroom batches captured organically ahead of every spring and autumn admission intake.',
     icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"/></svg>`,
     accentBorder: 'border-t-cyan-500',
     iconBg: 'bg-cyan-50 text-cyan-700 border-cyan-200',
   },
   {
-    sector: 'Modular & Home Tech SEO',
-    title: 'Kitchen, Wardrobe & Solar Studios',
-    focus: 'We build showroom experience pages and price estimator guides for German modular kitchen dealers, uPVC window studios and home elevator suppliers on Vikas Marg.',
-    outcome: 'High intent kothi owner showroom visits and architectural specification inquiries.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>`,
-    accentBorder: 'border-t-emerald-500',
-    iconBg: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    tag: 'Automotive Retail',
+    title: 'Car Dealerships & Certified Auto Hubs',
+    focus: 'New-car dealerships, EV test-drive desks, and luxury pre-owned yards on Vikas Marg lose buyers to aggregator portals. Indexable model-variant URLs, exchange guides, and service-bay map profiles win intent directly.',
+    outcome: 'Verified showroom test-drive bookings, finance inquiries, and recurring workshop appointments.',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
+    accentBorder: 'border-t-amber-500',
+    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
   },
   {
-    sector: 'Healthcare IT & SaaS SEO',
-    title: 'Clinic Software & Digital Studios',
-    focus: 'We rank practice management software vendors, cloud accounting integrators and B2B technology consultancies operating out of Preet Vihar commercial towers.',
-    outcome: 'Consistent qualified product demo requests from clinics and retail chains across NCR.',
-    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>`,
-    accentBorder: 'border-t-indigo-500',
-    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
-  },
-];
-
-const testimonials = [
-  {
-    name: 'Dr. Sonali Kapoor',
-    title: 'Clinical Director',
-    company: 'Vision',
-    sector: 'Optical & Vision Care Chain, Preet Vihar Block C',
-    metrics: [
-      '3.1x growth in monthly specialist eye exam and lens consultations',
-      'Top 3 Google Map Pack placement across Preet Vihar and Swasthya Vihar',
-      'Cited directly on ChatGPT for East Delhi vision care prompts',
-    ],
-    quote: 'Residents in Preet Vihar, Madhuban and Gagan Vihar carefully read doctor profiles, map reviews and AI overviews before booking an eye consultation. NK Digital Tech cleaned up our citations, sped up our mobile site and structured our clinical pages. Patient phone bookings rose steadily within fourteen weeks.',
-    logo: '/images/clients/vision.webp',
-  },
-  {
-    name: 'Meera Tandon',
-    title: 'Operations Head',
-    company: 'Aangan',
-    sector: 'Bridal Couture & Designer Studio, Vikas Marg Preet Vihar',
-    metrics: [
-      '245% rise in booked weekend bridal lehenga trial appointments',
-      'Page one Google rankings for 38 Vikas Marg wedding attire terms',
-      'Consistent car navigation route taps from Preet Vihar and Vivek Vihar',
-    ],
-    quote: 'Vikas Marg has flagship bridal showrooms every hundred metres, and paid social ads alone were burning margin. NK Digital Tech rebuilt our designer collection pages with Product schema and lifted our Google Business Profile into the top three. Brides now discover us organically every day.',
-    logo: '/images/clients/aangan.webp',
-  },
-  {
-    name: 'Vikramaditya Puri',
-    title: 'Managing Partner',
-    company: 'VP Infra',
-    sector: 'Luxury Builder Floors, Gagan Vihar & Swasthya Vihar',
-    metrics: [
-      '2.8x jump in direct 4 BHK luxury floor buyer phone inquiries',
-      'First page visibility for Preet Vihar builder floor redevelopment',
-      'Named inside Gemini property comparisons for upscale East Delhi colonies',
-    ],
-    quote: 'High net worth families upgrading to a new builder floor in Preet Vihar or Gagan Vihar want transparent specifications and past elevation proof. NK Digital Tech structured our project pages, sped up image loading and brought us serious direct family inquiries.',
-    logo: '/images/clients/vp-infra.webp',
-  },
-  {
-    name: 'Karanvir Oberoi',
-    title: 'Executive Director',
-    company: 'Propertyways',
-    sector: 'Showroom & Clinic Leasing, Preet Vihar Community Centre',
-    metrics: [
-      '3.5x increase in Vikas Marg ground floor showroom lease leads',
-      'Direct answer snippets for Preet Vihar commercial rental rates',
-      'Steady calls from expanding diagnostic chains and jewellery brands',
-    ],
-    quote: 'Generic marketing vendors never understood commercial leasing along Vikas Marg. NK Digital Tech created dedicated corridor pages for Preet Vihar Community Centre and main road showrooms that attract national retail and medical tenants every month.',
-    logo: '/images/clients/propertyways.webp',
+    tag: 'Upscale Housing',
+    title: 'Builder Floors & Turnkey Architects',
+    focus: 'Redevelopers and architectural studios serving Gagan Vihar, Defence Enclave, and Bharti Artist Colony convert best through fast elevation portfolios, plot-area specifications, and transparent finishing-cost breakdowns.',
+    outcome: 'Direct HNI homeowner consultations and qualified joint-venture redevelopment mandates.',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>`,
+    accentBorder: 'border-t-brand-500',
+    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
   },
 ];
 
 const stages = [
   {
-    num: 'Phase 01',
+    num: 'Sprint 01',
     step: '01',
-    title: 'Vikas Marg Technical Audit & Local SERP Benchmark',
-    body: 'We inspect your mobile load speed, Core Web Vitals, schema gaps and Google Business Profile health while benchmarking the exact treatment, lookbook or portfolio pages ranking across Preet Vihar and Swasthya Vihar.',
+    title: 'Diagnostic Crawl & Map-Pin Deduplication',
+    body: 'We benchmark mobile speed, index bloat, canonical clashes, and competitor SERPs across Blocks A–G while resolving conflicting address citations along Vikas Marg.',
     accent: 'from-brand-600 to-sky-500',
   },
   {
-    num: 'Phase 02',
+    num: 'Sprint 02',
     step: '02',
-    title: 'Six Sprint Procedure, Showroom & Colony Mapping',
-    body: 'You receive a transparent 90 day schedule organised into six two week sprints. Every high value clinical term, bridal or interior query, colony page and 50 word factual answer is aligned with reception phone calls.',
+    title: 'Keyword Architecture & Intent Siloing',
+    body: 'High-value clinical procedures, showroom categories, exam batches, and dealership variants are grouped into dedicated URLs with clear internal link pathways.',
     accent: 'from-accent-600 to-violet-500',
   },
   {
-    num: 'Phase 03',
+    num: 'Sprint 03',
     step: '03',
-    title: 'In House Code Optimization, Expert Copy & Schema',
-    body: 'Our own developers and copywriters execute every change directly. We compress heavy showroom visuals, publish authoritative service pages, attach Physician, Product and FAQPage JSON LD, add llms.txt and clean Indian directory records.',
+    title: 'Content Craft, Structured Data & llms.txt',
+    body: 'Our writers and engineers ship human-reviewed pages, concise answer snippets, Physician/Product/Course JSON-LD, WebP compression, and clean llms.txt indexing.',
     accent: 'from-cyan-600 to-teal-500',
   },
   {
-    num: 'Phase 04',
+    num: 'Sprint 04',
     step: '04',
-    title: 'Fortnightly Appointment Audits & AI Citation Reviews',
-    body: 'Every fourteen days we review Search Console clicks, Google Map call logs, WhatsApp inquiries and live brand mentions across ChatGPT, Gemini and Google AI Overviews to double down on your highest value services.',
+    title: 'Authority Building & Conversion Tuning',
+    body: 'Fortnightly call-tracking reviews pair live ChatGPT/AI Overview citation audits with credible Indian editorial mentions to compound qualified booking volume.',
     accent: 'from-emerald-600 to-green-500',
   },
 ];
 
 const faqs = [
   {
-    q: 'Why do clinics and showrooms choose NK Digital Tech as their SEO Company in Preet Vihar Delhi?',
-    a: 'Discerning founders pick NK Digital Tech as their SEO Company in Preet Vihar Delhi because we engineer every code fix, procedure or collection page and Google Business Profile update around real OPD appointments and showroom visits. Our senior specialists integrate organic search, Google Map Pack SEO, AEO and GEO across Preet Vihar Blocks A to G, Swasthya Vihar, Gagan Vihar and Vikas Marg.',
+    q: 'What distinguishes a specialised SEO partner for Preet Vihar from a generic agency?',
+    a: 'Main-road competition inside PIN 110092 pairs hospital-grade healthcare scrutiny with high-rent showroom and car-dealership rivals. A specialist configures department-level silos, block-accurate map citations, and verified entity markup rather than recycling thin citywide blog templates.',
   },
   {
-    q: 'What monthly investment should I plan for SEO services in Preet Vihar?',
-    a: 'Comprehensive SEO services in Preet Vihar typically range between ₹18,000 and ₹45,000 per month depending on your site size, clinical or catalogue depth and category competition. A focused dental clinic or interior studio starts comfortably in a targeted local tier, while multi floor bridal showrooms and multi speciality centres invest in wider regional authority.',
+    q: 'What is the typical monthly retainer for organic SEO in Preet Vihar?',
+    a: 'Single-specialty clinics, salons, or boutique coaching institutes generally invest ₹18,000 to ₹28,000 monthly. Multi-department diagnostic hubs, flagship Vikas Marg showrooms, and auto dealerships managing large catalogues usually budget ₹30,000 to ₹48,000 per month.',
   },
   {
-    q: 'How many weeks does it take to see Google Map ranking Preet Vihar improvements?',
-    a: 'Upgrading mobile Core Web Vitals, aligning Vikas Marg and colony NAP citations and enriching your Google Business Profile normally lifts map calls within four to eight weeks. Competitive page one Google spots and recurring AI search mentions build steadily across twelve to twenty weeks.',
+    q: 'How soon do Google Map Pack improvements appear around Metro Gate 2 and Vikas Marg?',
+    a: 'Resolving duplicate pins, aligning suite-level NAP data, optimising primary categories, and strengthening mobile load speed typically nudges calls and direction clicks within 5 to 8 weeks. Competitive page-one rankings compound across months three to six.',
   },
   {
-    q: 'How can a Preet Vihar doctor, bridal label or architect get cited on ChatGPT and Gemini?',
-    a: 'Conversational AI platforms quote fast websites that present verified practitioner or studio credentials, concise 40 to 60 word factual answers, transparent consultation or project fee tables, nested JSON LD schema and an llms.txt index. We build each of those trust layers directly into your website.',
+    q: 'Can standalone labs and clinics outrank major healthcare aggregator directories?',
+    a: 'Yes—for specific procedure, equipment, and colony-intent searches. Aggregators publish shallow profiles without real-time machine specs, fasting checklists, or named surgeon experience. Detailed standalone pages fortified with Physician and MedicalTest schema routinely overtake them.',
   },
   {
-    q: 'How is your approach different from a general digital marketing agency in Preet Vihar?',
-    a: 'A typical digital marketing agency in Preet Vihar focuses on temporary social media reels and boosted posts that stop generating leads the day ad spend pauses. We build permanent organic search assets, local map dominance and AI citations that capture buyers actively searching for an immediate appointment or trial.',
+    q: 'How do AI engines like ChatGPT or Gemini decide which Preet Vihar brands to recommend?',
+    a: 'Generative engines corroborate crisp factual answers, transparent pricing indicators, structured JSON-LD entities, clean llms.txt files, fast HTML rendering, and steady third-party review authenticity across trusted Indian portals before surfacing a recommendation.',
   },
   {
-    q: 'Does a Swasthya Vihar clinic or Vikas Marg store need both Local Map SEO and website SEO?',
-    a: 'Yes. Local Map Pack visibility captures nearby residents in Madhuban, Gagan Vihar and Defence Enclave tapping call buttons on mobile phones, while deep organic procedure and collection pages pull high ticket patients and wedding shoppers from across East Delhi, Noida and Ghaziabad.',
+    q: 'Should car dealerships and showrooms run SEO alongside paid campaigns?',
+    a: 'Organic visibility lowers blended acquisition costs permanently. Paid search captures urgent launches, while ranked inventory pages, test-drive hubs, and workshop map listings generate recurring showroom traffic long after promotional budgets reset.',
   },
   {
-    q: 'Why are basic ₹5,000 monthly SEO packages dangerous for medical and luxury brands?',
-    a: 'Low cost ₹5,000 vendors use automated spam backlinks and copied medical or retail text that violate Google quality standards and damage brand credibility. Partnering with the best SEO company in Preet Vihar safeguards your domain with medically accurate human writing, fast code and ethical Indian citations.',
-  },
-  {
-    q: 'Do we keep 100% ownership of our website, Search Console and Google Business Profile?',
-    a: 'Yes, always. Every technical upgrade, written page, schema script, Search Console property and Google Business Profile stays under your own primary admin login from day one.',
+    q: 'Will my clinic or showroom retain sole admin rights to analytics and listings?',
+    a: 'Absolutely. Domain registrars, Google Search Console, GA4 containers, code repositories, and Google Business Profile primary ownership remain strictly inside your company accounts.',
   },
 ];
 
 const trustStrip = [
-  'Vikas Marg & Swasthya Vihar Focus',
-  'First Page Google Rankings',
-  'Preet Vihar Map Pack Top 3',
-  'Cited on ChatGPT & Gemini',
-  'Clinical & Bridal Schema Setup',
-  'AI Overview Answer Snippets',
-  'Sub Two Second Mobile Speed',
-  '100% Client Admin Control',
+  'PIN 110092 Arterial Focus',
+  'Vikas Marg Map Pack Precision',
+  'Hospital-Belt Schema Rigor',
+  'Auto & Showroom URL Silos',
+  'AI Overview Citation Engineering',
+  'Sub-2s Mobile Gallery Speed',
+  'Verified Call Attribution',
+  'Full Owner Access Retained',
 ];
 
 const seoPreetSchemaLocalBusiness = JSON.stringify({
@@ -527,7 +353,7 @@ const seoPreetSchemaLocalBusiness = JSON.stringify({
   "telephone": "+91-8052189051",
   "logo": "https://www.nkdigitaltech.net/images/seo-preet-vihar/hero-seo-company-preet-vihar.webp",
   "image": "https://www.nkdigitaltech.net/images/seo-preet-vihar/hero-seo-company-preet-vihar.webp",
-  "description": "NK Digital Tech is a premier SEO Company in Preet Vihar Delhi delivering technical SEO, Google Map Pack rankings, clinic SEO, AEO, GEO and ChatGPT visibility along Vikas Marg and Swasthya Vihar.",
+  "description": "NK Digital Tech delivers technical SEO, local Google Maps optimisation, AEO, GEO, and AI citation engineering for Preet Vihar (110092) showrooms, diagnostic labs, dental/skin clinics, coaching hubs, and car dealers.",
   "email": "nkdigitaltech1@gmail.com",
   "address": {
     "@type": "PostalAddress",
@@ -549,24 +375,24 @@ const seoPreetSchemaLocalBusiness = JSON.stringify({
     "East Delhi"
   ],
   "serviceType": [
-    "SEO Services in Preet Vihar",
-    "Local SEO Services in Preet Vihar",
-    "Clinic SEO in Preet Vihar",
     "Technical SEO in Preet Vihar",
-    "Google Map Ranking Preet Vihar",
-    "AI Search & ChatGPT Citation Optimisation"
+    "Google Map Pack Optimisation PIN 110092",
+    "Hospital & Diagnostic Lab SEO",
+    "Dental & Dermatology Clinic SEO",
+    "Coaching Institute Organic Search",
+    "Car Dealership & Showroom SEO"
   ]
 });
 
 const seoPreetSchemaFAQ = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
+  "mainEntity": faqs.map((f) => ({
     "@type": "Question",
-    "name": item.q,
+    "name": f.q,
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": item.a
+      "text": f.a
     }
   }))
 });
@@ -579,11 +405,13 @@ const seoPreetSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/seo-preet-vihar/hero-seo-company-preet-vihar.webp"
   preloadImage="/images/seo-preet-vihar/hero-seo-company-preet-vihar.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={seoPreetSchemaLocalBusiness}
   customSchemaFAQ={seoPreetSchemaFAQ}
-  utilityTagline="SEO Company in Preet Vihar Delhi • Vikas Marg, Swasthya Vihar & Gagan Vihar"
-  brandSubtitle="Preet Vihar • Organic & AI Search"
-  footerBio="Premier SEO Company in Preet Vihar Delhi helping specialist clinics, bridal showrooms, architects and advisory chambers win Google rankings, map calls and AI citations."
+  utilityTagline="Preet Vihar 110092 • Vikas Marg Organic, Maps & AI Search Engineering"
+  brandSubtitle="Preet Vihar • Arterial Search Strategy"
+  footerBio="Search engineering studio helping Vikas Marg showrooms, diagnostic labs, specialist clinics, coaching towers, and car dealers capture compounding organic calls and AI citations."
   footerCoreDisciplines={[
     { label: 'Best SEO Company in East Delhi', href: '/best-seo-company-in-east-delhi/' },
     { label: 'Best SEO Company in Delhi', href: '/best-seo-company-in-delhi/' },
@@ -594,12 +422,10 @@ const seoPreetSchemaFAQ = JSON.stringify({
     { label: 'Website Designing Company in Preet Vihar', href: '/website-designing-company-in-preet-vihar-delhi/' },
     { label: 'Website Development Company in East Delhi', href: '/website-development-company-in-east-delhi/' },
   ]}
-  footerTagline="SEO Company in Preet Vihar Delhi • Vikas Marg Flagship Growth"
+  footerTagline="Preet Vihar 110092 • Vikas Marg Organic Search & AI Visibility"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE PREET VIHAR SEO HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
@@ -608,35 +434,33 @@ const seoPreetSchemaFAQ = JSON.stringify({
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Vikas Marg &bull; Swasthya Vihar &bull; Gagan Vihar &bull; Madhuban</span>
+            <span class="min-w-0 break-words">PIN 110092 &bull; Vikas Marg Flagships &bull; Metro Hospital Belt</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow">
-            Best SEO Company in <br class="hidden sm:inline" />
-            <span class="gradient-text-light">Preet Vihar Delhi</span>
+            Search Authority Engineered for <br class="hidden sm:inline" />
+            <span class="gradient-text-light">Preet Vihar, Delhi</span>
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-justify hyphens-auto [text-align-last:left]">
-            Partnering with a trusted <strong class="text-white font-semibold">SEO Company in Preet Vihar Delhi</strong> helps interior architecture studios, builder floor developers, CA chambers and corporate consultancies on Vikas Marg win daily calls. We build fast websites, secure top Google Map rankings and earn ChatGPT citations.
+            On Vikas Marg, winning the first phone call decides whether a buyer visits your showroom, diagnostic unit, dental chair, coaching desk, or dealership floor. NK Digital Tech builds fast organic architectures, clean Google Map profiles, and verified AI citations that outlast aggregator portals.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Get Your Free Preet Vihar SEO Audit</span>
+              <span>Request Preet Vihar Technical Audit</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>View Preet Vihar SEO Services</span>
+              <span>Inspect Execution Pillars</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -648,13 +472,12 @@ const seoPreetSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Preet Vihar SEO Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/seo-preet-vihar/hero-seo-company-preet-vihar.webp"
-                alt="SEO Company in Preet Vihar Delhi Indian Strategists Reviewing Clinic and Showroom Growth"
+                alt="Preet Vihar Vikas Marg search strategy team analysing clinic and showroom rankings"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -666,14 +489,14 @@ const seoPreetSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Vikas Marg Clinic &amp; Showroom Growth</span>
+                <span class="text-xs font-bold text-white">Vikas Marg Arterial Search Desk</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Daily Calls
+                  110092 Live Tracking
                 </span>
               </div>
               <p class="text-[11px] sm:text-xs text-slate-300 text-justify hyphens-auto [text-align-last:left] leading-relaxed">
-                Helping Preet Vihar clinics, Swasthya Vihar doctors and Vikas Marg flagships earn top map calls and AI mentions.
+                Dedicated organic visibility built around Metro Hospital diagnostics, flagship retail, coaching batches, and auto showrooms.
               </p>
             </div>
           </div>
@@ -682,45 +505,41 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Vikas Marg Commercial Authority</div>
+          <div class="badge-light mb-3.5 sm:mb-4">High-Ticket Corridor Economics</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Discerning Practices Pick the Best SEO Company in Preet Vihar Delhi <span class="gradient-text-dark">for High Value Bookings</span>
+            Capturing Commercial Intent Along <span class="gradient-text-dark">Vikas Marg &amp; Blocks A–G</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              NK Digital Tech serves as the <strong>Best SEO Company in Preet Vihar Delhi</strong> for dental and eye clinics, bridal showrooms, architecture studios and diagnostics across Vikas Marg. We align clean mobile code, colony map signals and specialist pages so high value buyers contact your practice first.
+              Preet Vihar carries some of the steepest commercial rents east of the Yamuna because footfall spans hospitals, diagnostic corridors, multi-brand showrooms, coaching towers, and car dealerships. Yet legacy word-of-mouth rarely reaches buyers comparing fee tables on mobile before leaving home.
             </p>
             <p>
-              Instead of relying on generic link vendors, our specialists combine Trans Yamuna mastery as the <a href="/best-seo-company-in-east-delhi/" class="text-brand-600 font-semibold">Best SEO Company in East Delhi</a> with our capital wide systems as the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Best SEO Company in Delhi</a> and <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO Services in Delhi</a> to drive booked consultations every day.
+              Our team pairs deep regional context from the <a href="/best-seo-company-in-east-delhi/" class="text-brand-600 font-semibold">East Delhi SEO hub</a> with capital-scale frameworks at our <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Delhi SEO practice</a> and <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local Maps division</a> to convert arterial demand directly into booked reception slots.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
-            <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Talk to an SEO Consultant in Preet Vihar</span>
+            <a href="#keyword-matrix" class="btn-primary w-full sm:w-auto min-h-[48px]">
+              <span>Explore PIN 110092 Query Gaps</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>See How We Differ</span>
+              <span>Audit Our Standards</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Preet Vihar SEO Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/seo-preet-vihar/seo-agency-team-preet-vihar.webp"
-              alt="SEO Consultant in Preet Vihar Team Planning Clinic and Showroom Search Campaigns"
+              alt="Organic search strategists planning Preet Vihar clinic and showroom architecture"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -731,10 +550,10 @@ const seoPreetSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '3.1x', label: 'Appointment Lift', sub: 'Across Vikas Marg clinics' },
-              { val: '6 Sprints', label: '90 Day Roadmap', sub: 'Reviewed every fourteen days' },
-              { val: 'Top 3', label: 'Colony Map Focus', sub: 'Block A to G & Swasthya Vihar' },
-              { val: '100%', label: 'Client Admin Control', sub: 'Your code, listings & data' },
+              { val: '110092', label: 'Primary Postal Hub', sub: 'Blocks A–G & Vikas Marg' },
+              { val: '4 Sprints', label: 'Quarterly Cadence', sub: 'Biweekly engineering ships' },
+              { val: '6 Sectors', label: 'Tailored Playbooks', sub: 'Clinical, retail, auto, ed-tech' },
+              { val: 'WebP', label: 'Media Optimization', sub: 'Fast showroom galleries' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -748,57 +567,53 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC / PROBLEM -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>Where Vikas Marg Brands Leak Enquiries</span>
+            <span>Leakage Points Inside Preet Vihar SERPs</span>
           </div>
 
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Established Clinics &amp; Flagship Showrooms Miss Local Searchers
+            How Aggregator Portals Intercept High-Value Arterial Traffic
           </h2>
 
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Many respected doctors in Swasthya Vihar, bridal labels on Vikas Marg and architects in Gagan Vihar depend solely on old referrals while newer competitors capture every mobile map click. Uncompressed image sliders, missing procedure pages, thin credentials and neglected Google Business Profiles leave reputable practices invisible online.
+              Search any high-margin service near Preet Vihar Metro and third-party directories sit above established brick-and-mortar operators. Shared building addresses confuse Google Map pins, unoptimised hero videos stall mobile sessions, and PDF fee sheets remain unreadable to answer engines.
             </p>
             <p>
-              Integrating our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO Company in Delhi</a> and <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO Services in Delhi</a> architecture, we streamline mobile loading, publish clinician or designer verified answers and attach nested JSON LD markup so high intent callers choose you first.
+              By layering <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO engineering</a> alongside <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO snippet structuring</a>, we turn fragmented clinic, coaching, dealership, and showroom sites into fast, corroborated sources search engines quote first.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Diagnostic Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Superficial Retainers</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Missed Bookings</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Common Bottleneck</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">Lost Inquiries</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Heavy Sliders, Thin Service Copy &amp; Spam Links</h3>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">PDF Brochures, Bloated Sliders &amp; Conflicting Pins</h3>
             <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Stalls on smartphone data and fails medical and brand trust checks when Preet Vihar families consult Google Maps or AI assistants.
+              Hidden credentials and sluggish gallery payloads send urgent patients, test-drive shoppers, and parents straight to commission-based directories.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech Execution</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Booked Visits &amp; Citations</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">Engineered Remedy</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">Direct Ownership</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Verified Credentials, Clear Tariffs &amp; Colony Signals</h3>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">HTML Fee Tables, Suite-Level NAP &amp; Verified Schema</h3>
             <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Pairs rapid WebP pages, Physician and Product schema, active review management and 50 word direct answers built for affluent buyers.
+              Rapid mobile rendering paired with named specialist proof and nested JSON-LD lifts direct calls while reducing dependency on third-party portals.
             </p>
           </div>
         </div>
@@ -806,26 +621,24 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Vikas Marg Growth Pillars</div>
+          <div class="badge-light mb-3">Organic, Maps &amp; Answer Systems</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Practical SEO Services in Preet Vihar
+            Six Search Modules Built for Preet Vihar Operators
           </h2>
           <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-            Our <strong>SEO services in Preet Vihar</strong> combine Core Web Vitals speed engineering, Block A to G and Swasthya Vihar map pack work, snippet formatting and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO Services in Delhi</a> inside one transparent plan. Every sprint grows your Google Search positions while earning trusted citations across ChatGPT, Gemini and AI Overviews.
+            Each discipline addresses a distinct ranking barrier across Vikas Marg—from crawlable treatment hierarchies and PIN 110092 map hygiene to <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">generative citation structuring</a> that earns brand mentions inside conversational AI answers.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/seo-preet-vihar/technical-ai-seo-services-preet-vihar.webp"
-              alt="Technical SEO in Preet Vihar Specialists Optimising Clinic and Showroom Websites"
+              alt="Technical SEO audit desk checking schema and mobile speed for Preet Vihar businesses"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -837,7 +650,6 @@ const seoPreetSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -869,7 +681,7 @@ const seoPreetSchemaFAQ = JSON.stringify({
                   <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                   </svg>
-                  <span>Preet Vihar Impact</span>
+                  <span>Corridor Effect</span>
                 </div>
                 <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">
                   {s.impact}
@@ -889,52 +701,38 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent Clinical &amp; Retail Standards</div>
+        <div class="badge-light mb-3">Execution Accountability</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          What Sets the Best SEO Company in Preet Vihar Apart From Local Agencies
+          Conventional Retainers vs. Our Preet Vihar Blueprint
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">
-          Selecting the <strong>best SEO company in Preet Vihar</strong> means checking whether senior engineers upgrade your website directly and whether reports match actual patient or showroom bookings. At NK Digital Tech, experienced search strategists manage every code fix, map profile and specialist page while you keep full admin control.
-        </p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">
-          Side by side look at how we run Preet Vihar campaigns:
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          Evaluate any search partner on code-level execution, genuine citation hygiene, call attribution, and who holds master login keys.
         </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Comparison Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Local Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Preet Vihar
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Criteria</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Conventional Vendor</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Preet Vihar Blueprint</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.criteria}</td>
                 <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
                   <div class="flex items-start gap-2.5">
                     <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
                     </svg>
-                    <span>{row.typical}</span>
+                    <span>{row.conventional}</span>
                   </div>
                 </td>
                 <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
@@ -942,7 +740,7 @@ const seoPreetSchemaFAQ = JSON.stringify({
                     <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                     </svg>
-                    <span>{row.nk}</span>
+                    <span>{row.blueprint}</span>
                   </div>
                 </td>
               </tr>
@@ -951,28 +749,17 @@ const seoPreetSchemaFAQ = JSON.stringify({
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
+            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.criteria}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Local Vendor</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Conventional Vendor</p>
+              <p class="text-xs text-slate-700 leading-relaxed">{row.conventional}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Preet Vihar</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Preet Vihar Blueprint</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.blueprint}</p>
             </div>
           </div>
         ))}
@@ -980,46 +767,35 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: KEY BUSINESS DISTRICTS & COMMERCIAL HUBS WE COVER IN EAST DELHI
-  ===================================================================== -->
+  <!-- NEIGHBORING HUBS (DE-DUPLICATED) -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve Commercial Corridors &amp; Industrial Zones</div>
+        <div class="badge-light mb-3">Connected East Delhi Catchment</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Key Business Districts &amp; Commercial Hubs We Cover in East Delhi
+          Neighbouring Hubs Feeding Preet Vihar Search Demand
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Connecting Vikas Marg clinics, diagnostic centres and architectural studios in Preet Vihar with Laxmi Nagar, Nirman Vihar, Karkardooma and Vivek Vihar.
+          Patients, parents, and showroom shoppers routinely cross adjoining postal pockets along the Blue Line and Vikas Marg corridor. Explore focused strategy hubs nearby:
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {eastCorridors.map((c) => (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {nearbyHubs.map((hub) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+              <div class={`h-1 w-full bg-gradient-to-r ${hub.bar} rounded-full mb-3.5`}></div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">{hub.code}</span>
+                <span class="text-[11px] font-semibold text-slate-500">PIN {hub.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5 leading-snug">{hub.name}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">{hub.summary}</p>
             </div>
-            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 inline-flex items-center justify-between sm:justify-start gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700 group/link">
-                <span>{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <a href={hub.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700">
+                <span>{hub.linkLabel}</span>
+                <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
                 </svg>
               </a>
@@ -1027,74 +803,86 @@ const seoPreetSchemaFAQ = JSON.stringify({
           </div>
         ))}
       </div>
-
-      <div class="mt-8 text-center">
-        <a href="/best-seo-company-in-east-delhi/" class="inline-flex items-center gap-2 text-sm font-bold text-brand-600 hover:text-brand-700">
-          <span>Explore Complete East Delhi Regional Directory &amp; Strategy</span>
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
-        </a>
-      </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- UNIQUE REPLACEMENT FOR #clients: PIN-CODE KEYWORD CLUSTER & AI OVERVIEW OPPORTUNITY -->
+  <section id="keyword-matrix" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Vikas Marg Track Record</div>
+        <div class="badge-dark mb-3">PIN 110092 Search Intelligence</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Preet Vihar Brands Scaling Through Organic Search
+          Preet Vihar Search Intent, Keyword Clusters &amp; AI Overview Opportunity
         </h2>
         <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          From specialist vision care clinics in Block C and bridal flagships on Vikas Marg to luxury floor developers in Gagan Vihar, prominent local businesses count on our search work for steady appointments.
+          Five realistic high-intent queries illustrating where directories leave gaps—and the exact structured-data angle that unlocks Google AI Overview and ChatGPT citations inside PIN 110092.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <!-- Desktop Table -->
+      <div class="hidden lg:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-950/60">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900/95 text-slate-200 border-b border-slate-700/80">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[18%]">Cluster / PIN</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[22%]">Sample Organic Query</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-amber-300 w-[30%] border-l border-slate-800">Current SERP / Aggregator Gap</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-emerald-300 w-[30%] border-l border-slate-800">AI Overview &amp; ChatGPT Angle</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/90 text-sm">
+            {pinKeywordClusters.map((row) => (
+              <tr class="hover:bg-slate-900/50 transition-colors">
+                <td class="py-4 px-5 align-top">
+                  <div class="font-display font-bold text-white leading-snug">{row.cluster}</div>
+                  <span class="inline-block mt-1 px-2 py-0.5 rounded bg-brand-500/20 border border-brand-500/30 text-[11px] font-semibold text-brand-300">PIN {row.pin}</span>
+                </td>
+                <td class="py-4 px-5 align-top font-mono text-xs text-sky-300 leading-relaxed">"{row.query}"</td>
+                <td class="py-4 px-5 align-top text-slate-300 text-[13px] leading-relaxed border-l border-slate-800/80">{row.serpGap}</td>
+                <td class="py-4 px-5 align-top text-slate-200 text-[13px] leading-relaxed border-l border-slate-800/80 bg-emerald-950/20">{row.aiAngle}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Cards -->
+      <div class="lg:hidden space-y-3.5">
+        {pinKeywordClusters.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-3 min-w-0">
+            <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-800">
+              <h3 class="font-display font-bold text-white text-[15px] leading-snug">{row.cluster}</h3>
+              <span class="px-2 py-0.5 rounded bg-brand-500/20 border border-brand-500/30 text-[10.5px] font-bold text-brand-300 flex-shrink-0">PIN {row.pin}</span>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-sky-300 mb-1">Organic Query</p>
+              <p class="font-mono text-xs text-white bg-slate-900/90 border border-slate-800 rounded-lg px-3 py-2">"{row.query}"</p>
+            </div>
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-amber-300 mb-1">SERP / Aggregator Gap</p>
+              <p class="text-xs text-slate-300 leading-relaxed">{row.serpGap}</p>
+            </div>
+            <div class="rounded-xl bg-emerald-950/30 border border-emerald-500/20 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-300 mb-1">AI Citation Angle</p>
+              <p class="text-xs text-slate-200 leading-relaxed">{row.aiAngle}</p>
+            </div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- 6 COLONY-AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Playbooks</div>
+        <div class="badge-light mb-3">Authentic Commercial Mix</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Twelve Preet Vihar Business Sectors We Help Rank &amp; Convert
+          Six Core Preet Vihar Verticals We Specialise In
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          A dental surgery practice in Swasthya Vihar wins trust very differently from a bridal studio on Vikas Marg or an architecture firm in Gagan Vihar. We tailor campaigns around twelve premier Preet Vihar categories.
+          Ranking a radiology centre next to Metro Hospital requires entirely different trust signals than positioning a car dealership or Gate 2 coaching institute. We focus tightly on the six sectors defining Preet Vihar.
         </p>
       </div>
 
@@ -1106,32 +894,14 @@ const seoPreetSchemaFAQ = JSON.stringify({
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.tag}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{ind.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">{ind.focus}</p>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Target Result</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1139,100 +909,16 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Appointment &amp; Trial Growth</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Feedback From Preet Vihar Clinics, Showrooms &amp; Developers
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Real consultation growth, Vikas Marg map visibility and AI citations reported by medical directors, retail heads and builders across Preet Vihar and Gagan Vihar.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Preet Vihar Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- PROCESS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Phase Sprint Process</div>
+        <div class="badge-light mb-3">90-Day Engineering Cadence</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Our Step By Step Method for Ranking Preet Vihar Websites
+          How Four Sequential Sprints Compound Vikas Marg Visibility
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          We begin by fixing mobile visual load times and technical gaps, earn top three Vikas Marg map spots, and build authoritative specialist mentions inside conversational AI tools.
+          Every sprint delivers shippable URL changes, structured markup, and verified map improvements—tracked directly against reception calls rather than bloated rank sheets.
         </p>
       </div>
 
@@ -1240,54 +926,41 @@ const seoPreetSchemaFAQ = JSON.stringify({
         {stages.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>{s.num}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">{s.body}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: PARTNER WITH THE SEO COMPANY IN PREET VIHAR DELHI (CONCLUSION)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding High Value Appointments</div>
+          <div class="badge-dark mb-3.5 sm:mb-4">Durable Search Asset Building</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Grow Daily Bookings With the Best SEO Company in Preet Vihar Delhi
+            Own the Vikas Marg Search Real Estate Your Rent Justifies
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Attracting high ticket patients, wedding families and kothi owners along Vikas Marg requires far more than an outdated brochure site or fleeting ad boosts. Every day, households in Swasthya Vihar, Madhuban, Gagan Vihar and Defence Enclave check Google Map ratings, fee snippets and AI recommendations before booking an appointment.
+              Paid clicks vanish overnight, yet a technically sound website crowned inside the Google Map Pack keeps drawing diagnostic patients, dental consultations, showroom visits, coaching enrollments, and dealership test-drives month after month.
             </p>
             <p>
-              When you choose NK Digital Tech as your <strong>SEO Company in Preet Vihar Delhi</strong>, our senior search consultants and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> developers upgrade your mobile speed, procedure and showroom pages, local citations and JSON LD markup directly. Request your free Preet Vihar audit now for a clear 90 day plan.
+              Pair our organic engineers with our <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">high-speed web development team</a> to eliminate sluggish templates, publish authoritative sector pages, and lock down long-term PIN 110092 authority.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Unique Preet Vihar Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/seo-preet-vihar/organic-search-growth-preet-vihar.webp"
-              alt="SEO Company in Preet Vihar Delhi Partnering With Clinic Directors and Showroom Founders"
+              alt="Preet Vihar organic search growth trajectory for Vikas Marg showrooms and clinics"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1301,18 +974,16 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Preet Vihar Buyer Questions</div>
+        <div class="badge-light mb-3">Straight Answers</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Common Questions About Hiring an SEO Partner in Preet Vihar
+          Frequently Asked Questions — Preet Vihar SEO
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Straightforward answers on retainers, ranking timelines, clinical and luxury brand AI citations and Vikas Marg map visibility.
+          Clear details covering retainers, ranking horizons, directory displacement, AI Overviews, and ownership protections.
         </p>
       </div>
 
@@ -1321,12 +992,8 @@ const seoPreetSchemaFAQ = JSON.stringify({
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
             <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
               <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
-                </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">0{i + 1}</span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1343,68 +1010,64 @@ const seoPreetSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
+  <!-- RELATED LOCAL LINKS -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Preet Vihar Growth Services</div>
+          <div class="badge-light mb-2">Connected Capabilities</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Digital Marketing, Web Design &amp; Industry SEO in Preet Vihar
+            Complementary Growth &amp; Vertical Pages for Preet Vihar
           </h2>
         </div>
-        <a href="/best-seo-company-in-east-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Best SEO Company in East Delhi &rarr;</a>
+        <a href="/best-seo-company-in-east-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">East Delhi Directory &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/digital-marketing-company-in-preet-vihar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing Company in Preet Vihar, Delhi</span>
+        <a href="/digital-marketing-company-in-preet-vihar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Performance Ads &amp; Digital Marketing — Preet Vihar</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/website-designing-company-in-preet-vihar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Preet Vihar, Delhi</span>
+        <a href="/website-designing-company-in-preet-vihar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Custom Web Designing — Preet Vihar</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Manufacturing Businesses in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Industrial Manufacturing Search Practice</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Professional-Services-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Professional Services Firms in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Professional-Services-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Advisory &amp; Professional Firms SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Real Estate Businesses in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Real Estate &amp; Builder Floor Search</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for SaaS & Technology Companies in Delhi</span>
+        <a href="/best-seo-company-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">SaaS &amp; Technology Organic Growth</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
       <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
         <div class="relative z-10 max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Book Your Free Audit With the Best SEO Company in Preet Vihar Delhi
+            Schedule a Diagnostic Review for Your Vikas Marg Domain
           </h2>
-
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Get a clear review of your mobile speed, Google Map Pack positions and ChatGPT citations across Vikas Marg, Swasthya Vihar, Gagan Vihar and Madhuban.
+            Uncover mobile speed blockers, duplicate map pins, and untapped AI citation prompts holding back your Preet Vihar bookings.
           </p>
-
           <a
             href="/contact-us/"
             class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
           >
-            <span>Request Preet Vihar Website Audit</span>
+            <span>Claim PIN 110092 Technical Audit</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1417,20 +1080,14 @@ const seoPreetSchemaFAQ = JSON.stringify({
   <!-- Mobile Sticky Bottom Quick Action Bar -->
   <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
     <div class="flex items-center gap-2.5">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
-      >
-        <span class="truncate">Free Preet Vihar SEO Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap">
+        <span class="truncate">Book 110092 SEO Audit</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#keyword-matrix" class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Queries</span>
       </a>
     </div>
   </div>
@@ -1443,9 +1100,8 @@ const seoPreetSchemaFAQ = JSON.stringify({
       }
       #locations,
       #why-us,
-      #clients,
+      #keyword-matrix,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;

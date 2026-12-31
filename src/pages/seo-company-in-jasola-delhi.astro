@@ -2,532 +2,359 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = 'Best SEO Company in Jasola Delhi | NK Digital Tech';
-const pageDescription = 'SEO Company in Jasola, Delhi offering keyword research, on page SEO, Google Maps ranking, local content writing and AI search optimization for daily calls.';
+const pageTitle = 'Corporate & Medical SEO in Jasola Delhi | District Centre & Apollo Belt | NK Digital Tech';
+const pageDescription = 'Search engineering for Jasola (110025): Grade A commercial towers, IT/ITES headquarters, Apollo medical corridor clinics and Mohan Cooperative EPC firms.';
 const pageCanonical = 'https://www.nkdigitaltech.net/seo-company-in-jasola-delhi/';
 
-const clients = [
+const jasolaIntentRows = [
   {
-    "name": "PropertyWays",
-    "sector": "Grade A Commercial Tower Leasing & Institutional Investment Advisory",
-    "region": "DLF Towers A & B & Splendor Forum Jasola Pin 110025",
-    "logo": "/images/clients/propertyways.webp"
+    pin: '110025',
+    query: 'grade a furnished office space dlf towers jasola',
+    serpGap: 'Commercial portals crowd top results with stale floor availability and zero building-wise fit-out data.',
+    aiAngle: 'Building-level HTML guides covering carpet area, metro walk time and floor-plate loads earn ChatGPT leasing citations.',
   },
   {
-    "name": "VP Infra",
-    "sector": "Turnkey EPC Infrastructure, Civil Engineering & Industrial Warehousing",
-    "region": "Jasola District Centre & Mohan Cooperative Industrial Estate",
-    "logo": "/images/clients/vp-infra.webp"
+    pin: '110025',
+    query: 'diagnostic imaging and specialty clinic near apollo jasola',
+    serpGap: 'Healthcare aggregators intercept appointment searches while local clinic sites omit doctor credentials.',
+    aiAngle: 'Physician schema, NABH tags and concise procedure FAQs lift verified clinical visibility in AI Overviews.',
   },
   {
-    "name": "Vision Associates",
-    "sector": "Corporate Audit, GST Litigation, Transfer Pricing & FEMA Advisory",
-    "region": "Baani Corporate One & Elegance Tower Jasola",
-    "logo": "/images/clients/vision.webp"
+    pin: '110025',
+    query: 'it managed services and cloud integrator jasola district centre',
+    serpGap: 'Shared street pins hide boutique ITES offices inside Splendor Forum and Baani Corporate One.',
+    aiAngle: 'Clean wing/suite profiles paired with SLA comparison markup help Perplexity surface qualified enterprise partners.',
   },
   {
-    "name": "Aangan",
-    "sector": "Corporate Headquarters Fit Outs, Acoustic Workspaces & MEP Design",
-    "region": "Jasola Vihar & Mathura Road Corridor",
-    "logo": "/images/clients/aangan.webp"
+    pin: '110025',
+    query: 'turnkey epc civil and mep contractor mohan estate mathura road',
+    serpGap: 'Tender pre-qualification proof stays buried inside heavy scanned PDFs ignored by search crawlers.',
+    aiAngle: 'Structured project tables (sector, tonnage, ISO badge) support reliable Gemini tender recommendations.',
   },
   {
-    "name": "Creative Academy",
-    "sector": "Enterprise Leadership Training, PMP Certification & Technical Upskilling",
-    "region": "TDI Center Jasola & Sarita Vihar Institutional Pocket",
-    "logo": "/images/clients/creative-academy.webp"
-  }
+    pin: '110025',
+    query: 'corporate arbitration and nclt law office jasola vihar',
+    serpGap: 'Thin single-page brochure profiles fail to explain practice scope clearly within regulatory norms.',
+    aiAngle: 'Informational legal-process explainers with accurate entity data attract institutional consultation inquiries.',
+  },
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Enterprise Portal Engineering",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Corporate, EPC & Industrial Specification Architecture",
-    "body": "Acting as your technical SEO company in Jasola, we transform static PDF brochures and legacy sites into fast, indexable HTML capability hubs fortified with Organization, Product and Service JSON LD.",
-    "impact": "Page one Google rankings for national EPC tenders, OEM machinery queries and commercial tower leasing.",
-    "cta": "Website Development Company in Delhi",
-    "href": "/website-development-company-in-delhi/"
+    num: '01',
+    category: 'Tower Leasing Hubs',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    badgeColor: 'text-brand-600 bg-sky-100/80',
+    title: 'Building-Specific Floor Plate & Credential Pages',
+    body: 'Multinational tenants compare DLF Towers A & B, Splendor Forum, Elegance Tower and TDI Center individually. We build indexable HTML building dossiers and EPC capability matrices backed by Organization and Offer schema.',
+    impact: 'Attracts direct corporate leasing mandates and pre-qualified institutional tenders.',
+    cta: 'Corporate Web Architecture',
+    href: '/website-development-company-in-delhi/',
   },
   {
-    "num": "02",
-    "category": "AI Procurement Shortlists",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "ChatGPT, Perplexity & Gemini Vendor Citations",
-    "body": "Corporate procurement heads and multinational leasing directors routinely prompt AI models to shortlist verified contractors, OEMs and commercial advisors along the Mathura Road and Noida Expressway belt. We engineer your entity graph for direct AI citation.",
-    "impact": "Consistent brand inclusion inside AI generated vendor shortlists and tender comparisons.",
-    "cta": "AI SEO Company in Delhi",
-    "href": "/ai-seo-company-in-delhi/"
+    num: '02',
+    category: 'Clinical & E-E-A-T',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>',
+    iconStyle: 'bg-rose-50 border-rose-200 text-rose-600',
+    impactStyle: 'bg-rose-50/80 border-rose-200/80 text-slate-800',
+    badgeColor: 'text-rose-700 bg-rose-100/80',
+    title: 'Medical Belt Trust Signals & Physician Markup',
+    body: 'Clinics, diagnostics and patient-care specialists around the Apollo corridor face strict quality scrutiny. We wire Physician, MedicalClinic and specialty pages with verified registration numbers and transparent care FAQs.',
+    impact: 'Reclaims direct appointment calls from third-party doctor listing platforms.',
+    cta: 'AI Trust Engineering',
+    href: '/ai-seo-company-in-delhi/',
   },
   {
-    "num": "03",
-    "category": "Multi Tower Map Dominance",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-700 bg-emerald-100/80",
-    "title": "Jasola District Centre & Mohan Estate GBP Authority",
-    "body": "Through precision local SEO services in Jasola, we resolve high rise pin suppression inside DLF Towers A & B, Splendor Forum, Baani Corporate One and Mohan Cooperative Industrial Estate.",
-    "impact": "Direct phone calls and inspection visits from corporate directors across South Delhi and Noida.",
-    "cta": "Local SEO Services in Delhi",
-    "href": "/local-seo-services-in-delhi/"
+    num: '03',
+    category: 'Address Hygiene',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    badgeColor: 'text-emerald-700 bg-emerald-100/80',
+    title: 'District Centre & Mathura Road Map Separation',
+    body: 'Identical building coordinates inside DLF Towers or Baani Corporate One hide competing suites unless floor, wing and primary categories diverge cleanly. We fix pins stretching from Jasola Vihar to Sarita Vihar.',
+    impact: 'Boosts direct route requests and phone calls across 110025 and the Noida border.',
+    cta: 'Local Map Visibility',
+    href: '/local-seo-services-in-delhi/',
   },
   {
-    "num": "04",
-    "category": "Zero Click Tender Answers",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-700 bg-amber-100/80",
-    "title": "Answer Engine Optimization for Technical Specifications",
-    "body": "We author concise 45 word engineering definitions, BIS/ISO compliance matrices, floor plate load tables and FAQPage schema that win Google Featured Snippets and AI Overviews.",
-    "impact": "Immediate technical credibility when project engineers and CFOs evaluate vendor specifications.",
-    "cta": "AEO Services in Delhi",
-    "href": "/aeo-services-in-delhi/"
+    num: '04',
+    category: 'Tender & Care FAQs',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    badgeColor: 'text-amber-700 bg-amber-100/80',
+    title: 'Direct Answer Formatting for High-Stakes Buyers',
+    body: 'CFOs, hospital visitors and project consultants want immediate clarity on floor loads, NABH accreditations, SLA uptime or tender turnover. We author concise answer blocks paired with FAQPage JSON-LD.',
+    impact: 'Captures top answer panels during early-stage vendor or clinic comparison.',
+    cta: 'Answer Optimization Method',
+    href: '/aeo-services-in-delhi/',
   },
   {
-    "num": "05",
-    "category": "Institutional Entity Trust",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-700 bg-indigo-100/80",
-    "title": "Generative Engine Optimization & B2B Authority PR",
-    "body": "We reinforce your corporate entity graph by linking ISO 9001/14001 certifications, CPWD/NHAI pre qualifications, RERA registrations and llms.txt documentation with authoritative trade registries.",
-    "impact": "High E E A T authority scores across Google Knowledge Graph and enterprise AI platforms.",
-    "cta": "GEO Services in Delhi",
-    "href": "/geo-services-in-delhi/"
+    num: '05',
+    category: 'Authority Graph',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    badgeColor: 'text-indigo-700 bg-indigo-100/80',
+    title: 'Institutional Registry Sync & llms.txt Publishing',
+    body: 'We align RERA IDs, MCA listings, ISO 14001/9001 badges, medical council records and curated llms.txt summaries across respected industry directories so AI models corroborate your enterprise identity.',
+    impact: 'Strengthens citation frequency inside ChatGPT, Perplexity and Google AI Overviews.',
+    cta: 'Generative Search Process',
+    href: '/geo-services-in-delhi/',
   },
   {
-    "num": "06",
-    "category": "Enterprise RFQ Funnels",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
-    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
-    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
-    "badgeColor": "text-cyan-700 bg-cyan-100/80",
-    "title": "Tender Pre Qualification & Floor Leasing Conversion Paths",
-    "body": "Operating as your dedicated B2B search partner in Jasola, we build structured BOQ upload portals, technical datasheet downloads and commercial floor inspection schedulers.",
-    "impact": "Measurable surge in qualified enterprise RFQs, tender invitations and corporate lease mandates.",
-    "cta": "Best SEO Company in South Delhi",
-    "href": "/best-seo-company-in-south-delhi/"
-  }
+    num: '06',
+    category: 'Conversion Paths',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>',
+    iconStyle: 'bg-cyan-50 border-cyan-200 text-cyan-700',
+    impactStyle: 'bg-cyan-50/80 border-cyan-200/80 text-slate-800',
+    badgeColor: 'text-cyan-700 bg-cyan-100/80',
+    title: 'BOQ Uploads, Tower Tours & Patient Booking Flows',
+    body: 'We wire distinct conversion mechanics suited to each tenant type: commercial floor-inspection calendars, secure tender BOQ upload boxes and direct OPD booking desks without aggregator redirection.',
+    impact: 'Raises enquiry quality across corporate, industrial and medical teams in 110025.',
+    cta: 'South Delhi Hub Overview',
+    href: '/best-seo-company-in-south-delhi/',
+  },
 ];
 
 const comparison = [
   {
-    "metric": "Corporate & Industrial Depth",
-    "typical": "Writes superficial blog posts with zero understanding of EPC tenders, OEM specs or Grade A leasing",
-    "nk": "Engineers technical capability hubs tailored for Jasola corporate towers and Mohan Estate industries"
+    metric: 'Multi-Sector Precision',
+    typical: 'Applies identical copy templates to a corporate tower advisor, medical clinic and EPC builder.',
+    nk: 'Separates E-E-A-T rules, compliance markup and conversion flows for each 110025 vertical.',
   },
   {
-    "metric": "Primary Success KPI",
-    "typical": "Reports vanity keyword rankings and generic consumer clicks that never convert into RFQs",
-    "nk": "Measures verified tender invitations, BOQ uploads, commercial lease tours and B2B retainers"
+    metric: 'Commercial Tower Clarity',
+    typical: 'Lists one generic address string that triggers map suppression inside crowded DLF Towers.',
+    nk: 'Implements wing, floor and suite disambiguation tuned to District Centre office clusters.',
   },
   {
-    "metric": "Technical Asset Indexing",
-    "typical": "Leaves product catalogs, ISO certificates and floor plans trapped inside unindexed PDFs",
-    "nk": "Converts technical specifications into fast HTML tables with Product and Organization JSON LD"
+    metric: 'Clinical Credibility',
+    typical: 'Leaves healthcare clinics reliant on aggregator profiles lacking doctor qualification markup.',
+    nk: 'Publishes Physician schema, transparent clinic hours and accurate patient-preparation guides.',
   },
   {
-    "metric": "AI Vendor Shortlisting",
-    "typical": "Ignored by ChatGPT and Perplexity when procurement committees compare NCR suppliers",
-    "nk": "Structured 45 word specification summaries, verified credentials and custom llms.txt architecture"
+    metric: 'Pre-Qualification Assets',
+    typical: 'Uploads heavy tender portfolios as scanned PDFs invisible to search bots on mobile networks.',
+    nk: 'Extracts project scopes, tonnage metrics and ISO certifications into crisp HTML tables.',
   },
   {
-    "metric": "High Rise Tower Map Pack",
-    "typical": "Listing suppressed inside DLF Towers, Splendor Forum or Baani Corporate One due to pin overlap",
-    "nk": "Tower suite level NAP disambiguation and authoritative citations across industrial directories"
+    metric: 'Cross-Border Gateway Reach',
+    typical: 'Misses corporate commuters and procurement desks connecting across Kalindi Kunj and Noida.',
+    nk: 'Captures corridor search intent linking NH-44 Mathura Road straight into Noida Sector 18 and 62.',
   },
   {
-    "metric": "Code & Data Governance",
-    "typical": "Holds your corporate pages, schema markup or analytics hostage inside proprietary agency tools",
-    "nk": "100% permanent client ownership of all repository code, schema graphs and Search Console data"
-  }
+    metric: 'Repository Ownership',
+    typical: 'Retains landing pages and tracking setups inside closed agency software subscriptions.',
+    nk: 'Delivers full permanent client control over code commits, structured data and analytics.',
+  },
 ];
 
-const southCorridors = [
+const gatewayCorridors = [
   {
-    "hub": "Area 01",
-    "area": "Nehru Place",
-    "focus": "SEO Company in Nehru Place",
-    "pincode": "Pin 110019",
-    "desc": "Across Nehru Place towers, we rank B2B software firms, IT hardware distributors, CA practices and consultancies.",
-    "cta": "Best SEO Company in Nehru Place Delhi",
-    "href": "/seo-company-in-nehru-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    hub: 'Primary Hub',
+    area: 'Jasola District Centre',
+    pincode: '110025',
+    focus: 'Grade A Towers, ITES & Apollo Belt',
+    desc: 'Corporate towers, multispecialty healthcare clinics, telecom offices and Mohan Estate borders.',
+    cta: 'Jasola Search Strategy',
+    href: '/seo-company-in-jasola-delhi/',
+    accent: 'from-indigo-500 to-violet-400',
   },
   {
-    "hub": "Area 02",
-    "area": "Okhla Industrial Area",
-    "focus": "SEO Company in Okhla",
-    "pincode": "Pin 110020",
-    "desc": "Across Okhla Phases 1 to 3, we rank manufacturing units, export houses, print presses and corporate offices.",
-    "cta": "Best SEO Company in Okhla Industrial Area",
-    "href": "/seo-company-in-okhla-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    hub: 'Industrial Flank',
+    area: 'Okhla Industrial Area',
+    pincode: '110020',
+    focus: 'Manufacturing, Packaging & Exports',
+    desc: 'Adjacent plant belt providing component supply, printing and freight synergies along Mathura Road.',
+    cta: 'Okhla Industrial SEO',
+    href: '/seo-company-in-okhla-delhi/',
+    accent: 'from-emerald-500 to-teal-400',
   },
   {
-    "hub": "Area 03",
-    "area": "Saket",
-    "focus": "SEO Company in Saket",
-    "pincode": "Pin 110017",
-    "desc": "Around Saket District Centre and District Courts, we rank law chambers, corporate suites and consultancies.",
-    "cta": "Best SEO Company in Saket South Delhi",
-    "href": "/seo-company-in-saket-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    hub: 'Tech Neighbour',
+    area: 'Nehru Place',
+    pincode: '110019',
+    focus: 'Hardware Dealers & Enterprise SaaS',
+    desc: 'Nearby IT hub serving Jasola corporate suites with server upgrades and cloud integrations.',
+    cta: 'Nehru Place Tech SEO',
+    href: '/seo-company-in-nehru-place-delhi/',
+    accent: 'from-brand-500 to-sky-400',
   },
   {
-    "hub": "Area 04",
-    "area": "Greater Kailash",
-    "focus": "SEO Company in Greater Kailash",
-    "pincode": "Pin 110048",
-    "desc": "Spanning GK 1 and GK 2, we rank luxury builder floor developers, wealth advisors, CA firms and interior studios.",
-    "cta": "Best SEO Company in Greater Kailash",
-    "href": "/seo-company-in-greater-kailash-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    hub: 'Legal & Retail',
+    area: 'Saket',
+    pincode: '110017',
+    focus: 'Courts, Corporate Offices & Clinics',
+    desc: 'Neighbouring district centre connecting litigation counsels, healthcare referrals and tenants.',
+    cta: 'Saket District SEO',
+    href: '/seo-company-in-saket-delhi/',
+    accent: 'from-cyan-500 to-teal-400',
   },
   {
-    "hub": "Area 05",
-    "area": "Hauz Khas",
-    "focus": "SEO Company in Hauz Khas",
-    "pincode": "Pin 110016",
-    "desc": "Across Hauz Khas and Kalu Sarai, we rank engineering coaching academies, architecture studios and B2B tech firms.",
-    "cta": "Best SEO Company in Hauz Khas Delhi",
-    "href": "/seo-company-in-hauz-khas-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    hub: 'Executive Belt',
+    area: 'Defence Colony',
+    pincode: '110024',
+    focus: 'Law Chambers & Wealth Advisory',
+    desc: 'Senior counsels and family offices coordinating corporate retainers across NH-44.',
+    cta: 'Defence Colony SEO',
+    href: '/seo-company-in-defence-colony-delhi/',
+    accent: 'from-rose-500 to-pink-400',
   },
   {
-    "hub": "Area 06",
-    "area": "Defence Colony",
-    "focus": "SEO Company in Defence Colony",
-    "pincode": "Pin 110024",
-    "desc": "We rank Supreme Court and High Court litigation chambers, custom home builders and family office advisors.",
-    "cta": "Best SEO Company in Defence Colony",
-    "href": "/seo-company-in-defence-colony-delhi/",
-    "accent": "from-violet-500 to-purple-400"
+    hub: 'Estate Corridor',
+    area: 'Chhatarpur',
+    pincode: '110074',
+    focus: 'Venues, Design & Country Estates',
+    desc: 'Executive retreats, corporate offsites and residential architects sought by 110025 directors.',
+    cta: 'Chhatarpur Corridor SEO',
+    href: '/seo-company-in-chhatarpur-delhi/',
+    accent: 'from-amber-500 to-orange-400',
   },
-  {
-    "hub": "Area 07",
-    "area": "Lajpat Nagar",
-    "focus": "SEO Company in Lajpat Nagar",
-    "pincode": "Pin 110024",
-    "desc": "Across Lajpat Nagar Phases 1 to 4, we rank CA chambers, visa consultants, interior firms and B2B traders.",
-    "cta": "Best SEO Company in Lajpat Nagar Delhi",
-    "href": "/seo-company-in-lajpat-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Vasant Vihar",
-    "focus": "SEO Company in Vasant Vihar",
-    "pincode": "Pin 110057",
-    "desc": "In Vasant Vihar and Basant Lok, we rank diplomatic leasing advisors, luxury estate builders and wealth offices.",
-    "cta": "Best SEO Company in Vasant Vihar Delhi",
-    "href": "/seo-company-in-vasant-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Jasola",
-    "focus": "SEO Company in Jasola",
-    "pincode": "Pin 110025",
-    "desc": "In Jasola District Centre and Mohan Estate, we rank Grade A corporate towers, EPC firms and B2B offices.",
-    "cta": "Best SEO Company in Jasola Delhi",
-    "href": "/seo-company-in-jasola-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Malviya Nagar",
-    "focus": "SEO Company in Malviya Nagar",
-    "pincode": "Pin 110017",
-    "desc": "Across Malviya Nagar and Shivalik, we rank real estate developers, coaching academies, IT firms and consultants.",
-    "cta": "Best SEO Company in Malviya Nagar Delhi",
-    "href": "/seo-company-in-malviya-nagar-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Green Park",
-    "focus": "SEO Company in Green Park",
-    "pincode": "Pin 110016",
-    "desc": "Around Green Park Main and Yusuf Sarai, we rank corporate consultancies, architectural firms and academies.",
-    "cta": "Best SEO Company in Green Park Delhi",
-    "href": "/seo-company-in-green-park-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Chhatarpur",
-    "focus": "SEO Company in Chhatarpur",
-    "pincode": "Pin 110074",
-    "desc": "Along MG Road and Chhatarpur, we rank turnkey interior studios, farmhouse developers and luxury event venues.",
-    "cta": "Best SEO Company in Chhatarpur Delhi",
-    "href": "/seo-company-in-chhatarpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
 ];
 
 const industries = [
   {
-    "sector": "Grade A Commercial Tower & Industrial Leasing SEO",
-    "title": "Real Estate & Property",
-    "focus": "Ranking commercial real estate consultancies, institutional REIT advisors and industrial warehouse lessors operating across DLF Towers A & B, Splendor Forum, Baani Corporate One and Mohan Estate.",
-    "outcome": "10,000 to 100,000+ sq ft corporate floor plate leases and industrial facility transactions.",
-    "accentBorder": "border-t-brand-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    sector: 'Commercial Leasing',
+    title: 'District Centre Towers & Office Advisors',
+    focus: 'Authoring building-wise floor-plate guides covering DLF Towers A & B, Splendor Forum, Baani Corporate One, Elegance Tower and TDI Center with commute, parking and fit-out specs.',
+    outcome: 'Large-format 10,000+ sq ft lease inquiries directly from corporate real estate heads.',
+    accentBorder: 'border-t-indigo-500',
+    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>',
   },
   {
-    "sector": "Corporate Tower Fit Out & Turnkey MEP SEO",
-    "title": "Interior Design & Architecture",
-    "focus": "Positioning turnkey corporate workplace architects, LEED green building consultants, HVAC/MEP engineers and acoustic office contractors serving Jasola District Centre and Noida Expressway.",
-    "outcome": "Multi floor corporate headquarters design and build contracts across Delhi NCR.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
+    sector: 'Apollo Medical Belt',
+    title: 'Specialty Clinics, Diagnostics & Patient Care',
+    focus: 'Building trustworthy E-E-A-T medical pages with Physician schema, transparent OPD schedules, diagnostic test listings and multilingual preparation notes near the Apollo corridor.',
+    outcome: 'Steady direct patient bookings without losing fees to aggregator directories.',
+    accentBorder: 'border-t-rose-500',
+    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>',
   },
   {
-    "sector": "Corporate Training, ERP & Executive Upskilling SEO",
-    "title": "Education & Coaching Institutes",
-    "focus": "Structuring search visibility for enterprise L&D academies, SAP/ERP certification centers, project management institutes and civil services mentors in Jasola and Sarita Vihar.",
-    "outcome": "Bulk corporate training contracts and professional certification enrollments.",
-    "accentBorder": "border-t-cyan-500",
-    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
+    sector: 'IT / ITES Towers',
+    title: 'Managed Cloud, Telecom & Software Offices',
+    focus: 'Structuring enterprise SLA pages, vertical case summaries and integration FAQs for technology headquarters serving clients spanning NH-44 and the Noida Expressway.',
+    outcome: 'Recurring enterprise consultations and multi-year managed IT agreements.',
+    accentBorder: 'border-t-brand-500',
+    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>',
   },
   {
-    "sector": "Mohan Estate OEM, Heavy Machinery & EPC SEO",
-    "title": "Manufacturing & Industrial Businesses",
-    "focus": "Engineering specification driven B2B portals for heavy engineering groups, EPC infrastructure contractors, power equipment manufacturers and automotive headquarters in Mohan Cooperative and Jasola.",
-    "outcome": "High value PSU/private tender pre qualifications and pan India distributor inquiries.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 12a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>"
+    sector: 'EPC & Infrastructure',
+    title: 'Civil EPC, MEP & Turnkey Workspace Builders',
+    focus: 'Unpacking project credential PDFs into structured HTML matrices recording megawatt capacities, LEED ratings, past PSU engagements and ISO compliance certificates.',
+    outcome: 'Pre-qualification invites for national civil, power and corporate fit-out tenders.',
+    accentBorder: 'border-t-amber-500',
+    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>',
   },
   {
-    "sector": "Enterprise SaaS, Cloud ERP & IT Systems SEO",
-    "title": "SaaS & Technology Companies",
-    "focus": "Scaling organic product discovery for B2B SaaS platforms, enterprise ERP integrators, telecom infrastructure firms and managed cloud providers in DLF Towers and Splendor Forum.",
-    "outcome": "Inbound enterprise software demos, CTO consultations and multi year SLA contracts.",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    sector: 'Mohan Estate OEMs',
+    title: 'Heavy Machinery, Valves & Industrial Dealers',
+    focus: 'Indexing technical datasheets for automation valves, pumps, electrical gear and automotive divisions bordering Jasola along Mohan Cooperative Industrial Estate.',
+    outcome: 'Consistent distributor applications and pan-India procurement RFQs.',
+    accentBorder: 'border-t-emerald-500',
+    iconBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
   },
   {
-    "sector": "Corporate Audit, Transfer Pricing & Project Finance SEO",
-    "title": "Accounting & Financial Services",
-    "focus": "Ranking Chartered Accountancy practices, industrial project finance advisors, GST appellate consultants and virtual CFO firms in Baani Corporate One and Elegance Tower.",
-    "outcome": "Retained statutory audits, infrastructure debt syndication and multinational tax mandates.",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    sector: 'Legal & Tax Suites',
+    title: 'Arbitration Counsels, NCLT & CA Chambers',
+    focus: 'Drafting compliant informational hubs covering infrastructure arbitration, insolvency filings, GST appeals and corporate audits anchored around Jasola Vihar.',
+    outcome: 'Institutional counsel briefs and long-term statutory compliance retainers.',
+    accentBorder: 'border-t-cyan-500',
+    iconBg: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>',
   },
-  {
-    "sector": "Infrastructure Arbitration, NCLT & Corporate Law SEO",
-    "title": "Legal Services & Law Firms",
-    "focus": "Building BCI compliant knowledge hubs for EPC construction arbitration counsels, NCLT insolvency chambers, real estate RERA lawyers and corporate secretarial firms in Jasola.",
-    "outcome": "Direct institutional litigation briefs, EPC arbitration mandates and corporate retainers.",
-    "accentBorder": "border-t-accent-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  },
-  {
-    "sector": "Business Hotel, Convention & Industrial Catering SEO",
-    "title": "Hospitality, Banquets & Catering",
-    "focus": "Optimizing executive business hotels, corporate conference venues and institutional cafeteria/industrial catering contractors serving Jasola, Mohan Estate and Okhla.",
-    "outcome": "Annual corporate room night contracts, AGM bookings and multi thousand meal catering tenders.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z\"/></svg>"
-  },
-  {
-    "sector": "Mathura Road 3PL, Cold Chain & Freight Corridor SEO",
-    "title": "Logistics, Warehousing & Transport",
-    "focus": "Ranking 3PL warehousing operators, NH 44 expressway fleet owners, heavy project cargo movers and customs clearing agents operating along Mohan Cooperative and Kalindi Kunj.",
-    "outcome": "Long term regional distribution hub contracts and multi state B2B freight tenders.",
-    "accentBorder": "border-t-teal-500",
-    "iconBg": "bg-teal-50 text-teal-600 border-teal-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0\"/></svg>"
-  },
-  {
-    "sector": "Technical Staffing, EPC Manpower & Facility Management SEO",
-    "title": "HR, Staffing & Corporate Services",
-    "focus": "Positioning engineering and IT recruitment agencies, contract industrial staffing firms and integrated facility management companies in Jasola District Centre.",
-    "outcome": "Corporate RPO retainers, EPC site engineering deployments and tower facility management contracts.",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-sky-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>"
-  },
-  {
-    "sector": "Utility Scale Solar EPC, C&I Rooftop & EV Hub SEO",
-    "title": "Solar, Green Energy & EV Infrastructure",
-    "focus": "Ranking C&I solar EPC contractors, open access green power developers, industrial battery storage engineers and commercial EV charging networks headquartered in Jasola.",
-    "outcome": "Megawatt scale industrial solar EPC orders and commercial tower EV charging deployments.",
-    "accentBorder": "border-t-lime-500",
-    "iconBg": "bg-lime-50 text-lime-600 border-lime-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>"
-  },
-  {
-    "sector": "Industrial Machinery, Electrical & Chemical Export SEO",
-    "title": "B2B Wholesale & Industrial Exporters",
-    "focus": "Structuring international B2B trade portals for electrical switchgear suppliers, industrial valve/pump distributors, construction chemical wholesalers and merchant exporters in Mohan Estate.",
-    "outcome": "Verified overseas container inquiries, EPC vendor registrations and bulk distributor signups.",
-    "accentBorder": "border-t-orange-500",
-    "iconBg": "bg-orange-50 text-orange-600 border-orange-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4\"/></svg>"
-  }
-];
-
-const testimonials = [
-  {
-    "name": "Rajeev Malhotra",
-    "title": "Executive Director",
-    "company": "Apex Grid & Civil EPC Ltd",
-    "sector": "Turnkey Power & Civil Infrastructure, DLF Tower A Jasola",
-    "metrics": [
-      "360% increase in qualified EPC subcontracting and institutional tender inquiries",
-      "Ranked #1 on Google for turnkey electrical and civil EPC contractor Delhi NCR",
-      "Cited by ChatGPT and Perplexity for ISO certified EPC firms in South Delhi"
-    ],
-    "quote": "Operating from DLF Tower A in Jasola, our engineering division previously relied entirely on offline tender trackers. NK Digital Tech converted our PDF project credentials into structured HTML capability hubs with Organization schema, bringing direct RFQs from multinational developers and PSUs.",
-    "logo": "/images/clients/vp-infra.webp"
-  },
-  {
-    "name": "Sandeep Bhargava",
-    "title": "Managing Principal",
-    "company": "Corridor Commercial Advisors",
-    "sector": "Grade A Office & Industrial Leasing, Splendor Forum Jasola",
-    "metrics": [
-      "4.1x surge in 15,000+ sq ft corporate floor plate leasing inquiries",
-      "Top 3 Google Map Pack dominance across Jasola District Centre and Mohan Estate",
-      "Featured in AI Overviews for Grade A office leasing Mathura Road and Jasola"
-    ],
-    "quote": "Corporate real estate heads comparing Jasola District Centre against Noida Sector 18 or Okhla search tower specific floor plate specs online before scheduling site visits. NK Digital Tech built dedicated building guides for DLF Towers, Splendor Forum and Baani Corporate One that transformed our inbound deal flow.",
-    "logo": "/images/clients/propertyways.webp"
-  },
-  {
-    "name": "Harshvardhan Jindal",
-    "title": "Director Operations",
-    "company": "Jindal Pneumatics & Industrial Automation",
-    "sector": "OEM Industrial Valves & Actuators, Mohan Cooperative Industrial Estate",
-    "metrics": [
-      "325% growth in pan India B2B distributor and OEM procurement RFQs",
-      "Captured 50+ position zero specification snippets for industrial valve standards",
-      "Sub second mobile load times across 400+ technical product datasheets"
-    ],
-    "quote": "Our headquarters on Mathura Road in Mohan Cooperative serves refineries and manufacturing plants nationwide, but our old catalog site was invisible on Google. NK Digital Tech rebuilt our specification tables with Product schema and AEO formatting, making organic search our #1 source of bulk orders.",
-    "logo": "/images/clients/vision.webp"
-  },
-  {
-    "name": "Ar. Kunal Deshmukh",
-    "title": "Principal Partner",
-    "company": "Workspace Matrix Design & Build",
-    "sector": "Turnkey Corporate Office Fit Outs, Baani Corporate One Jasola",
-    "metrics": [
-      "295% increase in turnkey 20,000+ sq ft corporate interior design mandates",
-      "Page one rankings for corporate office interior turnkey contractor South Delhi & Noida",
-      "Shortlisted by Gemini and Perplexity for LEED compliant workplace studios in NCR"
-    ],
-    "quote": "Enterprises leasing raw shells in Jasola, Okhla or along the Noida Expressway want a single turnkey design and MEP partner. NK Digital Tech optimized our portfolio in fast WebP format and verified our Baani Corporate One GBP, consistently filling our pipeline with Grade A office fit out projects.",
-    "logo": "/images/clients/aangan.webp"
-  }
 ];
 
 const stages = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Technical Crawl, Tower GBP & Tender Keyword Audit",
-    "body": "We benchmark your Core Web Vitals, audit pin suppression inside DLF Towers, Splendor Forum or Mohan Estate, and map high value B2B tender, OEM and commercial leasing keywords.",
-    "accent": "from-brand-600 to-sky-500"
+    num: 'Step 01',
+    step: '01',
+    title: 'Corridor Audit & Tower/Clinic Pin Diagnostics',
+    body: 'We check mobile Core Web Vitals, inspect coordinate overlap across DLF Towers or medical listings, and map tenant, patient and EPC search gaps.',
+    accent: 'from-indigo-600 to-violet-500',
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Capability Hub Architecture & B2B Entity Schema",
-    "body": "Our architects design a 90 day sprint plan converting unindexed PDF brochures into HTML specification hubs paired with Organization, Product, Service and FAQPage JSON LD.",
-    "accent": "from-accent-600 to-violet-500"
+    num: 'Step 02',
+    step: '02',
+    title: 'Vertical Hub Mapping & Entity Schema Spec',
+    body: 'A structured 90-day roadmap splits leasing dossiers, physician credentials and EPC project matrices into distinct markup plans using Organization, MedicalClinic or Service JSON-LD.',
+    accent: 'from-brand-600 to-sky-500',
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "In Repo Engineering, AEO Tables & Pin 110025 Maps",
-    "body": "Working directly in your repository, we deploy fast WebP galleries, 45 word technical compliance tables, BOQ request portals and verified citations across Jasola and Mathura Road.",
-    "accent": "from-cyan-600 to-teal-500"
+    num: 'Step 03',
+    step: '03',
+    title: 'Code Delivery, Citation Cleanup & llms.txt',
+    body: 'We ship clean HTML tables, booking or BOQ forms, consistent suite NAP records across registries and machine-readable llms.txt documentation directly inside your repo.',
+    accent: 'from-rose-600 to-pink-500',
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "Biweekly RFQ Attribution & AI Vendor Citation Scaling",
-    "body": "Every two weeks, we review Search Console tender keyword climbs, verified RFQ and leasing submissions, and brand citations across ChatGPT, Perplexity and Gemini.",
-    "accent": "from-emerald-600 to-green-500"
-  }
+    num: 'Step 04',
+    step: '04',
+    title: 'Fortnightly Pipeline & AI Mention Reviews',
+    body: 'Every two weeks we reconcile Search Console growth, direct appointment or floor-tour bookings and prompt audits across ChatGPT, Perplexity and Gemini.',
+    accent: 'from-emerald-600 to-teal-500',
+  },
 ];
 
 const faqs = [
   {
-    "q": "Why do corporate headquarters in Jasola District Centre and Mohan Estate need specialized B2B SEO?",
-    "a": "Jasola District Centre (DLF Towers A & B, Splendor Forum, Baani Corporate One, Elegance Tower) and Mohan Cooperative Industrial Estate house major EPC contractors, industrial OEMs, corporate offices and commercial leasing firms. Institutional procurement committees and multinational tenants research technical capabilities, ISO credentials and floor plate specs on Google and AI engines before issuing RFQs. Our B2B SEO turns your website into a 24/7 tender and lead generation engine."
+    q: 'Why does Jasola require a mixed corporate, medical and industrial SEO plan?',
+    a: 'PIN 110025 is unusually diverse: DLF Towers and Splendor Forum house ITES headquarters and commercial brokers, the Apollo belt drives high-trust medical queries, and neighbouring Mohan Estate runs heavy machinery and EPC offices. Each audience trusts completely different schema signals and conversion steps.',
   },
   {
-    "q": "What is the monthly retainer for enterprise SEO services in Jasola Delhi?",
-    "a": "Enterprise and B2B SEO retainers in Jasola typically range from ₹18,000 to ₹45,000 per month depending on technical catalog depth, number of service verticals and regional vs national/export targeting. A single focus corporate consultancy or commercial advisor in Jasola starts around ₹18,000, while multi division EPC contractors and industrial OEMs in Mohan Estate invest ₹30,000 to ₹45,000+."
+    q: 'How do clinics near Apollo Jasola outrank doctor-booking aggregators organically?',
+    a: 'Aggregator pages rely on thin scraped profiles. Publishing verified doctor registrations, clear OPD hours, diagnostic prep notes, patient-safety credentials and accurate Physician plus MedicalClinic JSON-LD helps Google and AI Overviews cite your primary clinic directly.',
   },
   {
-    "q": "How do you fix Google Map pin suppression inside DLF Towers, Splendor Forum and Baani Corporate One?",
-    "a": "High rise commercial towers in Jasola host dozens of corporate suites at identical street coordinates, causing Google proximity filter to hide unoptimized listings. We resolve this via tower and suite level NAP disambiguation, exact sub category assignment, geocoordinate verification and authoritative citations across MCA, IndiaMART and corporate directories."
+    q: 'What monthly fee range covers Jasola corporate or medical SEO retainers?',
+    a: 'Focused specialty clinics, law chambers or boutique consultancies typically invest ₹18,000 to ₹26,000 monthly. Multi-tower leasing advisories, large EPC builders or ITES enterprises spanning Noida and NH-44 corridors usually allocate ₹30,000 to ₹45,000+.',
   },
   {
-    "q": "How long does it take to see B2B tender inquiries and commercial leasing leads in Pin 110025?",
-    "a": "Fixing technical crawl blocks, converting PDF capability statements into indexable HTML pages and verifying your Pin 110025 Google Business Profile typically generates initial Map Pack calls and long tail specification inquiries within four to six weeks. Competitive national B2B rankings and AI vendor citations compound steadily between Day 60 and Day 120."
+    q: 'How do you fix invisible Google Map pins inside Baani Corporate One or DLF Towers?',
+    a: 'Multiple tenants at identical street coordinates trigger proximity filtering. Specifying exact tower letters, floor numbers, distinct primary business categories, entrance imagery and matching MCA or trade citations separates legitimate offices cleanly.',
   },
   {
-    "q": "Can you help our Jasola or Mohan Estate company get shortlisted by ChatGPT and Perplexity?",
-    "a": "Yes. Procurement engineers, project consultants and corporate facility heads increasingly ask ChatGPT, Perplexity and Gemini to compare ISO certified contractors, machinery suppliers and Grade A office towers in South Delhi. Through Generative Engine Optimization (GEO), we deploy 45 word specification tables, verified JSON LD schema and custom llms.txt files so AI models cite your enterprise."
+    q: 'Does your work extend across Sarita Vihar, Kalindi Kunj and the Noida border?',
+    a: 'Yes. Campaigns naturally cover District Centre towers, Jasola Vihar, Sarita Vihar, Mohan Cooperative Industrial Estate, Kalindi Kunj logistics pockets and cross-border corporate traffic coming along Mathura Road from Noida Sector 18 and Sector 62.',
   },
   {
-    "q": "Do you cover Mohan Cooperative Industrial Estate, Sarita Vihar, Kalindi Kunj and the Noida Expressway border?",
-    "a": "Yes. Our Jasola search campaigns cover the entire Pin 110025 and Mathura Road NH 44 industrial corridor including Jasola District Centre, Jasola Vihar, Mohan Cooperative Industrial Estate, Sarita Vihar, Shaheen Bagh/Kalindi Kunj logistics pocket, Badarpur border and cross border connectivity into Noida Sector 18 and Sector 62."
+    q: 'How quickly can corporate suites or clinics see organic calls improve?',
+    a: 'Fixing blocked crawl paths, suite-level map records and priority service pages generally unlocks stronger map interactions and niche queries inside four to six weeks. Competitive leasing, medical specialty and EPC tender keywords compound steadily across three to six months.',
   },
   {
-    "q": "How do you optimize heavy PDF technical catalogs and EPC credential documents for Google?",
-    "a": "Search engines and mobile users struggle with 40MB scanned PDF brochures. We extract your technical specifications, BIS/ISO standards, past project matrices and machinery tolerances into fast, responsive HTML tables marked up with Product and Service schema, while retaining downloadable datasheets for procurement engineers."
+    q: 'Will every HTML page, schema file and analytics tag remain owned by our company?',
+    a: 'Yes, without exception. We commit templates, structured data, image optimizations and tracking configurations directly into your own repository and dashboards so you hold permanent control over every asset built.',
   },
-  {
-    "q": "Does our company keep 100% ownership of all website code, specification hubs and analytics?",
-    "a": "Yes, 100%. Every technical page, schema graph, WebP asset and analytics integration is built directly inside your repository and domain. You retain complete permanent ownership with transparent month to month retainers."
-  }
 ];
 
 const trustStrip = [
-  "DLF Towers A & B Corporate Hub",
-  "Splendor Forum & Baani Corporate One",
-  "Mohan Cooperative Industrial SEO",
-  "Pin 110025 Tower Map Pack Top 3",
-  "Cited on ChatGPT & Perplexity",
-  "EPC, OEM & B2B Schema Graphs",
-  "Sub Second Core Web Vitals",
-  "100% Client Asset Ownership"
+  'DLF Towers & Splendor Forum',
+  'Apollo Medical Belt E-E-A-T',
+  'IT/ITES & Telecom Suites',
+  'Mohan Estate EPC Markup',
+  'Suite-Level Map Separation',
+  'Noida Expressway Reach',
+  'AI Overview Citations',
+  'Permanent Code Ownership',
 ];
 
 const schemaLocalBusiness = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "NK Digital Tech Best SEO Company in Jasola",
+  "name": "NK Digital Tech - SEO Company in Jasola Delhi",
   "url": "https://www.nkdigitaltech.net/seo-company-in-jasola-delhi/",
   "telephone": "+91-8052189051",
   "logo": "https://www.nkdigitaltech.net/images/seo-jasola/hero-seo-company-jasola.webp",
   "image": "https://www.nkdigitaltech.net/images/seo-jasola/hero-seo-company-jasola.webp",
-  "description": "NK Digital Tech is the Best SEO Company in Jasola Delhi delivering enterprise B2B SEO, EPC and industrial OEM SEO, commercial real estate leasing SEO, Google Map Pack dominance and ChatGPT citations across Jasola District Centre, DLF Towers, Splendor Forum and Mohan Cooperative Industrial Estate.",
+  "description": "Corporate tower, Apollo medical belt, IT/ITES and EPC industrial SEO engineered for Jasola District Centre and Mohan Cooperative Industrial Estate (110025).",
   "email": "nkdigitaltech1@gmail.com",
   "address": {
     "@type": "PostalAddress",
@@ -540,81 +367,20 @@ const schemaLocalBusiness = JSON.stringify({
   "areaServed": [
     "Jasola District Centre",
     "Jasola Vihar",
+    "Apollo Medical Corridor",
     "Mohan Cooperative Industrial Estate",
-    "Sarita Vihar",
-    "South Delhi"
+    "Sarita Vihar"
   ]
 });
 
 const schemaFAQ = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Why do corporate headquarters in Jasola District Centre and Mohan Estate need specialized B2B SEO?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Jasola District Centre (DLF Towers A & B, Splendor Forum, Baani Corporate One, Elegance Tower) and Mohan Cooperative Industrial Estate house major EPC contractors, industrial OEMs, corporate offices and commercial leasing firms. Institutional procurement committees and multinational tenants research technical capabilities, ISO credentials and floor plate specs on Google and AI engines before issuing RFQs. Our B2B SEO turns your website into a 24/7 tender and lead generation engine."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the monthly retainer for enterprise SEO services in Jasola Delhi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Enterprise and B2B SEO retainers in Jasola typically range from ₹18,000 to ₹45,000 per month depending on technical catalog depth, number of service verticals and regional vs national/export targeting. A single focus corporate consultancy or commercial advisor in Jasola starts around ₹18,000, while multi division EPC contractors and industrial OEMs in Mohan Estate invest ₹30,000 to ₹45,000+."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you fix Google Map pin suppression inside DLF Towers, Splendor Forum and Baani Corporate One?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "High rise commercial towers in Jasola host dozens of corporate suites at identical street coordinates, causing Google proximity filter to hide unoptimized listings. We resolve this via tower and suite level NAP disambiguation, exact sub category assignment, geocoordinate verification and authoritative citations across MCA, IndiaMART and corporate directories."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does it take to see B2B tender inquiries and commercial leasing leads in Pin 110025?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Fixing technical crawl blocks, converting PDF capability statements into indexable HTML pages and verifying your Pin 110025 Google Business Profile typically generates initial Map Pack calls and long tail specification inquiries within four to six weeks. Competitive national B2B rankings and AI vendor citations compound steadily between Day 60 and Day 120."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help our Jasola or Mohan Estate company get shortlisted by ChatGPT and Perplexity?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Procurement engineers, project consultants and corporate facility heads increasingly ask ChatGPT, Perplexity and Gemini to compare ISO certified contractors, machinery suppliers and Grade A office towers in South Delhi. Through Generative Engine Optimization (GEO), we deploy 45 word specification tables, verified JSON LD schema and custom llms.txt files so AI models cite your enterprise."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you cover Mohan Cooperative Industrial Estate, Sarita Vihar, Kalindi Kunj and the Noida Expressway border?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our Jasola search campaigns cover the entire Pin 110025 and Mathura Road NH 44 industrial corridor including Jasola District Centre, Jasola Vihar, Mohan Cooperative Industrial Estate, Sarita Vihar, Shaheen Bagh/Kalindi Kunj logistics pocket, Badarpur border and cross border connectivity into Noida Sector 18 and Sector 62."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you optimize heavy PDF technical catalogs and EPC credential documents for Google?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Search engines and mobile users struggle with 40MB scanned PDF brochures. We extract your technical specifications, BIS/ISO standards, past project matrices and machinery tolerances into fast, responsive HTML tables marked up with Product and Service schema, while retaining downloadable datasheets for procurement engineers."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does our company keep 100% ownership of all website code, specification hubs and analytics?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, 100%. Every technical page, schema graph, WebP asset and analytics integration is built directly inside your repository and domain. You retain complete permanent ownership with transparent month to month retainers."
-      }
-    }
-  ]
+  "mainEntity": faqs.map((f) => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
 });
 ---
 
@@ -625,63 +391,61 @@ const schemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/seo-jasola/hero-seo-company-jasola.webp"
   preloadImage="/images/seo-jasola/hero-seo-company-jasola.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={schemaLocalBusiness}
   customSchemaFAQ={schemaFAQ}
-  utilityTagline="Best SEO Company in Jasola Delhi • Jasola District Centre, DLF Towers, Splendor Forum & Mohan Estate"
-  brandSubtitle="Jasola • Grade A Corporate, EPC & Enterprise B2B SEO"
-  footerBio="Premier SEO Company in Jasola Delhi engineering high authority B2B search architectures, Google Map Pack dominance and ChatGPT citations for corporate headquarters, EPC engineering contractors, industrial machinery directors, commercial real estate consultancies and enterprise IT firms across Jasola District Centre, DLF Towers A & B, Splendor Forum, Baani Corporate One and Mohan Cooperative Industrial Estate."
+  utilityTagline="Jasola 110025 Search Practice • District Centre Towers, Apollo Medical Belt & IT/ITES"
+  brandSubtitle="Jasola • Corporate, Medical & EPC SEO"
+  footerBio="Search engineering built for Jasola (110025): Grade A commercial towers inside District Centre, specialty clinics along the Apollo medical belt, IT/ITES headquarters and Mohan Cooperative EPC firms."
   footerCoreDisciplines={[
-    { label: 'Best SEO Company in South Delhi', href: '/best-seo-company-in-south-delhi/' },
-    { label: 'Best SEO Company in Delhi', href: '/best-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'GEO Services in Delhi', href: '/geo-services-in-delhi/' },
-    { label: 'Website Designing Company in Jasola', href: '/website-designing-company-in-jasola-delhi/' },
-    { label: 'Website Development Company in South Delhi', href: '/website-development-company-in-south-delhi/' },
+    { label: 'South Delhi Hub Overview', href: '/best-seo-company-in-south-delhi/' },
+    { label: 'Delhi Enterprise SEO Desk', href: '/best-seo-company-in-delhi/' },
+    { label: 'Tower Map Recovery Services', href: '/local-seo-services-in-delhi/' },
+    { label: 'AI Search & Citation Unit', href: '/ai-seo-company-in-delhi/' },
+    { label: 'Answer Engine Structuring', href: '/aeo-services-in-delhi/' },
+    { label: 'Generative Engine Optimization', href: '/geo-services-in-delhi/' },
+    { label: 'Website Designing in Jasola', href: '/website-designing-company-in-jasola-delhi/' },
+    { label: 'Digital Marketing in Jasola', href: '/digital-marketing-company-in-jasola-delhi/' },
   ]}
-  footerTagline="Best SEO Company in Jasola Delhi • Pin 110025 Corporate Tower, EPC & Industrial Corridor Search Authority"
+  footerTagline="Corporate, Medical & EPC SEO in Jasola (110025) • Mathura Road & Noida Gateway"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
-    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-indigo-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
-            <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">DLF Towers &bull; Splendor Forum &bull; Mohan Estate &bull; Pin 110025</span>
+            <span class="w-2 h-2 rounded-full bg-indigo-400 animate-ping flex-shrink-0"></span>
+            <span class="min-w-0 break-words">Jasola 110025 &bull; District Centre &bull; Apollo Belt &bull; Mohan Estate</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow">
-            Best SEO Company in <br class="hidden sm:inline" /><span class="gradient-text-light">Jasola Delhi</span>
+            Corporate &amp; Medical SEO in <br class="hidden sm:inline" /><span class="gradient-text-light">Jasola Delhi</span>
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-justify hyphens-auto [text-align-last:left]">
-            Looking for an <strong class="text-white font-semibold">SEO Company in Jasola Delhi</strong> that brings qualified B2B tenders and corporate leasing enquiries? We help DLF Towers offices, Splendor Forum consultancies and Mohan Estate manufacturers rank on Google page one, top the local Map Pack and get cited on ChatGPT.
+            Sitting at the Mathura Road and Noida Expressway gateway, <strong class="text-white font-semibold">Jasola (110025)</strong> blends Grade A towers, specialty clinics around Apollo and EPC engineering offices. We eliminate pin suppression, strengthen clinical E-E-A-T and structure sites for corporate leasing and AI shortlists.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Free Jasola SEO Audit</span>
+              <span>Request 110025 Search Review</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Corporate & EPC SEO</span>
+            <a href="#search-intent" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
+              <span>Explore Tower &amp; Clinic Queries</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -693,13 +457,12 @@ const schemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Hero Image -->
         <div class="lg:col-span-5 min-w-0">
-          <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
+          <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-indigo-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/seo-jasola/hero-seo-company-jasola.webp"
-                alt="Best SEO Company in Jasola Delhi Strategists Reviewing Enterprise B2B Search Growth at DLF Towers"
+                alt="Search strategists reviewing corporate tower and healthcare SEO in Jasola District Centre"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -711,14 +474,14 @@ const schemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Pin 110025 Corporate & EPC Pipeline</span>
+                <span class="text-xs font-bold text-white">NH-44 Gateway Search Desk</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Grade A Tower & B2B Intent
+                  Towers, Clinics &amp; EPC
                 </span>
               </div>
               <p class="text-[11px] sm:text-xs text-slate-300 text-justify hyphens-auto [text-align-last:left] leading-relaxed">
-                Generating verified institutional tenders, commercial leasing inquiries and enterprise RFQs across Jasola.
+                Separating suite pins, structuring medical credentials and winning corporate leasing inquiries across 110025.
               </p>
             </div>
           </div>
@@ -727,45 +490,41 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110025 Grade A Corporate &amp; Industrial Expressway Hub</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Mixed Corporate &amp; Clinical Corridor</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            How Jasola Corporate Towers &amp; Mohan Estate Enterprises Capture <span class="gradient-text-dark">National &amp; Global B2B RFQs</span>
+            One District, Three Distinct <span class="gradient-text-dark">Buyer Search Journeys</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Anchored at the strategic intersection of Mathura Road NH 44, Kalindi Kunj and the Noida Expressway gateway, Jasola District Centre (featuring DLF Tower A, DLF Tower B, Splendor Forum, Baani Corporate One, Elegance Tower and TDI Center) alongside neighbouring Mohan Cooperative Industrial Estate and Sarita Vihar forms South Delhi premier Grade A corporate and infrastructure corridor. Working as the trusted <strong>Best SEO Company in Jasola Delhi</strong>, NK Digital Tech engineers high velocity B2B web ecosystems that connect corporate headquarters, EPC infrastructure contractors, heavy machinery divisions and commercial leasing advisors with institutional procurement committees.
+              Real estate heads inspecting carpet areas inside DLF Towers A &amp; B, Splendor Forum, Baani Corporate One or Elegance Tower behave very differently from patients researching diagnostic clinics along the Apollo belt or EPC engineers auditing machinery suppliers in Mohan Cooperative Industrial Estate.
             </p>
             <p>
-              Backed by our regional command hub as the <a href="/best-seo-company-in-south-delhi/" class="text-brand-600 font-semibold">Best SEO Company in South Delhi</a>, our engineers integrate your Pin 110025 tower presence with NCR wide enterprise demand through the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Best SEO Company in Delhi</a> and multi tower Google Business Profile engineering via <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO Services in Delhi</a>.
+              Treating all three audiences with one cookie-cutter blog plan leaves rankings flat. Backed by our <a href="/best-seo-company-in-south-delhi/" class="text-brand-600 font-semibold">regional desk</a>, <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Delhi search architects</a> and <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">suite-level map engineers</a>, every vertical gets its own schema, authority cues and booking flow.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Consult a Jasola Corporate SEO Architect</span>
+              <span>Discuss Your Vertical Plan</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>See How We Differ</span>
+            <a href="#industries" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
+              <span>See Six Jasola Sectors</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/seo-jasola/seo-agency-team-jasola.webp"
-              alt="Local SEO Agency Jasola Team Auditing Corporate Portals in Jasola District Centre"
+              alt="Team examining technical schema and map accuracy for Jasola District Centre offices"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -776,29 +535,13 @@ const schemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-  {
-    "val": "345%",
-    "label": "Qualified B2B Tenders",
-    "sub": "Across Jasola & Mohan Estate"
-  },
-  {
-    "val": "Biweekly",
-    "label": "Engineering Sprints",
-    "sub": "Core Web Vitals & technical schema"
-  },
-  {
-    "val": "Top 3",
-    "label": "Tower Map Authority",
-    "sub": "DLF Towers to Mohan Cooperative"
-  },
-  {
-    "val": "100%",
-    "label": "Code & Data Ownership",
-    "sub": "Zero vendor lock in on assets"
-  }
-].map((stat) => (
+              { val: '3 Tracks', label: 'Vertical Playbooks', sub: 'Towers, clinics & EPC' },
+              { val: 'E-E-A-T', label: 'Medical Verification', sub: 'Physician & NABH cues' },
+              { val: 'NH-44', label: 'Corridor Coverage', sub: 'Jasola to Noida border' },
+              { val: 'Biweekly', label: 'Code Deployments', sub: 'Transparent progress logs' },
+            ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
-                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
+                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-indigo-600 mb-0.5 leading-tight break-words">{stat.val}</div>
                 <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{stat.label}</div>
                 <div class="text-[10.5px] sm:text-[11px] text-slate-500 leading-snug mt-0.5">{stat.sub}</div>
               </div>
@@ -809,57 +552,53 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT
-  ===================================================================== -->
+  <!-- DIAGNOSTIC / PROBLEM -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>Why Jasola Corporate Headquarters Miss Institutional RFQs</span>
+            <span>Leakage Points Across 110025</span>
           </div>
 
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Grade A Offices in Jasola District Centre Lose Tenders to Search First Competitors
+            Aggregators &amp; Pin Overlap Quietly Capture High-Value Mandates
           </h2>
 
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              When PSU tender evaluation boards, multinational real estate heads or industrial project directors ask Google, ChatGPT or Perplexity for an ISO certified EPC contractor in Jasola, a 25,000 sq ft floor plate in DLF Towers or an authorized industrial automation OEM on Mathura Road, legacy corporate websites buried on page four are completely bypassed. Duplicate tower map pins and unindexed PDF capability statements hand lucrative contracts to rival firms in Noida and Gurgaon.
+              Corporate property portals dominate floor-plate searches with stale listings, healthcare marketplaces siphon direct patient appointments along the Apollo stretch, and crowded tower coordinates mask legitimate ITES suites from nearby executives. Meanwhile, scanned credential decks stop EPC firms from ranking for institutional tender queries.
             </p>
             <p>
-              Combining entity graph engineering from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO Company in Delhi</a> division with 45 word technical specification tables crafted by our <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO Services in Delhi</a> team, we transform static corporate brochures into indexed tender hubs fortified with Organization, Product and ProfessionalService JSON LD.
+              Pairing machine-readable trust graphs from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO group</a> with crisp, regulation-aware FAQs written by our <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">answer-engine specialists</a> lets your primary domain regain direct authority.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Stagnant Corporate Brochure</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Common Blind Spot</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">Third-Party Capture</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Unindexed PDF Credentials, Filtered Tower Map Pins & Zero AI Visibility</h3>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Generic Listings, Hidden Suites &amp; Missing Credentials</h3>
             <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Keeps your Jasola corporate headquarters invisible when procurement officers and leasing directors shortlist vendors.
+              Pushes tenants, patients and project committees toward aggregator intermediaries that dilute margins and brand trust.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Engineered Enterprise Authority</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">Direct Authority Stack</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">Owned Visibility</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Indexed Technical Specification Hubs, Tower Suite GBP & LLM Citations</h3>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Building Dossiers, Physician Schema &amp; HTML Project Matrices</h3>
             <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Delivers page one national B2B rankings, top three Pin 110025 Map Pack visibility and verified AI citations.
+              Positions your website directly inside page-one results, corridor map packs and generative vendor summaries.
             </p>
           </div>
         </div>
@@ -867,26 +606,24 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Enterprise SEO Engines</div>
+          <div class="badge-light mb-3">Six Corridor Capabilities</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Corporate Tower, EPC &amp; Industrial B2B SEO Services in Jasola Delhi
+            Technical Services Engineered for Corporate, Medical &amp; EPC Teams
           </h2>
           <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-            Our specialized <strong>SEO services in Jasola</strong> unify sub second technical web engineering, multi tower Google Map Pack disambiguation, zero click tender specification snippets and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO Services in Delhi</a> into an accountable 90 day B2B pipeline system.
+            From verified Physician schema along the Apollo stretch to floor-plate dossiers and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">llms.txt entity feeds</a>, each component maps directly to measurable enquiries in 110025.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/seo-jasola/technical-ai-seo-services-jasola.webp"
-              alt="SEO Services in Jasola Engineers Deploying Enterprise B2B and Organization Schema"
+              alt="Architects implementing Organization and MedicalClinic schema in Jasola"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -898,7 +635,6 @@ const schemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -908,35 +644,23 @@ const schemaFAQ = JSON.stringify({
                   <Fragment set:html={s.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
+                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>{s.category}</span>
                   <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
                 </div>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{s.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">{s.body}</p>
             </div>
-
             <div>
               <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
                 <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
                   <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                   </svg>
-                  <span>Jasola Enterprise Impact</span>
+                  <span>Corridor Benefit</span>
                 </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">
-                  {s.impact}
-                </p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">{s.impact}</p>
               </div>
-
               <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
                 <span>{s.cta}</span>
                 <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -950,46 +674,32 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Boardroom Grade Search Engineering</div>
+        <div class="badge-light mb-3">Side-by-Side Standards</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Why Corporate Directors in Jasola &amp; Mohan Estate Retain NK Digital Tech
+          Why High-Trust Offices Outgrow Generalist Agencies
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">
-          Generalist marketing vendors treat a Grade A corporate headquarters in DLF Towers or an industrial OEM in Mohan Cooperative like a casual consumer blog. Our senior engineers build procurement ready digital architectures backed by verifiable technical credentials.
-        </p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">
-          Compare our Jasola enterprise search engineering against conventional digital marketing agencies:
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          Evaluate six operational traits separating corridor-native engineering from recycled monthly retainers.
         </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Enterprise Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Conventional SEO Agency
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Jasola
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Criterion</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Generalist Package</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-indigo-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Corridor-Native Build</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.metric}</td>
                 <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
                   <div class="flex items-start gap-2.5">
                     <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -998,7 +708,7 @@ const schemaFAQ = JSON.stringify({
                     <span>{row.typical}</span>
                   </div>
                 </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-indigo-50/40">
                   <div class="flex items-start gap-2.5">
                     <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
@@ -1012,27 +722,16 @@ const schemaFAQ = JSON.stringify({
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
             <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Conventional SEO Agency</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Generalist Package</p>
               <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
             </div>
-            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Jasola</p>
-              </div>
+            <div class="rounded-xl bg-indigo-50 border border-indigo-200 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-700 mb-1">Corridor-Native Build</p>
               <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
             </div>
           </div>
@@ -1041,43 +740,33 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: KEY BUSINESS DISTRICTS & COMMERCIAL HUBS WE COVER IN SOUTH DELHI
-  ===================================================================== -->
+  <!-- NEIGHBOURING HUBS -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve Corporate &amp; Industrial Corridors</div>
+        <div class="badge-light mb-3">Connected NH-44 Belt</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Key Business Districts &amp; Commercial Hubs We Cover in South Delhi
+          Neighbouring Hubs Interacting With Jasola Offices
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Bridging enterprise headquarters in Jasola and Mohan Estate with Okhla, Nehru Place, Saket, Greater Kailash and Lajpat Nagar.
+          Mapping corporate partnerships, patient referrals and supply linkages extending outward from District Centre.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {southCorridors.map((c) => (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {gatewayCorridors.map((c) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
             <div>
               <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+                <span class="px-2 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-[11px] font-bold uppercase tracking-wider text-indigo-700">{c.hub}</span>
+                <span class="text-[11px] font-semibold text-slate-500">PIN {c.pincode}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">{c.area}</h3>
               <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {c.desc}
-              </p>
+              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">{c.desc}</p>
             </div>
-            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100">
               <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 inline-flex items-center justify-between sm:justify-start gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700 group/link">
                 <span>{c.cta}</span>
                 <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1091,62 +780,75 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- SEARCH INTENT & AI OVERVIEW MATRIX -->
+  <section id="search-intent" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Pin 110025 Corporate &amp; Industrial Roster</div>
+        <div class="badge-dark mb-3">PIN 110025 Search Opportunity</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Jasola &amp; Mohan Estate Enterprises Scaling B2B Pipelines With Search
+          District Centre, Medical Belt &amp; EPC Queries With AI Citation Gaps
         </h2>
         <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          From Grade A commercial leasing advisories and EPC contractors in DLF Towers and Splendor Forum to heavy engineering and corporate offices in Mohan Cooperative Industrial Estate, Pin 110025 leaders rely on our search engineering.
+          Real organic query clusters illustrating where aggregator directories fall short — and the exact schema and content structures assistants cite.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <div class="hidden lg:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-900/70 backdrop-blur">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950/90 text-white border-b border-slate-700">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest text-indigo-300 w-[10%]">PIN</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest text-white w-[26%]">Organic Query</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest text-amber-300 w-[32%] border-l border-slate-800">Current SERP Blind Spot</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest text-emerald-300 w-[32%] border-l border-slate-800">AI Overview &amp; LLM Strategy</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            {jasolaIntentRows.map((row) => (
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-mono text-xs font-bold text-indigo-300">{row.pin}</td>
+                <td class="py-4 px-5 font-semibold text-white">"{row.query}"</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800 leading-relaxed">{row.serpGap}</td>
+                <td class="py-4 px-5 text-emerald-100 border-l border-slate-800 leading-relaxed">{row.aiAngle}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="lg:hidden space-y-3.5">
+        {jasolaIntentRows.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5 min-w-0">
+            <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-800">
+              <span class="font-mono text-[11px] font-bold text-indigo-300 bg-indigo-500/15 border border-indigo-500/30 px-2 py-0.5 rounded">PIN {row.pin}</span>
+              <span class="text-[10.5px] uppercase tracking-wider text-slate-400 font-semibold">110025 Intent</span>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+            <p class="font-display font-bold text-white text-[14.5px] leading-snug">"{row.query}"</p>
+            <div class="rounded-xl bg-amber-500/10 border border-amber-500/25 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-amber-300 mb-1">SERP Blind Spot</p>
+              <p class="text-xs text-slate-200 leading-relaxed">{row.serpGap}</p>
+            </div>
+            <div class="rounded-xl bg-emerald-500/10 border border-emerald-500/25 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-300 mb-1">AI Overview Strategy</p>
+              <p class="text-xs text-emerald-100 leading-relaxed">{row.aiAngle}</p>
+            </div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (12 B2B & CORPORATE SECTORS)
-  ===================================================================== -->
+  <!-- 6 COLONY-AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve Corporate &amp; Industrial Verticals</div>
+        <div class="badge-light mb-3">Six Jasola Sectors</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Twelve Enterprise, EPC &amp; B2B Sectors We Rank in Jasola &amp; Mohan Estate
+          Authentic Business Verticals Anchoring PIN 110025
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          An EPC infrastructure company bidding on national highway or power tenders from DLF Tower A needs a completely different technical search and compliance architecture than a commercial leasing consultancy in Splendor Forum or an automotive dealership headquarters in Mohan Estate. We deploy custom frameworks across twelve sectors.
+          Structured around how real tenants, doctors, legal counsels and EPC directors operate along the Jasola and Mohan Estate corridor.
         </p>
       </div>
 
@@ -1158,32 +860,17 @@ const schemaFAQ = JSON.stringify({
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.sector}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">{ind.title}</h3>
               <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Technical Architecture
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                  {ind.focus}
-                </p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">Search Architecture</p>
+                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">{ind.focus}</p>
               </div>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Commercial Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Enquiry Objective</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1191,100 +878,16 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Jasola Corporate Reviews</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          What Directors in Jasola District Centre &amp; Mohan Estate Say About Us
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Documented gains in commercial floor plate leasing, EPC tender pre qualifications and B2B procurement inquiries across Pin 110025.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10.5px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Jasola Corporate Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Audited Enterprise Gains
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (FOUR STAGES)
-  ===================================================================== -->
+  <!-- PROCESS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Sprint Enterprise Methodology</div>
+        <div class="badge-light mb-3">Four Execution Steps</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Our 90 Day B2B Search Engineering Roadmap for Jasola Enterprises
+          90-Day Rollout Plan for Towers, Clinics &amp; Engineering Offices
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          We audit technical crawlability and tower map conflicts, architect specification rich capability hubs, lock in top three Pin 110025 Map Pack rankings, and scale citations on ChatGPT and Perplexity.
+          Clear sequencing eliminates guesswork from technical audits, entity schema deployment and fortnightly enquiry tracking.
         </p>
       </div>
 
@@ -1292,54 +895,42 @@ const schemaFAQ = JSON.stringify({
         {stages.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>{s.num}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">{s.body}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION / PARTNERSHIP
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Sustained Corridor Dominance</div>
+          <div class="badge-dark mb-3.5 sm:mb-4">Direct Corridor Presence</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Scale Your Enterprise Pipeline With the Best SEO Company in Jasola Delhi
+            Own the Search Layer Across Jasola District Centre &amp; Mohan Estate
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Whether your directors operate from DLF Towers A & B, Splendor Forum, Baani Corporate One or Mohan Cooperative Industrial Estate, institutional procurement teams and multinational tenants evaluate your technical capabilities on Google and AI engines long before issuing an RFQ.
+              Corporate leasing teams, hospital visitors and tender boards already search before calling. Investing in fast HTML dossiers, verified clinical credentials and suite-accurate map signals builds durable organic equity along NH-44.
             </p>
             <p>
-              Retaining NK Digital Tech as your <strong>SEO Company in Jasola Delhi</strong> gives your leadership direct access to senior search architects and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> engineers who optimize your Core Web Vitals, structure your technical specification hubs and verify your Pin 110025 entity graph. Claim your complimentary Jasola enterprise SEO audit today.
+              Work straight with our technical strategists and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">engineering delivery unit</a> to replace aggregator leakage with permanent search authority.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/seo-jasola/organic-search-growth-jasola.webp"
-              alt="SEO Company in Jasola Delhi Presenting B2B Pipeline Attribution to Corporate Directors"
+              alt="Reviewing corporate leasing and medical enquiry attribution across Jasola"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1353,18 +944,16 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Jasola Enterprise SEO FAQ</div>
+        <div class="badge-light mb-3">110025 Practical FAQ</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions About SEO Services in Jasola Delhi
+          Key Details on Corporate, Medical &amp; Tower SEO in Jasola
         </h2>
         <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Straightforward answers on corporate and EPC SEO retainers, DLF Towers and Splendor Forum Map Pack verification, AI vendor shortlists and B2B ranking timelines in Pin 110025.
+          Straight answers on pricing bands, Apollo corridor clinic trust, multi-tower map hygiene and Noida border targeting.
         </p>
       </div>
 
@@ -1373,12 +962,8 @@ const schemaFAQ = JSON.stringify({
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
             <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
               <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
-                </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">0{i + 1}</span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1386,78 +971,72 @@ const schemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-justify hyphens-auto [text-align-last:left]">
-              {f.a}
-            </div>
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-justify hyphens-auto [text-align-last:left]">{f.a}</div>
           </details>
         ))}
       </div>
     </div>
   </section>
 
-
+  <!-- RELATED INTERNAL LINKS -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Jasola Growth Services</div>
+          <div class="badge-light mb-2">110025 Service Links</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Digital Marketing, Web Design &amp; Industry SEO in Jasola
+            Related Digital, Web &amp; Sector Pages for Jasola
           </h2>
         </div>
-        <a href="/best-seo-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Best SEO Company in South Delhi &rarr;</a>
+        <a href="/best-seo-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">South Delhi Practice &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/digital-marketing-company-in-jasola-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing Company in Jasola, Delhi</span>
+        <a href="/digital-marketing-company-in-jasola-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Digital Marketing in Jasola</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/website-designing-company-in-jasola-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Jasola, Delhi</span>
+        <a href="/website-designing-company-in-jasola-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Website Designing in Jasola</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Manufacturing Businesses in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Hospitals-Healthcare/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Hospital &amp; Clinic SEO Framework</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Professional-Services-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Professional Services Firms in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Commercial Real Estate SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Real Estate Businesses in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">EPC &amp; Civil Construction SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for SaaS & Technology Companies in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Law-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Arbitration &amp; Corporate Law SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: FINAL CTA / CONTACT
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-indigo-600 via-violet-700 to-brand-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
         <div class="relative z-10 max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Request Your Free Jasola Corporate SEO Audit Today
+            Run a Corridor Audit for Your Jasola Office or Clinic
           </h2>
-
-          <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Receive a custom technical crawlability review, Pin 110025 tower Map Pack audit, schema credential analysis and ChatGPT vendor visibility report for your Jasola enterprise.
+          <p class="text-indigo-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
+            Examine pin overlap inside District Centre towers, clinical E-E-A-T gaps, PDF credential blockers and current AI citation share.
           </p>
-
           <a
             href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
+            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-indigo-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
           >
-            <span>Claim Free Jasola SEO Audit</span>
-            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <span>Request Jasola Audit</span>
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-indigo-700 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
           </a>
@@ -1466,23 +1045,17 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
+  <!-- Mobile Sticky Bar -->
   <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
     <div class="flex items-center gap-2.5">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
-      >
-        <span class="truncate">Free Jasola SEO Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap">
+        <span class="truncate">Jasola Audit</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Tracks</span>
       </a>
     </div>
   </div>
@@ -1495,9 +1068,8 @@ const schemaFAQ = JSON.stringify({
       }
       #locations,
       #why-us,
-      #clients,
+      #search-intent,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;

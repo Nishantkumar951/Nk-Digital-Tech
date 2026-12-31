@@ -2,615 +2,392 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = 'Best SEO Company in Narela Delhi | NK Digital Tech';
-const pageDescription = 'SEO Company in Narela, Delhi offering keyword research, on page SEO, Google Maps ranking, local content writing and AI search optimization for daily calls.';
+const pageTitle = 'Narela Industrial & Agro SEO Specialists (110040) | NK Digital Tech';
+const pageDescription = 'Search growth engineered for DSIIDC Narela food and spice processors, EVA footwear compounders, flexible packaging mills, and machinery OEMs along NH-44.';
 const pageCanonical = 'https://www.nkdigitaltech.net/seo-company-in-narela-delhi/';
 
-const clients = [
-  {
-    "name": "VP Infra",
-    "sector": "PEB Sheds & Factory Civil Engineering",
-    "region": "DSIIDC Narela Industrial Area",
-    "logo": "/images/clients/vp-infra.webp"
-  },
-  {
-    "name": "Aangan",
-    "sector": "Factory Admin & Corporate Office Fitouts",
-    "region": "Narela GT Karnal Link Road",
-    "logo": "/images/clients/aangan.webp"
-  },
-  {
-    "name": "Creative Academy",
-    "sector": "Industrial Automation & PLC Training",
-    "region": "Narela Commercial Pocket",
-    "logo": "/images/clients/creative-academy.webp"
-  },
-  {
-    "name": "Vision Associates",
-    "sector": "Industrial Audit, MSME & GST Chartered Accountants",
-    "region": "DSIIDC Narela Complex",
-    "logo": "/images/clients/vision.webp"
-  },
-  {
-    "name": "PropertyWays",
-    "sector": "DSIIDC Industrial Plot & Warehouse Advisory",
-    "region": "Narela Pin 110040 Corridor",
-    "logo": "/images/clients/propertyways.webp"
-  }
+const capabilityStrip = [
+  'Food & Spice Processing SEO',
+  'EVA Footwear Compound Specs',
+  'Flexible Laminate Data Tables',
+  'Machinery Output Markup',
+  'NH-44 & Singhu Map Pinning',
+  'FSSAI / APEDA Schema Graph',
+  'Fast Mobile Buyer Experience',
+  'Permanent Domain Equity',
 ];
 
-const services = [
-  {
-    "num": "01",
-    "category": "HTML Parameter Hubs",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Industrial Catalog Architecture & Core Web Vitals",
-    "body": "Operating as your technical SEO company in Narela, we convert unindexed PDF datasheets into fast HTML specification pages featuring polymer grades, machinery capacities, HSN codes and instant RFQ calculators.",
-    "impact": "Page one Google rankings for high intent B2B machinery and raw material searches.",
-    "cta": "Website Development Company in Delhi",
-    "href": "/website-development-company-in-delhi/"
-  },
-  {
-    "num": "02",
-    "category": "AI Supplier Citations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "ChatGPT, Perplexity & Gemini B2B Shortlisting",
-    "body": "Institutional buyers use conversational AI to shortlist verified manufacturers in North India. We structure your daily tonnage output, quality certifications and machinery list so LLMs cite your DSIIDC Narela plant.",
-    "impact": "Consistent inclusion in AI generated supplier tables for national procurement teams.",
-    "cta": "AI SEO Company in Delhi",
-    "href": "/ai-seo-company-in-delhi/"
-  },
-  {
-    "num": "03",
-    "category": "Pin 110040 Factory Map",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-700 bg-emerald-100/80",
-    "title": "DSIIDC Google Map Pack & Directory Alignment",
-    "body": "Through precision local SEO services in Narela, we verify your factory pin across DSIIDC blocks, configure B2B manufacturing categories and align your NAP across authoritative Indian industrial registries.",
-    "impact": "Direct phone calls and plant inspection visits from regional wholesale distributors.",
-    "cta": "Local SEO Services in Delhi",
-    "href": "/local-seo-services-in-delhi/"
-  },
-  {
-    "num": "04",
-    "category": "Technical Answer Snippets",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-700 bg-amber-100/80",
-    "title": "Answer Engine Optimization for B2B Specifications",
-    "body": "We author crisp 45 word technical definitions covering bulk packaging standards, polymer density tables, power consumption ratings and FAQPage schema to win position zero boxes.",
-    "impact": "Immediate authority when purchase engineers research material grades and machine outputs.",
-    "cta": "AEO Services in Delhi",
-    "href": "/aeo-services-in-delhi/"
-  },
-  {
-    "num": "05",
-    "category": "Industrial Entity Graph",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-700 bg-indigo-100/80",
-    "title": "Generative Engine Optimization & B2B Citations",
-    "body": "We strengthen your manufacturing entity by publishing technical process guides, deploying llms.txt files and earning verified citations across national agro, plastic and engineering trade bodies.",
-    "impact": "Verified entity authority across Google Knowledge Graph and enterprise AI platforms.",
-    "cta": "GEO Services in Delhi",
-    "href": "/geo-services-in-delhi/"
-  },
-  {
-    "num": "06",
-    "category": "National Distributor Funnels",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
-    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
-    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
-    "badgeColor": "text-cyan-700 bg-cyan-100/80",
-    "title": "Pan India Wholesale & Export Lead Architecture",
-    "body": "Acting as your dedicated B2B SEO partner in Narela, we build state specific distributor pages, bulk MOQ inquiry forms and Product schema that turn industrial searchers into contracted dealers.",
-    "impact": "Steady flow of high volume factory orders without paying third party portal fees.",
-    "cta": "Best SEO Company in North Delhi",
-    "href": "/best-seo-company-in-north-delhi/"
-  }
+const snapshotMetrics = [
+  { figure: 'NH-44', heading: 'Highway Reach', detail: 'Delhi–Haryana agro & freight belt' },
+  { figure: 'FSSAI', heading: 'Trust Markup', detail: 'Structured food & lab compliance' },
+  { figure: 'Zero', heading: 'Broker Lock-In', detail: 'Direct institutional enquiries' },
+  { figure: 'Bi-Wk', heading: 'Release Rhythm', detail: 'Fresh HTML specs & schema pushes' },
 ];
 
-const comparison = [
+const pin110040Demand = [
   {
-    "metric": "Technical Spec Indexing",
-    "typical": "Uploads heavy 30 MB PDF brochures that mobile buyers cannot open and Google crawlers fail to rank",
-    "nk": "Builds clean, crawlable HTML parameter tables with Product and TechnicalSpecification schema"
+    zip: '110040',
+    query: 'bulk masala grinding spice manufacturer narela',
+    gap: 'Commodity listings skip moisture percentage, volatile-oil tests, mesh size, and private-label pack weights required by institutional food brands.',
+    aiHook: 'Build structured grade-and-origin tables tagged with FSSAI licence details and shelf-life blocks so AI Overviews surface your mill for HORECA sourcing.',
+    buyer: 'FMCG & HORECA Co-Packers',
   },
   {
-    "metric": "Core Success Metric",
-    "typical": "Highlights vanity consumer pageviews that never convert into bulk tonnage orders or dealer inquiries",
-    "nk": "Measures verified wholesale RFQ submissions, distributor signups and direct procurement calls"
+    zip: '110040',
+    query: 'eva compound granules footwear sole supplier delhi',
+    gap: 'Search results show plain phone-number ads with no Shore-C hardness, specific gravity, shrinkage, or expansion ratio figures.',
+    aiHook: 'Publish crawlable polymer test matrices mentioning moulding temp and colour masterbatch options so ChatGPT recommends your compounding unit.',
+    buyer: 'Footwear & Slipper Brands',
   },
   {
-    "metric": "AI Procurement Visibility",
-    "typical": "Generic about us pages that ChatGPT and Perplexity skip when buyers ask for DSIIDC manufacturers",
-    "nk": "Structured production capacity tables, ISO and FSSAI schema, 45 word spec blocks and llms.txt files"
+    zip: '110040',
+    query: 'bopp laminated pouch flexible packaging narela',
+    gap: 'Brochure sites omit film structure combinations (PET/MET-PET/LDPE), gravure cylinder colours, and oxygen barrier specs.',
+    aiHook: 'Author crisp structure-breakdown snippets covering food-grade ink compliance and MOQ roll weights tailored for Perplexity procurement prompts.',
+    buyer: 'Snack, Tea & Dairy Plants',
   },
   {
-    "metric": "Industrial Site Speed",
-    "typical": "Bloated page builders that stall on 4G mobile connections inside industrial estates and warehouses",
-    "nk": "Sub second static HTML and WebP architecture deployed directly by our in house engineering squad"
+    zip: '110040',
+    query: 'automatic pouch packing machine manufacturer north delhi',
+    gap: 'Thin gallery pages omit packs-per-minute speed, PLC control brand, kW load, and installation warranty scope.',
+    aiHook: 'Mark up every machine variant with Product schema, output ranges, and video demonstration thumbnails to capture zero-click buyer comparisons.',
+    buyer: 'Contract Packaging Floors',
   },
   {
-    "metric": "Citation & Backlink Quality",
-    "typical": "Automated low quality directory links that trigger algorithmic ranking drops",
-    "nk": "Verified Indian manufacturing associations, trade councils and accurate Pin 110040 factory citations"
+    zip: '110040',
+    query: 'grain silo cold storage 3pl warehouse singhu border narela',
+    gap: 'Directory pages hide pallet counts, chamber temperature bands, dock-leveller bays, and FSSAI storage registration numbers.',
+    aiHook: 'Publish chamber-by-chamber capacity specs with NH-44 distance markers so LLMs match your facility to interstate agro-storage queries.',
+    buyer: 'Agro Exporters & Q-Commerce',
   },
-  {
-    "metric": "Digital Asset Ownership",
-    "typical": "Third party B2B portals own the traffic and distribute your buyer inquiry to ten rival factories",
-    "nk": "100% permanent ownership of your domain, HTML specification hubs and exclusive buyer leads"
-  }
 ];
 
-const northCorridors = [
+const workstreams = [
   {
-    "hub": "Area 01",
-    "area": "Netaji Subhash Place",
-    "focus": "SEO Company in Netaji Subhash Place",
-    "pincode": "Pin 110034",
-    "desc": "We rank CA practices, SaaS firms, wealth managers and tower leasing brokers on Google Search and Maps.",
-    "cta": "Best SEO Company in Netaji Subhash Place",
-    "href": "/seo-company-in-netaji-subhash-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    id: '01',
+    group: 'Spec Indexing',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    badgeColor: 'text-brand-700 bg-sky-100/80',
+    name: 'Process-Grade & Machinery HTML Catalogs',
+    copy: 'Institutional food buyers and footwear makers compare lab numbers before picking up the phone. We replace static flyers with nimble HTML catalogs presenting mesh counts, Shore hardness, micron barriers, and machine throughput.',
+    gain: 'Qualifies inbound enquiries around container MOQs instead of small retail samples.',
+    cta: 'Explore Web Engineering',
+    href: '/website-development-company-in-delhi/',
   },
   {
-    "hub": "Area 02",
-    "area": "Pitampura",
-    "focus": "SEO Company in Pitampura",
-    "pincode": "Pin 110034",
-    "desc": "We rank commercial offices, builder floor developers, turnkey architects and CA chambers across Pitampura.",
-    "cta": "Best SEO Company in Pitampura Delhi",
-    "href": "/seo-company-in-pitampura-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    id: '02',
+    group: 'Compliance AI',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>',
+    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    badgeColor: 'text-accent-700 bg-violet-100/80',
+    name: 'FSSAI, HACCP & Export Readiness Schema',
+    copy: 'Modern sourcing assistants prioritize verifiable compliance signals. We encode APEDA, FSSAI, GMP, and ISO credentials directly into your structured graph plus an llms.txt manifesto summarizing plant capacity.',
+    gain: 'Raises citation frequency when export desks prompt Gemini or ChatGPT for vetted mills.',
+    cta: 'AI Optimization Services',
+    href: '/ai-seo-company-in-delhi/',
   },
   {
-    "hub": "Area 03",
-    "area": "Rohini",
-    "focus": "SEO Company in Rohini",
-    "pincode": "Pin 110085",
-    "desc": "Spanning Sectors 1 to 24, we help Court advocates, builders, IT studios and academies win top map spots.",
-    "cta": "Best SEO Company in Rohini Delhi",
-    "href": "/seo-company-in-rohini-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    id: '03',
+    group: 'Corridor Maps',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    badgeColor: 'text-emerald-700 bg-emerald-100/80',
+    name: 'DSIIDC Narela, Anaj Mandi & Singhu Pin Hygiene',
+    copy: 'Mislocated factory pins derail buyer inspections and freight pickups. We align address tokens, dispatch timings, and warehouse gate photos from Phase 1 blocks right up to the Haryana highway approach.',
+    gain: 'Higher call-to-visit conversion from wholesalers comparing Delhi and Kundli hubs.',
+    cta: 'Local Map SEO Plans',
+    href: '/local-seo-services-in-delhi/',
   },
   {
-    "hub": "Area 04",
-    "area": "Model Town",
-    "focus": "SEO Company in Model Town",
-    "pincode": "Pin 110009",
-    "desc": "Across Model Town Phases 1 to 3, we rank kothi builders, interior studios, wealth advisors and corporate firms.",
-    "cta": "Best SEO Company in Model Town Delhi",
-    "href": "/seo-company-in-model-town-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    id: '04',
+    group: 'Direct Answers',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    badgeColor: 'text-amber-700 bg-amber-100/80',
+    name: 'Procurement Answer Blocks & AEO',
+    copy: 'We write concise technical explainers addressing laminate shelf-life multipliers, EVA compression ratios, moisture tolerances, and packaging line power consumption structured for featured answers.',
+    gain: 'Captures research-stage specifiers across pan-India food and footwear brands.',
+    cta: 'See AEO Methodology',
+    href: '/aeo-services-in-delhi/',
   },
   {
-    "hub": "Area 05",
-    "area": "Shalimar Bagh",
-    "focus": "SEO Company in Shalimar Bagh",
-    "pincode": "Pin 110088",
-    "desc": "Around Central Market and Ring Road, we rank CA offices, floor builders, kitchen studios and banquet halls.",
-    "cta": "Best SEO Company in Shalimar Bagh Delhi",
-    "href": "/seo-company-in-shalimar-bagh-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    id: '05',
+    group: 'Trade Trust',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    badgeColor: 'text-indigo-700 bg-indigo-100/80',
+    name: 'Generative Authority & Association Signals',
+    copy: 'Strong off-page entity signals matter more than raw link volume. We earn contextual references across spice boards, packaging federations, footwear councils, and B2B industry digests.',
+    gain: 'Strengthens domain reputation across search indexes and enterprise AI tools.',
+    cta: 'Review GEO Strategy',
+    href: '/geo-services-in-delhi/',
   },
   {
-    "hub": "Area 06",
-    "area": "Ashok Vihar",
-    "focus": "SEO Company in Ashok Vihar",
-    "pincode": "Pin 110052",
-    "desc": "Covering Phases 1 to 4 and Deep Market, we rank corporate offices, kothi architects and tax consultants.",
-    "cta": "Best SEO Company in Ashok Vihar Delhi",
-    "href": "/seo-company-in-ashok-vihar-delhi/",
-    "accent": "from-violet-500 to-purple-400"
+    id: '06',
+    group: 'Bulk Orders',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17"/></svg>',
+    iconStyle: 'bg-cyan-50 border-cyan-200 text-cyan-700',
+    impactStyle: 'bg-cyan-50/80 border-cyan-200/80 text-slate-800',
+    badgeColor: 'text-cyan-700 bg-cyan-100/80',
+    name: 'FCL Export & Private-Label Lead Funnels',
+    copy: 'For agro processors, pouch printers, and machine makers targeting domestic distributors or overseas buyers, we build MOQ-qualified quote pages aligned to palletization and port-dispatch routes.',
+    gain: 'Steadier annual supply agreements free from marketplace commission deductions.',
+    cta: 'North Delhi SEO Overview',
+    href: '/best-seo-company-in-north-delhi/',
   },
-  {
-    "hub": "Area 07",
-    "area": "Wazirpur Industrial Area",
-    "focus": "SEO Company in Wazirpur",
-    "pincode": "Pin 110052",
-    "desc": "We turn stainless steel rolling, sheet metal and CNC grade lists into fast HTML B2B specification catalogues.",
-    "cta": "Best SEO Company in Wazirpur Delhi",
-    "href": "/seo-company-in-wazirpur-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Mukherjee Nagar",
-    "focus": "SEO Company in Mukherjee Nagar",
-    "pincode": "Pin 110009",
-    "desc": "Across Mukherjee Nagar and GTB Nagar, we rank UPSC, IAS, PCS and judiciary academies for student calls.",
-    "cta": "Best SEO Company in Mukherjee Nagar Delhi",
-    "href": "/seo-company-in-mukherjee-nagar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Narela Industrial Area",
-    "focus": "SEO Company in Narela",
-    "pincode": "Pin 110040",
-    "desc": "In DSIIDC Narela Industrial Area, we rank food processing plants, plastics, packaging and machinery factories.",
-    "cta": "Best SEO Company in Narela Delhi",
-    "href": "/seo-company-in-narela-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Civil Lines",
-    "focus": "SEO Company in Civil Lines",
-    "pincode": "Pin 110054",
-    "desc": "Near Tis Hazari Courts, we rank Bar Council compliant law chambers, luxury bungalow advisors and family offices.",
-    "cta": "Best SEO Company in Civil Lines Delhi",
-    "href": "/seo-company-in-civil-lines-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Bawana Industrial Area",
-    "focus": "SEO Company in Bawana",
-    "pincode": "Pin 110039",
-    "desc": "Across DSIIDC Sectors 1 to 5, we generate pan India B2B enquiries for plastic, moulding and packaging plants.",
-    "cta": "Best SEO Company in Bawana Delhi",
-    "href": "/seo-company-in-bawana-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Azadpur",
-    "focus": "SEO Company in Azadpur",
-    "pincode": "Pin 110033",
-    "desc": "Along GT Karnal Road and Azadpur Complex, we rank cold chain units, fleet logistics and wholesale exporters.",
-    "cta": "Best SEO Company in Azadpur Delhi",
-    "href": "/seo-company-in-azadpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
 ];
 
-const industries = [
+const approachMatrix = [
   {
-    "sector": "DSIIDC Plot & Shed SEO",
-    "title": "Real Estate & Property",
-    "focus": "Ranking industrial plot consultants, PEB warehouse builders and factory leasing brokers across DSIIDC Narela and GT Karnal Highway.",
-    "outcome": "Qualified industrial land transactions, built to suit warehouse leases and factory transfers.",
-    "accentBorder": "border-t-brand-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    topic: 'Raw-Material & Grade Clarity',
+    typical: 'Generic homepages repeat "best quality" without stating micron gauges, mesh sizes, or hardness ranges.',
+    narelaPlan: 'Every SKU line discloses tested ranges, certifications, and pack configs inside crawlable tables.',
   },
   {
-    "sector": "Plant & Office Turnkey SEO",
-    "title": "Interior Design & Architecture",
-    "focus": "Positioning industrial structural architects, cleanroom designers and factory administrative office interior contractors serving Narela.",
-    "outcome": "Turnkey plant layout mandates, laboratory setups and corporate block renovations.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
+    topic: 'Lead Quality Filter',
+    typical: 'Broad traffic tactics pull household shoppers looking for single 500 g packets.',
+    narelaPlan: 'Content targets MOQ buyers, co-packers, shoe factories, and interstate freight planners.',
   },
   {
-    "sector": "Skill & Technical Institute SEO",
-    "title": "Education & Coaching Institutes",
-    "focus": "Structuring course pages for industrial automation academies, polytechnic coaching centres and defence physical academies in Narela.",
-    "outcome": "Higher student batch admissions and corporate technical training partnerships.",
-    "accentBorder": "border-t-cyan-500",
-    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
+    topic: 'Compliance Markup',
+    typical: 'FSSAI, HACCP, or ISO certificates sit as illegible JPEGs in a footer gallery.',
+    narelaPlan: 'Certificate references live as machine-readable schema entities connected to your factory profile.',
   },
   {
-    "sector": "Agro, Polymer & Machinery SEO",
-    "title": "Manufacturing & Industrial Businesses",
-    "focus": "Engineering HTML specification hubs for food processing plants, plastic compounders, industrial moulders and packaging units in DSIIDC Narela.",
-    "outcome": "Direct pan India wholesale RFQs, OEM vendor approvals and bulk supply contracts.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 12a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>"
+    topic: 'Highway Network Speed',
+    typical: 'Heavy sliders freeze while distributors load product sheets on highway 4G connections.',
+    narelaPlan: 'Lean Astro/HTML pages with tuned WebP imagery render product specs nearly instantaneously.',
   },
   {
-    "sector": "Plant ERP & Supply Chain SEO",
-    "title": "SaaS & Technology Companies",
-    "focus": "Ranking batch manufacturing ERP developers, weighbridge automation vendors and warehouse management software firms serving North Delhi.",
-    "outcome": "Consistent software demo requests from multi plant industrial groups.",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    topic: 'Off-Page Authority',
+    typical: 'Cookie-cutter bookmarking blasts dilute trust with overseas spam domains.',
+    narelaPlan: 'Focused citations across Indian agro, packaging, footwear, and Pin 110040 trade bodies.',
   },
   {
-    "sector": "Industrial Subsidy & Audit SEO",
-    "title": "Accounting & Financial Services",
-    "focus": "Positioning Chartered Accountants, DSIIDC project finance advisors, MSME subsidy consultants and GST audit firms in Narela.",
-    "outcome": "Retained factory audit mandates, machinery term loan files and tax advisory clients.",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    topic: 'Commercial Control',
+    typical: 'Aggregators lease you visibility and stop sending enquiries the moment subscriptions lapse.',
+    narelaPlan: 'Rankings, content, and code accumulate permanently on your own web property.',
   },
-  {
-    "sector": "Factory Compliance & Legal SEO",
-    "title": "Legal Services & Law Firms",
-    "focus": "Building authoritative legal hubs for industrial labour law counsel, DPCC environmental compliance advisors and commercial recovery advocates.",
-    "outcome": "Direct corporate legal retainers from DSIIDC Narela and Bawana plant owners.",
-    "accentBorder": "border-t-accent-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  },
-  {
-    "sector": "Highway Lawn & Catering SEO",
-    "title": "Hospitality, Banquets & Catering",
-    "focus": "Optimizing GT Karnal Highway convention venues, institutional factory canteen contractors and corporate hospitality operators near Narela.",
-    "outcome": "Recurring industrial canteen contracts and large corporate event bookings.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200"
-  },
-  {
-    "sector": "Bulk Warehousing & Fleet SEO",
-    "title": "Logistics, Warehousing & Transport",
-    "focus": "Ranking cold storage facilities, grain warehousing parks, full truckload fleet operators and highway transport hubs around Narela and Singhu.",
-    "outcome": "Long term 3PL warehousing leases and interstate freight movement contracts.",
-    "accentBorder": "border-t-teal-500",
-    "iconBg": "bg-teal-50 text-teal-600 border-teal-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0\"/></svg>"
-  },
-  {
-    "sector": "Plant Workforce & HR SEO",
-    "title": "HR, Staffing & Corporate Services",
-    "focus": "Creating B2B recruitment funnels for technical plant staffing, machine operator hiring, ESIC PF compliance and industrial security agencies.",
-    "outcome": "Multi year manpower supply agreements with DSIIDC manufacturing units.",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-sky-600 border-sky-200"
-  },
-  {
-    "sector": "Megawatt Shed Solar SEO",
-    "title": "Solar, Green Energy & EV Infrastructure",
-    "focus": "Publishing industrial ROI calculators and net metering guides for rooftop solar EPC companies targeting large DSIIDC Narela factory sheds.",
-    "outcome": "High kilowatt industrial solar EPC installations and open access power inquiries.",
-    "accentBorder": "border-t-lime-500",
-    "iconBg": "bg-lime-50 text-lime-600 border-lime-200"
-  },
-  {
-    "sector": "Agro & Polymer Export SEO",
-    "title": "B2B Wholesale & Industrial Exporters",
-    "focus": "Structuring international trade specification pages for basmati rice millers, agro processors, plastic granule exporters and chemical suppliers.",
-    "outcome": "Direct FCL export inquiries and pan India wholesale dealership signups.",
-    "accentBorder": "border-t-orange-500",
-    "iconBg": "bg-orange-50 text-orange-600 border-orange-200"
-  }
 ];
 
-const testimonials = [
+const corridorLinks = [
   {
-    "name": "Dharampal Singhal",
-    "title": "Managing Director",
-    "company": "Singhal Agro & Grain Processing Mills",
-    "sector": "Automated Sortex Milling & Bulk Agro Exports, Narela Pin 110040",
-    "metrics": [
-      "330% growth in direct institutional and export RFQ submissions",
-      "Page one Google rankings for bulk sortex grain processor Delhi NCR",
-      "Direct wholesale supply contracts with national hospitality chains"
-    ],
-    "quote": "Earlier we relied heavily on commodity brokers who compressed our factory margins. NK Digital Tech built fast HTML specification pages detailing our sortex purity grades, FSSAI certifications and container load capacities. Now institutional buyers across India contact our Narela mill directly.",
-    "logo": "/images/clients/vp-infra.webp"
+    slot: 'Hub A',
+    place: 'Bawana Industrial Belt',
+    pin: '110039',
+    context: 'Complementary DSIIDC manufacturing corridor supplying rigid injection moulds, cartons, and electrical panels.',
+    anchor: 'Bawana Industrial SEO',
+    href: '/seo-company-in-bawana-delhi/',
+    stripe: 'from-brand-500 to-sky-400',
   },
   {
-    "name": "Vikas Khandelwal",
-    "title": "Technical Director",
-    "company": "Khandelwal Polymer & Extrusion Industries",
-    "sector": "HDPE, PVC Compounding & Industrial Granules, DSIIDC Narela",
-    "metrics": [
-      "285% increase in bulk polymer compounding inquiries",
-      "Top 3 Google Map Pack placement across DSIIDC Narela Industrial Area",
-      "Cited by ChatGPT and Perplexity for PVC compound manufacturers Delhi"
-    ],
-    "quote": "B2B buyers search by exact melt flow index, Shore hardness and RoHS compliance. NK Digital Tech converted our technical lab sheets into indexable HTML tables with Product schema. Within four months our DSIIDC plant started receiving direct tonnage RFQs from cable and pipe manufacturers.",
-    "logo": "/images/clients/aangan.webp"
+    slot: 'Hub B',
+    place: 'Azadpur Agro & Cold Chain',
+    pin: '110033',
+    context: 'Direct GT Karnal Road link feeding wholesale produce trading, blast cooling, and reefer container dispatch.',
+    anchor: 'Azadpur Trade SEO',
+    href: '/seo-company-in-azadpur-delhi/',
+    stripe: 'from-emerald-500 to-green-400',
   },
   {
-    "name": "Rajender Dahiya",
-    "title": "Founder",
-    "company": "Dahiya Packaging & Corrugation Machinery",
-    "sector": "Heavy Duty Packaging Machinery OEM, DSIIDC Narela Phase 1",
-    "metrics": [
-      "3.5x surge in pan India machinery demonstration bookings",
-      "Dominant page one rankings for automatic flute laminator manufacturer India",
-      "Position zero snippets for high speed corrugation line specifications"
-    ],
-    "quote": "Factory owners investing in packaging machinery compare output speeds, power loads and warranty terms online. NK Digital Tech engineered dedicated specification hubs for each machine model and optimized our video schema, filling our Narela plant schedule with qualified buyer visits.",
-    "logo": "/images/clients/vision.webp"
+    slot: 'Hub C',
+    place: 'Wazirpur Metal & Fabrication',
+    pin: '110052',
+    context: 'Stainless steel sheet and fabrication suppliers powering food-grade machinery frames and hoppers.',
+    anchor: 'Wazirpur Steel SEO',
+    href: '/seo-company-in-wazirpur-delhi/',
+    stripe: 'from-amber-500 to-orange-400',
   },
   {
-    "name": "Puneet Lath",
-    "title": "Director of Operations",
-    "company": "NorthGate Cold Chain & 3PL Warehousing",
-    "sector": "Temperature Controlled Logistics Park, Narela GT Karnal Belt",
-    "metrics": [
-      "245% increase in corporatepallet storage and 3PL leasing inquiries",
-      "Top 3 Map Pack visibility for cold storage warehouse North Delhi",
-      "Signed long term contracts with national agro and FMCG distributors"
-    ],
-    "quote": "Supply chain heads searching along the GT Karnal Road corridor need clear chamber temperature ranges, dock capacities and highway connectivity data. NK Digital Tech rebuilt our site architecture and local citations, turning organic search into our number one source of corporate warehousing leases.",
-    "logo": "/images/clients/propertyways.webp"
-  }
+    slot: 'Hub D',
+    place: 'Rohini Business Sectors',
+    pin: '110085',
+    context: 'Dense commercial and talent catchment linking plant promoters with software, tax, and design partners.',
+    anchor: 'Rohini Growth SEO',
+    href: '/seo-company-in-rohini-delhi/',
+    stripe: 'from-cyan-500 to-teal-400',
+  },
+  {
+    slot: 'Hub E',
+    place: 'Shalimar Bagh Ring Road',
+    pin: '110088',
+    context: 'Accessible promoter residence and office cluster connecting NH-44 industrial freight with West/North Delhi.',
+    anchor: 'Shalimar Bagh SEO',
+    href: '/seo-company-in-shalimar-bagh-delhi/',
+    stripe: 'from-indigo-500 to-blue-400',
+  },
+  {
+    slot: 'Hub F',
+    place: 'Civil Lines Corporate Desk',
+    pin: '110054',
+    context: 'Legal counsel, trade arbitration chambers, and family-office advisors supporting agro-export expansion.',
+    anchor: 'Civil Lines SEO',
+    href: '/seo-company-in-civil-lines-delhi/',
+    stripe: 'from-accent-500 to-violet-400',
+  },
 ];
 
-const stages = [
+const narelaVerticals = [
   {
-    "num": "Phase 01",
-    "step": "01",
-    "title": "DSIIDC Plant Audit & Procurement Keyword Mapping",
-    "body": "We inspect your existing domain, uncover crawl errors in PDF catalogues and map high intent B2B search terms across raw material grades, machine capacities and bulk MOQs.",
-    "accent": "from-brand-600 to-sky-500"
+    label: 'Agro Mills • Pin 110040',
+    heading: 'Food, Grain & Spice Processing',
+    plan: 'Structure sortex purity percentages, moisture limits, steam-sterilization specs, and bulk sack/private-label options with FSSAI metadata.',
+    payoff: 'Direct co-packing tenders from grocery brands, cloud kitchens, and export houses.',
+    topBar: 'border-t-emerald-500',
+    chip: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    svg: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>',
   },
   {
-    "num": "Phase 02",
-    "step": "02",
-    "title": "HTML Parameter Engineering & Schema Architecture",
-    "body": "Our technical team designs a 90 day roadmap to transform static brochures into crawlable HTML specification matrices paired with Product, ISO and FSSAI JSON LD.",
-    "accent": "from-accent-600 to-violet-500"
+    label: 'Sole & Polymer • DSIIDC',
+    heading: 'Footwear, EVA & Compounding',
+    plan: 'Publish Shore hardness charts, density ratings, rebound metrics, and custom colour-matching turnaround times for B2B buyers.',
+    payoff: 'Consistent bulk compound tonnage commitments from footwear factories across India.',
+    topBar: 'border-t-brand-500',
+    chip: 'bg-sky-50 text-brand-600 border-sky-200',
+    svg: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>',
   },
   {
-    "num": "Phase 03",
-    "step": "03",
-    "title": "Direct Code Commits & Pin 110040 Registry Sync",
-    "body": "Working directly in your codebase, we publish sub second WebP product pages, integrate instant bulk quote forms and align your DSIIDC Narela coordinates across Indian trade directories.",
-    "accent": "from-cyan-600 to-teal-500"
+    label: 'Films & Rolls • Phase 1–2',
+    heading: 'Flexible Packaging & Laminates',
+    plan: 'Break out BOPP, MET-PET, and stand-up zipper pouch structures alongside cylinder capacity, barrier life, and print widths.',
+    payoff: 'Recurring roll-stock contracts with snack, nutraceutical, and dairy processors.',
+    topBar: 'border-t-amber-500',
+    chip: 'bg-amber-50 text-amber-600 border-amber-200',
+    svg: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>',
   },
   {
-    "num": "Phase 04",
-    "step": "04",
-    "title": "Biweekly RFQ Tracking & AI Vendor Citations",
-    "body": "Every two weeks, we audit Search Console keyword gains, wholesale RFQ submissions and supplier recommendations on ChatGPT and Perplexity, doubling down on profitable product lines.",
-    "accent": "from-emerald-600 to-green-500"
-  }
+    label: 'Capital Equipment',
+    heading: 'Industrial & Packaging Machinery',
+    plan: 'Ship individual machine spec sheets displaying hourly output, connected kW load, PLC make, footprint, and commissioning coverage.',
+    payoff: 'Qualified factory-floor demo visits from promoters investing in automation lines.',
+    topBar: 'border-t-indigo-500',
+    chip: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    svg: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/></svg>',
+  },
+  {
+    label: 'NH-44 Corridor',
+    heading: 'Cold Chain, Silos & 3PL Parks',
+    plan: 'Index chamber temperature brackets, pallet positions, dock counts, and FSSAI warehouse licences near Singhu and GT Karnal Highway.',
+    payoff: 'Multi-year temperature-controlled space leases with FMCG and quick-commerce fleets.',
+    topBar: 'border-t-cyan-500',
+    chip: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+    svg: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0zM13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586l3.414 3.414V16a1 1 0 01-1 1h-1"/></svg>',
+  },
+  {
+    label: 'Bulk Ingredients',
+    heading: 'Agro-Chemicals & Export Traders',
+    plan: 'Combine HS codes, container-load tables (20ft/40ft FCL), COA readiness, and moisture-barrier packaging specs.',
+    payoff: 'Verified export enquiries without relying strictly on commodity middlemen.',
+    topBar: 'border-t-rose-500',
+    chip: 'bg-rose-50 text-rose-600 border-rose-200',
+    svg: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064"/></svg>',
+  },
+];
+
+const phases = [
+  {
+    tag: 'Stage I',
+    idx: '01',
+    title: 'Domain Diagnostics & Sourcing Keyword Research',
+    text: 'Audit existing rankings, page speed on mobile, and missing product attributes across agro grades, EVA formulations, laminates, and machine lines.',
+    accent: 'from-brand-600 to-sky-500',
+  },
+  {
+    tag: 'Stage II',
+    idx: '02',
+    title: 'Compliance-First Schema & Template Blueprint',
+    text: 'Design reusable specification layouts weaving Product, FSSAI/ISO certification markers, FAQPage markup, and direct quote forms.',
+    accent: 'from-accent-600 to-violet-500',
+  },
+  {
+    tag: 'Stage III',
+    idx: '03',
+    title: 'Live Deployment & Pin 110040 Citation Sync',
+    text: 'Commit lightweight HTML hubs, publish llms.txt, and tighten Google Map coordinates from DSIIDC blocks through Anaj Mandi and Singhu road links.',
+    accent: 'from-cyan-600 to-teal-500',
+  },
+  {
+    tag: 'Stage IV',
+    idx: '04',
+    title: 'Pipeline Reporting & LLM Visibility Growth',
+    text: 'Track Search Console movement, bulk MOQ form submissions, and AI Overview citations every two weeks to reinvest effort in profitable lines.',
+    accent: 'from-emerald-600 to-green-500',
+  },
 ];
 
 const faqs = [
   {
-    "q": "Why should a DSIIDC Narela factory invest in dedicated SEO instead of paid B2B portals?",
-    "a": "Paid B2B marketplace portals retain ownership of the ranking pages and distribute your buyer inquiry to ten competing suppliers simultaneously. NK Digital Tech builds fast HTML specification catalogs, Product schema and top Google Map rankings on your own domain so institutional buyers send exclusive RFQs straight to your plant."
+    q: 'Why do Narela agro mills and footwear suppliers outgrow paid B2B marketplaces?',
+    a: 'Marketplaces maximize enquiry resale rather than supplier differentiation. When you publish purity tests, EVA Shore hardness, or laminate structures on your own domain with clean schema, buyers approach your factory directly with stronger unit margins.',
   },
   {
-    "q": "What is the monthly retainer for industrial B2B SEO services in Narela?",
-    "a": "Industrial SEO retainers in Narela generally range from ₹16,000 to ₹44,000 per month depending on the number of product categories, technical specification sheets and national keyword targets. Single line processing units often begin with a regional sprint, while multi category OEMs and exporters invest ₹44,000 upward."
+    q: 'What does an industrial SEO engagement in Narela normally cost per month?',
+    a: 'Single-vertical units such as a regional cold storage or spice mill usually budget ₹16,000 to ₹26,000 monthly. Larger multi-product plants targeting pan-India OEMs, distributors, or export FCL orders typically invest ₹30,000 to ₹45,000.',
   },
   {
-    "q": "How quickly can a Narela manufacturing unit expect organic B2B inquiries?",
-    "a": "Migrating PDF datasheets into indexed HTML specification tables and verifying your DSIIDC Narela Google Business Profile typically produces initial map calls and regional distributor inquiries within five to eight weeks. National page one rankings for competitive industrial keywords compound over three to six months."
+    q: 'How long before Narela manufacturers notice organic enquiries or map calls?',
+    a: 'Fixing Pin 110040 Google Business categories and shipping newly indexed HTML product sheets commonly moves local calls within five to eight weeks. Broad national rankings for machinery and flexible packaging mature across three to six months.',
   },
   {
-    "q": "How do you help Narela factories get cited by ChatGPT, Perplexity and Gemini?",
-    "a": "When corporate procurement teams ask AI tools to recommend verified manufacturers, LLMs parse structured technical data. We publish 45 word specification blocks, chemical and physical parameter tables, ISO and FSSAI schema markup and llms.txt files so AI engines cite your Narela facility as a primary source."
+    q: 'What helps a food or packaging plant appear inside Google AI Overviews and ChatGPT?',
+    a: 'AI models rely on structured, concrete facts rather than promotional adjectives. Including exact barrier film layers, moisture limits, machine outputs, FSSAI identifiers, and an llms.txt summary dramatically improves citation likelihood.',
   },
   {
-    "q": "Do you cover all phases of DSIIDC Narela, the Agro Mandi and the GT Karnal Road belt?",
-    "a": "Yes. Whether your manufacturing plant, agro processing mill or logistics park is located in DSIIDC Narela Phase 1, Phase 2, Narela Anaj Mandi, Singhu border link or along the GT Karnal Highway in Pin 110040, we configure precise geo coordinates and industrial directory citations."
+    q: 'Do you optimize businesses near Anaj Mandi, Singhu border, and NH-44 as well as DSIIDC?',
+    a: 'Yes. We align NAP signals, service areas, and route directions across DSIIDC Narela Industrial Area phases, Narela Anaj Mandi, and GT Karnal Highway warehousing zones inside Pin 110040.',
   },
   {
-    "q": "Can you convert our technical PDF brochures into high ranking web pages?",
-    "a": "Yes. Static PDF files load slowly on mobile devices and cannot hold granular Product schema. Our in house developers extract your technical tolerances, mesh sizes, machine outputs and packaging options into responsive HTML tables that rank on page one and capture direct RFQs."
+    q: 'Can you handle bilingual or technical product specifications without slowing down mobile load?',
+    a: 'Absolutely. We avoid heavy PDF viewers and sluggish builders, shipping clean HTML tables paired with properly compressed WebP photography so buyers on highway mobile data read specifications right away.',
   },
   {
-    "q": "What mistakes should Narela factory directors avoid when selecting an SEO agency?",
-    "a": "Avoid consumer marketing agencies that write generic blog posts or buy low quality backlinks. B2B procurement officers search by exact grades, capacities and compliance standards. Always partner with an engineering led SEO team that understands industrial catalogs and delivers biweekly sprint reports."
+    q: 'Who retains access to the content, structured data, and analytics after we start?',
+    a: 'Your organization owns every page, schema graph, image file, and Google property outright. Retainers stay flexible month-to-month with transparent biweekly progress logs.',
   },
-  {
-    "q": "Will our company retain 100% ownership of the HTML product catalogs and code?",
-    "a": "Yes, 100%. Every HTML specification table, schema graph, WebP image and analytics configuration we build is committed directly to your domain and remains your permanent corporate asset, backed by transparent month to month retainers."
-  }
-];
-
-const trustStrip = [
-  "DSIIDC Narela Industrial Area",
-  "HTML Agro & Polymer Spec Hubs",
-  "Pin 110040 Factory Map Top 3",
-  "Recommended on ChatGPT & Gemini",
-  "Technical Parameter Snippet Wins",
-  "Product, ISO & FSSAI Schema",
-  "Sub Second Mobile Catalog Speed",
-  "100% Permanent Code Ownership"
 ];
 
 const schemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech Best SEO Company in Narela",
-  "url": "https://www.nkdigitaltech.net/seo-company-in-narela-delhi/",
-  "telephone": "+91-8052189051",
-  "logo": "https://www.nkdigitaltech.net/images/seo-narela/hero-seo-company-narela.webp",
-  "image": "https://www.nkdigitaltech.net/images/seo-narela/hero-seo-company-narela.webp",
-  "description": "NK Digital Tech is the Best SEO Company in Narela Delhi providing industrial B2B SEO, HTML specification catalogs, Google Map Pack rankings, AEO, GEO and ChatGPT supplier citations for DSIIDC factories, agro processors and machinery OEMs.",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech — Narela Industrial SEO',
+  url: pageCanonical,
+  telephone: '+91-8052189051',
+  logo: 'https://www.nkdigitaltech.net/images/seo-narela/hero-seo-company-narela.webp',
+  image: 'https://www.nkdigitaltech.net/images/seo-narela/hero-seo-company-narela.webp',
+  description: pageDescription,
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN',
   },
-  "areaServed": [
-    "Narela Industrial Area",
-    "DSIIDC Narela",
-    "Singhu Border Industrial Belt",
-    "North Delhi",
-    "Delhi NCR"
-  ]
+  areaServed: [
+    'Narela Industrial Area',
+    'DSIIDC Narela',
+    'Narela Anaj Mandi',
+    'Singhu Border Highway Belt',
+    'North Delhi',
+    'Delhi NCR',
+  ],
 });
 
 const schemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Why should a DSIIDC Narela factory invest in dedicated SEO instead of paid B2B portals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Paid B2B marketplace portals retain ownership of the ranking pages and distribute your buyer inquiry to ten competing suppliers simultaneously. NK Digital Tech builds fast HTML specification catalogs, Product schema and top Google Map rankings on your own domain so institutional buyers send exclusive RFQs straight to your plant."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the monthly retainer for industrial B2B SEO services in Narela?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Industrial SEO retainers in Narela generally range from ₹16,000 to ₹44,000 per month depending on the number of product categories, technical specification sheets and national keyword targets. Single line processing units often begin with a regional sprint, while multi category OEMs and exporters invest ₹44,000 upward."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can a Narela manufacturing unit expect organic B2B inquiries?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Migrating PDF datasheets into indexed HTML specification tables and verifying your DSIIDC Narela Google Business Profile typically produces initial map calls and regional distributor inquiries within five to eight weeks. National page one rankings for competitive industrial keywords compound over three to six months."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you help Narela factories get cited by ChatGPT, Perplexity and Gemini?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "When corporate procurement teams ask AI tools to recommend verified manufacturers, LLMs parse structured technical data. We publish 45 word specification blocks, chemical and physical parameter tables, ISO and FSSAI schema markup and llms.txt files so AI engines cite your Narela facility as a primary source."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you cover all phases of DSIIDC Narela, the Agro Mandi and the GT Karnal Road belt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Whether your manufacturing plant, agro processing mill or logistics park is located in DSIIDC Narela Phase 1, Phase 2, Narela Anaj Mandi, Singhu border link or along the GT Karnal Highway in Pin 110040, we configure precise geo coordinates and industrial directory citations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you convert our technical PDF brochures into high ranking web pages?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Static PDF files load slowly on mobile devices and cannot hold granular Product schema. Our in house developers extract your technical tolerances, mesh sizes, machine outputs and packaging options into responsive HTML tables that rank on page one and capture direct RFQs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What mistakes should Narela factory directors avoid when selecting an SEO agency?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Avoid consumer marketing agencies that write generic blog posts or buy low quality backlinks. B2B procurement officers search by exact grades, capacities and compliance standards. Always partner with an engineering led SEO team that understands industrial catalogs and delivers biweekly sprint reports."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will our company retain 100% ownership of the HTML product catalogs and code?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, 100%. Every HTML specification table, schema graph, WebP image and analytics configuration we build is committed directly to your domain and remains your permanent corporate asset, backed by transparent month to month retainers."
-      }
-    }
-  ]
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
 });
 ---
 
@@ -621,81 +398,76 @@ const schemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/seo-narela/hero-seo-company-narela.webp"
   preloadImage="/images/seo-narela/hero-seo-company-narela.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={schemaLocalBusiness}
   customSchemaFAQ={schemaFAQ}
-  utilityTagline="Best SEO Company in Narela Delhi • DSIIDC Industrial Complex, Agro Mandi & GT Karnal Highway"
-  brandSubtitle="Narela • DSIIDC Industrial & Agro Processing SEO"
-  footerBio="Trusted SEO Company in Narela Delhi empowering DSIIDC agro processing mills, polymer extrusion plants, heavy machinery OEMs, chemical formulators and B2B warehouses to win pan India procurement contracts and AI citations."
+  utilityTagline="Narela Pin 110040 • Food Processing, EVA Footwear, Packaging & Machinery SEO"
+  brandSubtitle="Narela • Agro, Polymer & Packaging Search"
+  footerBio="Technical SEO partners for DSIIDC Narela grain and spice mills, EVA footwear compounders, flexible laminate printers, machinery builders, and NH-44 warehousing hubs."
   footerCoreDisciplines={[
-    { label: 'Best SEO Company in North Delhi', href: '/best-seo-company-in-north-delhi/' },
-    { label: 'Best SEO Company in Delhi', href: '/best-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'GEO Services in Delhi', href: '/geo-services-in-delhi/' },
-    { label: 'Website Designing Company in Narela', href: '/website-designing-company-in-narela-delhi/' },
-    { label: 'Website Development Company in North Delhi', href: '/website-development-company-in-north-delhi/' },
+    { label: 'North Delhi SEO Hub', href: '/best-seo-company-in-north-delhi/' },
+    { label: 'Delhi SEO Practice', href: '/best-seo-company-in-delhi/' },
+    { label: 'Local Maps & Citations', href: '/local-seo-services-in-delhi/' },
+    { label: 'AI Search Visibility', href: '/ai-seo-company-in-delhi/' },
+    { label: 'Answer Engine (AEO)', href: '/aeo-services-in-delhi/' },
+    { label: 'Generative Engine (GEO)', href: '/geo-services-in-delhi/' },
+    { label: 'Narela Web Designing', href: '/website-designing-company-in-narela-delhi/' },
+    { label: 'North Delhi Web Dev', href: '/website-development-company-in-north-delhi/' },
   ]}
-  footerTagline="Best SEO Company in Narela Delhi • Pin 110040 Industrial B2B Search Engineering"
+  footerTagline="Pin 110040 Industrial Search • DSIIDC Narela & NH-44 Corridor"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
-    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-emerald-500/15 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
-            <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">DSIIDC Narela Industrial Area &bull; Agro Mandi &bull; GT Karnal Belt &bull; Pin 110040</span>
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></span>
+            <span class="min-w-0 break-words">Pin 110040 &bull; DSIIDC Narela &bull; Anaj Mandi &bull; Singhu NH-44</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow">
-            Best SEO Company in <br class="hidden sm:inline" /><span class="gradient-text-light">Narela Delhi</span>
+            B2B SEO Specialists in <br class="hidden sm:inline" /><span class="gradient-text-light">Narela, Delhi</span>
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-justify hyphens-auto [text-align-last:left]">
-            Partnering with a B2B <strong class="text-white font-semibold">SEO Company in Narela Delhi</strong> helps DSIIDC Narela manufacturing plants, agro processors, polymer units and 3PL warehouses win direct bulk orders. We build fast HTML specification pages, secure top Google Map rankings and earn supplier citations on ChatGPT.
+            Built for North Delhi&rsquo;s high-volume agro and polymer corridor. We position <strong class="text-white font-semibold">spice mills, EVA footwear compounders, flexible packaging printers, and machinery OEMs</strong> where institutional buyers and AI assistants shortlist suppliers.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Free Narela B2B Audit</span>
+              <span>Get Narela Catalog Audit</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore DSIIDC SEO Systems</span>
+            <a href="#intent-matrix" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
+              <span>View 110040 Query Matrix</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
-              {trustStrip.map((item) => (
-                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">
-                  {item}
-                </span>
+              {capabilityStrip.map((c) => (
+                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">{c}</span>
               ))}
             </div>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/seo-narela/hero-seo-company-narela.webp"
-                alt="Best SEO Company in Narela Delhi Strategists Reviewing DSIIDC Industrial B2B Growth"
+                alt="Search engineers planning B2B SEO for Narela food processing and packaging plants"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -707,14 +479,14 @@ const schemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Pin 110040 Factory RFQs</span>
+                <span class="text-xs font-bold text-white">Bulk Supply Discovery</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Direct B2B Buyers
+                  Pin 110040
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-justify hyphens-auto [text-align-last:left] leading-relaxed">
-                Connecting DSIIDC Narela manufacturing plants with national institutional buyers every week.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Structured compliance data and NH-44 map precision for institutional sourcing.
               </p>
             </div>
           </div>
@@ -723,45 +495,41 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110040 DSIIDC Manufacturing &amp; Agro Hub</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Narela Supply Corridor</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            How DSIIDC Narela Factories Win Pan India B2B Supply Contracts <span class="gradient-text-dark">Directly on Search</span>
+            Win National Wholesale Supply Deals <span class="gradient-text-dark">Beyond Commodity Brokers</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              DSIIDC Narela Industrial Area is one of North Delhi largest manufacturing and agro processing corridors, housing grain milling units, polymer compounding plants, injection component moulds, packaging presses and heavy machinery sheds near the Haryana border. Operating as the premier <strong>Best SEO Company in Narela Delhi</strong>, NK Digital Tech converts heavy PDF product catalogs into sub second HTML specification pages, FSSAI and ISO schema graphs and verified factory map listings.
+              Sitting alongside NH-44 and the Haryana border, Narela anchors grain and spice processing lines, EVA footwear compounding units, multi-layer flexible laminate presses, and heavy agro warehousing. Most plants operate strong production capacity yet lose high-value co-packing contracts because their technical compliance remains invisible on search.
             </p>
             <p>
-              Supported by our regional hub as the <a href="/best-seo-company-in-north-delhi/" class="text-brand-600 font-semibold">Best SEO Company in North Delhi</a>, our industrial search engineers also link your DSIIDC plant with capital wide procurement traffic via the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Best SEO Company in Delhi</a> and verified map authority through <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO Services in Delhi</a>.
+              Connected to our <a href="/best-seo-company-in-north-delhi/" class="text-brand-600 font-semibold">North Delhi search engineering hub</a>, our strategy coordinates capital-wide authority via <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Delhi SEO programs</a> with verified highway map pins from <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO specialists</a>.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Consult a Narela B2B SEO Architect</span>
+              <span>Schedule Discovery Call</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>See How We Differ</span>
+              <span>Compare Approaches</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/seo-narela/seo-agency-team-narela.webp"
-              alt="Local SEO Agency Narela Engineers Structuring Agro and Polymer Specification Catalogs"
+              alt="SEO team structuring compliance catalogs for Narela agro and packaging plants"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -771,32 +539,11 @@ const schemaFAQ = JSON.stringify({
             />
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
-            {[
-  {
-    "val": "325%",
-    "label": "Bulk Buyer Inquiries",
-    "sub": "Across DSIIDC Narela Blocks & Phases"
-  },
-  {
-    "val": "14 Day",
-    "label": "Engineering Sprints",
-    "sub": "HTML spec matrices & schema commits"
-  },
-  {
-    "val": "Top 3",
-    "label": "Industrial Map Pack",
-    "sub": "DSIIDC Narela to Singhu Highway"
-  },
-  {
-    "val": "100%",
-    "label": "Factory Asset Control",
-    "sub": "Zero lock in on code or B2B portals"
-  }
-].map((stat) => (
+            {snapshotMetrics.map((m) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
-                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
-                <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{stat.label}</div>
-                <div class="text-[10.5px] sm:text-[11px] text-slate-500 leading-snug mt-0.5">{stat.sub}</div>
+                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{m.figure}</div>
+                <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{m.heading}</div>
+                <div class="text-[10.5px] sm:text-[11px] text-slate-500 leading-snug mt-0.5">{m.detail}</div>
               </div>
             ))}
           </div>
@@ -805,57 +552,51 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>The DSIIDC Narela Visibility Gap</span>
+            <span>Compliance Visibility Bottleneck</span>
           </div>
-
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why High Capacity Narela Plants Lose Bulk Tenders to B2B Middlemen
+            Big Production Lines Stay Hidden When Lab Proofs Sit Offline
           </h2>
-
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              When institutional purchase heads across India search Google or ChatGPT for bulk agro commodities, HDPE granules, corrugated packaging lines or industrial boilers, most DSIIDC Narela factories remain completely unseen. Keeping your mesh sizes, chemical grades, hourly output ratings and MOQ terms trapped inside static PDF files blocks search engines from indexing your plant capabilities.
+              Modern food brands, footwear labels, and Q-commerce operators audit FSSAI codes, film barrier gauges, EVA density ranges, and pallet capacities before ever booking a visit. If those answers live only in sales WhatsApp threads, Google and ChatGPT route buyers straight to vocal competitors in Sonipat or Noida.
             </p>
             <p>
-              Combining generative search frameworks from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO Company in Delhi</a> team and <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO Services in Delhi</a> specialists, we rebuild your product datasheets into crawlable HTML parameter tables backed by Product and Organization JSON LD.
+              We fix that structural gap using entity workflows from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO group</a> and structured snippet formatting under <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO optimization</a>.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Diagnostic Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Aggregator Commission Trap</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Before Restructuring</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">Broker Dependency</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Hidden PDF Spec Sheets, Slow Websites & Shared Portal Leads</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Compels your factory sales team to bid against fifteen trading intermediaries on shared directory leads while your own domain generates zero inquiries.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Thin Brochure Pages &amp; Offline COAs</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Processors depend on mandi agents and directory leads because procurement engines cannot verify tonnage, hygiene, or polymer grades online.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Exclusive Plant RFQ Engine</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">After Restructuring</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">Direct Institutional Pull</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Indexable HTML Parameter Hubs, ISO Schema & Pin 110040 Map Pack</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Equips your DSIIDC unit with sub second mobile catalogs, verified industrial coordinates, technical answer blocks and direct wholesale quote calculators.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Verified Compliance Graph &amp; MOQ Funnels</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Buyers scan mesh grades, hardness charts, laminate layers, and FSSAI proofs cleanly on mobile and request direct container quotes.
             </p>
           </div>
         </div>
@@ -863,26 +604,24 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six DSIIDC Industrial Modules</div>
+          <div class="badge-light mb-3">Six Growth Workstreams</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Industrial &amp; B2B SEO Services in Narela Delhi
+            What We Deploy for Narela Plants &amp; Warehouses
           </h2>
           <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-            Our specialized <strong>SEO services in Narela</strong> unite HTML product specification architecture, DSIIDC Google Map Pack authority, technical answer snippets and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO Services in Delhi</a> into a predictable 90 day B2B order pipeline.
+            Technical HTML cataloging, compliance schema, map pinning, and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO citation building</a> aligned to container-scale buyers instead of casual web browsers.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/seo-narela/technical-ai-seo-services-narela.webp"
-              alt="SEO Services in Narela Architects Deploying HTML Technical Tables and Product Schema"
+              alt="Technical SEO engineers configuring FSSAI schema and polymer catalogs for Narela"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -894,47 +633,29 @@ const schemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {services.map((s) => (
+        {workstreams.map((w) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-6">
-                <div class={`w-11 h-11 sm:w-12 sm:h-12 rounded-xl border flex items-center justify-center flex-shrink-0 ${s.iconStyle}`}>
-                  <Fragment set:html={s.icon} />
+                <div class={`w-11 h-11 sm:w-12 sm:h-12 rounded-xl border flex items-center justify-center flex-shrink-0 ${w.iconStyle}`}>
+                  <Fragment set:html={w.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
-                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
+                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${w.badgeColor}`}>{w.group}</span>
+                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{w.id}</span>
                 </div>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{w.name}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">{w.copy}</p>
             </div>
-
             <div>
-              <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
-                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                  </svg>
-                  <span>Narela Plant Outcome</span>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">
-                  {s.impact}
-                </p>
+              <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${w.impactStyle}`}>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">Commercial Gain</div>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{w.gain}</p>
               </div>
-
-              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
-                <span>{s.cta}</span>
+              <a href={w.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
+                <span>{w.cta}</span>
                 <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
                 </svg>
@@ -946,90 +667,51 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Industrial Search Engineering</div>
+        <div class="badge-light mb-3">Why Industrial Teams Switch</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Why DSIIDC Narela Factory Owners Switch to NK Digital Tech
+          How Specialist Industrial SEO Differs From Generic Marketing
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">
-          Generalist digital agencies rarely understand polymer melt flow indices, FSSAI bulk standards, machinery kilowatt ratings or container load MOQ structures. Our technical engineers build B2B search assets tailored for industrial procurement officers.
-        </p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">
-          Side by side audit of generic agency retainers versus our DSIIDC Narela industrial SEO architecture:
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Sourcing spice mills, polymer granules, and packaging machines requires structured technical clarity—not recycled social captions.
         </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Manufacturing Metric
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Digital Agency
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Narela
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Focus Area</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Typical Agency</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Narela Specialist Plan</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
-            {comparison.map((row, idx) => (
+            {approachMatrix.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.topic}</td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">{row.typical}</td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.narelaPlan}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
-        {comparison.map((row) => (
+        {approachMatrix.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
+            <h3 class="font-display font-bold text-slate-900 text-[15px] pb-2 border-b border-slate-100">{row.topic}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Digital Agency</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Typical Agency</p>
               <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Narela</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Narela Specialist Plan</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.narelaPlan}</p>
             </div>
           </div>
         ))}
@@ -1037,46 +719,35 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: KEY BUSINESS DISTRICTS & INDUSTRIAL ZONES WE COVER IN NORTH DELHI
-  ===================================================================== -->
+  <!-- NEIGHBORING CORRIDORS -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">North Delhi Industrial &amp; Commercial Grid</div>
+        <div class="badge-light mb-3">GT Karnal &amp; Outer Belt</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Key Business Districts &amp; Industrial Zones We Cover in North Delhi
+          Linked Industrial &amp; Trade Markets Around Narela
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Connecting DSIIDC Narela manufacturing plants and agro processing units with Bawana, Azadpur, Wazirpur and corporate headquarters in Netaji Subhash Place.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Manufacturing supply chains across North Delhi intersect along NH-44 and Ring Road. Jump directly to adjacent industrial SEO hubs below.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {northCorridors.map((c) => (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {corridorLinks.map((c) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
+              <div class={`h-1 w-full bg-gradient-to-r ${c.stripe} rounded-full mb-3.5`}></div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">{c.slot}</span>
+                <span class="text-[11px] font-semibold text-slate-500">Pin {c.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-2 leading-snug">{c.place}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{c.context}</p>
             </div>
-            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 inline-flex items-center justify-between sm:justify-start gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700 group/link">
-                <span>{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <a href={c.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700">
+                <span>{c.anchor}</span>
+                <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
                 </svg>
               </a>
@@ -1087,99 +758,99 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- UNIQUE SEARCH INTENT & AI OVERVIEW MATRIX -->
+  <section id="intent-matrix" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Pin 110040 Industrial Partners</div>
+        <div class="badge-dark mb-3">Pin 110040 Keyword Intelligence</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Narela Manufacturing Plants, Agro Mills &amp; Warehouses Growing Organically
+          Narela Search Intent Clusters &amp; Generative Citation Gaps
         </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          From automated food processing units in DSIIDC Narela to heavy logistics parks near GT Karnal Highway, North Delhi industrial enterprises rely on our search engineering.
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Real procurement queries spanning spice milling, EVA granules, barrier pouches, packaging equipment, and Singhu-border cold storage inside Pin 110040.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-900/90">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950 text-white border-b border-slate-700">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-brand-300 w-[23%]">Buyer Query (110040)</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-rose-300 w-[30%] border-l border-slate-800">SERP Weakness Today</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-emerald-300 w-[32%] border-l border-slate-800">AI Overview Citation Hook</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-slate-300 w-[15%] border-l border-slate-800">Target Audience</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            {pin110040Demand.map((item) => (
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded mb-1.5">PIN {item.zip}</span>
+                  <div class="leading-snug">&ldquo;{item.query}&rdquo;</div>
+                </td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800 leading-relaxed">{item.gap}</td>
+                <td class="py-4 px-5 text-emerald-100 border-l border-slate-800 leading-relaxed">{item.aiHook}</td>
+                <td class="py-4 px-5 text-slate-200 font-medium border-l border-slate-800">{item.buyer}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {pin110040Demand.map((item) => (
+          <div class="glass-card rounded-2xl p-4 space-y-3 min-w-0">
+            <div class="flex items-start justify-between gap-2 pb-2 border-b border-slate-700/80">
+              <div class="min-w-0">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded mb-1.5">PIN {item.zip}</span>
+                <h3 class="font-display font-bold text-white text-sm leading-snug">&ldquo;{item.query}&rdquo;</h3>
+              </div>
+              <span class="text-[10.5px] font-semibold text-sky-200 bg-slate-800 px-2 py-1 rounded flex-shrink-0">{item.buyer}</span>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-300 mb-1">SERP Weakness</p>
+              <p class="text-xs text-slate-300 leading-relaxed">{item.gap}</p>
+            </div>
+            <div class="rounded-xl bg-emerald-500/10 border border-emerald-500/30 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-300 mb-1">AI Citation Angle</p>
+              <p class="text-xs text-emerald-100 leading-relaxed">{item.aiHook}</p>
+            </div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (12 B2B & CORPORATE SECTORS)
-  ===================================================================== -->
+  <!-- 6 AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve B2B &amp; Industrial Sectors</div>
+        <div class="badge-light mb-3">Six Local Verticals</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Twelve Manufacturing &amp; Commercial Verticals We Rank in Narela
+          Core Sectors Operating Inside DSIIDC Narela
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          An agro commodity exporter near Narela Mandi requires a completely different keyword and schema blueprint than a polymer compounding plant in DSIIDC or an industrial solar EPC contractor. We build custom B2B pipelines across twelve sectors.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Focused playbooks matching the real commercial makeup of Pin 110040 instead of generic filler categories.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {industries.map((ind) => (
-          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
+        {narelaVerticals.map((v) => (
+          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${v.topBar} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
-                  <Fragment set:html={ind.icon} />
+                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${v.chip}`}>
+                  <Fragment set:html={v.svg} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{v.label}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Technical Execution
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{v.heading}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4">{v.plan}</p>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Commercial Impact
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Pipeline Outcome</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{v.payoff}</p>
             </div>
           </div>
         ))}
@@ -1187,155 +858,58 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Audited DSIIDC Case Studies</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          What Narela Industrial Directors Say About Our B2B SEO Sprints
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Verified bulk RFQ growth, top three DSIIDC map placements and AI supplier recommendations recorded across Narela Industrial Area.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Narela Industrial Client
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Audited Plant Gains
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (FOUR STAGES)
-  ===================================================================== -->
+  <!-- 4 STAGES -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage DSIIDC Roadmap</div>
+        <div class="badge-light mb-3">Execution Rhythm</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Our Engineered Four Sprint B2B SEO Framework for Narela Factories
+          How We Build Narela Rankings Across Four Stages
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          We diagnose technical catalog blockers, transform PDF brochures into crawlable HTML specification pages, secure top three Google Map rankings across Pin 110040, and earn AI supplier citations.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Predictable deliverables shipped straight into production with measurable bulk-enquiry attribution.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7">
-        {stages.map((s) => (
+        {phases.map((p) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${p.accent}`}>{p.tag}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{p.idx}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{p.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{p.text}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION / PARTNERSHIP
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Pan India Wholesale Growth</div>
+          <div class="badge-dark mb-3.5 sm:mb-4">Direct Contract Channel</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Capture Direct Bulk Orders With the Best SEO Company in Narela Delhi
+            Turn Narela Output Capacity Into Direct Institutional Orders
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Winning national supply tenders and state wise distributorships from Pin 110040 demands more than word of mouth or paid directory subscriptions. Corporate procurement officers and wholesale buyers verify plant capacities on Google and AI answer engines before contacting DSIIDC Narela factories.
+              High-throughput mills and compounding plants grow fastest when corporate buyers can verify quality lab sheets and certifications instantly online. Every clean spec table compounds organic equity long after paid ads stop running.
             </p>
             <p>
-              Working with NK Digital Tech as your <strong>SEO Company in Narela Delhi</strong> gives your factory direct access to B2B search strategists and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> developers who deploy fast HTML product matrices, validate ISO and FSSAI schema and align industrial directories. Request your free Narela B2B audit today.
+              Partner with our technical SEO unit and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">web engineering specialists</a> to turn Pin 110040 plant capabilities into a reliable inbound funnel.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/seo-narela/organic-search-growth-narela.webp"
-              alt="SEO Company in Narela Delhi Advising DSIIDC Plant Directors on Bulk RFQ Funnels"
+              alt="Industrial search growth review session with Narela factory directors"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1349,18 +923,16 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Narela Industrial SEO FAQ</div>
+        <div class="badge-light mb-3">Narela Search FAQ</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions About SEO Services in Narela Delhi
+          Common Questions From Pin 110040 Plant Promoters
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Straightforward answers on B2B SEO retainers, technical catalog migration, RFQ timelines and AI supplier discovery for DSIIDC Narela enterprises.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear guidance on monthly budgets, ranking timelines, compliance schema, and site ownership.
         </p>
       </div>
 
@@ -1369,12 +941,8 @@ const schemaFAQ = JSON.stringify({
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
             <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
               <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
-                </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">0{i + 1}</span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1382,7 +950,7 @@ const schemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-justify hyphens-auto [text-align-last:left]">
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">
               {f.a}
             </div>
           </details>
@@ -1391,68 +959,61 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
+  <!-- RELATED -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Narela Growth Services</div>
+          <div class="badge-light mb-2">Narela Service Ecosystem</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Digital Marketing, Web Design &amp; Industry SEO in Narela
+            Companion Digital &amp; Sector Resources
           </h2>
         </div>
-        <a href="/best-seo-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Best SEO Company in North Delhi &rarr;</a>
+        <a href="/best-seo-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">North Delhi Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/digital-marketing-company-in-narela-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing Company in Narela, Delhi</span>
+        <a href="/digital-marketing-company-in-narela-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Narela Digital Marketing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/website-designing-company-in-narela-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Narela, Delhi</span>
+        <a href="/website-designing-company-in-narela-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Narela Website Designing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Accounting-Financial-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Accounting & Financial Firms in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Industrial Plant SEO Playbook</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Construction Companies in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Ecommerce-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">B2B &amp; Wholesale Ecommerce SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Ecommerce-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Ecommerce Businesses in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Warehouse &amp; Shed Builders SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Educational-Institutes/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Educational Institutes in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Professional-Services-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Advisory &amp; Compliance SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: FINAL CTA / CONTACT
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
-        <div class="relative z-10 max-w-2xl mx-auto">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-emerald-600 via-brand-700 to-indigo-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15">
+        <div class="max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Request Your Free Narela Industrial SEO Audit Today
+            Book a Complimentary Pin 110040 Search Review
           </h2>
-
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Get a complete engineering review of your product catalog indexation, mobile page speed, Google Map Pack visibility and AI citations across DSIIDC Narela Industrial Area.
+            We will inspect your website speed, compliance schema, map pin accuracy, and exact keyword gaps across food, EVA, packaging, and machinery buyers.
           </p>
-
-          <a
-            href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
-          >
-            <span>Claim Free Narela B2B Audit</span>
+          <a href="/contact-us/" class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95">
+            <span>Start Narela SEO Audit</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1462,23 +1023,17 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
-  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)]">
     <div class="flex items-center gap-2.5">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
-      >
-        <span class="truncate">Free Narela B2B Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap">
+        <span class="truncate">Narela Search Review</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Scope</span>
       </a>
     </div>
   </div>
@@ -1489,19 +1044,11 @@ const schemaFAQ = JSON.stringify({
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
       }
-      #locations,
-      #why-us,
-      #clients,
-      #industries,
-      #testimonials,
-      #process,
-      #faq {
+      #locations, #why-us, #intent-matrix, #industries, #process, #faq {
         content-visibility: auto;
         contain-intrinsic-size: auto 720px;
       }
-      a,
-      button,
-      summary {
+      a, button, summary {
         touch-action: manipulation;
         -webkit-tap-highlight-color: transparent;
       }

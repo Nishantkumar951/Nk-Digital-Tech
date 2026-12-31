@@ -3,619 +3,382 @@ import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
 const pageTitle = 'Best SEO Company in Saket South Delhi | NK Digital Tech';
-const pageDescription = 'SEO Company in Saket, Delhi offering keyword research, on page SEO, Google Maps ranking, local content writing and AI search optimization for daily calls.';
+const pageDescription = 'Technical SEO company in Saket, Delhi (110017) built for District Centre offices, Max-belt doctors, law chambers and cafes seeking Maps and AI Overview rankings.';
 const pageCanonical = 'https://www.nkdigitaltech.net/seo-company-in-saket-delhi/';
 
-const clients = [
-  {
-    "name": "PropertyWays",
-    "sector": "Grade A Commercial Tower & Pre Leased Office Advisory",
-    "region": "Saket District Centre Pin 110017",
-    "logo": "/images/clients/propertyways.webp"
-  },
-  {
-    "name": "Vision Associates",
-    "sector": "Corporate Law, Arbitration & Cross Border Tax Advisory",
-    "region": "Saket District Courts & Press Enclave",
-    "logo": "/images/clients/vision.webp"
-  },
-  {
-    "name": "Aangan",
-    "sector": "Executive Suite, Law Chamber & Kothi Architecture",
-    "region": "Salcon Rasvilas & Saket Enclave",
-    "logo": "/images/clients/aangan.webp"
-  },
-  {
-    "name": "VP Infra",
-    "sector": "Luxury Builder Floor & Commercial Asset Redevelopment",
-    "region": "Saket Block A to N & Pushp Vihar",
-    "logo": "/images/clients/vp-infra.webp"
-  },
-  {
-    "name": "Creative Academy",
-    "sector": "GMAT, Executive MBA & Corporate Leadership Coaching",
-    "region": "Saket Metro & Mehrauli Badarpur Road",
-    "logo": "/images/clients/creative-academy.webp"
-  }
+const trustBadges = [
+  'District Centre Tower Pin Recovery',
+  'Max-Belt Medical E-E-A-T Markup',
+  'BCI-Respectful Legal Hubs (110017)',
+  'Local Pack Across Press Enclave',
+  'Structured Answers for Perplexity',
+  'Core Web Vitals Engineering',
+  'Direct Git Repository Delivery',
+  'Permanent Domain & Data Control',
 ];
 
-const services = [
-  {
-    "num": "01",
-    "category": "Executive Web Engineering",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Practice & Corporate Hub Architecture",
-    "body": "Operating as your technical SEO company in Saket, we build sub second practice and corporate service hubs backed by LegalService, ProfessionalService and RealEstateAgent JSON LD schema.",
-    "impact": "Page one Google rankings for high value legal, commercial leasing and B2B consulting searches.",
-    "cta": "Website Development Company in Delhi",
-    "href": "/website-development-company-in-delhi/"
-  },
-  {
-    "num": "02",
-    "category": "AI Advisory Shortlists",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "ChatGPT, Perplexity & Gemini Partner Discovery",
-    "body": "General counsels, multinational directors and HNI families frequently ask AI engines to recommend top law chambers, wealth advisors and corporate offices in Saket. We structure your entity credentials so LLMs cite your firm.",
-    "impact": "Authoritative brand citations inside AI generated legal and corporate shortlists.",
-    "cta": "AI SEO Company in Delhi",
-    "href": "/ai-seo-company-in-delhi/"
-  },
-  {
-    "num": "03",
-    "category": "Pin 110017 Tower Maps",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-700 bg-emerald-100/80",
-    "title": "Saket District Centre & Courts Map Dominance",
-    "body": "Through precision local SEO services in Saket, we resolve high rise pin suppression across Southern Park, Rectangle One, Salcon Rasvilas and Saket Courts chambers, aligning suite level NAP citations.",
-    "impact": "Consistent direct phone inquiries and scheduled boardroom consultations from verified clients.",
-    "cta": "Local SEO Services in Delhi",
-    "href": "/local-seo-services-in-delhi/"
-  },
-  {
-    "num": "04",
-    "category": "Regulatory Answer Snippets",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-700 bg-amber-100/80",
-    "title": "Answer Engine Optimization for Statutory Queries",
-    "body": "We publish concise 45 word procedural answers covering commercial dispute jurisdiction, Grade A lease stamp duty, corporate compliance timelines and FAQPage schema to win position zero boxes.",
-    "impact": "Instant thought leadership when corporate counsels and directors research regulatory norms.",
-    "cta": "AEO Services in Delhi",
-    "href": "/aeo-services-in-delhi/"
-  },
-  {
-    "num": "05",
-    "category": "Partner Entity Authority",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-700 bg-indigo-100/80",
-    "title": "Generative Engine Optimization & Credential PR",
-    "body": "We strengthen your partners digital knowledge graph by linking bar registrations, ICAI fellowships, RERA credentials and llms.txt files with authoritative Indian legal and business media.",
-    "impact": "Verified E E A T authority scores across Google Knowledge Graph and generative AI engines.",
-    "cta": "GEO Services in Delhi",
-    "href": "/geo-services-in-delhi/"
-  },
-  {
-    "num": "06",
-    "category": "Mandate Conversion Funnels",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
-    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
-    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
-    "badgeColor": "text-cyan-700 bg-cyan-100/80",
-    "title": "Corporate Consultation & Leasing Funnel Design",
-    "body": "Serving as your strategic growth partner in Saket, we build discreet consultation schedulers, commercial floor deck downloads and multi step inquiry flows that filter high value institutional mandates.",
-    "impact": "Predictable pipeline of corporate retainers and property mandates without ad fatigue.",
-    "cta": "Best SEO Company in South Delhi",
-    "href": "/best-seo-company-in-south-delhi/"
-  }
+const executiveStats = [
+  { val: '110017', label: 'Core Postal Catchment', sub: 'District Centre to MB Road' },
+  { val: '14-Day', label: 'Engineering Sprint Cadence', sub: 'Crawl fixes, schema & content' },
+  { val: '6 Pillars', label: 'Sector-Specific Architecture', sub: 'Offices, clinics, courts & cafes' },
+  { val: '100%', label: 'Client IP Ownership', sub: 'Zero proprietary CMS lock-in' },
 ];
 
-const comparison = [
+const intentRows = [
   {
-    "metric": "Executive & Regulatory Tone",
-    "typical": "Publishes loud promotional copy that violates BCI guidelines and alienates corporate clients",
-    "nk": "Authors dignified, research backed practice analyses compliant with Bar Council and ICAI norms"
+    query: 'commercial arbitration lawyer near Saket District Courts',
+    intent: 'High-Value Legal Brief',
+    serpGap: 'Directories crowd page one while independent chambers lack Bar-compliant procedural explainers and Person schema.',
+    aiAngle: 'Concise Delhi commercial-court jurisdiction notes help ChatGPT and Google AI Overviews cite verified counsel profiles.',
   },
   {
-    "metric": "Primary Performance Metric",
-    "typical": "Reports generic informational traffic that never converts into a corporate retainer or lease",
-    "nk": "Tracks verified chamber appointment bookings, corporate RFP calls and floor viewing requests"
+    query: 'furnished office space Rectangle One Saket District Centre',
+    intent: 'Corporate Leasing RFP',
+    serpGap: 'National aggregators mask building-wise floorplates, lock-in terms, and direct landlord or advisor contact paths.',
+    aiAngle: 'Tower-specific HTML specification tables (sq. ft., LEED status, metro walk time) win direct LLM lease shortlists.',
   },
   {
-    "metric": "District Centre Tower GBP",
-    "typical": "Leaves your suite buried under duplicate pin filters inside Rectangle One or Southern Park",
-    "nk": "Executes suite level NAP disambiguation and category precision across Saket District Centre"
+    query: 'orthopaedic specialist near Max Hospital Saket',
+    intent: 'Immediate Patient Booking',
+    serpGap: 'Aggregated listing cards bury fellowship credentials, OPD hours, and procedure FAQs beneath generic hospital portals.',
+    aiAngle: 'MedicalClinic plus Physician JSON-LD linked to NMC registrations surfaces specialist clinics inside health AI answers.',
   },
   {
-    "metric": "AI Due Diligence Readiness",
-    "typical": "Thin service pages ignored by ChatGPT and Perplexity when general counsels research firms",
-    "nk": "Structured case commentaries, 45 word regulatory summaries and verified llms.txt indexing"
+    query: 'specialty coffee cafe open late Saket Press Enclave',
+    intent: 'Footfall & Dine-In',
+    serpGap: 'Static PDF menus and stale closing hours forfeit local discovery to delivery apps capturing branded searches.',
+    aiAngle: 'Live Menu schema, neighbourhood parking cues, and structured seating details power voice and generative dining picks.',
   },
   {
-    "metric": "Citation & Backlink Hygiene",
-    "typical": "Submits your domain to low quality link networks that risk algorithmic penalties",
-    "nk": "Curates citations across respected Indian legal portals, corporate registries and business media"
+    query: 'corporate tax CA firm Saket 110017',
+    intent: 'Retained Advisory Inquiry',
+    serpGap: 'Most accounting practices run outdated five-page sites devoid of FEMA, GST litigation, or transfer-pricing guidance.',
+    aiAngle: 'ICAI-credentialed statutory explainers positioned beneath H2 headings earn citations in B2B founder research prompts.',
   },
-  {
-    "metric": "Code & Data Ownership",
-    "typical": "Withholds CMS admin rights or Search Console ownership when contracts conclude",
-    "nk": "100% permanent client ownership of all code, schema graphs, publications and analytics"
-  }
 ];
 
-const southCorridors = [
+const seoPillars = [
   {
-    "hub": "Area 01",
-    "area": "Nehru Place",
-    "focus": "SEO Company in Nehru Place",
-    "pincode": "Pin 110019",
-    "desc": "Across Nehru Place towers, we rank B2B software firms, IT hardware distributors, CA practices and consultancies.",
-    "cta": "Best SEO Company in Nehru Place Delhi",
-    "href": "/seo-company-in-nehru-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    code: 'P1',
+    tag: 'Tower & Suite Maps',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
+    tint: 'bg-emerald-50 border-emerald-200 text-emerald-700',
+    boxTint: 'bg-emerald-50/75 border-emerald-200/80',
+    pill: 'text-emerald-700 bg-emerald-100/80',
+    heading: 'Multi-Floor GBP Disambiguation',
+    summary: 'Shared commercial coordinates inside Rectangle One, Southern Park, Salcon Rasvilas, and Elegance Tower routinely trigger Google proximity suppression. We clean suite identifiers, category pairings, and coordinate pins so your floor stops vanishing from the map pack.',
+    outcome: 'Stronger call volume from office-goers, counsel teams, and walk-in patients around Press Enclave.',
+    label: 'Explore Local SEO in Delhi',
+    href: '/local-seo-services-in-delhi/',
   },
   {
-    "hub": "Area 02",
-    "area": "Okhla Industrial Area",
-    "focus": "SEO Company in Okhla",
-    "pincode": "Pin 110020",
-    "desc": "Across Okhla Phases 1 to 3, we rank manufacturing units, export houses, print presses and corporate offices.",
-    "cta": "Best SEO Company in Okhla Industrial Area",
-    "href": "/seo-company-in-okhla-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    code: 'P2',
+    tag: 'Crawl & Schema',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>',
+    tint: 'bg-sky-50 border-sky-200 text-brand-700',
+    boxTint: 'bg-sky-50/75 border-sky-200/80',
+    pill: 'text-brand-700 bg-sky-100/80',
+    heading: 'Typed JSON-LD & Site Speed Fixes',
+    summary: 'Our engineers eliminate render-blocking scripts, compress bulky photography into responsive WebP assets, and wire LegalService, MedicalSpecialty, RealEstateAgent, and CafeOrCoffeeShop schema directly into your HTML templates.',
+    outcome: 'Sub-second mobile rendering that clears Core Web Vitals thresholds across corporate and medical queries.',
+    label: 'Technical Web Engineering',
+    href: '/website-development-company-in-delhi/',
   },
   {
-    "hub": "Area 03",
-    "area": "Saket",
-    "focus": "SEO Company in Saket",
-    "pincode": "Pin 110017",
-    "desc": "Around Saket District Centre and District Courts, we rank law chambers, corporate suites and consultancies.",
-    "cta": "Best SEO Company in Saket South Delhi",
-    "href": "/seo-company-in-saket-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    code: 'P3',
+    tag: 'AI Retrieval',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>',
+    tint: 'bg-violet-50 border-violet-200 text-accent-700',
+    boxTint: 'bg-violet-50/75 border-violet-200/80',
+    pill: 'text-accent-700 bg-violet-100/80',
+    heading: 'LLMs.txt & Citation Graph Setup',
+    summary: 'When procurement heads, families, or general counsels ask ChatGPT or Perplexity whom to consult along Press Enclave Marg, unindexed PDFs stay invisible. We publish clean machine-readable summaries paired with verifiable partner biographies.',
+    outcome: 'Measurable brand mentions whenever generative engines shortlist practitioners in 110017.',
+    label: 'AI Search Optimization',
+    href: '/ai-seo-company-in-delhi/',
   },
   {
-    "hub": "Area 04",
-    "area": "Greater Kailash",
-    "focus": "SEO Company in Greater Kailash",
-    "pincode": "Pin 110048",
-    "desc": "Spanning GK 1 and GK 2, we rank luxury builder floor developers, wealth advisors, CA firms and interior studios.",
-    "cta": "Best SEO Company in Greater Kailash",
-    "href": "/seo-company-in-greater-kailash-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    code: 'P4',
+    tag: 'Position Zero',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>',
+    tint: 'bg-amber-50 border-amber-200 text-amber-700',
+    boxTint: 'bg-amber-50/75 border-amber-200/80',
+    pill: 'text-amber-700 bg-amber-100/80',
+    heading: 'Procedural Answer Engineering',
+    summary: 'We craft concise 40–50 word factual blocks covering lease registration steps, OPD preparation guidelines, commercial suit filing timelines, and parking logistics, formatted for featured snippets and voice readouts.',
+    outcome: 'Owns informational research queries before prospects even compare aggregator listings.',
+    label: 'Answer Engine Services',
+    href: '/aeo-services-in-delhi/',
   },
   {
-    "hub": "Area 05",
-    "area": "Hauz Khas",
-    "focus": "SEO Company in Hauz Khas",
-    "pincode": "Pin 110016",
-    "desc": "Across Hauz Khas and Kalu Sarai, we rank engineering coaching academies, architecture studios and B2B tech firms.",
-    "cta": "Best SEO Company in Hauz Khas Delhi",
-    "href": "/seo-company-in-hauz-khas-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    code: 'P5',
+    tag: 'Entity PR',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>',
+    tint: 'bg-indigo-50 border-indigo-200 text-indigo-700',
+    boxTint: 'bg-indigo-50/75 border-indigo-200/80',
+    pill: 'text-indigo-700 bg-indigo-100/80',
+    heading: 'Credential & Authority Signal Linking',
+    summary: 'Rather than chasing bulk directories, we cross-reference Bar enrolment numbers, ICAI memberships, medical council registrations, and LEED building records with authoritative editorial mentions across Indian business press.',
+    outcome: 'Durable domain trust that cushions rankings through core algorithm updates.',
+    label: 'Generative Engine SEO',
+    href: '/geo-services-in-delhi/',
   },
   {
-    "hub": "Area 06",
-    "area": "Defence Colony",
-    "focus": "SEO Company in Defence Colony",
-    "pincode": "Pin 110024",
-    "desc": "We rank Supreme Court and High Court litigation chambers, custom home builders and family office advisors.",
-    "cta": "Best SEO Company in Defence Colony",
-    "href": "/seo-company-in-defence-colony-delhi/",
-    "accent": "from-violet-500 to-purple-400"
+    code: 'P6',
+    tag: 'Demand Capture',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>',
+    tint: 'bg-cyan-50 border-cyan-200 text-cyan-700',
+    boxTint: 'bg-cyan-50/75 border-cyan-200/80',
+    pill: 'text-cyan-700 bg-cyan-100/80',
+    heading: 'Conversion Tracking & Call Attribution',
+    summary: 'Every service page connects to GA4 event telemetry mapping consultation submissions, WhatsApp taps, direction clicks, and table reservations—filtering irrelevant job-seeker or student impressions out of partner reports.',
+    outcome: 'Board-ready attribution tying organic rankings directly to booked meetings and footfall.',
+    label: 'South Delhi SEO Hub',
+    href: '/best-seo-company-in-south-delhi/',
   },
-  {
-    "hub": "Area 07",
-    "area": "Lajpat Nagar",
-    "focus": "SEO Company in Lajpat Nagar",
-    "pincode": "Pin 110024",
-    "desc": "Across Lajpat Nagar Phases 1 to 4, we rank CA chambers, visa consultants, interior firms and B2B traders.",
-    "cta": "Best SEO Company in Lajpat Nagar Delhi",
-    "href": "/seo-company-in-lajpat-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Vasant Vihar",
-    "focus": "SEO Company in Vasant Vihar",
-    "pincode": "Pin 110057",
-    "desc": "In Vasant Vihar and Basant Lok, we rank diplomatic leasing advisors, luxury estate builders and wealth offices.",
-    "cta": "Best SEO Company in Vasant Vihar Delhi",
-    "href": "/seo-company-in-vasant-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Jasola",
-    "focus": "SEO Company in Jasola",
-    "pincode": "Pin 110025",
-    "desc": "In Jasola District Centre and Mohan Estate, we rank Grade A corporate towers, EPC firms and B2B offices.",
-    "cta": "Best SEO Company in Jasola Delhi",
-    "href": "/seo-company-in-jasola-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Malviya Nagar",
-    "focus": "SEO Company in Malviya Nagar",
-    "pincode": "Pin 110017",
-    "desc": "Across Malviya Nagar and Shivalik, we rank real estate developers, coaching academies, IT firms and consultants.",
-    "cta": "Best SEO Company in Malviya Nagar Delhi",
-    "href": "/seo-company-in-malviya-nagar-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Green Park",
-    "focus": "SEO Company in Green Park",
-    "pincode": "Pin 110016",
-    "desc": "Around Green Park Main and Yusuf Sarai, we rank corporate consultancies, architectural firms and academies.",
-    "cta": "Best SEO Company in Green Park Delhi",
-    "href": "/seo-company-in-green-park-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Chhatarpur",
-    "focus": "SEO Company in Chhatarpur",
-    "pincode": "Pin 110074",
-    "desc": "Along MG Road and Chhatarpur, we rank turnkey interior studios, farmhouse developers and luxury event venues.",
-    "cta": "Best SEO Company in Chhatarpur Delhi",
-    "href": "/seo-company-in-chhatarpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
 ];
 
-const industries = [
+const vendorContrast = [
   {
-    "sector": "District Centre & Builder Floor SEO",
-    "title": "Real Estate & Property",
-    "focus": "Ranking Grade A commercial office lessors in Rectangle One, Southern Park and Salcon Rasvilas alongside luxury builder floor developers across Saket Blocks A to N.",
-    "outcome": "Multinational corporate floor leases and private HNI residential property acquisitions.",
-    "accentBorder": "border-t-brand-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    criterion: 'Compliance & Editorial Voice',
+    agencyNorm: 'Drops flashy sales banners that contravene Bar Council norms or medical advertising guidelines.',
+    ourStandard: 'Publishes calm, factual explainers aligned with BCI, NMC, and ICAI communication standards.',
   },
   {
-    "sector": "Corporate Suite & Kothi Design SEO",
-    "title": "Interior Design & Architecture",
-    "focus": "Positioning turnkey corporate workspace architects, law chamber interior designers and luxury residential studios serving Saket, Press Enclave and Panchsheel.",
-    "outcome": "Executive office fitout tenders and high value turnkey residence design mandates.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
+    criterion: 'Shared-Tower Pin Handling',
+    agencyNorm: 'Registers bare street addresses that collapse behind competing offices inside Salcon Rasvilas.',
+    ourStandard: 'Applies exact unit metadata, distinct primary categories, and corroborated corporate registry NAP.',
   },
   {
-    "sector": "GMAT, Law & Executive Coaching SEO",
-    "title": "Education & Coaching Institutes",
-    "focus": "Structuring curriculum hubs for CLAT and judiciary academies, GMAT/GRE study abroad consultants and executive skill institutes along the Saket Metro corridor.",
-    "outcome": "High intent student admissions and corporate training batch enrollments.",
-    "accentBorder": "border-t-cyan-500",
-    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
+    criterion: 'Metric Accountability',
+    agencyNorm: 'Celebrates national blog impressions that never translate into Saket chamber or OPD bookings.',
+    ourStandard: 'Reports qualified phone calls, route requests, lease deck downloads, and scheduled appointments.',
   },
   {
-    "sector": "Corporate Group Head Office SEO",
-    "title": "Manufacturing & Industrial Businesses",
-    "focus": "Building institutional group websites, ESG disclosures and B2B procurement portals for industrial conglomerates headquartered in Saket District Centre.",
-    "outcome": "Global OEM partnerships, institutional vendor approvals and investor visibility.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 12a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>"
+    criterion: 'Generative Search Readiness',
+    agencyNorm: 'Leaves shallow bullet-list pages invisible to ChatGPT, Gemini, and AI Overviews.',
+    ourStandard: 'Ships entity-linked author bios, structured Q&A summaries, and maintained llms.txt documentation.',
   },
   {
-    "sector": "Enterprise IT & FinTech Suite SEO",
-    "title": "SaaS & Technology Companies",
-    "focus": "Scaling organic B2B discovery for FinTech platforms, legal tech providers, AI analytics firms and enterprise IT consultancies operating out of Saket corporate towers.",
-    "outcome": "Recurring enterprise SaaS demo bookings and multi year software licensing contracts.",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    criterion: 'Link Acquisition Hygiene',
+    agencyNorm: 'Purchases low-grade blogroll placements that threaten long-term domain stability.',
+    ourStandard: 'Earns mentions across vetted legal journals, medical registries, and Delhi trade associations.',
   },
   {
-    "sector": "Wealth Management & Audit CA SEO",
-    "title": "Accounting & Financial Services",
-    "focus": "Ranking chartered accountant practices, SEBI registered investment advisors, M&A valuation firms and international tax consultants in Saket District Centre.",
-    "outcome": "HNI family office mandates, statutory audit retainers and cross border tax engagements.",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    criterion: 'Source Code Custody',
+    agencyNorm: 'Retains templates and Search Console access inside locked vendor logins.',
+    ourStandard: 'Deploys straight into your repositories with permanent client ownership of every asset.',
   },
-  {
-    "sector": "Saket District Courts & Counsel SEO",
-    "title": "Legal Services & Law Firms",
-    "focus": "Engineering Bar Council compliant legal hubs for Saket District Courts litigation chambers, commercial arbitration counsels, white collar defence and real estate law firms.",
-    "outcome": "Direct corporate litigation briefs, arbitration mandates and institutional legal retainers.",
-    "accentBorder": "border-t-accent-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  },
-  {
-    "sector": "Executive Hotel & Conference SEO",
-    "title": "Hospitality, Banquets & Catering",
-    "focus": "Optimizing luxury business hotels, corporate boardroom venues, diplomatic dining spaces and MICE event planners around Saket District Centre.",
-    "outcome": "Direct corporate summit bookings, executive stays and institutional catering contracts.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z\"/></svg>"
-  },
-  {
-    "sector": "Corporate Mobility & Cold Chain SEO",
-    "title": "Logistics, Warehousing & Transport",
-    "focus": "Ranking executive fleet operators, expatriate relocation logistics firms and specialized supply chain consultancies headquartered in Saket.",
-    "outcome": "Long term multinational employee transport and corporate relocation contracts.",
-    "accentBorder": "border-t-teal-500",
-    "iconBg": "bg-teal-50 text-teal-600 border-teal-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0\"/></svg>"
-  },
-  {
-    "sector": "Executive Search & Legal Staffing SEO",
-    "title": "HR, Staffing & Corporate Services",
-    "focus": "Positioning C suite executive search firms, legal and finance recruitment specialists, and corporate compliance advisories in Saket District Centre.",
-    "outcome": "Retained CXO search mandates from multinational subsidiaries and Indian enterprises.",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-sky-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>"
-  },
-  {
-    "sector": "Commercial Building Solar & EV SEO",
-    "title": "Solar, Green Energy & EV Infrastructure",
-    "focus": "Ranking commercial tower solar EPC integrators, green building LEED consultants and smart EV charging station operators in Saket.",
-    "outcome": "Commercial plaza EV charging contracts and institutional solar EPC mandates.",
-    "accentBorder": "border-t-lime-500",
-    "iconBg": "bg-lime-50 text-lime-600 border-lime-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>"
-  },
-  {
-    "sector": "International Trade & Sourcing SEO",
-    "title": "B2B Wholesale & Industrial Exporters",
-    "focus": "Structuring global sourcing portals for international buying houses, engineering export offices and commodity trading firms based in Saket corporate towers.",
-    "outcome": "Verified overseas buyer accounts and institutional export procurement contracts.",
-    "accentBorder": "border-t-orange-500",
-    "iconBg": "bg-orange-50 text-orange-600 border-orange-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4\"/></svg>"
-  }
 ];
 
-const testimonials = [
+const saketAdjacentHubs = [
   {
-    "name": "Adv. Vikramaditya Luthra",
-    "title": "Managing Partner",
-    "company": "Luthra & Associates Commercial Law",
-    "sector": "Commercial Litigation & Arbitration, Saket District Courts & District Centre",
-    "metrics": [
-      "325% increase in corporate litigation and arbitration consultation requests",
-      "Top 3 Google Map Pack placement for commercial law chamber Saket",
-      "Cited by ChatGPT and Perplexity for South Delhi commercial dispute counsel"
-    ],
-    "quote": "With our chamber operating right across from Saket District Courts and our corporate desk in Saket District Centre, we needed a Bar compliant digital presence that attracted institutional clients. NK Digital Tech built structured legal commentary hubs and LegalService schema that now bring corporate legal heads directly to us.",
-    "logo": "/images/clients/vision.webp"
+    code: 'Adjacent 01',
+    name: 'Malviya Nagar',
+    pin: '110017',
+    note: 'Shares the same postal code west of Saket Metro—vital for overlapping clinic, coaching, and cafe radiuses.',
+    linkText: 'SEO in Malviya Nagar',
+    href: '/seo-company-in-malviya-nagar-delhi/',
+    bar: 'from-sky-500 to-cyan-400',
   },
   {
-    "name": "Sameer Khurana",
-    "title": "Director Commercial Leasing",
-    "company": "Apex Square Commercial Advisors",
-    "sector": "Grade A Office Leasing & Pre Leased Assets, Rectangle One Saket",
-    "metrics": [
-      "3.8x growth in multinational and enterprise office leasing inquiries",
-      "Page one Google rankings for Grade A office space Saket District Centre",
-      "Resolved high rise Google Map pin filtering inside Rectangle One tower"
-    ],
-    "quote": "Corporate real estate heads searching for 15,000 sq ft floor plates in Rectangle One, Southern Park or Salcon Rasvilas start their research on Google and AI engines. NK Digital Tech built dedicated tower specification pages and verified our floor map pin, helping us close three major corporate leases this quarter.",
-    "logo": "/images/clients/propertyways.webp"
+    code: 'Adjacent 02',
+    name: 'Hauz Khas',
+    pin: '110016',
+    note: 'Links Saket specialists and design studios to venture-backed tech offices and Kalu Sarai catchment demand.',
+    linkText: 'SEO in Hauz Khas',
+    href: '/seo-company-in-hauz-khas-delhi/',
+    bar: 'from-indigo-500 to-blue-400',
   },
   {
-    "name": "CA Priyadarshini Verma",
-    "title": "Senior Partner",
-    "company": "Verma & Co. International Tax & Advisory",
-    "sector": "Cross Border Tax, FEMA & Valuation, Southern Park Saket District Centre",
-    "metrics": [
-      "270% increase in foreign subsidiary setup and M&A valuation retainers",
-      "Captured position zero snippets for FEMA compliance and transfer pricing FAQs",
-      "Recommended by Gemini and ChatGPT for corporate tax advisory South Delhi"
-    ],
-    "quote": "CFOs and overseas promoters rarely click on paid ads when selecting a statutory audit or FEMA advisor. NK Digital Tech structured our partner credentials, ICAI publications and 45 word regulatory definitions so our Saket practice ranks at the top of both Google and AI search.",
-    "logo": "/images/clients/vp-infra.webp"
+    code: 'Adjacent 03',
+    name: 'Green Park',
+    pin: '110016',
+    note: 'Connects Max-belt healthcare providers and consultants along the Yellow Line medical corridor.',
+    linkText: 'SEO in Green Park',
+    href: '/seo-company-in-green-park-delhi/',
+    bar: 'from-emerald-500 to-teal-400',
   },
   {
-    "name": "Ar. Kabir Sengupta",
-    "title": "Principal Architect",
-    "company": "Atelier South Corporate & Residential Design",
-    "sector": "Executive Office & Luxury Residence Architecture, Press Enclave Saket",
-    "metrics": [
-      "310% surge in turnkey corporate suite and luxury builder floor design inquiries",
-      "Sub second mobile load velocity across 80 high resolution architectural portfolios",
-      "Top 3 Map Pack visibility across Saket, Panchsheel and Malviya Nagar"
-    ],
-    "quote": "Our studio designs law chambers, corporate headquarters in Saket District Centre and luxury homes across South Delhi, but our slow portfolio site was invisible on search. NK Digital Tech rebuilt our galleries in fast WebP format with Architectural schema, transforming organic search into our primary client channel.",
-    "logo": "/images/clients/aangan.webp"
-  }
+    code: 'Adjacent 04',
+    name: 'Greater Kailash',
+    pin: '110048',
+    note: 'Captures cross-shopping households comparing Saket corporate firms with GK-1/2 practices.',
+    linkText: 'SEO in Greater Kailash',
+    href: '/seo-company-in-greater-kailash-delhi/',
+    bar: 'from-violet-500 to-purple-400',
+  },
+  {
+    code: 'Adjacent 05',
+    name: 'Nehru Place',
+    pin: '110019',
+    note: 'Supports B2B software and advisory firms serving IT decision-makers across the Outer Ring belt.',
+    linkText: 'SEO in Nehru Place',
+    href: '/seo-company-in-nehru-place-delhi/',
+    bar: 'from-amber-500 to-orange-400',
+  },
+  {
+    code: 'Adjacent 06',
+    name: 'Chhatarpur',
+    pin: '110074',
+    note: 'Extends reach south down MB Road for architectural firms, hospitality venues, and clinics.',
+    linkText: 'SEO in Chhatarpur',
+    href: '/seo-company-in-chhatarpur-delhi/',
+    bar: 'from-rose-500 to-pink-400',
+  },
 ];
 
-const stages = [
+const sectorPlaybooks = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Technical Crawl, Tower GBP & Mandate Intent Audit",
-    "body": "We audit your Core Web Vitals, Saket District Centre or Courts Google Business Profile status and competitor keyword gaps across legal, corporate leasing and advisory terms.",
-    "accent": "from-brand-600 to-sky-500"
+    badge: 'District Centre Towers',
+    title: 'Corporate Office Leasing & Grade-A Suites',
+    execution: 'Building HTML tower dossiers covering floorplates, parking ratios, and metro connectivity for Rectangle One, Southern Park, and Salcon Rasvilas advisors.',
+    result: 'Direct corporate RFP inquiries and multinational site-inspection schedules.',
+    topBorder: 'border-t-brand-500',
+    iconClass: 'bg-sky-50 text-brand-700 border-sky-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>',
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Practice Hub Architecture & Credential Schema Graph",
-    "body": "Our strategists map a 90 day sprint plan to publish authoritative practice guides and tower specification pages backed by LegalService, ProfessionalService and Person JSON LD.",
-    "accent": "from-accent-600 to-violet-500"
+    badge: 'Press Enclave Medical Belt',
+    title: 'Multi-Specialty Clinics & Max-Adjacent Doctors',
+    execution: 'Deploying Physician schema, NMC-linked doctor biographies, and plain-English condition pages designed for patients searching near Max Hospital Saket.',
+    result: 'Steady OPD appointment bookings independent of third-party doctor marketplaces.',
+    topBorder: 'border-t-emerald-500',
+    iconClass: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>',
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "Codebase Optimization & Pin 110017 Map Authority",
-    "body": "Working directly in your repository, we deploy sub second service pages, discreet consultation forms, 45 word regulatory answer blocks and verified suite level NAP citations across Saket.",
-    "accent": "from-cyan-600 to-teal-500"
+    badge: 'Saket District Courts',
+    title: 'Law Chambers & Commercial Arbitration',
+    execution: 'Structuring Bar-respectful jurisdictional notes, case-category explainers, and partner entity graphs serving corporate counsel and individual litigants.',
+    result: 'Organic discovery of litigation briefs and retained advisory engagements.',
+    topBorder: 'border-t-accent-500',
+    iconClass: 'bg-violet-50 text-accent-700 border-violet-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>',
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "Biweekly Retainer Attribution & AI Citation Scaling",
-    "body": "Every fourteen days, we review Search Console ranking climbs, verified consultation bookings and partner citations on ChatGPT, Perplexity and Gemini.",
-    "accent": "from-emerald-600 to-green-500"
-  }
+    badge: 'Press Enclave & J-Block',
+    title: 'Specialty Cafes & Neighborhood Dining',
+    execution: 'Replacing scanned PDF menus with crawlable menu markup, verified late-hour GBP schedules, and occasion pages built for weekend footfall.',
+    result: 'Higher direct table reservations, direction taps, and repeat group bookings.',
+    topBorder: 'border-t-amber-500',
+    iconClass: 'bg-amber-50 text-amber-700 border-amber-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>',
+  },
+  {
+    badge: 'Advisory & Taxation',
+    title: 'CA Firms, Valuation & Compliance Desks',
+    execution: 'Organizing statutory audit, FEMA, transfer-pricing, and GST litigation hubs tied to ICAI partner credentials and FAQPage answer blocks.',
+    result: 'Consistent inbound mandates from funded startups and mid-market CFOs.',
+    topBorder: 'border-t-rose-500',
+    iconClass: 'bg-rose-50 text-rose-700 border-rose-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>',
+  },
+  {
+    badge: 'Workplace & Fit-Out',
+    title: 'Commercial Interiors & Executive Architects',
+    execution: 'Optimizing heavy office fit-out and law-chamber galleries into sharp WebP case studies tagged with area, acoustic, and turnaround specifications.',
+    result: 'Qualified commercial design-build RFPs from incoming District Centre tenants.',
+    topBorder: 'border-t-cyan-500',
+    iconClass: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>',
+  },
+];
+
+const sprintRoadmap = [
+  {
+    label: 'Sprint 1',
+    num: '01',
+    title: 'Diagnostic Crawl & Tower Pin Inspection',
+    detail: 'We benchmark mobile speed, index bloat, duplicate GBP profiles across Saket District Centre towers, and existing AI Overview citation gaps.',
+    grad: 'from-brand-600 to-sky-500',
+  },
+  {
+    label: 'Sprint 2',
+    num: '02',
+    title: 'Topic Blueprint & Entity Schema Design',
+    detail: 'We map priority search intents across corporate offices, medical clinics, chambers, and dining, drafting typed JSON-LD templates for every vertical.',
+    grad: 'from-accent-600 to-violet-500',
+  },
+  {
+    label: 'Sprint 3',
+    num: '03',
+    title: 'Repository Fixes & Local Citation Alignment',
+    detail: 'We ship clean HTML hubs, compressed WebP visuals, 45-word answer snippets, and harmonized unit-level citations across Indian registries.',
+    grad: 'from-cyan-600 to-teal-500',
+  },
+  {
+    label: 'Sprint 4',
+    num: '04',
+    title: 'Telemetry Review & Prompt Visibility Expansion',
+    detail: 'Every two weeks we audit Search Console movements, verified call/form conversions, and brand citations surfaced by ChatGPT and Perplexity.',
+    grad: 'from-emerald-600 to-green-500',
+  },
 ];
 
 const faqs = [
   {
-    "q": "How does NK Digital Tech handle SEO for Saket law chambers while staying BCI compliant?",
-    "a": "We strictly follow Bar Council of India norms by never publishing promotional slogans, comparative claims or soliciting ad copy. Instead, we build educational legal commentaries, commercial court jurisdiction guides, arbitration explainers and verified LegalService plus Person schema so corporate counsels and litigants discover your Saket chamber through organic research."
+    q: 'How do you fix Google Maps suppression inside Saket District Centre buildings?',
+    a: 'Multiple tenants sharing plot coordinates in Rectangle One, Southern Park, Salcon Rasvilas, or Elegance Tower frequently collide under Google’s proximity filter. We disambiguate listings using exact suite identifiers, tailored primary/secondary categories, verified interior photography, and consistent NAP citations on corporate registries.',
   },
   {
-    "q": "What is the monthly retainer for corporate and legal SEO services in Saket?",
-    "a": "Executive and B2B SEO retainers in Saket typically range from ₹18,000 to ₹45,000 per month depending on the number of practice areas, partner profiles and regional vs national competition. A specialized chamber, architectural studio or consultancy starts at ₹18,000, while multi practice law firms and commercial real estate advisories invest ₹30,000 to ₹45,000+."
+    q: 'Can law chambers near Saket District Courts invest in SEO without breaching BCI rules?',
+    a: 'Yes. We avoid soliciting claims, taglines, or comparative promises entirely. Instead, we structure factual court-jurisdiction explainers, procedural FAQs, partner educational histories, and LegalService JSON-LD so corporate counsel and litigants locate accurate chamber information through organic research.',
   },
   {
-    "q": "How do you solve Google Map pin filtering inside Saket District Centre towers?",
-    "a": "High density commercial buildings like Rectangle One, Southern Park, Salcon Rasvilas and Elegance Tower host dozens of corporate offices sharing the same plot coordinates, triggering Google high rise filter. We resolve this through suite level NAP disambiguation, distinct primary categories, geocoordinate verification and authoritative business registry citations."
+    q: 'What does an ongoing SEO engagement for a Saket practice typically cost?',
+    a: 'Retainers generally run from ₹18,000 to ₹45,000 monthly depending on specialty breadth, location count, and regional versus national competition. Focused single-clinic, cafe, or chamber campaigns begin near ₹18,000, while multi-practice corporate consultancies and leasing advisories allocate ₹30,000 or more.',
   },
   {
-    "q": "How quickly can our Saket firm expect top rankings and consultation inquiries?",
-    "a": "Fixing technical crawl issues, verifying your Saket District Centre or Saket Courts Google Business Profile and deploying credentialed schema usually lifts local Map Pack visibility and phone inquiries within four to six weeks. Competitive page one rankings for commercial litigation, Grade A leasing and corporate advisory terms compound over three to six months."
+    q: 'How do medical clinics along Press Enclave Marg outrank aggregator portals?',
+    a: 'Aggregators win on domain weight, yet often display shallow generic blurbs. By pairing verified Physician credentials, procedure-specific pages written in plain language, clean OPD schedules, and MedicalClinic schema, specialist clinics earn stronger trust signals in both Maps and AI Overviews.',
   },
   {
-    "q": "Why is ChatGPT and Perplexity visibility critical for Saket consultancies and law firms?",
-    "a": "General counsels, multinational expansion directors and HNI investors increasingly use ChatGPT, Perplexity and Google AI Overviews to conduct initial due diligence on South Delhi advisors. By deploying 45 word statutory answers, structured credentials and llms.txt files, we ensure AI engines cite your Saket practice."
+    q: 'When do Saket businesses usually notice measurable ranking and call movement?',
+    a: 'Technical fixes, suite-level GBP cleanup, and structured schema typically lift local discovery impressions and direction clicks inside four to six weeks. Durable page-one placement for competitive arbitration, specialty healthcare, and Grade-A leasing keywords compounds between months three and six.',
   },
   {
-    "q": "Do you cover Saket District Centre, Saket Courts, Press Enclave and Pushp Vihar?",
-    "a": "Yes. Whether your corporate suite, law chamber or studio is located in Saket District Centre, opposite Saket District Courts, along Press Enclave Marg, Mehrauli Badarpur Road, Pushp Vihar or Saket Blocks A through N in Pin 110017, we engineer exact hyper local map and citation signals."
+    q: 'Why do specialty cafes in 110017 lose searches to delivery marketplaces?',
+    a: 'Uploading menus strictly as image flyers or PDFs prevents search engines from indexing signature dishes, dietary filters, and late-evening hours. Converting menus into lightweight HTML with Restaurant/CafeOrCoffeeShop schema restores direct dine-in visibility and table bookings.',
   },
   {
-    "q": "Can you modernize our outdated firm website without disrupting existing rankings?",
-    "a": "Yes. Many established Saket practices run on slow legacy websites that hurt conversion and mobile Core Web Vitals. Our in house engineering team refactors or rebuilds your pages with clean URL redirects, sub second load speed and structured schema so rankings climb immediately."
+    q: 'Do we keep full administrative control of code, analytics, and published pages?',
+    a: 'Completely. All templates, structured data graphs, editorial explainers, Search Console properties, and GA4 accounts live inside your own infrastructure with zero lock-in clauses.',
   },
-  {
-    "q": "Does our firm retain 100% ownership of all website code, content and schema?",
-    "a": "Yes, 100%. Every practice hub, commercial guide, JSON LD schema graph and analytics dashboard we build is committed directly to your own domain and accounts, remaining your permanent intellectual property."
-  }
-];
-
-const trustStrip = [
-  "Saket District Centre Towers",
-  "Saket Courts BCI Compliant SEO",
-  "Pin 110017 Map Pack Top 3",
-  "Cited on ChatGPT & Perplexity",
-  "Rectangle One & Southern Park",
-  "LegalService & Corporate Schema",
-  "Sub Second Executive Web Speed",
-  "100% Proprietary Asset Control"
 ];
 
 const schemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech Best SEO Company in Saket",
-  "url": "https://www.nkdigitaltech.net/seo-company-in-saket-delhi/",
-  "telephone": "+91-8052189051",
-  "logo": "https://www.nkdigitaltech.net/images/seo-saket/hero-seo-company-saket.webp",
-  "image": "https://www.nkdigitaltech.net/images/seo-saket/hero-seo-company-saket.webp",
-  "description": "NK Digital Tech is the Best SEO Company in Saket South Delhi delivering corporate B2B SEO, BCI compliant legal SEO, Grade A commercial real estate SEO, Google Map Pack dominance and AI citations across Saket District Centre and Saket Courts.",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech — SEO Company in Saket South Delhi',
+  url: pageCanonical,
+  telephone: '+91-8052189051',
+  logo: 'https://www.nkdigitaltech.net/images/seo-saket/hero-seo-company-saket.webp',
+  image: 'https://www.nkdigitaltech.net/images/seo-saket/hero-seo-company-saket.webp',
+  description: pageDescription,
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN',
   },
-  "areaServed": [
-    "Saket",
-    "Saket District Centre",
-    "Saket District Courts",
-    "Press Enclave",
-    "Pushp Vihar",
-    "South Delhi"
-  ]
+  areaServed: ['Saket', 'Saket District Centre', 'Saket District Courts', 'Press Enclave Marg', 'Pushp Vihar', 'South Delhi'],
 });
 
 const schemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How does NK Digital Tech handle SEO for Saket law chambers while staying BCI compliant?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We strictly follow Bar Council of India norms by never publishing promotional slogans, comparative claims or soliciting ad copy. Instead, we build educational legal commentaries, commercial court jurisdiction guides, arbitration explainers and verified LegalService plus Person schema so corporate counsels and litigants discover your Saket chamber through organic research."
-      }
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a,
     },
-    {
-      "@type": "Question",
-      "name": "What is the monthly retainer for corporate and legal SEO services in Saket?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Executive and B2B SEO retainers in Saket typically range from ₹18,000 to ₹45,000 per month depending on the number of practice areas, partner profiles and regional vs national competition. A specialized chamber, architectural studio or consultancy starts at ₹18,000, while multi practice law firms and commercial real estate advisories invest ₹30,000 to ₹45,000+."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you solve Google Map pin filtering inside Saket District Centre towers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "High density commercial buildings like Rectangle One, Southern Park, Salcon Rasvilas and Elegance Tower host dozens of corporate offices sharing the same plot coordinates, triggering Google high rise filter. We resolve this through suite level NAP disambiguation, distinct primary categories, geocoordinate verification and authoritative business registry citations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can our Saket firm expect top rankings and consultation inquiries?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Fixing technical crawl issues, verifying your Saket District Centre or Saket Courts Google Business Profile and deploying credentialed schema usually lifts local Map Pack visibility and phone inquiries within four to six weeks. Competitive page one rankings for commercial litigation, Grade A leasing and corporate advisory terms compound over three to six months."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why is ChatGPT and Perplexity visibility critical for Saket consultancies and law firms?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "General counsels, multinational expansion directors and HNI investors increasingly use ChatGPT, Perplexity and Google AI Overviews to conduct initial due diligence on South Delhi advisors. By deploying 45 word statutory answers, structured credentials and llms.txt files, we ensure AI engines cite your Saket practice."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you cover Saket District Centre, Saket Courts, Press Enclave and Pushp Vihar?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Whether your corporate suite, law chamber or studio is located in Saket District Centre, opposite Saket District Courts, along Press Enclave Marg, Mehrauli Badarpur Road, Pushp Vihar or Saket Blocks A through N in Pin 110017, we engineer exact hyper local map and citation signals."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you modernize our outdated firm website without disrupting existing rankings?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Many established Saket practices run on slow legacy websites that hurt conversion and mobile Core Web Vitals. Our in house engineering team refactors or rebuilds your pages with clean URL redirects, sub second load speed and structured schema so rankings climb immediately."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does our firm retain 100% ownership of all website code, content and schema?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, 100%. Every practice hub, commercial guide, JSON LD schema graph and analytics dashboard we build is committed directly to your own domain and accounts, remaining your permanent intellectual property."
-      }
-    }
-  ]
+  })),
 });
 ---
 
@@ -626,67 +389,65 @@ const schemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/seo-saket/hero-seo-company-saket.webp"
   preloadImage="/images/seo-saket/hero-seo-company-saket.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={schemaLocalBusiness}
   customSchemaFAQ={schemaFAQ}
-  utilityTagline="Best SEO Company in Saket South Delhi • Saket District Centre, Saket District Courts, Press Enclave & Pushp Vihar"
-  brandSubtitle="Saket • Corporate Suites, Legal Chambers & Advisory SEO"
-  footerBio="Premier SEO Company in Saket South Delhi engineering Bar compliant legal hubs, Grade A corporate search pipelines, Google Map Pack dominance and ChatGPT citations across Saket District Centre, Saket Courts, Press Enclave Marg and MGF Metropolitan corporate suites."
+  utilityTagline="Saket SEO (110017) • District Centre Offices, Max-Belt Clinics, Courts & Cafes"
+  brandSubtitle="Saket 110017 • Corporate, Medical & Legal Search"
+  footerBio="Dedicated search engineering for Saket (110017): resolving District Centre tower pin collisions, strengthening medical and legal E-E-A-T credentials, and capturing AI Overview visibility along Press Enclave Marg."
   footerCoreDisciplines={[
-    { label: 'Best SEO Company in South Delhi', href: '/best-seo-company-in-south-delhi/' },
-    { label: 'Best SEO Company in Delhi', href: '/best-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'GEO Services in Delhi', href: '/geo-services-in-delhi/' },
-    { label: 'Website Designing Company in Saket', href: '/website-designing-company-in-saket-delhi/' },
-    { label: 'Website Development Company in South Delhi', href: '/website-development-company-in-south-delhi/' },
+    { label: 'South Delhi SEO Practice', href: '/best-seo-company-in-south-delhi/' },
+    { label: 'Delhi NCR Core SEO', href: '/best-seo-company-in-delhi/' },
+    { label: 'Local Maps Engineering', href: '/local-seo-services-in-delhi/' },
+    { label: 'AI Search Visibility', href: '/ai-seo-company-in-delhi/' },
+    { label: 'Answer Engine Optimization', href: '/aeo-services-in-delhi/' },
+    { label: 'Generative Engine Strategy', href: '/geo-services-in-delhi/' },
+    { label: 'Saket Web Design Studio', href: '/website-designing-company-in-saket-delhi/' },
+    { label: 'South Delhi Web Engineering', href: '/website-development-company-in-south-delhi/' },
   ]}
-  footerTagline="Best SEO Company in Saket South Delhi • Pin 110017 Corporate & Legal Search Authority"
+  footerTagline="Technical SEO for Saket District Centre, Press Enclave & Saket Courts • 110017"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
-    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 w-64 h-64 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[90px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-24 w-64 h-64 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[90px] sm:blur-[130px] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-12 items-center">
         <div class="lg:col-span-7 text-left min-w-0">
-          <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
+          <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-3">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Saket District Centre &bull; Saket Courts &bull; Press Enclave &bull; Pin 110017</span>
+            <span class="min-w-0 break-words">Postal Code 110017 &bull; District Centre &bull; Press Enclave &bull; Courts Complex</span>
           </div>
 
-          <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow">
-            Best SEO Company in <br class="hidden sm:inline" /><span class="gradient-text-light">Saket South Delhi</span>
+          <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-4 sm:mb-6 text-glow">
+            Search Engineering for <br class="hidden sm:inline" /><span class="gradient-text-light">Saket’s Corporate &amp; Clinical Core</span>
           </h1>
 
-          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-justify hyphens-auto [text-align-last:left]">
-            NK Digital Tech is a trusted <strong class="text-white font-semibold">SEO Company in Saket South Delhi</strong> helping District Centre corporate offices, Saket Courts law chambers, CA firms and consultancies win qualified client enquiries. We build fast websites, secure top Google Map rankings and earn ChatGPT citations.
+          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8">
+            NK Digital Tech serves as an engineering-first <strong class="text-white font-semibold">SEO company in Saket, Delhi</strong> for Grade-A tower tenants, Max-belt medical specialists, District Courts chambers, and Press Enclave cafes. We untangle shared-building map filters, wire compliant JSON-LD, and position your brand inside AI-generated shortlists.
           </p>
 
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
-            <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Free Saket SEO Audit</span>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mb-6 sm:mb-10">
+            <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] px-5 sm:px-8 py-3.5 text-[13.5px] sm:text-base">
+              <span>Request 110017 Technical Audit</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Corporate SEO</span>
+            <a href="#keyword-matrix" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] px-5 sm:px-7 py-3.5 text-[13.5px] sm:text-base">
+              <span>View 110017 Query Gaps</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
-            <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
-              {trustStrip.map((item) => (
-                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">
+            <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2">
+              {trustBadges.map((item) => (
+                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight">
                   {item}
                 </span>
               ))}
@@ -694,32 +455,29 @@ const schemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
-            <div class="relative">
-              <img
-                src="/images/seo-saket/hero-seo-company-saket.webp"
-                alt="Best SEO Company in Saket South Delhi Strategists Reviewing Corporate and Legal Search Growth"
-                width="960"
-                height="540"
-                sizes="(max-width: 1024px) 100vw, 42vw"
-                fetchpriority="high"
-                decoding="async"
-                class="w-full aspect-[16/9] sm:aspect-auto sm:h-72 md:h-[380px] lg:h-[400px] object-cover object-center sm:group-hover:scale-105 transition-transform duration-500"
-              />
-              <div class="hidden sm:block absolute inset-0 bg-gradient-to-t from-[#050a14] via-transparent to-transparent opacity-80"></div>
-            </div>
+            <img
+              src="/images/seo-saket/hero-seo-company-saket.webp"
+              alt="Technical SEO specialists analyzing Saket District Centre search performance"
+              width="960"
+              height="540"
+              sizes="(max-width: 1024px) 100vw, 42vw"
+              fetchpriority="high"
+              decoding="async"
+              class="w-full aspect-[16/9] sm:aspect-auto sm:h-72 md:h-[380px] lg:h-[400px] object-cover object-center sm:group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="hidden sm:block absolute inset-0 bg-gradient-to-t from-[#050a14] via-transparent to-transparent opacity-80"></div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Pin 110017 Advisory Pipeline</span>
+                <span class="text-xs font-bold text-white">Saket Corridor Intelligence</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Corporate & Legal Retainers
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  110017 Focus
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-justify hyphens-auto [text-align-last:left] leading-relaxed">
-                Generating verified corporate consultations, legal briefs and commercial leasing calls across Saket.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Built around tower-floor leasing, specialist OPD appointments, litigation chambers, and late-evening cafe discovery.
               </p>
             </div>
           </div>
@@ -728,45 +486,38 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110017 Commercial, Judicial &amp; Executive Corridor</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            How Saket District Centre Corporate Suites &amp; Law Chambers Win <span class="gradient-text-dark">Institutional Retainers</span>
+          <div class="badge-light mb-3.5">Why 110017 Search Behaves Differently</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] mb-4 sm:mb-6">
+            One Postal Code, Four High-Intent Micro-Markets Along <span class="gradient-text-dark">Press Enclave Marg</span>
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          <div class="space-y-4 text-slate-700 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              Saket is one of South Delhi most prestigious institutional, judicial and Grade A corporate corridors, anchored by Saket District Centre (Southern Park, Rectangle One, Salcon Rasvilas, Elegance Tower), the Saket District Courts complex along Mehrauli Badarpur Road, and Press Enclave Marg. Operating as the dedicated <strong>Best SEO Company in Saket South Delhi</strong>, NK Digital Tech builds high authority service hubs, verified tower map listings and structured entity graphs for corporate headquarters, law chambers, wealth advisors and architectural firms.
+              Few Delhi pockets pack such contrasting search behaviours into a single kilometre. Corporate real-estate heads hunt for pre-fitted floorplates across Rectangle One and Southern Park, anxious families search specialist physicians near Max Hospital, litigants verify counsel near Saket District Courts, and evening crowds browse specialty coffee spots off Press Enclave.
             </p>
             <p>
-              Integrated with our regional command centre as the <a href="/best-seo-company-in-south-delhi/" class="text-brand-600 font-semibold">Best SEO Company in South Delhi</a>, our strategists link your Pin 110017 corporate presence with capital wide institutional queries through the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Best SEO Company in Delhi</a> and multi tower Google Business Profile authority via <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO Services in Delhi</a>.
+              As a focused wing of our <a href="/best-seo-company-in-south-delhi/" class="text-brand-600 font-semibold">South Delhi SEO practice</a> connected to city-wide authority frameworks at our <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Delhi SEO command desk</a>, we tune technical crawls, entity markup, and <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">local map signals</a> to each specific buyer journey rather than issuing cookie-cutter checklists.
             </p>
           </div>
-          <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+          <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Consult a Saket SEO Strategist</span>
-              <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-              </svg>
+              <span>Book Strategy Walkthrough</span>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>See How We Differ</span>
+              <span>Compare Technical Standards</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Team Image + Stats -->
-        <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
+        <div class="lg:col-span-5 space-y-4 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/seo-saket/seo-agency-team-saket.webp"
-              alt="Local SEO Agency Saket Team Structuring District Centre Corporate and Legal Authority Hubs"
+              alt="Saket SEO engineering team auditing corporate and clinic entity graphs"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -775,33 +526,12 @@ const schemaFAQ = JSON.stringify({
               decoding="async"
             />
           </div>
-          <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
-            {[
-  {
-    "val": "315%",
-    "label": "Corporate Inquiry Growth",
-    "sub": "Across Saket District Centre"
-  },
-  {
-    "val": "Biweekly",
-    "label": "Technical Code Sprints",
-    "sub": "Core Web Vitals & entity schema"
-  },
-  {
-    "val": "Top 3",
-    "label": "Map Pack Authority",
-    "sub": "Saket Courts to Press Enclave"
-  },
-  {
-    "val": "100%",
-    "label": "Asset & Code Control",
-    "sub": "Complete domain & analytics ownership"
-  }
-].map((stat) => (
-              <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
-                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
-                <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{stat.label}</div>
-                <div class="text-[10.5px] sm:text-[11px] text-slate-500 leading-snug mt-0.5">{stat.sub}</div>
+          <div class="grid grid-cols-2 gap-3">
+            {executiveStats.map((st) => (
+              <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0">
+                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 leading-tight">{st.val}</div>
+                <div class="text-[11px] sm:text-xs font-bold text-slate-900 mt-0.5">{st.label}</div>
+                <div class="text-[10.5px] sm:text-[11px] text-slate-500 mt-0.5">{st.sub}</div>
               </div>
             ))}
           </div>
@@ -810,84 +540,123 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <div class="lg:col-span-7 min-w-0">
-          <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
-            <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-            </svg>
-            <span>Why Saket Corporate & Legal Firms Miss Digital Mandates</span>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[10.5px] sm:text-xs font-bold uppercase tracking-wider bg-amber-500/10 border border-amber-500/30 text-amber-300 mb-4">
+            <span>Common 110017 Visibility Bottlenecks</span>
           </div>
-
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Premier Firms in Saket District Centre &amp; Saket Courts Lose Mandates to Digital First Rivals
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] mb-4 sm:mb-6">
+            Where Saket Offices, Clinics &amp; Chambers Quietly Leak Organic Demand
           </h2>
-
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          <div class="space-y-4 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              When multinational directors, general counsels or HNI investors search Google, ChatGPT or Perplexity for a commercial arbitration chamber near Saket Courts, a Grade A office lessor in Rectangle One or a cross border tax consultant in Saket District Centre, generic brochure websites fail to surface. Unverified tower pins and thin service pages hand high value retainers to competing firms in Gurgaon or Central Delhi.
+              High-rent commercial floors mean nothing online when twenty firms share one plot pin inside Salcon Rasvilas or Elegance Tower. Google suppresses duplicate coordinates, pushing credible consultancies onto page two of local packs while directory aggregators intercept branded doctor and cafe clicks.
             </p>
             <p>
-              Deploying entity graph engineering from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO Company in Delhi</a> practice alongside 45 word regulatory definitions built by our <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO Services in Delhi</a> team, we publish authoritative practice analyses, LegalService and ProfessionalService JSON LD, and verified District Centre floor citations.
+              Combining <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI citation structuring</a> with crisp procedural answers drafted through our <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">Answer Engine workflow</a>, we replace vague brochure blurbs with verifiable specs, unit identifiers, and credentialed bios that both crawlers and language models trust.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Comparison Cards -->
-        <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
-          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Hidden Tower Presence</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Thin Brochure Copy, Filtered District Centre Map Pins & Zero AI Citations</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Leaves your senior partners and directors invisible when enterprise decision makers shortlist advisors online.
-            </p>
+        <div class="lg:col-span-5 space-y-4 min-w-0">
+          <div class="glass-card rounded-2xl p-5 border-l-4 border-l-rose-500">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-rose-400 mb-1.5">Unfixed Legacy Setup</p>
+            <h3 class="font-display font-bold text-base text-white mb-1.5">Collapsed Tower Pins &amp; PDF-Only Assets</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Brochures, menus, and OPD schedules locked in unindexed downloads leave search engines guessing who actually operates at your address.</p>
           </div>
-
-          <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Verified Executive Authority</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Deep Practice Hubs, Suite Level GBP Verification & LLM Citation Graphs</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Secures page one commercial rankings, Pin 110017 Map Pack calls and authoritative recommendations on ChatGPT and Perplexity.
-            </p>
+          <div class="glass-card rounded-2xl p-5 border-l-4 border-l-emerald-400">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 mb-1.5">Engineered Remedy</p>
+            <h3 class="font-display font-bold text-base text-white mb-1.5">Suite-Level Schema &amp; Crawlable HTML Hubs</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Every floor specification, physician profile, court FAQ, and menu item sits cleanly in fast semantic HTML mapped straight to verified coordinates.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES
-  ===================================================================== -->
+  <!-- KEYWORD INTENT MATRIX (replaces #clients) -->
+  <section id="keyword-matrix" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
+    <div class="relative z-10 max-w-7xl mx-auto">
+      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
+        <div class="badge-dark mb-3">Pin 110017 Search Intelligence</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] mb-3 sm:mb-4">
+          Saket Pin-Code Keyword Clusters, Aggregator Gaps &amp; AI Overview Angles
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Realistic organic queries researched around postal code <strong class="text-white">110017</strong>, mapping where portals over-index today and how structured expertise wins generative citations.
+        </p>
+      </div>
+
+      <!-- Desktop Table -->
+      <div class="hidden lg:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-900/70">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950 text-slate-200 border-b border-slate-700/80">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest w-[26%]">Organic Query (110017)</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest w-[16%]">Commercial Intent</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest w-[29%]">Current SERP / Aggregator Gap</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-widest w-[29%] text-brand-300">AI Overview &amp; ChatGPT Angle</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            {intentRows.map((row, idx) => (
+              <tr class={idx % 2 === 0 ? 'bg-slate-900/40' : 'bg-slate-900/70'}>
+                <td class="py-4 px-5 font-semibold text-white">“{row.query}”</td>
+                <td class="py-4 px-5">
+                  <span class="inline-block px-2.5 py-1 rounded-md bg-brand-500/15 border border-brand-500/30 text-brand-300 text-xs font-semibold">
+                    {row.intent}
+                  </span>
+                </td>
+                <td class="py-4 px-5 text-slate-300 leading-relaxed">{row.serpGap}</td>
+                <td class="py-4 px-5 text-emerald-300 leading-relaxed">{row.aiAngle}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Cards -->
+      <div class="lg:hidden space-y-3.5">
+        {intentRows.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5 min-w-0">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-brand-300">Pin 110017</span>
+              <span class="px-2 py-0.5 rounded-md bg-brand-500/15 border border-brand-500/30 text-brand-300 text-[10.5px] font-semibold">
+                {row.intent}
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-white text-[15px] leading-snug">“{row.query}”</h3>
+            <p class="text-xs text-slate-300 leading-relaxed"><strong class="text-amber-300">SERP Gap:</strong> {row.serpGap}</p>
+            <p class="text-xs text-emerald-300 leading-relaxed"><strong class="text-emerald-400">AI Citation Angle:</strong> {row.aiAngle}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-14">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Executive SEO Engines</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Corporate, Legal &amp; Advisory SEO Services in Saket South Delhi
+          <div class="badge-light mb-3">Six Technical Deliverables</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] mb-3 sm:mb-4">
+            Organic SEO, Maps &amp; Generative Optimization Built for Saket Firms
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-            Our specialized <strong>SEO services in Saket</strong> combine sub second Core Web Vitals engineering, Saket District Centre and Courts Google Map Pack dominance, zero click statutory snippets and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO Services in Delhi</a> into a measurable 90 day retainer pipeline.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Every sprint pairs crawl engineering, structured <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">generative citation mapping</a>, and local map hygiene into deliverables traceable directly inside your repository.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/seo-saket/technical-ai-seo-services-saket.webp"
-              alt="SEO Services in Saket Engineers Deploying LegalService and Corporate Schema Markup"
+              alt="Engineers implementing structured schema markup and map optimization in Saket"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -899,50 +668,32 @@ const schemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {services.map((s) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
+        {seoPillars.map((item) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
             <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-6">
-                <div class={`w-11 h-11 sm:w-12 sm:h-12 rounded-xl border flex items-center justify-center flex-shrink-0 ${s.iconStyle}`}>
-                  <Fragment set:html={s.icon} />
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class={`w-11 h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${item.tint}`}>
+                  <Fragment set:html={item.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
-                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
+                  <span class={`text-[11px] font-semibold px-2.5 py-1 rounded-md ${item.pill}`}>{item.tag}</span>
+                  <span class="font-display font-black text-base text-slate-300">{item.code}</span>
                 </div>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2.5 leading-snug group-hover:text-brand-600 transition-colors">
+                {item.heading}
               </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                {s.body}
-              </p>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-5">{item.summary}</p>
             </div>
-
             <div>
-              <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
-                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                  </svg>
-                  <span>Saket Corporate Impact</span>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">
-                  {s.impact}
-                </p>
+              <div class={`rounded-xl border p-3.5 mb-4 ${item.boxTint}`}>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">Measured Result</p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{item.outcome}</p>
               </div>
-
-              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
-                <span>{s.cta}</span>
-                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
+              <a href={item.href} class="inline-flex items-center gap-2 text-xs font-bold text-brand-600 hover:text-brand-700">
+                <span>{item.label}</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
               </a>
             </div>
           </div>
@@ -951,240 +702,116 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Senior Partner Accountability</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Why Managing Partners &amp; Directors in Saket Choose NK Digital Tech
+        <div class="badge-light mb-3">Execution Benchmark</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] mb-3 sm:mb-4">
+          How Engineering-Led SEO Outperforms High-Volume Retainer Agencies
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">
-          Volume marketing agencies around South Delhi recycle generic blog templates that violate Bar Council rules or dilute the prestige of a Grade A corporate consultancy. Our senior search strategists engineer dignified, technically rigorous digital assets tailored for Pin 110017 institutions.
-        </p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">
-          Review how our Saket executive SEO methodology compares against typical local vendors:
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Six operational checks that separate durable 110017 search growth from recycled blog packages.
         </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Executive Standard
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Volume Digital Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Saket
-              </th>
+              <th class="py-4 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Audit Criterion</th>
+              <th class="py-4 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Typical Retainer Package</th>
+              <th class="py-4 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">NK Digital Tech Execution</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
-            {comparison.map((row, idx) => (
+            {vendorContrast.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+                <td class="py-4 px-6 font-display font-bold text-slate-900">{row.criterion}</td>
+                <td class="py-4 px-6 text-slate-600 border-l border-slate-200">{row.agencyNorm}</td>
+                <td class="py-4 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.ourStandard}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
-        {comparison.map((row) => (
-          <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
-            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Volume Digital Vendor</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
-            </div>
-            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Saket</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
-            </div>
+        {vendorContrast.map((row) => (
+          <div class="elevated-card rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-display font-bold text-slate-900 text-[15px] pb-2 border-b border-slate-100">{row.criterion}</h3>
+            <p class="text-xs text-slate-700 bg-rose-50 border border-rose-100 rounded-xl p-3"><strong class="text-rose-600 block mb-0.5">Typical Package:</strong>{row.agencyNorm}</p>
+            <p class="text-xs text-slate-900 font-semibold bg-sky-50 border border-sky-200 rounded-xl p-3"><strong class="text-brand-700 block mb-0.5">Our Execution:</strong>{row.ourStandard}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: KEY BUSINESS DISTRICTS & COMMERCIAL HUBS WE COVER IN SOUTH DELHI
-  ===================================================================== -->
+  <!-- NEIGHBOURING CORRIDORS -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve Corporate &amp; Industrial Corridors</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Key Business Districts &amp; Commercial Hubs We Cover in South Delhi
+        <div class="badge-light mb-3">Connected South Delhi Catchments</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] mb-3">
+          Neighboring Pockets Linked to Saket’s Yellow Line &amp; MB Road Radius
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Connecting corporate towers and law chambers in Saket with Malviya Nagar, Greater Kailash, Hauz Khas, Nehru Place and Chhatarpur.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Patients, corporate lessees, and evening diners regularly cross nearby pin codes. These adjacent hubs expand your Saket campaign without doorway bloat.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {southCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {saketAdjacentHubs.map((hub) => (
+          <div class="elevated-card rounded-2xl p-5 flex flex-col justify-between min-w-0">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+              <div class={`h-1 w-full bg-gradient-to-r ${hub.bar} rounded-full mb-3.5`}></div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-700">{hub.code}</span>
+                <span class="text-[11px] font-semibold text-slate-500">PIN {hub.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-1.5">{hub.name}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{hub.note}</p>
             </div>
-            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 inline-flex items-center justify-between sm:justify-start gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700 group/link">
-                <span>{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </a>
-            </div>
+            <a href={hub.href} class="mt-4 pt-3 border-t border-slate-100 inline-flex items-center justify-between text-xs font-bold text-brand-600 hover:text-brand-700">
+              <span>{hub.linkText}</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
+            </a>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Pin 110017 Corporate &amp; Legal Portfolio</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Saket Corporate Suites, Law Chambers &amp; Developers Scaling With Search
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          From commercial litigation practices near Saket District Courts to Grade A office advisors and management consultancies in Saket District Centre, Pin 110017 leaders trust our search systems.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (12 B2B & CORPORATE SECTORS)
-  ===================================================================== -->
+  <!-- 6 AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve Corporate &amp; B2B Verticals</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Twelve Commercial, Legal &amp; Advisory Sectors We Rank in Saket
+      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
+        <div class="badge-light mb-3">Six Commercial Verticals</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] mb-3">
+          Industries Anchoring Saket’s Real Commercial Economy
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          A commercial litigation chamber near Saket Courts requires a completely different regulatory content and schema strategy than a Grade A office lessor in Southern Park or an enterprise SaaS office in Elegance Tower. We engineer custom B2B playbooks across twelve verticals.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Dedicated schema sets and search architectures shaped around the businesses that actually occupy 110017 floors, clinics, chambers, and cafes.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {industries.map((ind) => (
-          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
+        {sectorPlaybooks.map((sec) => (
+          <div class={`elevated-card rounded-2xl p-5 sm:p-7 border-t-4 ${sec.topBorder} flex flex-col justify-between min-w-0`}>
             <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
-                  <Fragment set:html={ind.icon} />
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class={`w-10 h-10 rounded-xl border flex items-center justify-center flex-shrink-0 ${sec.iconClass}`}>
+                  <Fragment set:html={sec.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{sec.badge}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Strategic Execution
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-2.5">{sec.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4">{sec.execution}</p>
             </div>
-
-            <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Retainer Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {ind.outcome}
-              </p>
+            <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Target Pipeline</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{sec.result}</p>
             </div>
           </div>
         ))}
@@ -1192,155 +819,58 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Saket Partner Results</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          What Saket Managing Partners &amp; Directors Say About Our SEO Sprints
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Documented growth in corporate retainers, commercial litigation briefs and Grade A office leasing mandates across Pin 110017.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10.5px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Saket Corporate Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Verified Practice Gains
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (FOUR STAGES)
-  ===================================================================== -->
+  <!-- 4-STAGE PROCESS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Sprint Executive Methodology</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Our 90 Day Search Engineering Roadmap for Saket Enterprises
+      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
+        <div class="badge-light mb-3">Four-Sprint Delivery Model</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] mb-3">
+          From Crawl Diagnostic to Verified 110017 Pipeline
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          We audit technical and tower citation gaps, architect authoritative practice and corporate hubs, lock in top three Pin 110017 Map Pack placements, and scale citations on ChatGPT and Perplexity.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear engineering milestones tracked biweekly inside Search Console, GA4, and generative prompt audits.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7">
-        {stages.map((s) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
-            <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+        {sprintRoadmap.map((st) => (
+          <div class="elevated-card rounded-2xl p-5 sm:p-8 group sm:hover:-translate-y-1 min-w-0">
+            <div class="flex items-center justify-between gap-4 mb-4">
+              <span class={`inline-flex px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${st.grad}`}>{st.label}</span>
+              <span class="font-display font-black text-3xl text-slate-200 group-hover:text-slate-300 transition-colors">{st.num}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 mb-2">{st.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{st.detail}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION / PARTNERSHIP
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Enduring Institutional Visibility</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Strengthen Your Market Authority With the Best SEO Company in Saket South Delhi
+          <div class="badge-dark mb-3.5">Compounding Organic Equity</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] mb-4">
+            Build Search Resilience Inside Saket’s Busiest Institutional Corridor
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
+          <div class="space-y-4 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              Winning multinational corporate leases, high stakes commercial litigation briefs and B2B consulting mandates in Pin 110017 requires authoritative search visibility where general counsels and CXOs conduct due diligence. Decision makers verify Google rankings and AI shortlists before scheduling a boardroom meeting.
+              Paid clicks vanish the moment ad budgets pause, whereas a technically clean domain anchored in real Saket credentials appreciates quarter after quarter. Office lessees, patients, and litigants compare rankings alongside AI summaries before picking up the phone.
             </p>
             <p>
-              Retaining NK Digital Tech as your <strong>SEO Company in Saket South Delhi</strong> connects your leadership directly with senior search strategists and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> engineers who refine your mobile velocity, build compliant practice hubs and verify your Saket District Centre entity graph. Request your complimentary Saket SEO audit today.
+              Pair our search engineering with our <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">web engineering desk</a> so every landing page loads instantly, passes schema checks, and converts local discovery directly into booked consultations.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/seo-saket/organic-search-growth-saket.webp"
-              alt="SEO Company in Saket South Delhi Consulting With Managing Partners on Retainer Growth"
+              alt="Saket business leaders reviewing organic search inquiry trends"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1354,163 +884,103 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Saket Executive SEO FAQ</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions About SEO Services in Saket South Delhi
+        <div class="badge-light mb-3">110017 Questions Answered</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] mb-3">
+          Practical FAQs on Running SEO in Saket
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Clear answers covering corporate and legal SEO retainers, Saket District Centre Map Pack verification, AI search citations and ranking timelines in Pin 110017.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Straight answers on budgets, District Centre tower pins, medical E-E-A-T, and BCI-respectful chamber publishing.
         </p>
       </div>
 
       <div class="space-y-3 sm:space-y-4">
         {faqs.map((f, i) => (
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
-            <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
-              <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
+            <summary class="flex items-start sm:items-center justify-between gap-3 px-4 sm:px-6 py-4 sm:py-5 min-h-[56px] select-none cursor-pointer">
+              <div class="flex items-start sm:items-center gap-3 text-left min-w-0">
+                <span class="w-7 h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-700 font-display font-bold text-xs flex items-center justify-center flex-shrink-0">
                   0{i + 1}
                 </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-snug">{f.q}</span>
               </div>
-              <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
-                </svg>
+              <span class="faq-icon w-8 h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-justify hyphens-auto [text-align-last:left]">
-              {f.a}
-            </div>
+            <div class="px-4 sm:px-6 pb-5 pt-3 text-slate-600 text-[13.5px] sm:text-base leading-relaxed border-t border-slate-100">{f.a}</div>
           </details>
         ))}
       </div>
     </div>
   </section>
 
-
-  <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
+  <!-- RELATED -->
+  <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
-        <div class="min-w-0">
-          <div class="badge-light mb-2">Saket Growth Services</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Digital Marketing, Web Design &amp; Industry SEO in Saket
+        <div>
+          <div class="badge-light mb-2">Saket Sister Disciplines</div>
+          <h2 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900 tracking-tight">
+            Complementary Saket &amp; Delhi Vertical Guides
           </h2>
         </div>
-        <a href="/best-seo-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Best SEO Company in South Delhi &rarr;</a>
+        <a href="/best-seo-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700">South Delhi Hub &rarr;</a>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/digital-marketing-company-in-saket-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing Company in Saket, Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <a href="/digital-marketing-company-in-saket-delhi/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Saket Performance Marketing</span><span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/website-designing-company-in-saket-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Saket, Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/website-designing-company-in-saket-delhi/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Saket Web Design Studio</span><span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Hospitals-Healthcare/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Hospitals & Healthcare in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Hospitals-Healthcare/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Healthcare SEO Playbook (Delhi)</span><span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Hotels-Hospitality/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Hotels & Hospitality in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Law-Firms/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Law Firm Search Compliance</span><span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Interior-Design-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Interior Design Studios in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Hotels-Hospitality/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Hospitality &amp; Dining SEO</span><span class="text-brand-500">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Law-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Law Firms & Advocates in Delhi</span>
-          <span class="text-brand-500 flex-shrink-0">&rarr;</span>
+        <a href="/best-seo-company-in-delhi/Professional-Services-Firms/" class="px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-brand-400 text-slate-700 text-xs sm:text-[13px] font-semibold flex items-center justify-between gap-2 shadow-sm">
+          <span class="truncate">Advisory &amp; Consulting SEO</span><span class="text-brand-500">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: FINAL CTA / CONTACT
-  ===================================================================== -->
-  <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
+  <!-- CTA -->
+  <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
-        <div class="relative z-10 max-w-2xl mx-auto">
-          <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Request Your Free Saket Corporate SEO Audit Today
-          </h2>
-
-          <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Receive a confidential technical crawl review, Pin 110017 District Centre Map Pack audit, schema credential check and ChatGPT visibility report for your Saket firm.
-          </p>
-
-          <a
-            href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
-          >
-            <span>Claim Free Saket SEO Audit</span>
-            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-            </svg>
-          </a>
-        </div>
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-12 text-center text-white shadow-2xl border border-white/15">
+        <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl tracking-tight leading-snug mb-3 sm:mb-4">
+          Book a Confidential 110017 Search Diagnostic
+        </h2>
+        <p class="text-sky-50 text-[13px] sm:text-base leading-relaxed mb-6 sm:mb-8 max-w-2xl mx-auto">
+          Get a line-by-line review covering tower pin collisions, schema coverage, mobile speed scores, and current AI Overview citations for your Saket domain.
+        </p>
+        <a href="/contact-us/" class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 px-6 sm:px-8 py-3.5 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all">
+          <span>Schedule Saket Audit Call</span>
+          <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
-  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))]">
     <div class="flex items-center gap-2.5">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
-      >
-        <span class="truncate">Free Saket SEO Audit</span>
-        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-        </svg>
+      <a href="/contact-us/" class="btn-primary flex-1 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl">
+        <span class="truncate">Book 110017 Audit</span>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl">
+        <span>Pillars</span>
       </a>
     </div>
   </div>
-
-  <style>
-    @media (max-width: 639px) {
-      .glass-card {
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-      }
-      #locations,
-      #why-us,
-      #clients,
-      #industries,
-      #testimonials,
-      #process,
-      #faq {
-        content-visibility: auto;
-        contain-intrinsic-size: auto 720px;
-      }
-      a,
-      button,
-      summary {
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-      }
-    }
-  </style>
-
 </Layout>

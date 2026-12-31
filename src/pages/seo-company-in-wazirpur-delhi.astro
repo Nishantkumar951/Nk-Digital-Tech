@@ -2,615 +2,391 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = 'Best SEO Company in Wazirpur Delhi | NK Digital Tech';
-const pageDescription = 'SEO Company in Wazirpur, Delhi offering keyword research, on page SEO, Google Maps ranking, local content writing and AI search optimization for daily calls.';
+const pageTitle = 'Wazirpur Stainless Steel & Fabrication SEO (110052) | NK Digital Tech';
+const pageDescription = 'B2B SEO crafted for Wazirpur stainless steel rolling mills, SS-304/316 sheet stockists, utensil OEMs, and CNC laser fabricators. Rank grade matrices and earn AI citations.';
 const pageCanonical = 'https://www.nkdigitaltech.net/seo-company-in-wazirpur-delhi/';
 
-const clients = [
-  {
-    "name": "VP Infra",
-    "sector": "Industrial Sheds & Factory Construction",
-    "region": "Wazirpur Industrial Area Block A",
-    "logo": "/images/clients/vp-infra.webp"
-  },
-  {
-    "name": "Aangan",
-    "sector": "Commercial Office & Plant Interiors",
-    "region": "Ring Road Wazirpur Belt",
-    "logo": "/images/clients/aangan.webp"
-  },
-  {
-    "name": "Creative Academy",
-    "sector": "Technical & CAD CAM Training Institute",
-    "region": "Wazirpur Commercial Complex",
-    "logo": "/images/clients/creative-academy.webp"
-  },
-  {
-    "name": "Vision Associates",
-    "sector": "Industrial GST, Excise & Audit CAs",
-    "region": "Wazirpur Industrial Area Block B",
-    "logo": "/images/clients/vision.webp"
-  },
-  {
-    "name": "PropertyWays",
-    "sector": "Industrial Plot & Warehouse Leasing",
-    "region": "Wazirpur Industrial Area Block C",
-    "logo": "/images/clients/propertyways.webp"
-  }
+const proofPills = [
+  'Blocks A, B & C Coverage',
+  'SS-304 / 316L Grade Tables',
+  'Coil Gauge & Finish Indexing',
+  'MTC & ASTM Schema Ready',
+  'Ring Road Map Accuracy',
+  'Fibre-Laser Capacity Pages',
+  'No Shared Trader Leads',
+  'Client-Owned Codebase',
 ];
 
-const services = [
-  {
-    "num": "01",
-    "category": "HTML Spec Catalogs",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Technical Catalog Engineering & Core Web Vitals",
-    "body": "As your technical SEO company in Wazirpur, we replace unindexed PDF brochures with fast HTML specification pages featuring SS grade tables, thickness tolerances, HSN codes and instant RFQ forms.",
-    "impact": "First page rankings for exact material grade and machinery specification queries.",
-    "cta": "Website Development Company in Delhi",
-    "href": "/website-development-company-in-delhi/"
-  },
-  {
-    "num": "02",
-    "category": "AI Vendor Shortlisting",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "ChatGPT & Perplexity B2B Supplier Citations",
-    "body": "Corporate procurement teams increasingly ask AI tools to shortlist ISO certified manufacturers in Delhi. We structure your plant capacities, machinery list and certifications so LLMs recommend your factory.",
-    "impact": "Direct inclusion in AI generated vendor shortlists for national industrial buyers.",
-    "cta": "AI SEO Company in Delhi",
-    "href": "/ai-seo-company-in-delhi/"
-  },
-  {
-    "num": "03",
-    "category": "Pin 110052 Factory Map",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-700 bg-emerald-100/80",
-    "title": "Industrial Google Map Pack & Registry Sync",
-    "body": "Through targeted local SEO services in Wazirpur, we verify your factory coordinates across Blocks A, B and C, optimize B2B categories and align your NAP across legitimate Indian engineering registries.",
-    "impact": "Steady plant visit bookings and direct phone inquiries from wholesale traders.",
-    "cta": "Local SEO Services in Delhi",
-    "href": "/local-seo-services-in-delhi/"
-  },
-  {
-    "num": "04",
-    "category": "Technical Answer Boxes",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-700 bg-amber-100/80",
-    "title": "Answer Engine Optimization for Industrial Specs",
-    "body": "We publish concise 45 word technical answers covering chemical compositions, tensile strengths, MOQ lead times and FAQPage schema so your site captures featured snippets.",
-    "impact": "Position zero authority when purchase engineers verify material standards online.",
-    "cta": "AEO Services in Delhi",
-    "href": "/aeo-services-in-delhi/"
-  },
-  {
-    "num": "05",
-    "category": "B2B Entity Authority",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-700 bg-indigo-100/80",
-    "title": "Generative Engine Optimization & Trade PR",
-    "body": "We reinforce your factory entity across the web by publishing metallurgical whitepapers, configuring llms.txt files and building verified citations on national manufacturing portals.",
-    "impact": "Higher trust scores across Google Knowledge Graph and enterprise AI search tools.",
-    "cta": "GEO Services in Delhi",
-    "href": "/geo-services-in-delhi/"
-  },
-  {
-    "num": "06",
-    "category": "Pan India RFQ Funnels",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
-    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
-    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
-    "badgeColor": "text-cyan-700 bg-cyan-100/80",
-    "title": "Wholesale Distributor & Export Lead Generation",
-    "body": "Serving as your B2B growth team in Wazirpur, we build state wise distributor landing pages, coil weight calculators and Product schema that convert corporate visitors into bulk RFQ submissions.",
-    "impact": "Predictable pipeline of high tonnage orders without paying aggregator commissions.",
-    "cta": "Best SEO Company in North Delhi",
-    "href": "/best-seo-company-in-north-delhi/"
-  }
+const steelStats = [
+  { metric: '304/316', caption: 'Alloy Matrix SEO', note: 'Chemistry, finish & ASTM A240' },
+  { metric: 'SWG', caption: 'Gauge Calculators', note: 'Weight-per-sheet buyer tools' },
+  { metric: 'A–C', caption: 'Blocks Mapped', note: 'Group Industrial & Ring Road' },
+  { metric: 'MTC', caption: 'Trust Verification', note: 'Lab-tested mill credentials' },
 ];
 
-const comparison = [
+const steelSearchDemand = [
   {
-    "metric": "Catalog Architecture",
-    "typical": "Leaves product specifications buried inside 20 MB PDF files that Google and AI crawlers cannot index",
-    "nk": "Converts every steel grade, gauge and machine model into fast, crawlable HTML tables with Product schema"
+    code: '110052',
+    term: 'ss 304 cold rolled coil 2b finish wazirpur',
+    weakness: 'Top results show static dealer directories lacking coil width, ID/OD dimensions, thickness tolerances, and slit-edge options.',
+    aiStrategy: 'Present ASTM A240 chemistry tables alongside surface-finish options (2B, BA, No.4, HL) and MTC availability for direct AI Overview inclusion.',
+    audience: 'Fabricators & OEM Buyers',
   },
   {
-    "metric": "Primary Lead Metric",
-    "typical": "Reporting generic consumer blog traffic that never produces a single wholesale RFQ or plant visit",
-    "nk": "Tracking verified corporate RFQ submissions, distributor inquiries and direct procurement calls"
+    code: '110052',
+    term: 'ss 316l sheet plate stockist north delhi',
+    weakness: 'Wholesale listings omit molybdenum content, corrosion resistance notes, and cut-to-length turnaround windows required by pharma buyers.',
+    aiStrategy: 'Structure concise grade-comparison Q&As (304 vs 316L chloride pitting resistance) paired with schema so ChatGPT cites your stockyard.',
+    audience: 'Pharma, Dairy & Chemical',
   },
   {
-    "metric": "B2B AI Discovery",
-    "typical": "Thin company profile pages completely ignored when buyers ask ChatGPT for ISO certified suppliers",
-    "nk": "Structured capacity matrices, ISO certification schema, 45 word spec summaries and llms.txt indexing"
+    code: '110052',
+    term: 'stainless steel utensil manufacturer bulk wazirpur',
+    weakness: 'Image-only catalogs hide SS-202 vs SS-304 food-grade disclosure, gauge weight, tri-ply base construction, and carton packing ratios.',
+    aiStrategy: 'Encode SKU weight, diameter, induction compatibility, and BIS/export packaging specs inside semantic Product markup for wholesale prompts.',
+    audience: 'Retail Chains & Exporters',
   },
   {
-    "metric": "Mobile & Field Speed",
-    "typical": "Outdated templates that fail to load on mobile networks inside industrial estates and project sites",
-    "nk": "Sub second WebP pages and clean HTML engineered by our in house technical development team"
+    code: '110052',
+    term: 'cnc fibre laser cutting ss sheet wazirpur',
+    weakness: 'Job-shop sites show photos without bed size (3000×1500 mm), max cutting thickness, nitrogen assist gas, or bending tonnage.',
+    aiStrategy: 'Publish crisp machine-list tables plus DXF/DWG upload forms so generative tools shortlist your floor for tight-tolerance enclosures.',
+    audience: 'Panel & Elevator Makers',
   },
   {
-    "metric": "Directory & Link Profile",
-    "typical": "Spammy foreign blog comments that risk permanent Google penalties for your company domain",
-    "nk": "Verified Indian industrial chambers, engineering trade portals and clean Pin 110052 citations"
+    code: '110052',
+    term: 'commercial kitchen equipment fabricator delhi ring road',
+    weakness: 'Brochure pages neglect 16/18-gauge SS-304 build disclosures, exhaust hood specs, and turnkey hotel installation timelines.',
+    aiStrategy: 'Build structured kitchen-package spec blocks referenced in Perplexity and Gemini answers when hospitality consultants gather bids.',
+    audience: 'Hotels, Hospitals & Canteens',
   },
-  {
-    "metric": "Asset Ownership",
-    "typical": "B2B marketplace portals own the catalog pages and sell the same buyer inquiry to ten competitors",
-    "nk": "You own 100% of your domain, HTML specification pages and exclusive buyer inquiries permanently"
-  }
 ];
 
-const northCorridors = [
+const steelServices = [
   {
-    "hub": "Area 01",
-    "area": "Netaji Subhash Place",
-    "focus": "SEO Company in Netaji Subhash Place",
-    "pincode": "Pin 110034",
-    "desc": "We rank CA practices, SaaS firms, wealth managers and tower leasing brokers on Google Search and Maps.",
-    "cta": "Best SEO Company in Netaji Subhash Place",
-    "href": "/seo-company-in-netaji-subhash-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    step: '01',
+    pillar: 'Metallurgical HTML',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    badgeColor: 'text-brand-700 bg-sky-100/80',
+    headline: 'Grade, Gauge & Finish Matrix Engineering',
+    summary: 'Steel buyers compare chemistry and thickness before calling. We replace sluggish PDF rate lists with crisp HTML tables detailing SS-202, 304, 316L, and 430 grades, finishes, and theoretical coil weights.',
+    payoff: 'Direct tonnage enquiries from engineering teams searching exact alloys.',
+    ctaText: 'Web Architecture Unit',
+    href: '/website-development-company-in-delhi/',
   },
   {
-    "hub": "Area 02",
-    "area": "Pitampura",
-    "focus": "SEO Company in Pitampura",
-    "pincode": "Pin 110034",
-    "desc": "We rank commercial offices, builder floor developers, turnkey architects and CA chambers across Pitampura.",
-    "cta": "Best SEO Company in Pitampura Delhi",
-    "href": "/seo-company-in-pitampura-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    step: '02',
+    pillar: 'AI Vendor Citations',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547"/></svg>',
+    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    badgeColor: 'text-accent-700 bg-violet-100/80',
+    headline: 'MTC-Backed Entity Markup & llms.txt',
+    summary: 'When industrial buyers prompt AI tools for certified stainless steel stockists or laser fabricators, missing metadata costs you the shortlist. We structure mill test certificates, ASTM standards, and bed sizes for LLM parsing.',
+    payoff: 'Verifiable mentions inside ChatGPT, Gemini, and Perplexity sourcing summaries.',
+    ctaText: 'Explore AI SEO',
+    href: '/ai-seo-company-in-delhi/',
   },
   {
-    "hub": "Area 03",
-    "area": "Rohini",
-    "focus": "SEO Company in Rohini",
-    "pincode": "Pin 110085",
-    "desc": "Spanning Sectors 1 to 24, we help Court advocates, builders, IT studios and academies win top map spots.",
-    "cta": "Best SEO Company in Rohini Delhi",
-    "href": "/seo-company-in-rohini-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    step: '03',
+    pillar: 'Block-Level Maps',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.39-2.823 1.07-4"/></svg>',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    badgeColor: 'text-emerald-700 bg-emerald-100/80',
+    headline: 'Wazirpur Blocks A–C Google Maps Precision',
+    summary: 'Heavy truck pickups and stock inspections rely on accurate pins. We audit duplicates across Wazirpur Group Industrial Area, tighten manufacturing categories, and align citations across steel trade registries.',
+    payoff: 'Steady inbound yard-visit requests and urgent slit-coil calls.',
+    ctaText: 'Local SEO Guide',
+    href: '/local-seo-services-in-delhi/',
   },
   {
-    "hub": "Area 04",
-    "area": "Model Town",
-    "focus": "SEO Company in Model Town",
-    "pincode": "Pin 110009",
-    "desc": "Across Model Town Phases 1 to 3, we rank kothi builders, interior studios, wealth advisors and corporate firms.",
-    "cta": "Best SEO Company in Model Town Delhi",
-    "href": "/seo-company-in-model-town-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    step: '04',
+    pillar: 'Grade Answers',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01"/></svg>',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    badgeColor: 'text-amber-700 bg-amber-100/80',
+    headline: 'Metallurgy Snippets & AEO Content',
+    summary: 'Short 40-word technical explanations comparing nickel content, magnetic response, bending radii, and dairy-grade polish win featured answer boxes during early engineering evaluation.',
+    payoff: 'Captures specifiers evaluating stainless alternatives before RFQ issue.',
+    ctaText: 'AEO Services',
+    href: '/aeo-services-in-delhi/',
   },
   {
-    "hub": "Area 05",
-    "area": "Shalimar Bagh",
-    "focus": "SEO Company in Shalimar Bagh",
-    "pincode": "Pin 110088",
-    "desc": "Around Central Market and Ring Road, we rank CA offices, floor builders, kitchen studios and banquet halls.",
-    "cta": "Best SEO Company in Shalimar Bagh Delhi",
-    "href": "/seo-company-in-shalimar-bagh-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    step: '05',
+    pillar: 'Industry Signals',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/></svg>',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    badgeColor: 'text-indigo-700 bg-indigo-100/80',
+    headline: 'Generative Authority & Steel Trade PR',
+    summary: 'We build durable off-page trust using fabrication project notes, stainless steel association mentions, and clean citation links connecting your entity to metallurgical reference hubs.',
+    payoff: 'Greater resilience against search fluctuations and trader competition.',
+    ctaText: 'GEO Framework',
+    href: '/geo-services-in-delhi/',
   },
   {
-    "hub": "Area 06",
-    "area": "Ashok Vihar",
-    "focus": "SEO Company in Ashok Vihar",
-    "pincode": "Pin 110052",
-    "desc": "Covering Phases 1 to 4 and Deep Market, we rank corporate offices, kothi architects and tax consultants.",
-    "cta": "Best SEO Company in Ashok Vihar Delhi",
-    "href": "/seo-company-in-ashok-vihar-delhi/",
-    "accent": "from-violet-500 to-purple-400"
+    step: '06',
+    pillar: 'RFQ Tools',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>',
+    iconStyle: 'bg-cyan-50 border-cyan-200 text-cyan-700',
+    impactStyle: 'bg-cyan-50/80 border-cyan-200/80 text-slate-800',
+    badgeColor: 'text-cyan-700 bg-cyan-100/80',
+    headline: 'DXF Upload & Coil-Weight Quote Flows',
+    summary: 'Simple contact forms convert poorly on complex steel orders. Embedding grade dropdowns, sheet-size weight estimators, and DXF/STEP drawing uploads qualifies serious buyers immediately.',
+    payoff: 'Cleaner sales desk inbox packed with ready-to-quote fabrication files.',
+    ctaText: 'North Delhi SEO Hub',
+    href: '/best-seo-company-in-north-delhi/',
   },
-  {
-    "hub": "Area 07",
-    "area": "Wazirpur Industrial Area",
-    "focus": "SEO Company in Wazirpur",
-    "pincode": "Pin 110052",
-    "desc": "We turn stainless steel rolling, sheet metal and CNC grade lists into fast HTML B2B specification catalogues.",
-    "cta": "Best SEO Company in Wazirpur Delhi",
-    "href": "/seo-company-in-wazirpur-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Mukherjee Nagar",
-    "focus": "SEO Company in Mukherjee Nagar",
-    "pincode": "Pin 110009",
-    "desc": "Across Mukherjee Nagar and GTB Nagar, we rank UPSC, IAS, PCS and judiciary academies for student calls.",
-    "cta": "Best SEO Company in Mukherjee Nagar Delhi",
-    "href": "/seo-company-in-mukherjee-nagar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Narela Industrial Area",
-    "focus": "SEO Company in Narela",
-    "pincode": "Pin 110040",
-    "desc": "In DSIIDC Narela Industrial Area, we rank food processing plants, plastics, packaging and machinery factories.",
-    "cta": "Best SEO Company in Narela Delhi",
-    "href": "/seo-company-in-narela-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Civil Lines",
-    "focus": "SEO Company in Civil Lines",
-    "pincode": "Pin 110054",
-    "desc": "Near Tis Hazari Courts, we rank Bar Council compliant law chambers, luxury bungalow advisors and family offices.",
-    "cta": "Best SEO Company in Civil Lines Delhi",
-    "href": "/seo-company-in-civil-lines-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Bawana Industrial Area",
-    "focus": "SEO Company in Bawana",
-    "pincode": "Pin 110039",
-    "desc": "Across DSIIDC Sectors 1 to 5, we generate pan India B2B enquiries for plastic, moulding and packaging plants.",
-    "cta": "Best SEO Company in Bawana Delhi",
-    "href": "/seo-company-in-bawana-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Azadpur",
-    "focus": "SEO Company in Azadpur",
-    "pincode": "Pin 110033",
-    "desc": "Along GT Karnal Road and Azadpur Complex, we rank cold chain units, fleet logistics and wholesale exporters.",
-    "cta": "Best SEO Company in Azadpur Delhi",
-    "href": "/seo-company-in-azadpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
 ];
 
-const industries = [
+const diffRows = [
   {
-    "sector": "Industrial Property SEO",
-    "title": "Real Estate & Property",
-    "focus": "Ranking industrial shed developers, factory plot brokers and warehouse leasing advisors across Wazirpur Blocks A, B and C.",
-    "outcome": "Direct factory leasing contracts, industrial plot sales and built to suit mandates.",
-    "accentBorder": "border-t-brand-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    axis: 'Grade Representation',
+    generic: 'Groups every product under one vague "Stainless Steel" services page.',
+    specialist: 'Splits alloys (202/304/316L/430), finishes, and gauges into indexable specification pages.',
   },
   {
-    "sector": "Factory & Office Fitout SEO",
-    "title": "Interior Design & Architecture",
-    "focus": "Positioning industrial architects, cleanroom contractors and corporate office interior studios serving Wazirpur and Ring Road plants.",
-    "outcome": "Turnkey factory office renovations and industrial structural design retainers.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
+    axis: 'Conversion Design',
+    generic: 'Drops a generic name-and-phone box with zero drawing or thickness fields.',
+    specialist: 'Provides DXF upload prompts, coil width selectors, and minimum-weight notes.',
   },
   {
-    "sector": "Technical & CAD Institute SEO",
-    "title": "Education & Coaching Institutes",
-    "focus": "Structuring course syllabi and placement records for CNC programming, CAD CAM and technical vocational institutes near Wazirpur.",
-    "outcome": "Consistent student batch enrollments and corporate skill training contracts.",
-    "accentBorder": "border-t-cyan-500",
-    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
+    axis: 'Search Verification',
+    generic: 'Tracks shallow traffic volume boosted by irrelevant consumer DIY terms.',
+    specialist: 'Monitors alloy-specific rankings, map direction taps, and verified RFQ emails.',
   },
   {
-    "sector": "Steel & CNC Manufacturing SEO",
-    "title": "Manufacturing & Industrial Businesses",
-    "focus": "Building HTML grade matrices for stainless steel cold rolling mills, sheet metal stockists, CNC laser job shops and kitchen OEMs in Wazirpur.",
-    "outcome": "High tonnage pan India RFQs, OEM supply contracts and dealer appointments.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 12a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>"
+    axis: 'AI Citation Readiness',
+    generic: 'No structured chemical composition tables, MTC claims, or llms.txt reference.',
+    specialist: 'Schema-tagged steel specs and crisp 45-word answers tailored for LLM extraction.',
   },
   {
-    "sector": "Industrial ERP & IoT SEO",
-    "title": "SaaS & Technology Companies",
-    "focus": "Ranking manufacturing ERP vendors, inventory software developers and industrial automation integrators serving North Delhi factories.",
-    "outcome": "Qualified plant software demos and multi year enterprise implementation deals.",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    axis: 'Mobile Yard Experience',
+    generic: 'Oversized brochure sliders that fail while fabricators check stock on phones.',
+    specialist: 'Lightweight static HTML and compressed WebP images loading swiftly on cellular data.',
   },
   {
-    "sector": "Industrial Audit & GST SEO",
-    "title": "Accounting & Financial Services",
-    "focus": "Positioning Chartered Accountants, cost auditors, MSME subsidy consultants and GST litigation chambers serving Wazirpur manufacturers.",
-    "outcome": "Annual statutory audit retainers and working capital advisory mandates.",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    axis: 'Ownership Terms',
+    generic: 'Leads remain trapped inside rented B2B directories shared among multiple mills.',
+    specialist: 'All code, specification hubs, and incoming RFQs belong exclusively to your business.',
   },
-  {
-    "sector": "Labour & Commercial Law SEO",
-    "title": "Legal Services & Law Firms",
-    "focus": "Creating compliant practice hubs for factory compliance counsel, MSME recovery advocates and pollution control board legal advisors.",
-    "outcome": "Top rankings for industrial legal queries and retained corporate counsel agreements.",
-    "accentBorder": "border-t-accent-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  },
-  {
-    "sector": "Industrial Catering & Venue SEO",
-    "title": "Hospitality, Banquets & Catering",
-    "focus": "Optimizing institutional canteen contractors, corporate event venues and bulk industrial caterers along the Wazirpur Ring Road corridor.",
-    "outcome": "Long term factory canteen contracts and corporate conference bookings.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200"
-  },
-  {
-    "sector": "Heavy Freight & Coil Transport SEO",
-    "title": "Logistics, Warehousing & Transport",
-    "focus": "Ranking flatbed trailer operators, steel coil transporters, customs clearing agents and B2B fleet owners near Wazirpur and Azadpur.",
-    "outcome": "Recurring factory dispatch contracts and pan India freight movement tenders.",
-    "accentBorder": "border-t-teal-500",
-    "iconBg": "bg-teal-50 text-teal-600 border-teal-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0\"/></svg>"
-  },
-  {
-    "sector": "Industrial Staffing & Labor SEO",
-    "title": "HR, Staffing & Corporate Services",
-    "focus": "Building technical recruitment pages for CNC operator staffing, plant engineer hiring and contract labor compliance agencies.",
-    "outcome": "Steady workforce supply contracts with North Delhi manufacturing plants.",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-sky-600 border-sky-200"
-  },
-  {
-    "sector": "Industrial Rooftop Solar SEO",
-    "title": "Solar, Green Energy & EV Infrastructure",
-    "focus": "Publishing kilowatt load calculators and industrial depreciation guides for solar EPC contractors targeting Wazirpur factory sheds.",
-    "outcome": "High capacity industrial rooftop solar EPC contracts and power PPA inquiries.",
-    "accentBorder": "border-t-lime-500",
-    "iconBg": "bg-lime-50 text-lime-600 border-lime-200"
-  },
-  {
-    "sector": "Metal & Machinery Export SEO",
-    "title": "B2B Wholesale & Industrial Exporters",
-    "focus": "Structuring international specification pages for stainless steel utensils, horology components, fasteners and packaging machinery exporters.",
-    "outcome": "Direct container load inquiries and national wholesale distributorships.",
-    "accentBorder": "border-t-orange-500",
-    "iconBg": "bg-orange-50 text-orange-600 border-orange-200"
-  }
 ];
 
-const testimonials = [
+const ringRoadNeighbors = [
   {
-    "name": "Mahendra Jindal",
-    "title": "Managing Director",
-    "company": "Jindal Stainless Coils & Strips",
-    "sector": "SS Cold Rolling & Coil Processing, Block A Wazirpur Industrial Area",
-    "metrics": [
-      "340% increase in direct OEM and wholesale RFQ submissions",
-      "Page one Google rankings for SS 304 and 316L cold rolled coils Delhi",
-      "Eliminated dependency on shared paid B2B portal leads"
-    ],
-    "quote": "For years our sales team competed with ten other traders on shared marketplace leads. NK Digital Tech converted our PDF gauge charts into fast HTML specification pages with Product schema. Now automotive and appliance OEMs across India find our factory directly on Google and send exclusive RFQs.",
-    "logo": "/images/clients/vp-infra.webp"
+    ref: 'Pair 01',
+    name: 'Ashok Vihar',
+    pin: '110052',
+    role: 'Shared postal zone hosting corporate offices, chartered accountants, and industrial promoter residences.',
+    link: 'Ashok Vihar SEO',
+    href: '/seo-company-in-ashok-vihar-delhi/',
+    grad: 'from-violet-500 to-purple-400',
   },
   {
-    "name": "Rohit Goel",
-    "title": "Director of Engineering",
-    "company": "Goel CNC Laser & Sheet Metal",
-    "sector": "Precision Sheet Metal & Enclosure Fabrication, Block C Wazirpur",
-    "metrics": [
-      "290% growth in custom industrial fabrication inquiries",
-      "Top 3 Google Map Pack spot for CNC laser cutting Wazirpur",
-      "Cited by ChatGPT and Perplexity for sheet metal vendors Delhi"
-    ],
-    "quote": "Procurement engineers search for exact laser cutting tolerances, bed sizes and bending capacities. NK Digital Tech built dedicated capability hubs for each machine in our Wazirpur plant and optimized our Google Business Profile. Our RFQ inbox now receives qualified CAD drawings every day.",
-    "logo": "/images/clients/aangan.webp"
+    ref: 'Pair 02',
+    name: 'Netaji Subhash Place',
+    pin: '110034',
+    role: 'Adjacent Ring Road tower hub housing engineering consultants, ERP partners, and export finance desks.',
+    link: 'NSP Commercial SEO',
+    href: '/seo-company-in-netaji-subhash-place-delhi/',
+    grad: 'from-brand-500 to-sky-400',
   },
   {
-    "name": "Ashwani Bansal",
-    "title": "Founder",
-    "company": "Bansal Commercial Kitchen Equipments",
-    "sector": "Hotel & Industrial Kitchen Machinery OEM, Ring Road Wazirpur",
-    "metrics": [
-      "3.7x surge in institutional and hospitality project tenders",
-      "Dominant page one rankings for commercial kitchen equipment manufacturer Delhi",
-      "Position zero snippets for industrial exhaust and chiller specifications"
-    ],
-    "quote": "Hospitality consultants and canteen contractors compare equipment specs online before requesting quotes. NK Digital Tech restructured our 150 product pages with clean WebP images and technical tables, multiplying our direct project orders across North India.",
-    "logo": "/images/clients/vision.webp"
+    ref: 'Pair 03',
+    name: 'Shalimar Bagh',
+    pin: '110088',
+    role: 'Key commercial corridor supplying packaging, kitchen buyers, and contractor networks near Ring Road.',
+    link: 'Shalimar Bagh SEO',
+    href: '/seo-company-in-shalimar-bagh-delhi/',
+    grad: 'from-indigo-500 to-blue-400',
   },
   {
-    "name": "Karanvir Oberoi",
-    "title": "Partner",
-    "company": "Oberoi Corrugation & Packaging Press",
-    "sector": "Heavy Duty Industrial Packaging, Block B Wazirpur Industrial Area",
-    "metrics": [
-      "255% increase in bulk B2B packaging supply contracts",
-      "Top 3 Map Pack visibility across Pin 110052 industrial belt",
-      "Steady inquiries from FMCG and electronics plants across NCR"
-    ],
-    "quote": "NK Digital Tech transformed our static 5 page brochure website into a high speed B2B lead machine. By adding burst strength tables, box dimension calculators and LocalBusiness schema, we now secure recurring bulk packaging contracts directly from factory purchase heads.",
-    "logo": "/images/clients/propertyways.webp"
-  }
+    ref: 'Pair 04',
+    name: 'Azadpur Logistics',
+    pin: '110033',
+    role: 'Close freight and transport link hauling stainless sheets, coils, and fabricated kitchen units nationwide.',
+    link: 'Azadpur Corridor SEO',
+    href: '/seo-company-in-azadpur-delhi/',
+    grad: 'from-emerald-500 to-green-400',
+  },
+  {
+    ref: 'Pair 05',
+    name: 'Bawana Industrial Area',
+    pin: '110039',
+    role: 'Downstream OEM manufacturers sourcing precision laser-cut panels, brackets, and electrical enclosures.',
+    link: 'Bawana OEM SEO',
+    href: '/seo-company-in-bawana-delhi/',
+    grad: 'from-cyan-500 to-teal-400',
+  },
+  {
+    ref: 'Pair 06',
+    name: 'Pitampura Markets',
+    pin: '110034',
+    role: 'Retail hardware distributors, kitchen showrooms, and interior studios specifying stainless fixtures.',
+    link: 'Pitampura SEO Hub',
+    href: '/seo-company-in-pitampura-delhi/',
+    grad: 'from-amber-500 to-orange-400',
+  },
 ];
 
-const stages = [
+const steelVerticals = [
   {
-    "num": "Milestone 01",
-    "step": "01",
-    "title": "Industrial Catalog Audit & Buyer Keyword Discovery",
-    "body": "We audit your existing website and PDF brochures, identify crawl blockers and map high intent procurement keywords across steel grades, tolerances and machinery specs.",
-    "accent": "from-brand-600 to-sky-500"
+    badge: 'Block A • Rolling Mills',
+    name: 'Cold Rolling & Coil Service Centres',
+    tactic: 'Index strip thickness tolerances, slit widths, temper ratings (1/4 to full hard), and edge-conditioning specs with coil-weight tables.',
+    outcome: 'Recurring slitting and CR-coil tonnage contracts from downstream press shops.',
+    top: 'border-t-brand-500',
+    iconBox: 'bg-sky-50 text-brand-600 border-sky-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>',
   },
   {
-    "num": "Milestone 02",
-    "step": "02",
-    "title": "HTML Specification Architecture & Schema Blueprint",
-    "body": "Our engineers design a 90 day sprint plan to convert static datasheets into indexable HTML grade tables, paired with Product, Organization and ISO certification JSON LD.",
-    "accent": "from-accent-600 to-violet-500"
+    badge: 'Sheets & Pipes • 110052',
+    name: 'SS-304 & SS-316L Stockists',
+    tactic: 'Publish dedicated grade pages listing ASTM A240/A312 compliance, surface finishes (2B, BA, Mirror, Hairline), and cut-length dispatch.',
+    outcome: 'High-volume stock orders from pharmaceutical, chemical, and process fabricators.',
+    top: 'border-t-amber-500',
+    iconBox: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>',
   },
   {
-    "num": "Milestone 03",
-    "step": "03",
-    "title": "Codebase Deployment & Factory Citation Alignment",
-    "body": "Working directly in your repository, we deploy sub second WebP product hubs, embed instant RFQ calculators and synchronize your Pin 110052 factory citations across Indian trade registries.",
-    "accent": "from-cyan-600 to-teal-500"
+    badge: 'Kitchenware OEMs',
+    name: 'Utensils, Cutlery & Tri-Ply Lines',
+    tactic: 'Structure food-grade steel declarations, gauge thickness, carton pack quantities, and private-label branding capabilities cleanly.',
+    outcome: 'Institutional wholesale orders and export enquiries without middleman cuts.',
+    top: 'border-t-emerald-500',
+    iconBox: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>',
   },
   {
-    "num": "Milestone 04",
-    "step": "04",
-    "title": "Biweekly RFQ Attribution & AI Vendor Positioning",
-    "body": "Every fourteen days, we track Search Console keyword climbs, direct RFQ form submissions and vendor citations on ChatGPT and Perplexity, scaling the highest converting product lines.",
-    "accent": "from-emerald-600 to-green-500"
-  }
+    badge: 'Blocks B & C • Job Work',
+    name: 'CNC Laser, Bending & Enclosures',
+    tactic: 'Showcase laser wattage, sheet bed sizes, press-brake tonnage, TIG/MIG welding capability, and DXF upload quoting.',
+    outcome: 'Repeat enclosure and architectural panel runs from OEM assembly plants.',
+    top: 'border-t-indigo-500',
+    iconBox: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/></svg>',
+  },
+  {
+    badge: 'Hospitality & Dairy',
+    name: 'Commercial Kitchen & Sanitary Fab',
+    tactic: 'Break down SS-304 gauge specs, exhaust hoods, worktables, pharma trollies, and sanitary welding grades for turnkey bidders.',
+    outcome: 'Commercial kitchen tenders from hotels, hospitals, and corporate canteens.',
+    top: 'border-t-cyan-500',
+    iconBox: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3"/></svg>',
+  },
+  {
+    badge: 'Hardware & Testing',
+    name: 'Fasteners, Flanges & PMI Labs',
+    tactic: 'Organize dimensional norms (DIN/IS/ASTM), thread sizes, pressure classes, and NABL metallurgical testing turnaround details.',
+    outcome: 'Consistent industrial component enquiries and quality-inspection retainers.',
+    top: 'border-t-rose-500',
+    iconBox: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>',
+  },
+];
+
+const sprintPlan = [
+  {
+    code: 'Cycle 01',
+    num: '01',
+    name: 'Alloy Catalog Audit & Query Research',
+    detail: 'Audit legacy site crawls, identify unindexed PDF rate charts, and prioritize high-margin steel grades, finishes, and fabrication terms.',
+    bar: 'from-brand-600 to-sky-500',
+  },
+  {
+    code: 'Cycle 02',
+    num: '02',
+    name: 'Grade Matrix & Schema Architecture',
+    detail: 'Design fast specification templates backed by Product, ASTM/ISO certification metadata, and FAQPage structured markup.',
+    bar: 'from-accent-600 to-violet-500',
+  },
+  {
+    code: 'Cycle 03',
+    num: '03',
+    name: 'Live Code Push & Block A–C Map Sync',
+    detail: 'Ship compressed WebP galleries, wire DXF RFQ widgets, deploy llms.txt, and tighten coordinates across Wazirpur Industrial Area.',
+    bar: 'from-cyan-600 to-teal-500',
+  },
+  {
+    code: 'Cycle 04',
+    num: '04',
+    name: 'Biweekly RFQ & AI Mention Reviews',
+    detail: 'Measure organic alloy impressions, direct phone/drawing leads, and citations appearing inside Google AI Overviews and ChatGPT.',
+    bar: 'from-emerald-600 to-green-500',
+  },
 ];
 
 const faqs = [
   {
-    "q": "Why should a Wazirpur manufacturing plant choose NK Digital Tech over B2B directory portals?",
-    "a": "Paid B2B marketplace portals own the ranking pages and sell the exact same buyer inquiry to ten competing traders. NK Digital Tech builds crawlable HTML specification catalogs, Product schema and top Google Map rankings directly on your own domain so institutional buyers send exclusive RFQs straight to your sales team."
+    q: 'Why does grade-level HTML SEO beat listing steel coils strictly on trade portals?',
+    a: 'Trade portals commoditize steel down to the lowest phone quote by routing one buyer to ten dealers at once. Dedicated alloy and finish pages backed by MTC transparency win higher-trust OEM and pharma buyers straight on your own domain.',
   },
   {
-    "q": "What is the monthly investment for industrial B2B SEO services in Wazirpur?",
-    "a": "Industrial SEO retainers in Wazirpur typically range from ₹16,000 to ₹44,000 per month depending on the number of product lines, technical datasheets and national keyword targets. A single category fabrication unit often starts with a focused local and regional sprint, while multi line rolling mills and exporters invest ₹44,000 upward."
+    q: 'What monthly retainer fits a Wazirpur rolling mill or CNC job shop?',
+    a: 'Focused fabrication or utensil units typically begin around ₹18,000 to ₹28,000 per month. Large stockists or multi-line steel mills building dozens of grade matrices and national city targets usually invest ₹32,000 to ₹46,000.',
   },
   {
-    "q": "How long does it take for a Wazirpur factory to generate organic B2B RFQs?",
-    "a": "Converting static PDF brochures into indexed HTML specification tables and optimizing your factory Google Business Profile usually generates initial map calls and spec inquiries within five to eight weeks. National page one dominance for competitive steel, CNC and machinery terms compounds over three to six months."
+    q: 'Our inventory specs change frequently—can HTML tables stay easy to update?',
+    a: 'Yes. We structure grade, width, and thickness tables cleanly so your team can tweak available stock lines or add new finishes in minutes without rebuilding PDF flyers.',
   },
   {
-    "q": "How do you get Wazirpur manufacturers recommended by ChatGPT and Perplexity?",
-    "a": "When procurement officers ask AI engines for verified suppliers, LLMs scan structured technical data. We publish 45 word specification summaries, ASTM and ISI grade tables, ISO certification markup and llms.txt files so generative engines cite your factory as a trusted primary manufacturer."
+    q: 'How do you earn citations for Wazirpur steel suppliers inside ChatGPT and Perplexity?',
+    a: 'Generative engines favor explicit technical attributes. Publishing chemical compositions, corrosion notes, ASTM references, CNC bed sizes, and an llms.txt directory profile lets AI assistants cite your facility directly.',
   },
   {
-    "q": "Do you cover Wazirpur Industrial Area Blocks A, B, C and the Ring Road belt?",
-    "a": "Yes. Whether your manufacturing unit, rolling mill, warehouse or corporate office is situated in Block A, Block B, Block C, Wazirpur Group Industrial Area or along the Ring Road corridor in Pin 110052, we align your exact factory coordinates and industrial citations."
+    q: 'When will our Google Maps listing start drawing more stockyard calls?',
+    a: 'Removing duplicate pins and aligning industrial categories across Blocks A, B, and C typically boosts map impressions within four to seven weeks, while competitive national alloy terms strengthen over three to six months.',
   },
   {
-    "q": "Our technical specifications are currently inside PDF catalogues. Can you rank them?",
-    "a": "Yes. PDF files perform poorly on mobile screens and lack structured schema markup. Our in house engineers extract your gauges, dimensions, chemical compositions and machinery capacities into fast, responsive HTML tables that rank at the top of Google and convert visitors into RFQs."
+    q: 'Do you support Group Industrial Area and Ring Road showrooms within Pin 110052?',
+    a: 'We optimize listings across Wazirpur Industrial Area Blocks A, B, and C, Group Industrial Area sheds, and adjoining Ring Road commercial kitchen showrooms.',
   },
   {
-    "q": "What mistakes should Wazirpur plant directors avoid when hiring an SEO agency?",
-    "a": "Avoid consumer focused agencies that write generic fluff blogs about what is stainless steel or buy spammy backlinks. Industrial buyers search for exact grades, tolerances and capacities. Always choose an engineering led team that understands B2B specifications and provides biweekly sprint reports."
+    q: 'Will we own every page, calculator, and schema block built during the engagement?',
+    a: '100%. Every HTML table, compressed asset, analytics profile, and Search Console setup belongs permanently to your company with month-to-month flexibility.',
   },
-  {
-    "q": "Do we retain complete ownership of the HTML product catalogs and code you build?",
-    "a": "Yes, 100%. We never hold client websites or catalogs hostage. Every HTML specification table, schema graph, image asset and analytics profile we build belongs permanently to your company from day one, with flexible month to month retainers."
-  }
-];
-
-const trustStrip = [
-  "Wazirpur Industrial Blocks A, B & C",
-  "HTML Steel & CNC Grade Catalogs",
-  "Pin 110052 Factory Map Top 3",
-  "Cited by ChatGPT & Perplexity",
-  "Technical Tolerance Snippet Wins",
-  "Product & ISO Schema Markup",
-  "Sub Second B2B Catalog Speed",
-  "100% Factory Asset Ownership"
 ];
 
 const schemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech Best SEO Company in Wazirpur",
-  "url": "https://www.nkdigitaltech.net/seo-company-in-wazirpur-delhi/",
-  "telephone": "+91-8052189051",
-  "logo": "https://www.nkdigitaltech.net/images/seo-wazirpur/hero-seo-company-wazirpur.webp",
-  "image": "https://www.nkdigitaltech.net/images/seo-wazirpur/hero-seo-company-wazirpur.webp",
-  "description": "NK Digital Tech is the Best SEO Company in Wazirpur Delhi delivering industrial B2B SEO, HTML specification catalogs, Google Map Pack rankings, AEO, GEO and ChatGPT citations for stainless steel mills, CNC fabricators and manufacturers.",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech — Wazirpur Steel & Fabrication SEO',
+  url: pageCanonical,
+  telephone: '+91-8052189051',
+  logo: 'https://www.nkdigitaltech.net/images/seo-wazirpur/hero-seo-company-wazirpur.webp',
+  image: 'https://www.nkdigitaltech.net/images/seo-wazirpur/hero-seo-company-wazirpur.webp',
+  description: pageDescription,
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN',
   },
-  "areaServed": [
-    "Wazirpur Industrial Area",
-    "Ashok Vihar",
-    "Lawrence Road",
-    "North Delhi",
-    "Delhi NCR"
-  ]
+  areaServed: [
+    'Wazirpur Industrial Area',
+    'Wazirpur Group Industrial Area',
+    'Ashok Vihar',
+    'Ring Road North Delhi',
+    'Delhi NCR',
+  ],
 });
 
 const schemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Why should a Wazirpur manufacturing plant choose NK Digital Tech over B2B directory portals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Paid B2B marketplace portals own the ranking pages and sell the exact same buyer inquiry to ten competing traders. NK Digital Tech builds crawlable HTML specification catalogs, Product schema and top Google Map rankings directly on your own domain so institutional buyers send exclusive RFQs straight to your sales team."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the monthly investment for industrial B2B SEO services in Wazirpur?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Industrial SEO retainers in Wazirpur typically range from ₹16,000 to ₹44,000 per month depending on the number of product lines, technical datasheets and national keyword targets. A single category fabrication unit often starts with a focused local and regional sprint, while multi line rolling mills and exporters invest ₹44,000 upward."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does it take for a Wazirpur factory to generate organic B2B RFQs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Converting static PDF brochures into indexed HTML specification tables and optimizing your factory Google Business Profile usually generates initial map calls and spec inquiries within five to eight weeks. National page one dominance for competitive steel, CNC and machinery terms compounds over three to six months."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you get Wazirpur manufacturers recommended by ChatGPT and Perplexity?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "When procurement officers ask AI engines for verified suppliers, LLMs scan structured technical data. We publish 45 word specification summaries, ASTM and ISI grade tables, ISO certification markup and llms.txt files so generative engines cite your factory as a trusted primary manufacturer."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you cover Wazirpur Industrial Area Blocks A, B, C and the Ring Road belt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Whether your manufacturing unit, rolling mill, warehouse or corporate office is situated in Block A, Block B, Block C, Wazirpur Group Industrial Area or along the Ring Road corridor in Pin 110052, we align your exact factory coordinates and industrial citations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Our technical specifications are currently inside PDF catalogues. Can you rank them?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. PDF files perform poorly on mobile screens and lack structured schema markup. Our in house engineers extract your gauges, dimensions, chemical compositions and machinery capacities into fast, responsive HTML tables that rank at the top of Google and convert visitors into RFQs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What mistakes should Wazirpur plant directors avoid when hiring an SEO agency?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Avoid consumer focused agencies that write generic fluff blogs about what is stainless steel or buy spammy backlinks. Industrial buyers search for exact grades, tolerances and capacities. Always choose an engineering led team that understands B2B specifications and provides biweekly sprint reports."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do we retain complete ownership of the HTML product catalogs and code you build?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, 100%. We never hold client websites or catalogs hostage. Every HTML specification table, schema graph, image asset and analytics profile we build belongs permanently to your company from day one, with flexible month to month retainers."
-      }
-    }
-  ]
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
 });
 ---
 
@@ -621,81 +397,76 @@ const schemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/seo-wazirpur/hero-seo-company-wazirpur.webp"
   preloadImage="/images/seo-wazirpur/hero-seo-company-wazirpur.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={schemaLocalBusiness}
   customSchemaFAQ={schemaFAQ}
-  utilityTagline="Best SEO Company in Wazirpur Delhi • Industrial Area Blocks A, B, C & Ring Road Belt"
-  brandSubtitle="Wazirpur • Industrial & B2B Manufacturing SEO"
-  footerBio="Leading SEO Company in Wazirpur Delhi helping stainless steel rolling mills, sheet metal stockists, CNC fabrication plants, commercial kitchen OEMs and B2B exporters win nationwide RFQs and AI citations."
+  utilityTagline="Wazirpur Pin 110052 • Stainless Steel Rolling, SS-304/316 & CNC Laser SEO"
+  brandSubtitle="Wazirpur • Metallurgy & Sheet-Metal Search"
+  footerBio="Industrial SEO team built for Wazirpur stainless steel rolling mills, SS-304/316L stockists, utensil OEMs, CNC fibre-laser job shops, and commercial kitchen fabricators."
   footerCoreDisciplines={[
-    { label: 'Best SEO Company in North Delhi', href: '/best-seo-company-in-north-delhi/' },
-    { label: 'Best SEO Company in Delhi', href: '/best-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'GEO Services in Delhi', href: '/geo-services-in-delhi/' },
-    { label: 'Website Designing Company in Wazirpur', href: '/website-designing-company-in-wazirpur-delhi/' },
-    { label: 'Website Development Company in North Delhi', href: '/website-development-company-in-north-delhi/' },
+    { label: 'North Delhi SEO Hub', href: '/best-seo-company-in-north-delhi/' },
+    { label: 'Delhi SEO Agency', href: '/best-seo-company-in-delhi/' },
+    { label: 'Local Maps & Citations', href: '/local-seo-services-in-delhi/' },
+    { label: 'AI Search Strategy', href: '/ai-seo-company-in-delhi/' },
+    { label: 'Answer Engine (AEO)', href: '/aeo-services-in-delhi/' },
+    { label: 'Generative Engine (GEO)', href: '/geo-services-in-delhi/' },
+    { label: 'Wazirpur Web Designing', href: '/website-designing-company-in-wazirpur-delhi/' },
+    { label: 'North Delhi Web Dev', href: '/website-development-company-in-north-delhi/' },
   ]}
-  footerTagline="Best SEO Company in Wazirpur Delhi • Pin 110052 Industrial B2B Search Growth"
+  footerTagline="Pin 110052 Stainless Steel Search • Wazirpur Industrial Area Blocks A–C"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
-    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-amber-500/15 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-sky-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
-            <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Wazirpur Industrial Area &bull; Blocks A, B &amp; C &bull; Ring Road &bull; Pin 110052</span>
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping flex-shrink-0"></span>
+            <span class="min-w-0 break-words">Pin 110052 &bull; Wazirpur Blocks A, B &amp; C &bull; Stainless &amp; CNC Belt</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.75rem,7vw,2.4rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.14] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow">
-            Best SEO Company in <br class="hidden sm:inline" /><span class="gradient-text-light">Wazirpur Delhi</span>
+            Steel &amp; B2B SEO Firm in <br class="hidden sm:inline" /><span class="gradient-text-light">Wazirpur, Delhi</span>
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-justify hyphens-auto [text-align-last:left]">
-            Working with a B2B <strong class="text-white font-semibold">SEO Company in Wazirpur Delhi</strong> helps stainless steel rolling mills, sheet metal plants, CNC toolmakers and hardware distributors win direct bulk RFQs. We convert PDF brochures into fast HTML specification pages, earn top Google Map spots and secure ChatGPT citations.
+            Stop competing solely on lowest trader quotes. We help <strong class="text-white font-semibold">SS-304/316L rolling mills, sheet stockists, utensil OEMs, and CNC laser fabricators</strong> turn alloy specs and MTC credibility into steady direct tonnage RFQs and AI shortlists.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Free Wazirpur B2B Audit</span>
+              <span>Audit My Steel Catalog</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Industrial SEO</span>
+            <a href="#search-demand" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
+              <span>Check Pin 110052 Queries</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
-              {trustStrip.map((item) => (
-                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">
-                  {item}
-                </span>
+              {proofPills.map((p) => (
+                <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">{p}</span>
               ))}
             </div>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/seo-wazirpur/hero-seo-company-wazirpur.webp"
-                alt="Best SEO Company in Wazirpur Delhi Strategists Presenting Industrial B2B Search Growth"
+                alt="Wazirpur stainless steel and CNC fabrication SEO strategy presentation"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -707,14 +478,14 @@ const schemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Pin 110052 Industrial RFQs</span>
-                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Buyers
+                <span class="text-xs font-bold text-white">Alloy &amp; Gauge Indexing</span>
+                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-amber-300">
+                  <span class="w-2 h-2 rounded-full bg-amber-400 flex-shrink-0"></span>
+                  Pin 110052
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-justify hyphens-auto [text-align-last:left] leading-relaxed">
-                Helping Blocks A, B and C manufacturers capture daily pan India procurement inquiries.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Built for SS-304/316L rolling units, coil stockyards, and laser job shops along Ring Road.
               </p>
             </div>
           </div>
@@ -723,45 +494,41 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110052 Stainless Steel &amp; Manufacturing Belt</div>
+          <div class="badge-light mb-3.5 sm:mb-4">India&rsquo;s Stainless Hub</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            How Wazirpur Industrial Units Capture Nationwide B2B Procurement Orders <span class="gradient-text-dark">Without Middlemen</span>
+            Sell Grade-Verified Steel Directly to <span class="gradient-text-dark">Engineering Buyers</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Wazirpur Industrial Area is North India premier manufacturing powerhouse for stainless steel cold rolling, sheet metal coils, CNC laser fabrication and commercial kitchen machinery. As the specialized <strong>Best SEO Company in Wazirpur Delhi</strong>, NK Digital Tech converts unindexed PDF brochures into lightning fast HTML specification tables, ISO verified schema and verified factory map pins that attract institutional purchase managers.
+              From cold-rolling coil lines in Block A to precision laser cutting and commercial kitchen workshops stretching toward Ring Road, Wazirpur defines stainless steel supply across North India. Yet buyers sourcing ASTM-compliant plates or tight-tolerance sheet fabrication routinely struggle to distinguish genuine mills from online resellers.
             </p>
             <p>
-              Backed by our regional division as the <a href="/best-seo-company-in-north-delhi/" class="text-brand-600 font-semibold">Best SEO Company in North Delhi</a>, our industrial strategists also connect your plant with capital wide B2B visibility via the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Best SEO Company in Delhi</a> and factory map verification through <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO Services in Delhi</a>.
+              Backed by our <a href="/best-seo-company-in-north-delhi/" class="text-brand-600 font-semibold">North Delhi SEO center</a>, we align technical steel pages with capital-wide reach from the <a href="/best-seo-company-in-delhi/" class="text-brand-600 font-semibold">Delhi SEO team</a> and block-accurate map listings through <a href="/local-seo-services-in-delhi/" class="text-brand-600 font-semibold">Local SEO services</a>.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="#contact" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With an Industrial SEO Architect</span>
+              <span>Talk to a Steel SEO Engineer</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>See How We Differ</span>
+              <span>See What Changes</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/seo-wazirpur/seo-agency-team-wazirpur.webp"
-              alt="Local SEO Agency Wazirpur Team Planning Steel and CNC Specification Catalogs"
+              alt="Team planning alloy matrix and CNC fabrication SEO for Wazirpur factories"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -771,32 +538,11 @@ const schemaFAQ = JSON.stringify({
             />
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
-            {[
-  {
-    "val": "340%",
-    "label": "Wholesale RFQ Volume",
-    "sub": "Across Wazirpur Blocks A, B & C"
-  },
-  {
-    "val": "Biweekly",
-    "label": "Catalog Deployments",
-    "sub": "HTML spec tables & schema releases"
-  },
-  {
-    "val": "Top 3",
-    "label": "Factory Map Pack",
-    "sub": "Ring Road to Ashok Vihar border"
-  },
-  {
-    "val": "100%",
-    "label": "Code & Catalog Control",
-    "sub": "Permanent ownership of all B2B assets"
-  }
-].map((stat) => (
+            {steelStats.map((st) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
-                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
-                <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{stat.label}</div>
-                <div class="text-[10.5px] sm:text-[11px] text-slate-500 leading-snug mt-0.5">{stat.sub}</div>
+                <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{st.metric}</div>
+                <div class="text-[11px] sm:text-xs font-bold text-slate-900 leading-snug">{st.caption}</div>
+                <div class="text-[10.5px] sm:text-[11px] text-slate-500 leading-snug mt-0.5">{st.note}</div>
               </div>
             ))}
           </div>
@@ -805,57 +551,51 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>Why Wazirpur Factories Lose B2B Orders</span>
+            <span>The Reseller Blur</span>
           </div>
-
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Established Wazirpur Manufacturers Lose Bulk Contracts to Trading Aggregators
+            Why Authentic Wazirpur Mills Lose High-Grade RFQs Online
           </h2>
-
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              When corporate purchase officers in Mumbai, Pune or Bangalore search Google or Perplexity for SS 304 cold rolled coils, CNC sheet metal enclosures or commercial kitchen equipment, most Wazirpur factories fail to appear. Locking your thickness gauges, ASTM grades and MOQ tables inside heavy PDF files makes your plant invisible to search crawlers.
+              Pharmaceutical, dairy, and elevator engineers search specific terms—2B finish coils, molybdenum-bearing 316L plates, or 16-gauge SS-304 fabrication. When mill websites hide grades inside static PDFs, algorithms rank thin aggregator pages instead, turning premium steel into a blind price auction.
             </p>
             <p>
-              Applying industrial search engineering from our <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI SEO Company in Delhi</a> unit and <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">AEO Services in Delhi</a> architects, we extract your technical datasheets into sub second HTML specification matrices backed by Product and Organization JSON LD.
+              Combining <a href="/ai-seo-company-in-delhi/" class="text-sky-300 font-semibold">AI entity structuring</a> with <a href="/aeo-services-in-delhi/" class="text-sky-300 font-semibold">technical answer optimization</a> lets search engines display your real alloy standards upfront.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Diagnostic Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Reliance on Paid Directories</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Common Trap</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">Blind Price Wars</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Unindexed PDF Brochures, Slow Legacy Sites & Missing Grade Tables</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Forces your sales team to buy shared, low margin leads from third party B2B portals while buyers never discover your factory domain.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">PDF Gauge Sheets &amp; Generic Pages</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              No searchable difference between a rolling mill carrying genuine MTC records and a desk broker reselling mixed-lot stock.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Direct Factory RFQ Pipeline</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">Technical Edge</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">Verified Mill Authority</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Crawlable HTML Grade Matrices, ISO Schema & Top 3 Factory Maps</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              Delivers instant mobile catalog speed, verified Pin 110052 industrial citations, technical tolerance tables and direct RFQ capture forms.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">HTML Grade Matrices &amp; DXF Intake</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Clear ASTM specs, finishes, and CNC bed dimensions prove capability immediately and bring qualified drawings direct to your desk.
             </p>
           </div>
         </div>
@@ -863,26 +603,24 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Industrial SEO Pillars</div>
+          <div class="badge-light mb-3">Six Steel SEO Pillars</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            B2B &amp; Industrial SEO Services in Wazirpur Delhi
+            Technical Deliverables Tuned for Pin 110052
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-            Our engineered <strong>SEO services in Wazirpur</strong> combine HTML technical catalog architecture, factory Google Map Pack dominance, technical tolerance snippets and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">GEO Services in Delhi</a> into a measurable 90 day B2B lead system.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Grade matrices, MTC schema, yard map precision, and <a href="/geo-services-in-delhi/" class="text-brand-600 font-semibold">generative authority signals</a> working together to convert serious metal buyers.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/seo-wazirpur/technical-ai-seo-services-wazirpur.webp"
-              alt="SEO Services in Wazirpur Engineers Building HTML Grade Tables and Product Schema"
+              alt="Deploying stainless steel grade tables and product schema in Wazirpur"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -894,9 +632,8 @@ const schemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {services.map((s) => (
+        {steelServices.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-6">
@@ -904,37 +641,20 @@ const schemaFAQ = JSON.stringify({
                   <Fragment set:html={s.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
-                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
+                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>{s.pillar}</span>
+                  <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.step}</span>
                 </div>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{s.headline}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">{s.summary}</p>
             </div>
-
             <div>
               <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
-                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                  </svg>
-                  <span>Wazirpur Factory Impact</span>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-justify hyphens-auto [text-align-last:left]">
-                  {s.impact}
-                </p>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">Yard-Level Result</div>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{s.payoff}</p>
               </div>
-
-              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
-                <span>{s.cta}</span>
+              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
+                <span>{s.ctaText}</span>
                 <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
                 </svg>
@@ -946,90 +666,51 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">B2B Engineering Accountability</div>
+        <div class="badge-light mb-3">Side-by-Side Standard</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Why Wazirpur Plant Directors Choose NK Digital Tech Over Generic Agencies
+          Why Fabrication Plants Choose Grade-Driven SEO
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-justify hyphens-auto [text-align-last:left]">
-          Consumer marketing agencies do not understand ASTM steel grades, micron tolerances, HSN codes or bulk MOQ funnels. Our senior technical engineers build industrial search assets that speak directly to procurement engineers and OEM buyers.
-        </p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">
-          Direct comparison between generic marketing vendors and our Wazirpur industrial SEO framework:
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Precision metal procurement demands clear alloy specifications, drawing uploads, and verified certificates—rarely offered by general digital retainers.
         </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Industrial Parameter
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Generic Marketing Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Wazirpur
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Benchmark</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Generic Vendor</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Wazirpur Steel SEO</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
-            {comparison.map((row, idx) => (
-              <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+            {diffRows.map((d, i) => (
+              <tr class={i % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{d.axis}</td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">{d.generic}</td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{d.specialist}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
-        {comparison.map((row) => (
+        {diffRows.map((d) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
+            <h3 class="font-display font-bold text-slate-900 text-[15px] pb-2 border-b border-slate-100">{d.axis}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Generic Marketing Vendor</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Generic Vendor</p>
+              <p class="text-xs text-slate-700 leading-relaxed">{d.generic}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Wazirpur</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Wazirpur Steel SEO</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{d.specialist}</p>
             </div>
           </div>
         ))}
@@ -1037,46 +718,35 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: KEY BUSINESS DISTRICTS & INDUSTRIAL ZONES WE COVER IN NORTH DELHI
-  ===================================================================== -->
+  <!-- NEIGHBORING HUBS -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">North Delhi Industrial &amp; Trade Network</div>
+        <div class="badge-light mb-3">Ring Road Ecosystem</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Key Business Districts &amp; Industrial Zones We Cover in North Delhi
+          Connected Markets Surrounding Wazirpur Industrial Area
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Linking stainless steel and CNC plants in Wazirpur Industrial Area with corporate offices in Netaji Subhash Place and manufacturing zones in Bawana and Narela.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          From corporate desks in Ashok Vihar and NSP to freight yards in Azadpur and OEM floors in Bawana, Wazirpur links North Delhi&rsquo;s entire metal supply chain.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {northCorridors.map((c) => (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {ringRoadNeighbors.map((n) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
+              <div class={`h-1 w-full bg-gradient-to-r ${n.grad} rounded-full mb-3.5`}></div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">{n.ref}</span>
+                <span class="text-[11px] font-semibold text-slate-500">Pin {n.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-2 leading-snug">{n.name}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{n.role}</p>
             </div>
-            <div class="mt-3.5 sm:mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 inline-flex items-center justify-between sm:justify-start gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700 group/link">
-                <span>{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <a href={n.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700">
+                <span>{n.link}</span>
+                <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
                 </svg>
               </a>
@@ -1087,99 +757,99 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- UNIQUE PIN-CODE SEARCH INTENT & AI OVERVIEW MATRIX -->
+  <section id="search-demand" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Pin 110052 Industrial Roster</div>
+        <div class="badge-dark mb-3">Pin 110052 Query Blueprint</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Wazirpur Rolling Mills, Fabricators &amp; B2B Firms Scaling With Organic Search
+          Wazirpur Steel Search Intent &amp; AI Overview Opportunities
         </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          From stainless steel coil processors in Block A to commercial machinery exporters near Ring Road, Wazirpur industrial leaders rely on our B2B search engineering.
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Five high-margin steel and fabrication searches showing exact aggregator blind spots and the structured content needed to earn generative citations.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-900/90">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950 text-white border-b border-slate-700">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-amber-300 w-[23%]">Search Term (110052)</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-rose-300 w-[30%] border-l border-slate-800">Current Aggregator Gap</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-emerald-300 w-[32%] border-l border-slate-800">AI Citation Angle</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-slate-300 w-[15%] border-l border-slate-800">Buyer Profile</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            {steelSearchDemand.map((row) => (
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-300 bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 rounded mb-1.5">PIN {row.code}</span>
+                  <div class="leading-snug">&ldquo;{row.term}&rdquo;</div>
+                </td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800 leading-relaxed">{row.weakness}</td>
+                <td class="py-4 px-5 text-emerald-100 border-l border-slate-800 leading-relaxed">{row.aiStrategy}</td>
+                <td class="py-4 px-5 text-slate-200 font-medium border-l border-slate-800">{row.audience}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {steelSearchDemand.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-3 min-w-0">
+            <div class="flex items-start justify-between gap-2 pb-2 border-b border-slate-700/80">
+              <div class="min-w-0">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-300 bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 rounded mb-1.5">PIN {row.code}</span>
+                <h3 class="font-display font-bold text-white text-sm leading-snug">&ldquo;{row.term}&rdquo;</h3>
+              </div>
+              <span class="text-[10.5px] font-semibold text-sky-200 bg-slate-800 px-2 py-1 rounded flex-shrink-0">{row.audience}</span>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-300 mb-1">Aggregator Gap</p>
+              <p class="text-xs text-slate-300 leading-relaxed">{row.weakness}</p>
+            </div>
+            <div class="rounded-xl bg-emerald-500/10 border border-emerald-500/30 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-300 mb-1">AI Citation Angle</p>
+              <p class="text-xs text-emerald-100 leading-relaxed">{row.aiStrategy}</p>
+            </div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (12 B2B & CORPORATE SECTORS)
-  ===================================================================== -->
+  <!-- 6 AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Twelve B2B &amp; Commercial Verticals</div>
+        <div class="badge-light mb-3">Six Steel Verticals</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Twelve Industrial &amp; Corporate Sectors We Rank in Wazirpur
+          Wazirpur Sectors Engineered for Higher-Margin RFQs
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          A cold rolling mill in Block A requires an entirely different technical keyword architecture than a CNC laser job shop in Block C or an industrial tax auditor. We engineer bespoke B2B funnels across twelve verticals.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Dedicated technical blueprints reflecting the true stainless-steel and fabrication footprint inside Pin 110052.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {industries.map((ind) => (
-          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
+        {steelVerticals.map((item) => (
+          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${item.top} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
             <div>
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
-                  <Fragment set:html={ind.icon} />
+                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${item.iconBox}`}>
+                  <Fragment set:html={item.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{item.badge}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Engineering Focus
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{item.name}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4">{item.tactic}</p>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Procurement Result
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Order Impact</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{item.outcome}</p>
             </div>
           </div>
         ))}
@@ -1187,155 +857,58 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Industrial Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          What Wazirpur Factory Directors Say About Our B2B SEO Sprints
-        </h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Audited RFQ growth, top three industrial map pack placements and AI vendor citations achieved by manufacturers across Wazirpur Industrial Area.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Wazirpur B2B Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-justify hyphens-auto [text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Factory Metrics
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (FOUR STAGES)
-  ===================================================================== -->
+  <!-- 4 CYCLES -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Sprint Industrial Plan</div>
+        <div class="badge-light mb-3">Delivery Cadence</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Our Systematic Four Stage B2B SEO Process for Wazirpur Plants
+          Four Technical Cycles From Mill Brochure to Search Authority
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          We audit legacy catalog bottlenecks, convert PDF datasheets into structured HTML specification hubs, lock in top three Google Map spots across Pin 110052, and earn vendor citations on ChatGPT and Perplexity.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Transparent shipping cadence backed by biweekly ranking, map, and enquiry reporting.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7">
-        {stages.map((s) => (
+        {sprintPlan.map((sp) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${sp.bar}`}>{sp.code}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{sp.num}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{sp.name}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{sp.detail}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION / PARTNERSHIP
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Direct OEM &amp; Wholesale Pipeline</div>
+          <div class="badge-dark mb-3.5 sm:mb-4">Defensible Brand Equity</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Scale Your Factory Order Book With the Best SEO Company in Wazirpur Delhi
+            Separate Your Wazirpur Mill From Low-Trust Resellers
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
             <p>
-              Capturing high volume OEM supply contracts and pan India distributorships from Pin 110052 requires more than trade fair stalls or shared directory leads. Procurement engineers and institutional buyers audit technical specifications on Google and AI engines before issuing RFQs to Wazirpur factories.
+              High-specification stainless orders stay sticky once purchase engineers trust your metallurgical documentation. Clean HTML grade sheets turn search visibility into an enduring commercial asset.
             </p>
             <p>
-              Partnering with NK Digital Tech as your <strong>SEO Company in Wazirpur Delhi</strong> equips your plant with industrial search architects and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> engineers who build fast HTML product catalogs, validate ISO schema and synchronize factory citations. Claim your free Wazirpur B2B audit today.
+              Work alongside our industrial SEO strategists and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">front-end engineers</a> to launch steel catalogs built to rank and convert.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/seo-wazirpur/organic-search-growth-wazirpur.webp"
-              alt="SEO Company in Wazirpur Delhi Consulting With Stainless Steel Plant Directors"
+              alt="Reviewing stainless steel organic growth strategy with Wazirpur directors"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1349,18 +922,16 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Wazirpur Industrial FAQ</div>
+        <div class="badge-light mb-3">Pin 110052 FAQ</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Common Questions About Industrial SEO Services in Wazirpur Delhi
+          Questions Steel &amp; CNC Owners Ask About SEO
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-justify hyphens-auto [text-align-last:left]">
-          Practical answers covering B2B retainer investments, technical catalog indexing, RFQ timelines and AI vendor discovery for Wazirpur manufacturers.
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Straightforward notes on alloy pages, budgets, update workflows, and asset ownership.
         </p>
       </div>
 
@@ -1369,12 +940,8 @@ const schemaFAQ = JSON.stringify({
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
             <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
               <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
-                </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">0{i + 1}</span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1382,7 +949,7 @@ const schemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-justify hyphens-auto [text-align-last:left]">
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">
               {f.a}
             </div>
           </details>
@@ -1391,68 +958,61 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
+  <!-- RELATED -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Wazirpur Growth Services</div>
+          <div class="badge-light mb-2">Wazirpur Digital Stack</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Digital Marketing, Web Design &amp; Industry SEO in Wazirpur
+            Related Services &amp; Industry Playbooks
           </h2>
         </div>
-        <a href="/best-seo-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Best SEO Company in North Delhi &rarr;</a>
+        <a href="/best-seo-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">North Delhi Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/digital-marketing-company-in-wazirpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing Company in Wazirpur, Delhi</span>
+        <a href="/digital-marketing-company-in-wazirpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Wazirpur Digital Marketing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/website-designing-company-in-wazirpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Wazirpur, Delhi</span>
+        <a href="/website-designing-company-in-wazirpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Wazirpur Website Designing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Manufacturing Businesses in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Factory &amp; Mill SEO Guide</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Professional-Services-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Professional Services Firms in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Hotels-Hospitality/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Commercial Kitchen &amp; Hotel SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for Real Estate Businesses in Delhi</span>
+        <a href="/best-seo-company-in-delhi/Interior-Design-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Architectural Fabrication SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-seo-company-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO for SaaS & Technology Companies in Delhi</span>
+        <a href="/best-seo-company-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Industrial ERP &amp; Tech SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: FINAL CTA / CONTACT
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
-        <div class="relative z-10 max-w-2xl mx-auto">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-amber-600 via-brand-700 to-slate-800 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15">
+        <div class="max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Schedule Your Free Wazirpur Industrial SEO Audit Today
+            Claim Your Free Wazirpur Steel Catalog Review
           </h2>
-
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Receive a detailed technical review of your product catalog indexation, mobile speed, Google Map Pack rank and AI visibility across Wazirpur Industrial Area Blocks A, B and C.
+            Share your website or current rate list to get a clear checklist covering grade-page gaps, speed bottlenecks, map accuracy, and AI citation opportunities.
           </p>
-
-          <a
-            href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
-          >
-            <span>Claim Free Wazirpur B2B Audit</span>
+          <a href="/contact-us/" class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-sm sm:text-base shadow-xl transition-all duration-300 active:scale-95">
+            <span>Schedule Wazirpur Audit</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1462,23 +1022,17 @@ const schemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
-  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)]">
     <div class="flex items-center gap-2.5">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap"
-      >
-        <span class="truncate">Free Wazirpur B2B Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12.5px] font-bold rounded-xl whitespace-nowrap">
+        <span class="truncate">Steel Catalog Audit</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-4 text-[12.5px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Pillars</span>
       </a>
     </div>
   </div>
@@ -1489,19 +1043,11 @@ const schemaFAQ = JSON.stringify({
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
       }
-      #locations,
-      #why-us,
-      #clients,
-      #industries,
-      #testimonials,
-      #process,
-      #faq {
+      #locations, #why-us, #search-demand, #industries, #process, #faq {
         content-visibility: auto;
         contain-intrinsic-size: auto 720px;
       }
-      a,
-      button,
-      summary {
+      a, button, summary {
         touch-action: manipulation;
         -webkit-tap-highlight-color: transparent;
       }

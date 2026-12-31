@@ -2,595 +2,384 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = 'Digital Marketing Company in Okhla | NK Digital Tech';
-const pageDescription = 'Digital Marketing Company in Okhla, Delhi offering SEO, Google Maps ranking, AI search optimization, content marketing and website design for daily leads.';
+const pageTitle = 'Industrial & B2B Digital Marketing in Okhla | NK Digital Tech';
+const pageDescription = 'Performance digital marketing for Okhla Phases 1–3 (110020): garment exporters, packaging & offset printers, SMT electronics OEMs and 3PL logistics via Google Ads, LinkedIn, Reels, WhatsApp & CRO.';
 const pageCanonical = 'https://www.nkdigitaltech.net/digital-marketing-company-in-okhla-delhi/';
 
-const clients = [
+const factoryStrip = [
+  'Okhla Phase 1, 2 & 3 (110020)',
+  'MOQ-Gated Export RFQ Campaigns',
+  'FMCG Packaging & Press Lead Ads',
+  'LinkedIn Overseas Buyer Outreach',
+  'WhatsApp Sample-Dispatch Sequences',
+  'Heavy-Truck Gate Map Pack Ads',
+  'Shift-Utilization Retargeting Loops',
+  'AI Factory Compliance Shortlisting',
+];
+
+const buyersMatrix = [
   {
-    "name": "Vanguard Garment Exporters",
-    "sector": "Woven & Knitted Apparel OEM Export Manufacturing",
-    "region": "Okhla Industrial Area Phase 2",
-    "logo": "/images/clients/vision.webp"
+    query: 'knitted apparel oem manufacturer sedex india',
+    buyer: 'European & UK Brand Sourcing Teams',
+    channels: 'International Google Search • LinkedIn Sourcing Titles • Video Factory Reels',
+    croAngle: 'Download-ready compliance sheet (SEDEX/GOTS) behind business email + MOQ slider blocks sub-500-piece boutique inquiries; ManufacturingBusiness schema surfaces AI answers.',
   },
   {
-    "name": "Okhla PrintCraft Technologies",
-    "sector": "Commercial UV Offset Printing & Luxury Packaging",
-    "region": "Okhla Industrial Area Phase 1",
-    "logo": "/images/clients/propertyways.webp"
+    query: 'mono carton rigid box printing bulk supplier delhi',
+    buyer: 'D2C Cosmetics, Pharma & FMCG Packaging Heads',
+    channels: 'Google Exact Search • Meta Carousel Lookbooks • YouTube Shorts Press Clips',
+    croAngle: 'GSM, foil-stamping and minimum-order estimator directly feeds WhatsApp sample-kit booking so idle offset press shifts fill ahead of festival peaks.',
   },
   {
-    "name": "Delta Electronics Assembly",
-    "sector": "SMT PCB Assembly & Consumer Electronics Contract Manufacturing",
-    "region": "Okhla Phase 3 Commercial Belt",
-    "logo": "/images/clients/aangan.webp"
+    query: 'smt pcb assembly contract manufacturing ncr',
+    buyer: 'IoT Hardware Startups & EV Component Engineers',
+    channels: 'LinkedIn Job-Title ABM • Google Search Ads • Remarketing Spec PDFs',
+    croAngle: 'NDA-protected Gerber-file upload page with pick-and-place throughput table converts engineering evaluations into pilot-batch RFQs.',
   },
   {
-    "name": "Matrix Logistics Park Okhla",
-    "sector": "Urban Infill Warehousing & Last-Mile Distribution",
-    "region": "NSIC Industrial Area Corridor",
-    "logo": "/images/clients/creative-academy.webp"
+    query: 'urban infill warehouse dark store lease okhla',
+    buyer: '3PL Logistics Directors & Quick-Commerce Ops',
+    channels: 'Google Local + Call Ads • Promoted Gate Maps Pins • Display Retargeting',
+    croAngle: 'Clear-height, dock-count and Mathura Road container-turn radius card cuts unqualified site visits and books serious walkthroughs.',
   },
   {
-    "name": "Okhla Studio Architecture",
-    "sector": "Commercial Workplace Interior Design & Turnkey Fitouts",
-    "region": "Maa Anandmayee Marg Okhla",
-    "logo": "/images/clients/vp-infra.webp"
-  }
+    query: 'corrugated shipping box wholesale manufacturer 110020',
+    buyer: 'E-Commerce Fulfillment & Export Packers',
+    channels: 'Google Call-Only Weekday Ads • WhatsApp Broadcast Re-Orders • Meta Lead Forms',
+    croAngle: 'Re-order calculator tuned to monthly carton tonnage triggers automated 30-day WhatsApp replenishment nudges.',
+  },
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Apparel Export & Industrial SEO",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Search Engine Optimisation (SEO)",
-    "body": "We position Okhla garment manufacturers, commercial printers and electronics assembly plants at rank one on Google when international fashion brands, FMCG corporate packaging teams and OEM sourcing heads search for verified production partners.",
-    "impact": "High-tonnage export contracts, institutional printing retainers and recurring OEM production runs.",
-    "cta": "Best SEO Company in Okhla",
-    "href": "/seo-company-in-okhla-delhi/"
+    num: '01',
+    category: 'RFQ Paid Search',
+    badgeColor: 'text-sky-700 bg-sky-100/80',
+    iconStyle: 'bg-sky-50 border-sky-200 text-sky-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>`,
+    title: 'Domestic & Export Google RFQ Campaigns',
+    body: 'Geo-split ad budgets run separately for Indian FMCG clusters and overseas apparel/packaging hubs—blocking single-piece print shoppers, retail shoppers and job seekers via MOQ keyword filters.',
+    impact: 'Replaces broker commissions with direct commercial briefs from vetted purchasing teams.',
+    cta: 'Review Industrial Ad Plan',
+    href: '/contact-us/',
   },
   {
-    "num": "02",
-    "category": "AI Industrial Sourcing Citations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "AI Overview & Perplexity Visibility",
-    "body": "When corporate supply chain heads query Gemini or ChatGPT for ethical garment factories, certified offset printers or SMT electronics assemblers in South Delhi, our structured industrial schema ensures your plant is cited as the benchmark facility.",
-    "impact": "Authoritative AI recommendations capturing lucrative corporate vendor onboarding selections.",
-    "cta": "Dominate AI Industrial Search",
-    "href": "/seo-company-in-okhla-delhi/"
+    num: '02',
+    category: 'Trade-Floor Video',
+    badgeColor: 'text-violet-700 bg-violet-100/80',
+    iconStyle: 'bg-violet-50 border-violet-200 text-violet-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z"/></svg>`,
+    title: 'Instagram Reels & LinkedIn Factory Tours',
+    body: 'Short 20-second floor clips showing high-speed UV offset runs, garment stitching QA checks and automated SMT inspection lines run to buying managers on Meta and LinkedIn Sponsored Video.',
+    impact: 'Proves real plant scale immediately—shortening audit hesitation before a buyer ever boards a flight.',
+    cta: 'Plan Factory Video Ads',
+    href: '/contact-us/',
   },
   {
-    "num": "03",
-    "category": "Okhla Industrial Map Pack Dominance",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-600 bg-emerald-100/80",
-    "title": "Google Business Profile & Factory Maps",
-    "body": "We dominate Google Maps across Okhla Industrial Area Phases 1, 2 and 3, guiding heavy container trailers, international buyer audit teams and corporate clients directly to your plant gate with verified GPS data.",
-    "impact": "Flawless heavy transport arrival, direct buyer walk-ins and prominent corporate brand presence.",
-    "cta": "Dominate Okhla Map Pack",
-    "href": "/contact-us/"
+    num: '03',
+    category: 'Sample & Reorder Loops',
+    badgeColor: 'text-emerald-700 bg-emerald-100/80',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>`,
+    title: 'WhatsApp Sample Dispatch & Catalog Drips',
+    body: 'Physical swatches close manufacturing orders. Automated WhatsApp flows confirm courier AWB tracking, share lab test reports and schedule commercial follow-up calls right after swatch delivery.',
+    impact: 'Converts dormant sample requests into confirmed seasonal and monthly production runs.',
+    cta: 'Automate Sample Follow-Up',
+    href: '/contact-us/',
   },
   {
-    "num": "04",
-    "category": "Industrial Spec & Catalog Portals",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-rose-50 border-rose-200 text-rose-600",
-    "impactStyle": "bg-rose-50/80 border-rose-200/80 text-slate-800",
-    "badgeColor": "text-rose-600 bg-rose-100/80",
-    "title": "High-Speed B2B Industrial Portals",
-    "body": "We create ultra-fast static web portals equipped with factory capability checklists, ethical compliance audit reports and interactive quotation desks for commercial buyers.",
-    "impact": "Over 4.9x increase in corporate quote requests compared to slow, outdated websites.",
-    "cta": "Explore Industrial Web Design",
-    "href": "/contact-us/"
+    num: '04',
+    category: 'Dock & Gate Maps',
+    badgeColor: 'text-amber-700 bg-amber-100/80',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>`,
+    title: 'Local Maps Ads for Industrial Phase Routing',
+    body: 'Promoted map listings guide audit delegates, logistics brokers and pickup fleets cleanly into Okhla Phase 1, Phase 2 or Phase 3 gates off arterial roads without getting trapped in inner market congestion.',
+    impact: 'Boosts urgent pickup enquiries while protecting dispatch windows and buyer punctuality.',
+    cta: 'Set Up Gate Map Ads',
+    href: '/contact-us/',
   },
   {
-    "num": "05",
-    "category": "Export Compliance & Authority PR",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-600 bg-amber-100/80",
-    "title": "Industrial Authority & Compliance PR",
-    "body": "We highlight your SEDEX, BSCI, GOTS and ISO certifications through high-authority digital publications, establishing unmatched institutional trust for global fashion and corporate procurement tenders.",
-    "impact": "Authoritative backlink profile and top tier corporate credibility for global contracts.",
-    "cta": "Build Industrial Authority",
-    "href": "/contact-us/"
+    num: '05',
+    category: 'RFQ Desk CRO',
+    badgeColor: 'text-rose-700 bg-rose-100/80',
+    iconStyle: 'bg-rose-50 border-rose-200 text-rose-600',
+    impactStyle: 'bg-rose-50/80 border-rose-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>`,
+    title: 'MOQ Landing Pages & Conversion Experiments',
+    body: 'Dedicated RFQ desks ask for material grade, monthly batch volume, finish specs and target FOB/EXW dates. Split testing form steps and certification placement lifts completed commercial quotes.',
+    impact: 'Hands estimators ready-to-price specs instead of vague “please share catalogue” emails.',
+    cta: 'Explore Industrial Web Design',
+    href: '/website-designing-company-in-okhla-delhi/',
   },
   {
-    "num": "06",
-    "category": "High-Intent Corporate Sourcing Funnels",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-600 bg-indigo-100/80",
-    "title": "Performance Marketing for OEM Contracts",
-    "body": "Precision Google Ads and LinkedIn B2B campaigns directed at fashion brand sourcing managers, FMCG packaging directors and corporate procurement heads across Delhi NCR and international markets.",
-    "impact": "Consistent pipeline of verified factory RFQs at optimal acquisition costs.",
-    "cta": "Scale OEM Procurement Inquiries",
-    "href": "/contact-us/"
-  }
-];
-
-const comparison = [
-  {
-    "metric": "Industrial Sourcing Focus",
-    "typical": "Chasing consumer search terms that generate phone calls for single custom t-shirt printing.",
-    "nk": "Ranking for 50,000-piece apparel production runs, luxury mono-carton printing and electronics contract manufacturing. - Attracts institutional fashion brands, FMCG packaging buyers and electronics OEMs."
-  },
-  {
-    "metric": "AI Sourcing Visibility",
-    "typical": "Zero structured data, leaving manufacturing plants completely invisible to AI procurement systems.",
-    "nk": "Nested ManufacturingBusiness schema specifying ethical accreditations, machine lines and monthly output. - Secures primary vendor recommendation across AI search platforms."
-  },
-  {
-    "metric": "Okhla Phase Navigation Precision",
-    "typical": "Inaccurate map pins causing heavy container trucks to get stuck in crowded Phase 1 market lanes.",
-    "nk": "Pinpoint GPS directions guiding heavy logistics trailers directly to loading docks via main arterial roads. - Eliminates demurrage costs and ensures smooth logistical operations."
-  },
-  {
-    "metric": "Speed & Mobile Usability",
-    "typical": "heavy readymade templates taking 8 seconds to load on mobile connections in industrial areas.",
-    "nk": "Astro-powered static architecture delivering instant page renders in under 550ms worldwide. - Global sourcing managers review compliance data and factory photos instantly."
-  },
-  {
-    "metric": "Industrial RFQ Qualification",
-    "typical": "Generic contact forms that fail to capture order volume, fabric specs, paper GSM or delivery timelines.",
-    "nk": "Interactive B2B inquiry desks capturing exact material specifications, batch quantities and target FOB/CIF terms. - Pre-qualified industrial inquiries ready for immediate commercial quotation."
-  },
-  {
-    "metric": "Asset Ownership & Code Freedom",
-    "typical": "Agencies retaining domain rights and locking code to force monthly retainer renewals.",
-    "nk": "100% full ownership of source code, domains, analytics and buyer databases transferred to you. - Total corporate freedom and data security."
-  }
-];
-
-const southCorridors = [
-  {
-    "hub": "Area 01",
-    "area": "Nehru Place",
-    "focus": "Digital Marketing Company in Nehru Place",
-    "pincode": "Pin 110019",
-    "desc": "Across Nehru Place corporate towers and IT hardware exchanges, we help SaaS companies, enterprise IT distributors, Chartered Accountants and B2B consultancies win page one rankings and ChatGPT citations.",
-    "cta": "Explore Nehru Place Digital Marketing",
-    "href": "/digital-marketing-company-in-nehru-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
-  },
-  {
-    "hub": "Area 02",
-    "area": "Okhla Industrial Estate",
-    "focus": "Digital Marketing Company in Okhla",
-    "pincode": "Pin 110020",
-    "desc": "Spanning Okhla Phases I, II and III, we architect B2B product catalogues, technical SEO and AI procurement visibility for garment exporters, SaaS studios, printing presses, packaging units and luxury auto showrooms.",
-    "cta": "Explore Okhla Digital Marketing",
-    "href": "/digital-marketing-company-in-okhla-delhi/",
-    "accent": "from-accent-500 to-violet-400"
-  },
-  {
-    "hub": "Area 03",
-    "area": "Saket",
-    "focus": "Digital Marketing Company in Saket",
-    "pincode": "Pin 110017",
-    "desc": "Around Saket District Centre, Press Enclave Road and MGF Metropolitan, we build high converting search, map pack and AI citation funnels for corporate offices, law chambers, B2B consultancies and retail flagships.",
-    "cta": "Explore Saket Digital Marketing",
-    "href": "/digital-marketing-company-in-saket-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
-  },
-  {
-    "hub": "Area 04",
-    "area": "Greater Kailash (GK 1 & 2)",
-    "focus": "Digital Marketing Company in Greater Kailash",
-    "pincode": "Pin 110048",
-    "desc": "Across M Block and N Block markets, Pamposh Enclave and Masjid Moth, we position turnkey interior studios, CA chambers, luxury couture designers, wealth advisors and fine dining venues in the top three Map Pack.",
-    "cta": "Explore Greater Kailash Digital Marketing",
-    "href": "/digital-marketing-company-in-greater-kailash-delhi/",
-    "accent": "from-emerald-500 to-green-400"
-  },
-  {
-    "hub": "Area 05",
-    "area": "Hauz Khas",
-    "focus": "Digital Marketing Company in Hauz Khas",
-    "pincode": "Pin 110016",
-    "desc": "Along Aurobindo Marg, SDA Market and Hauz Khas Enclave, we help IIT JEE and GATE coaching academies, design studios, IT consultancies and hospitality brands capture daily organic calls and AI recommendations.",
-    "cta": "Explore Hauz Khas Digital Marketing",
-    "href": "/digital-marketing-company-in-hauz-khas-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
-  },
-  {
-    "hub": "Area 06",
-    "area": "Defence Colony",
-    "focus": "Digital Marketing Company in Defence Colony",
-    "pincode": "Pin 110024",
-    "desc": "For Senior Advocates, arbitration chambers, wealth advisory practices, luxury builder floor developers and fine dining venues in Defence Colony, we architect authoritative websites and entity verified SEO.",
-    "cta": "Explore Defence Colony Digital Marketing",
-    "href": "/digital-marketing-company-in-defence-colony-delhi/",
-    "accent": "from-violet-500 to-purple-400"
-  },
-  {
-    "hub": "Area 07",
-    "area": "Lajpat Nagar",
-    "focus": "Digital Marketing Company in Lajpat Nagar",
-    "pincode": "Pin 110024",
-    "desc": "Covering Central Market, Ring Road Phases I to IV and Amar Colony furniture/apparel lanes, we drive showroom walk ins and pan India D2C orders for bridal couture brands, jewellers, interior stores and B2B traders.",
-    "cta": "Explore Lajpat Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-lajpat-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Vasant Vihar",
-    "focus": "Digital Marketing Company in Vasant Vihar",
-    "pincode": "Pin 110057",
-    "desc": "Around Basant Lok Priory Market and diplomatic residential enclaves, we build discreet, high trust digital authority for embassy facing consultancies, luxury realtors, wealth advisory firms and bespoke architects.",
-    "cta": "Explore Vasant Vihar Digital Marketing",
-    "href": "/digital-marketing-company-in-vasant-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Jasola District Centre",
-    "focus": "Digital Marketing Company in Jasola",
-    "pincode": "Pin 110025",
-    "desc": "Across DLF Towers A & B, Baani Corporate One and Splendor Forum, we help multinational offices, EPC contractors, logistics firms, CA practices and commercial realtors capture B2B corporate enquiries.",
-    "cta": "Explore Jasola Digital Marketing",
-    "href": "/digital-marketing-company-in-jasola-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Malviya Nagar",
-    "focus": "Digital Marketing Company in Malviya Nagar",
-    "pincode": "Pin 110017",
-    "desc": "Serving Shivalik Road, Geetanjali Enclave and Sarvapriya Vihar, we deliver top three Google Map Pack rankings and fast inquiry portals for corporate consultancies, coaching centres, design studios and boutique retailers.",
-    "cta": "Explore Malviya Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-malviya-nagar-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Green Park",
-    "focus": "Digital Marketing Company in Green Park",
-    "pincode": "Pin 110016",
-    "desc": "Around Green Park Main Market, Yusuf Sarai and Gulmohar Park, we build B2B consulting SEO, architect portfolio sites and professional advisory funnels that generate daily phone consultations.",
-    "cta": "Explore Green Park Digital Marketing",
-    "href": "/digital-marketing-company-in-green-park-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Chhatarpur & MG Road",
-    "focus": "Digital Marketing Company in Chhatarpur",
-    "pincode": "Pin 110074",
-    "desc": "Along MG Road Design Mile, 100 Feet Road and Chhatarpur Farms, we build visual lookbooks, commission free wedding venue pages and luxury real estate funnels for marble galleries, interior flagships and resorts.",
-    "cta": "Explore Chhatarpur Digital Marketing",
-    "href": "/digital-marketing-company-in-chhatarpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
-];
-
-const siblingZonalHubs = [
-  {
-    zone: 'South Delhi Parent Hub',
-    title: 'Digital Marketing Company in South Delhi',
-    corridors: 'Nehru Place, Okhla, Saket, Greater Kailash, Hauz Khas & Vasant Vihar',
-    href: '/digital-marketing-company-in-south-delhi/',
-  },
-  {
-    zone: 'West Delhi Hub',
-    title: 'Digital Marketing Company in West Delhi',
-    corridors: 'Rajouri Garden, Janakpuri, Dwarka, Kirti Nagar, Punjabi Bagh & Mayapuri',
-    href: '/digital-marketing-company-in-west-delhi/',
-  },
-  {
-    zone: 'North Delhi Hub',
-    title: 'Digital Marketing Company in North Delhi',
-    corridors: 'Netaji Subhash Place, Pitampura, Rohini, Model Town, Mukherjee Nagar & Wazirpur',
-    href: '/digital-marketing-company-in-north-delhi/',
+    num: '06',
+    category: 'AI Supplier Trust',
+    badgeColor: 'text-indigo-700 bg-indigo-100/80',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>`,
+    title: 'AI Discovery & Compliance Entity Signals',
+    body: 'Global procurement analysts increasingly ask Perplexity and Gemini to shortlist compliant Indian factories. We pair certification PR, trade-press mentions and structured output specs alongside paid retargeting.',
+    impact: 'Earns shortlist inclusion early when multi-crore vendor evaluations start inside AI chats.',
+    cta: 'See Okhla SEO Stack',
+    href: '/seo-company-in-okhla-delhi/',
   },
 ];
 
-const industries = [
+const roiMatrix = [
   {
-    "sector": "Garments & Fashion OEM",
-    "title": "Apparel Export Houses & Garment OEM Manufacturing",
-    "focus": "Garment exporters face margin erosion from middle buying agents and unpredictable seasonal order books. Targeted global B2B SEO ranking for ethical garment manufacturing, knitted apparel OEM and GOTS organic cotton exports.",
-    "outcome": "Closed direct container apparel supply contracts with European fashion retail chains. (Rs 24 Cr Orders)",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    factor: 'Order-Size Qualification',
+    oldModel: 'Generic ads attract walk-in callers requesting 20 printed boxes or custom single garments.',
+    nkModel: 'MOQ gating and batch-tier keywords pull container exporters, FMCG runs and OEM pilot orders.',
   },
   {
-    "sector": "Printing & Packaging",
-    "title": "Commercial UV Offset Printing & Mono-Carton Packaging",
-    "focus": "Offset printing presses face idle machine shifts and intense local price wars on standard commercial jobs. B2B search campaigns targeting pharmaceutical packaging, luxury cosmetics mono-cartons and rigid gift boxes.",
-    "outcome": "Secured long-term packaging supply retainers with leading personal care and FMCG brands. (92% Press Capacity)",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    factor: 'Export vs. Domestic Splits',
+    oldModel: 'Single shared budget lets low-value domestic clicks drain international export spend.',
+    nkModel: 'Separate time-zone bidding and landing specs target UK/EU apparel buyers independently.',
   },
   {
-    "sector": "Electronics & SMT",
-    "title": "SMT Electronics Assembly & Contract Manufacturing",
-    "focus": "Electronics assemblers struggle to reach IoT startups and automotive Tier-2 component makers. Technical SEO highlighting automated high-speed SMT pick-and-place lines, AOI testing and RoHS compliance.",
-    "outcome": "Contracted continuous PCB assembly runs for smart meter and EV charging equipment builders. (4.2x Board Runs)",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    factor: 'Trust Proof Format',
+    oldModel: 'Text-only brochure claims that fail buyer factory-verification checks.',
+    nkModel: '20-second floor Reels, ISO/SEDEX badges and live machine specs shown inside retargeting.',
   },
   {
-    "sector": "Commercial Architecture",
-    "title": "Workplace Architecture & Commercial Interior Fitouts",
-    "focus": "Architectural studios struggle to reach corporate facility heads before commercial leasing leases are finalized. Corporate interior SEO targeting turnkey office fitouts, acoustic ceiling installations and ergonomic workplace design.",
-    "outcome": "Executed headquarters fitouts for multinational corporations in Saket and Gurugram. (180,000 Sq Ft Built)",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    factor: 'Swatch-to-PO Conversion',
+    oldModel: 'Samples shipped with zero follow-up sequence while buyers forget who sent them.',
+    nkModel: 'WhatsApp AWB notifications and timed pricing nudges recover undecided sample kits.',
   },
   {
-    "sector": "Logistics & Warehousing",
-    "title": "Urban Infill Warehousing & Last-Mile Logistics Parks",
-    "focus": "Warehouse owners face prolonged vacancy periods for industrial floors in central South Delhi. Targeted B2B real estate funnels reaching quick-commerce dark store operators and e-commerce 3PL logistics heads.",
-    "outcome": "Leased multi-story industrial warehouse floors to leading national quick-commerce platforms. (98% Occupancy)",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>"
+    factor: 'Logistics Access Accuracy',
+    oldModel: 'Poor map pins send container drivers into congested local lanes.',
+    nkModel: 'Promoted arterial-road pins save demurrage time for audits and dispatch trucks.',
   },
   {
-    "sector": "Automotive Services",
-    "title": "Automotive Authorized Service & Bodyshop Hubs",
-    "focus": "Specialized bodyshops face competition from unorganized roadside garages for luxury car repairs. Hyper-local South Delhi search campaigns for luxury German car collision repair, paintless dent removal and insurance cashless claims.",
-    "outcome": "Captured steady inflow of Mercedes, BMW and Audi repair mandates from South Delhi residents. (+110% Luxury Inflow)",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    factor: 'Pipeline Ownership',
+    oldModel: 'Third-party trade portals sell identical buyer inquiries to ten competing sheds.',
+    nkModel: 'Exclusive first-party RFQ database, pixels and ad history remain strictly yours.',
   },
-  {
-    "sector": "Precision Tooling",
-    "title": "Industrial CNC Machining & Precision Tooling",
-    "focus": "Toolrooms struggle to demonstrate tight tolerance CNC milling capabilities to enterprise buyers. Technical capability marketing with downloadable CAD case studies and video demonstrations of 5-axis CNC machining.",
-    "outcome": "Onboarded defense and aerospace component makers seeking high-precision machining. (22 Tooling Mandates)",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  },
-  {
-    "sector": "Rigid Boxes",
-    "title": "Rigid Box & Luxury E-Commerce Packaging",
-    "focus": "Box makers face margin squeeze on standard corrugated boxes from low-cost industrial clusters. Targeting magnetic closure rigid boxes, luxury perfume packaging and premium influencer gift sets.",
-    "outcome": "Supplied bespoke rigid packaging to luxury beauty and confectionery brands across NCR. (+70% Margin Lift)",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
-  },
-  {
-    "sector": "Digital Product Design",
-    "title": "B2B Creative Tech Studios & Digital Product Agencies",
-    "focus": "Design agencies face commoditization from overseas freelance platforms. High-authority positioning focusing on enterprise UX design, fintech application architecture and design systems.",
-    "outcome": "Won multi-quarter product design retainers for funded SaaS and fintech corporations. (Rs 4.2 Cr Retainers)",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
-  },
-  {
-    "sector": "Cleanroom Technology",
-    "title": "Industrial Air Filtration & Cleanroom Systems",
-    "focus": "HVAC contractors struggle to reach pharmaceutical and electronics cleanroom project managers. B2B search campaigns targeting HEPA filtration, cleanroom Class 10,000 modular panels and validation audits.",
-    "outcome": "Equipped certified cleanroom facilities for medical device manufacturers in Okhla. (14 Cleanroom Installs)",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  },
-  {
-    "sector": "Industrial Solar EPC",
-    "title": "Commercial Solar EPC for Industrial Rooftops",
-    "focus": "Solar installers struggle to convince industrial factory owners facing high industrial electricity tariffs. B2B lead funnels demonstrating solar ROI, captive power savings and accelerated depreciation for factory owners.",
-    "outcome": "Closed major rooftop solar installations across Okhla Industrial Area Phase 1 and 2. (16 MW Pipeline)",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
-  },
-  {
-    "sector": "Industrial Chemicals",
-    "title": "Specialty Industrial Adhesives & Chemical Coatings",
-    "focus": "Formulators struggle to establish technical trust against legacy multinational chemical brands. Technical comparison hubs detailing peel strength, curing cycles and cost-saving industrial formulations.",
-    "outcome": "Replaced expensive imported bonding adhesives in printing and packaging assembly lines. (36 Factory Accounts)",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  }
 ];
 
-const testimonials = [
+const tradeBelts = [
   {
-    "name": "Ashish Vohra",
-    "title": "Managing Partner",
-    "company": "Vanguard Garment Exporters, Okhla Phase 2",
-    "sector": "Apparel Export Manufacturing",
-    "logo": "/images/clients/vision.webp",
-    "metrics": [
-      "Rs 24 Cr Direct Export Contracts",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "As an apparel export house in Okhla Phase 2, our entire business was dependent on third-party buying agents who took substantial commission cuts. NK Digital Tech built our international compliance portal and optimized our search visibility. We closed direct container manufacturing contracts with two European fashion labels without intermediaries."
+    zone: 'Manufacturing Hub',
+    title: 'Okhla Phases 1, 2 & 3',
+    pin: '110020',
+    brief: 'Primary plant-floor demand capture across garment exports, printing presses, SMT lines and NSIC warehousing.',
+    href: '/digital-marketing-company-in-okhla-delhi/',
+    linkText: 'Okhla DM Overview',
+    bar: 'from-sky-500 to-cyan-400',
   },
   {
-    "name": "Sanjeev Mehra",
-    "title": "Director of Operations",
-    "company": "Okhla PrintCraft Technologies, Okhla Phase 1",
-    "sector": "Commercial Offset & Packaging",
-    "logo": "/images/clients/propertyways.webp",
-    "metrics": [
-      "92% Press Capacity (+35% Lift)",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "Our commercial UV offset printing press had substantial idle capacity mid-week. NK Digital Tech executed a targeted B2B search campaign focused on luxury mono-carton packaging. Within four months, our presses were running at 92% capacity with long-term FMCG and pharmaceutical packaging retainers."
+    zone: 'Tech Cross-Sell',
+    title: 'Nehru Place IT Belt',
+    pin: '110019',
+    brief: 'Reaching electronics distributors, systems firms and hardware resellers adjacent along Outer Ring Road.',
+    href: '/digital-marketing-company-in-nehru-place-delhi/',
+    linkText: 'Nehru Place DM Hub',
+    bar: 'from-violet-500 to-indigo-400',
   },
   {
-    "name": "Praveen Khandelwal",
-    "title": "Technical Director",
-    "company": "Delta Electronics Assembly, Okhla Phase 3",
-    "sector": "Electronics Contract Manufacturing",
-    "logo": "/images/clients/aangan.webp",
-    "metrics": [
-      "4.2x Growth in Monthly PCB Assembly Runs",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "We operate an SMT electronics assembly plant in Okhla Phase 3. NK Digital Tech built our technical spec portal and launched precision search campaigns targeting IoT and smart meter builders. We onboarded three prominent IoT hardware companies for continuous contract manufacturing."
-  }
+    zone: 'Corporate HQ Corridor',
+    title: 'Jasola District Centre',
+    pin: '110025',
+    brief: 'ABM LinkedIn targeting directed at procurement officers, pharma heads and regional offices leasing floors nearby.',
+    href: '/digital-marketing-company-in-jasola-delhi/',
+    linkText: 'Jasola DM Hub',
+    bar: 'from-emerald-500 to-teal-400',
+  },
+  {
+    zone: 'Retail & Apparel',
+    title: 'Lajpat Nagar Central',
+    pin: '110024',
+    brief: 'Rigid-box packaging, branded tags and wholesale apparel buyers scaling brick-and-mortar retail networks.',
+    href: '/digital-marketing-company-in-lajpat-nagar-delhi/',
+    linkText: 'Lajpat Nagar DM Hub',
+    bar: 'from-amber-500 to-orange-400',
+  },
+  {
+    zone: 'D2C Studios',
+    title: 'Saket Commercial Belt',
+    pin: '110017',
+    brief: 'High-margin personal-care, wellness and boutique consumer labels seeking local luxury carton partners.',
+    href: '/digital-marketing-company-in-saket-delhi/',
+    linkText: 'Saket DM Hub',
+    bar: 'from-rose-500 to-pink-400',
+  },
+  {
+    zone: 'Design & Decor Trade',
+    title: 'Chhatarpur & MG Road',
+    pin: '110074',
+    brief: 'B2B print catalogs, sample-box packaging and commercial fit-out logistics supplying flagship showrooms.',
+    href: '/digital-marketing-company-in-chhatarpur-delhi/',
+    linkText: 'Chhatarpur DM Hub',
+    bar: 'from-fuchsia-500 to-rose-400',
+  },
 ];
 
-const stages = [
+const sectors = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Facility Capability Audit & Industrial Mapping",
-    "body": "In-depth assessment of plant machinery specs, ethical compliance certifications, production throughput and competitor search dynamics across Okhla Industrial Area.",
-    "duration": "Week 1 to 2",
-    "deliverable": "Industrial Keyword Intelligence Matrix • Okhla Phase Competitor Audit • Compliance Credibility Blueprint",
-    "accent": "from-brand-500 to-sky-600"
+    tag: 'Garment Exports',
+    title: 'Woven, Knitwear & Apparel OEM Export Houses',
+    plan: 'Country-segmented Google Search plus LinkedIn outreach to sourcing directors highlighting SEDEX, BSCI and GOTS credentials with Reels showing cutting/QC floors.',
+    result: 'Direct brand-to-factory container orders bypassing high-commission buying houses.',
+    border: 'border-t-sky-500',
+    iconBox: 'bg-sky-50 text-sky-600 border-sky-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>`,
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Sub-Second Portal & B2B Industrial Schema Architecture",
-    "body": "Developing an ultra-fast static website featuring downloadable laboratory test sheets, compliance audit reports and nested industrial manufacturing JSON-LD schema.",
-    "duration": "Week 3 to 4",
-    "deliverable": "Sub-Second Static Factory Portal • B2B Manufacturing Schema • Heavy Logistics GPS Mapping",
-    "accent": "from-violet-500 to-purple-600"
+    tag: 'Printing & Mono-Cartons',
+    title: 'UV Offset Printers & Rigid Luxury Packaging Units',
+    plan: 'High-intent ads for pharma cartons, cosmetic rigid boxes and festive gifting sleeves, paired with GSM-calculator landers and WhatsApp swatch-kit dispatches.',
+    result: 'Evens out mid-week press load with recurring FMCG and D2C replenishment orders.',
+    border: 'border-t-violet-500',
+    iconBox: 'bg-violet-50 text-violet-600 border-violet-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>`,
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "B2B Search Dominance & Corporate Buyer Acquisition",
-    "body": "Launching targeted Google search campaigns, optimizing Okhla Map Pack visibility and initiating high-precision B2B outreach to corporate sourcing directors.",
-    "duration": "Week 5 to 8",
-    "deliverable": "Top 3 Map Pack Placements • Corporate Procurement Funnels • Technical Whitepaper Publishing",
-    "accent": "from-emerald-500 to-teal-600"
+    tag: 'Electronics & OEMs',
+    title: 'SMT PCB Assembly & Contract Hardware Plants',
+    plan: 'Account-based LinkedIn ads hitting hardware founders, embedded leads and smart-meter teams alongside NDA Gerber-file upload pages on Google Search.',
+    result: 'Captures recurring PCB batch runs and turnkey box-build manufacturing agreements.',
+    border: 'border-t-emerald-500',
+    iconBox: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>`,
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "RFQ Optimization & Capacity Scaling",
-    "body": "Refining technical quotation request forms, integrating instant CRM notifications for commercial desks and scaling high-margin production lines.",
-    "duration": "Week 9 to 12",
-    "deliverable": "Closed-Loop RFQ Tracking • Machine Capacity Dashboards • Long-Term Supply Retainers",
-    "accent": "from-amber-500 to-orange-600"
-  }
+    tag: '3PL & Warehousing',
+    title: 'Urban Infill Logistics Parks & Cold-Chain Hubs',
+    plan: 'Local Maps promoted pins, weekday call extensions and dock-spec landing cards targeting quick-commerce dark-store planners and regional distributors.',
+    result: 'Shortens vacant shed turnaround with multi-year corporate warehousing leases.',
+    border: 'border-t-amber-500',
+    iconBox: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>`,
+  },
+  {
+    tag: 'CNC & Precision Tooling',
+    title: 'Machining Workshops & Industrial Sheet-Metal Units',
+    plan: 'Engineering-focused search ads with CAD tolerance sheets, machine-list videos on YouTube/Meta and LinkedIn outreach to Tier-2 auto buyers.',
+    result: 'Replaces price-squeezed job work with repeat defence, EV and medical tooling contracts.',
+    border: 'border-t-rose-500',
+    iconBox: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>`,
+  },
+  {
+    tag: 'Industrial Solar & HVAC',
+    title: 'Rooftop Solar EPC & Cleanroom Filtration Contractors',
+    plan: 'Payback-calculator lead magnets on LinkedIn and Search tailored to factory owners battling peak industrial power tariffs and audit norms.',
+    result: 'Delivers site-assessment requests from multi-floor industrial estates across South Delhi.',
+    border: 'border-t-indigo-500',
+    iconBox: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>`,
+  },
+];
+
+const sprintPlan = [
+  {
+    label: 'Sprint 01',
+    idx: '01',
+    title: 'Capacity Audit, MOQ Walls & Geo Splits',
+    text: 'Week 1–2 reviews spare shift capacity, sets minimum batch thresholds, separates overseas vs. domestic search accounts and installs call/WhatsApp attribution.',
+    grad: 'from-sky-500 to-cyan-600',
+  },
+  {
+    label: 'Sprint 02',
+    idx: '02',
+    title: 'Floor Reels Shoot & Spec-Ready RFQ Pages',
+    text: 'Week 3–4 produces authentic machine-line video creatives, publishes GSM/tolerance/MOQ landing desks and fixes arterial gate pins on Google Maps.',
+    grad: 'from-violet-500 to-indigo-600',
+  },
+  {
+    label: 'Sprint 03',
+    idx: '03',
+    title: 'Global Search, LinkedIn ABM & Sample Flows',
+    text: 'Week 5–8 turns on intent-split ads, reaches named FMCG and fashion sourcing managers on LinkedIn and launches WhatsApp swatch-dispatch drips.',
+    grad: 'from-emerald-500 to-teal-600',
+  },
+  {
+    label: 'Sprint 04',
+    idx: '04',
+    title: 'Margin Tuning & AI Compliance Authority',
+    text: 'Week 9–12 reallocates spend into the highest-margin lines, tests RFQ form friction and pushes verified trade mentions to reinforce AI shortlist visibility.',
+    grad: 'from-amber-500 to-orange-600',
+  },
 ];
 
 const faqs = [
   {
-    "q": "How does digital marketing help an apparel export house in Okhla?",
-    "a": "We optimize your website for high-intent international search queries such as \"ethical garment manufacturer India\" and \"knitted apparel OEM exporter Delhi\". By displaying SEDEX, BSCI and GOTS accreditations alongside factory floor photos, we connect you directly with overseas fashion procurement directors."
+    q: 'Can paid ads reach overseas garment buyers without blowing budget in Okhla?',
+    a: 'Yes. We isolate international campaigns by country, business-hour time zone and exact export terms (FOB, SEDEX, GOTS, knitted OEM), keeping low-volume local tailors and student designers completely blocked.',
   },
   {
-    "q": "Can digital marketing help our printing press fill idle machine capacity?",
-    "a": "Yes. By targeting search queries used specifically by FMCG, pharmaceutical and cosmetic packaging managers, our campaigns generate high-volume mono-carton and luxury rigid box printing inquiries, keeping your offset presses running at peak capacity."
+    q: 'How do packaging and printing units stop small personal-order inquiries?',
+    a: 'Every ad and RFQ landing page states clear commercial minimum quantities (e.g., 2,500 mono-cartons or bulk rigid boxes) alongside GSM/finish selectors so consumer print callers exit before dialing your estimators.',
   },
   {
-    "q": "How do you filter out retail consumers asking for single custom prints?",
-    "a": "We implement strict negative keyword matching in campaigns and mandate commercial minimum order quantities (MOQs) in website inquiry forms, ensuring your sales team only handles volume commercial runs."
+    q: 'Do short factory-floor Reels actually help close B2B manufacturing deals?',
+    a: 'Enormously. Buyers hesitate to wire advances to unfamiliar factories. Showing clean cutting rooms, UV presses, automated SMT lines and QC tables on Meta and LinkedIn builds instant plant confidence.',
   },
   {
-    "q": "Why is Google Maps optimization crucial for a factory in Okhla Industrial Area?",
-    "a": "Okhla has complex phase divisions and heavy traffic congestion. A fully optimized Google Business Profile guides heavy container trailers and corporate audit teams directly to your gate via the best arterial roads, avoiding narrow interior alleys."
+    q: 'Why run WhatsApp automation after sending physical swatches or samples?',
+    a: 'Physical kits often sit on a merchandiser’s desk for weeks. Timed WhatsApp nudges confirm courier delivery, attach lab certificates and prompt pricing calls right when review meetings happen.',
   },
   {
-    "q": "Do you provide downloadable compliance and technical spec integration?",
-    "a": "Yes. We build secure product spec portals where corporate buyers can view technical specifications, machine lists, factory floor videos and download ethical audit reports directly."
+    q: 'How does Okhla full-funnel digital marketing differ from standalone SEO or Web Design?',
+    a: 'This service drives measurable immediate pipeline using Google/LinkedIn Ads, factory Reels, WhatsApp swatch recovery, Maps gate ads and MOQ CRO testing. Pure organic SEO and custom website builds are delivered separately via our linked Okhla pages.',
   },
   {
-    "q": "How quickly can an Okhla manufacturing plant start receiving verified corporate RFQs?",
-    "a": "With targeted Google Ads and localized SEO optimization, most industrial clients begin receiving verified B2B procurement inquiries within 30 to 45 days of campaign activation."
+    q: 'What starting ad spend makes sense for an Okhla Phases 1–3 plant?',
+    a: 'Domestic B2B plants typically begin around ₹60,000–₹1,00,000 monthly on Google Search plus retargeting, while export-oriented apparel and SMT firms add LinkedIn ABM once initial sample conversion metrics stabilize.',
   },
   {
-    "q": "Do we own all website code, content and lead databases completely?",
-    "a": "Yes, 100%. All source code, design assets, analytics accounts and lead databases are completely your property. We never charge ongoing licensing fees or restrict access to your assets."
+    q: 'Do we retain complete ownership of leads instead of sharing them like trade portals?',
+    a: 'Absolutely. Unlike aggregator directories that resell your buyer’s RFQ to ten factories simultaneously, every click, pixel, WhatsApp contact and spreadsheet belongs solely to your firm.',
   },
-  {
-    "q": "What makes NK Digital Tech different from standard advertising agencies?",
-    "a": "We specialize in industrial manufacturing, export compliance and B2B corporate marketing. We do not waste your budget on consumer social media; we focus strictly on technical B2B SEO, corporate procurement funnels and verified RFQ generation."
-  }
-];
-
-const trustStrip = [
-  "Okhla Industrial Area Phase 1-3 (Pin 110020)",
-  "Page One Apparel & Manufacturing Rankings",
-  "Okhla Map Pack Top 3 Dominance",
-  "ChatGPT & Gemini B2B Vendor Citations",
-  "Google AI Overview Industrial Schema",
-  "Sub-Second Industrial Catalog Portals",
-  "Pan-India & Overseas Buyer Pipelines",
-  "100% Client Code & Industrial Data Privacy"
 ];
 
 const dmAreaSchemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech: Digital Marketing Company in Okhla",
-  "url": "https://www.nkdigitaltech.net/digital-marketing-company-in-okhla-delhi/",
-  "logo": "https://www.nkdigitaltech.net/images/dm-okhla/hero-digital-marketing-company-okhla.webp",
-  "image": "https://www.nkdigitaltech.net/images/dm-okhla/hero-digital-marketing-company-okhla.webp",
-  "description": "NK Digital Tech is a premier Digital Marketing Company in Okhla (110020) delivering SEO, AI SEO, Google Map Packs, AEO, GEO and custom websites across Okhla Industrial Estate Phases I, II and III, Modi Mill Tech Park, Harkesh Nagar and Mathura Road Corridor.",
-  "telephone": "+91-8052189051",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech: Digital Marketing Company in Okhla',
+  url: 'https://www.nkdigitaltech.net/digital-marketing-company-in-okhla-delhi/',
+  logo: 'https://www.nkdigitaltech.net/images/dm-okhla/hero-digital-marketing-company-okhla.webp',
+  image: 'https://www.nkdigitaltech.net/images/dm-okhla/hero-digital-marketing-company-okhla.webp',
+  description: 'Industrial & B2B digital marketing company in Okhla Phases 1, 2 & 3 (110020) running MOQ-gated Google Ads, LinkedIn buyer outreach, factory Reels, WhatsApp swatch automation, gate Map Pack ads and CRO RFQ landers.',
+  telephone: '+91-8052189051',
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN',
   },
-  "areaServed": [
-    "Okhla",
-    "South Delhi",
-    "Nehru Place",
-    "Okhla",
-    "Saket",
-    "Greater Kailash",
-    "Hauz Khas",
-    "Defence Colony",
-    "Lajpat Nagar",
-    "Vasant Vihar",
-    "Jasola",
-    "Malviya Nagar",
-    "Green Park",
-    "Chhatarpur"
+  areaServed: ['Okhla', 'Okhla Industrial Area Phase 1', 'Okhla Industrial Area Phase 2', 'Okhla Industrial Area Phase 3', 'Jasola', 'Nehru Place', 'South Delhi'],
+  serviceType: [
+    'B2B Export Google Search Ads',
+    'LinkedIn Manufacturing Lead Generation',
+    'Factory-Floor Reels and Meta Remarketing',
+    'WhatsApp Sample Dispatch Automation',
+    'Industrial Gate Map Pack Ads',
+    'MOQ RFQ Landing-Page CRO',
   ],
-  "serviceType": [
-    "Digital Marketing Services in Okhla",
-    "Search Engine Optimisation (SEO)",
-    "AI SEO & ChatGPT Citation Optimisation",
-    "Local SEO & Google Business Profile",
-    "Answer Engine Optimisation (AEO)",
-    "Generative Engine Optimisation (GEO)",
-    "Website Design and Development"
-  ]
 });
 
 const dmAreaSchemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
-    "@type": "Question",
-    "name": item.q,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": item.a
-    }
-  }))
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a,
+    },
+  })),
 });
 ---
 
@@ -601,11 +390,13 @@ const dmAreaSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/dm-okhla/hero-digital-marketing-company-okhla.webp"
   preloadImage="/images/dm-okhla/hero-digital-marketing-company-okhla.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={dmAreaSchemaLocalBusiness}
   customSchemaFAQ={dmAreaSchemaFAQ}
-  utilityTagline="Digital Marketing Company in Okhla • Okhla Phase I, II & III, Mohan Cooperative Estate & South Delhi"
-  brandSubtitle="Okhla • Search, AI & Web Growth"
-  footerBio="Digital Marketing Company in Okhla (110020) helping local corporate offices, B2B enterprises, legal chambers, consultancies and luxury showrooms win Google rankings, Map Pack calls and AI citations."
+  utilityTagline="Industrial Performance Desk • Okhla Phases 1–3 (110020) OEM & Export Growth"
+  brandSubtitle="Okhla • B2B Ads & RFQ Growth"
+  footerBio="Performance marketing partners for Okhla Phases 1–3 (110020) garment exporters, UV offset printers, packaging plants, SMT electronics OEMs and 3PL warehouses seeking exclusive direct RFQs."
   footerCoreDisciplines={[
     { label: 'Digital Marketing Company in South Delhi', href: '/digital-marketing-company-in-south-delhi/' },
     { label: 'SEO Company in Okhla', href: '/seo-company-in-okhla-delhi/' },
@@ -616,25 +407,22 @@ const dmAreaSchemaFAQ = JSON.stringify({
     { label: 'Website Designing Company in Okhla', href: '/website-designing-company-in-okhla-delhi/' },
     { label: 'Website Development Company in South Delhi', href: '/website-development-company-in-south-delhi/' },
   ]}
-  footerTagline="Digital Marketing Company in Okhla • full funnel Search & AI Growth"
+  footerTagline="Okhla Industrial Demand • Direct OEM & Export RFQs"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE OKHLA DM HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
-    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-sky-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-violet-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Okhla Industrial Area Phase 1-3 • NSIC Estate • Maa Anandmayee Marg • Pin 110020</span>
+            <span class="min-w-0 break-words">PIN 110020 • Okhla Phase I, II &amp; III • NSIC Industrial Belt • Maa Anandmayee Marg</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.62rem,6.5vw,2.35rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow break-words">
@@ -642,26 +430,25 @@ const dmAreaSchemaFAQ = JSON.stringify({
             <span class="gradient-text-light">in Okhla, Delhi</span>
           </h1>
 
-          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Scale your manufacturing output and commercial enterprise with a premier <strong class="text-white font-semibold">Digital Marketing Company in Okhla</strong> designed for apparel export houses, commercial printing presses, electronics manufacturers and technology studios across Okhla Industrial Area Phases 1, 2 and 3. We deliver page one Google rankings, top three Map Pack visibility, ChatGPT and Gemini vendor citations, and high-speed B2B portals built to capture large-scale corporate supply contracts.
+          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal">
+            Fill idle press shifts and book direct container contracts without paying middle-agent cuts. Our <strong class="text-white font-semibold">industrial growth programs</strong> combine MOQ-gated Google Search Ads, LinkedIn sourcing outreach, 20-second factory-floor Reels, WhatsApp swatch follow-up, gate-accurate Map Pack ads and RFQ CRO pages across Okhla Phases 1–3.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Your Okhla Industrial SEO Audit</span>
+              <span>Request Industrial Funnel Review</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Our Six Core Services</span>
+              <span>View Industrial Channels</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
-              {trustStrip.map((item) => (
+              {factoryStrip.map((item) => (
                 <span class="px-2.5 sm:px-3 py-2 sm:py-1.5 min-h-[42px] sm:min-h-0 rounded-lg bg-slate-900/90 border border-slate-800 text-[11px] sm:text-xs text-slate-300 font-medium flex items-center justify-center sm:justify-start text-center sm:text-left leading-tight break-words">
                   {item}
                 </span>
@@ -670,13 +457,12 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Okhla DM Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/dm-okhla/hero-digital-marketing-company-okhla.webp"
-                alt="Digital Marketing Company in Okhla Strategists Reviewing Enterprise Search and AI Analytics"
+                alt="Okhla industrial digital marketing analytics tracking OEM and export leads"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -688,14 +474,14 @@ const dmAreaSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Okhla Industrial & Export Scale</span>
+                <span class="text-xs font-bold text-white">Factory-to-Buyer Demand</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Enterprise &amp; HNI Leads
+                  Exclusive First-Party RFQs
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left] leading-relaxed">
-                Generating verified corporate purchase orders and OEM supply contracts for apparel, commercial printing, electronics and tech across Okhla Phases 1-3.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Dedicated funnels for apparel exporters, offset packaging plants, SMT electronics units and 3PL warehouse operators.
               </p>
             </div>
           </div>
@@ -704,45 +490,41 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Okhla Commercial &amp; Luxury Growth Partner</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Direct Plant Acquisition</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Okhla Enterprises &amp; Flagships Choose Our <span class="gradient-text-dark">Digital Marketing Company</span>
+            Move Beyond Shared Trade Portals Across <span class="gradient-text-dark">Okhla’s Manufacturing Belt</span>
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              Okhla Industrial Estate (110020) spans Phases I, II and III alongside Modi Mill Tech Park and Mathura Road, housing South Delhi’s largest concentration of export houses, architecture OEMs, printing presses and IT studios. Today, institutional buyers and global procurement teams evaluate Okhla suppliers on Google Search, Google Maps and AI platforms before requesting quotes.
+              Aggregator listing directories blast one buyer enquiry to ten factories in Phases 1, 2 and 3 at once, sparking instant downward price auctions. Meanwhile, serious FMCG packaging directors, European fashion buyers and hardware startups evaluate manufacturing credibility directly through Google Search, LinkedIn video proofs, compliance PDFs and AI search citations.
             </p>
             <p>
-              As your dedicated <strong>Digital Marketing Company in Okhla</strong> backed by our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">Digital Marketing Company in South Delhi</a> hub and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Best Digital Marketing Agency in Delhi</a> team, NK Digital Tech delivers B2B SEO, local Map Pack authority, AI vendor citations and fast specification websites that drive direct RFQs and dealer calls.
+              Operating alongside our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">South Delhi performance desk</a> and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Delhi digital growth team</a>, we build exclusive inbound channels owned entirely by your plant—turning press shifts and assembly lines into predictable contracted capacity.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Okhla Strategist</span>
+              <span>Talk to an Industrial Strategist</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>Compare Our Execution Model</span>
+            <a href="#buyer-demand" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
+              <span>See 110020 Search Triggers</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Okhla Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/dm-okhla/digital-marketing-team-okhla.webp"
-              alt="Digital Marketing Agency in Okhla Team Designing Enterprise and Luxury Growth Funnels"
+              alt="Industrial marketing strategists mapping Okhla manufacturing ad funnels"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -753,10 +535,10 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '4.3x', label: 'Qualified Pipeline Lift', sub: 'Across Okhla (110020)' },
-              { val: '90 Days', label: 'Sprint Architecture', sub: 'Biweekly executive reviews' },
-              { val: 'Top 3', label: 'Map Pack Authority', sub: 'Okhla Phases I, II & III' },
-              { val: '100%', label: 'Asset Ownership', sub: 'You own code & analytics' },
+              { val: 'MOQ', label: 'Lead Gatekeeping', sub: 'Drops single-piece callers' },
+              { val: 'Geo-Split', label: 'Export vs. India', sub: 'Separate time-zone budgets' },
+              { val: '20s Reels', label: 'Floor Proof Video', sub: 'Real presses & QC benches' },
+              { val: 'Direct', label: 'Exclusive Leads', sub: 'No shared portal bidding' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -770,51 +552,47 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>The Industrial Modernization Shift</span>
+            <span>Idle Shift &amp; Broker Diagnosis</span>
           </div>
 
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Are Outdated Sourcing Channels Restricting Your Okhla Plant Capacity?</h2>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Why Good Factories Stay Stuck Selling Through Middlemen
+          </h2>
 
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            <p>Relying exclusively on third-party buying agents and traditional trade directories leaves your manufacturing plant vulnerable to severe commission cuts, delayed payments and predatory price cutting. When international fashion brands or domestic FMCG giants search for compliant garment manufacturers or packaging printers in South Delhi, does your Okhla facility appear in the top three Google results, or are you invisible to enterprise procurement desks?</p>
-            <p>Our digital growth framework transforms your Okhla manufacturing unit into a dominant online destination, driving direct OEM inquiries with pre-qualified batch volumes and verified creditworthiness.</p>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+            <p>
+              Buying agents take recurring margin cuts simply because they control the buyer conversation. When a unit’s digital presence consists of an outdated brochure site and zero remarketing, overseas merchandisers and national FMCG buyers never discover your real capacity directly.
+            </p>
+            <p>
+              Pairing geo-split search intent with video proofs of live machinery, automated swatch-kit follow-ups and MOQ-filtered quoting transforms sparse inquiry weeks into a predictable queue of direct commercial orders.
+            </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Execution Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Conventional Retainer Agency</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Aesthetics Without Pipeline</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Buying Agent Squeeze</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Paying heavy agent commissions, absorbing delayed payment terms, and competing purely on razor-thin price margins with zero direct brand equity.
+            <p class="text-[11px] font-bold uppercase tracking-wider text-rose-400 mb-2">Broker &amp; Portal Trap</p>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Shared Inquiries &amp; Silent Swatches</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Paying directories for leads recycled to rivals while sample kits disappear without WhatsApp delivery checks or scheduled commercial callbacks.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech Architecture</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Enterprise RFQs &amp; HNI Consultations</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Direct Institutional Pipeline</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Direct supply contracts with multinational fashion brands and FMCG giants, letter-of-credit terms, dominant Google rankings and a verified global reputation.
+            <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 mb-2">Owned Demand System</p>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Direct OEM &amp; Container Buyers</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Country-split Search, LinkedIn buyer lists, floor Reels and structured RFQ desks hand estimators ready-to-price specs with zero intermediary cut.
             </p>
           </div>
         </div>
@@ -822,26 +600,24 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Integrated Growth Pillars</div>
+          <div class="badge-light mb-3">Six Industrial Levers</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Comprehensive Digital Marketing Services in Okhla
+            Full-Funnel Performance Services for Okhla Estates
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Six precision industrial marketing pillars designed to maximize plant capacity utilization, win high-margin OEM contracts and establish market leadership across Okhla Industrial Area.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Built to convert commercial procurement demand across export apparel, mono-carton printing, SMT assembly and 3PL logistics.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/dm-okhla/technical-digital-marketing-okhla.webp"
-              alt="Digital Marketing Company in Okhla specialists Optimising Structured Data and Web Performance"
+              alt="Industrial performance marketing campaign tracking for Okhla Phase 1 to 3 plants"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -853,7 +629,6 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -863,40 +638,21 @@ const dmAreaSchemaFAQ = JSON.stringify({
                   <Fragment set:html={s.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
+                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>{s.category}</span>
                   <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
                 </div>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{s.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">{s.body}</p>
             </div>
-
             <div>
               <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
-                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                  </svg>
-                  <span>Okhla Impact</span>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {s.impact}
-                </p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">Plant Payoff</p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{s.impact}</p>
               </div>
-
-              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
+              <a href={s.href} class="inline-flex items-center gap-2 text-xs font-bold text-brand-600 hover:text-brand-700">
                 <span>{s.cta}</span>
-                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
@@ -905,249 +661,176 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- ROI COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent architecture</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Strategic Contrast: Generic Marketing Agencies vs. NK Digital Tech in Okhla</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">Generic agencies create decorative social media posts that offer zero commercial value to a commercial offset printing press or apparel export factory.</p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">NK Digital Tech builds institutional industrial search funnels designed specifically for ethical compliance, technical specifications and high-tonnage production contracts.</p>
+        <div class="badge-light mb-3">B2B ROI Comparison</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Trade-Portal Listings vs. First-Party Okhla Demand
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Six operational gaps separating rented directory exposure from proprietary factory order flow.
+        </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Okhla Agency
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Okhla
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Metric</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Rented Portal / Generic Ads</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">NK Industrial Funnel</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
-            {comparison.map((row, idx) => (
-              <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+            {roiMatrix.map((row, i) => (
+              <tr class={i % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.factor}</td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">{row.oldModel}</td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.nkModel}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
-        {comparison.map((row) => (
-          <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
-            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Okhla Agency</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
-            </div>
-            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Okhla</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
-            </div>
+        {roiMatrix.map((row) => (
+          <div class="elevated-card rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-display font-bold text-slate-900 text-[15px] pb-2 border-b border-slate-100">{row.factor}</h3>
+            <div class="rounded-xl bg-rose-50 border border-rose-100 p-3 text-xs text-slate-700 leading-relaxed"><strong class="text-rose-600 block mb-0.5 uppercase text-[10px]">Rented / Generic</strong>{row.oldModel}</div>
+            <div class="rounded-xl bg-sky-50 border border-sky-200 p-3 text-xs text-slate-900 font-semibold leading-relaxed"><strong class="text-brand-600 block mb-0.5 uppercase text-[10px]">NK Industrial Funnel</strong>{row.nkModel}</div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: 12 SOUTH DELHI COMMERCIAL CORRIDORS COVERAGE
-  ===================================================================== -->
+  <!-- TRADE BELTS -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">12 South Delhi Micro-Markets</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Connecting Okhla Industrialists to Global Sourcing Corridors</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We position your Okhla enterprise to win manufacturing and commercial mandates across Delhi NCR, national corporate centers and global export markets.
+        <div class="badge-light mb-3">Connected Sourcing Belts</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Supply &amp; Buyer Radius Around Okhla Industrial Estate
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Linked retargeting pools capture purchasing offices sitting right across adjacent South Delhi corporate and retail corridors.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {southCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {tradeBelts.map((b) => (
+          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
+              <div class={`h-1 w-full bg-gradient-to-r ${b.bar} rounded-full mb-3.5`}></div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase text-brand-600">{b.zone}</span>
+                <span class="text-[11px] font-semibold text-slate-500">PIN {b.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5">{b.title}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{b.brief}</p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center justify-between sm:justify-start gap-1.5 group/link transition-all">
-                <span class="leading-snug">{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <a href={b.href} class="text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">
+                <span>{b.linkText}</span><span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
         ))}
       </div>
 
-      <!-- Sibling Zonal Digital Marketing Hubs Directory -->
-      <div class="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-slate-200/90">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
-            Explore South Delhi &amp; Other Delhi Zonal Digital Marketing Hubs
-          </h3>
-          <a href="/best-digital-marketing-agency-in-delhi/" class="min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">Best Digital Marketing Agency in Delhi</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {siblingZonalHubs.map((hub) => (
-            <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all group block">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block mb-1">{hub.zone}</span>
-              <div class="font-display font-bold text-sm sm:text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">
-                {hub.title}
-              </div>
-              <p class="text-xs text-slate-500 leading-relaxed">{hub.corridors}</p>
-            </a>
-          ))}
-        </div>
+      <div class="mt-10 pt-8 border-t border-slate-200/90 flex flex-wrap items-center gap-3 text-xs sm:text-sm">
+        <span class="font-bold text-slate-800">Explore Regional DM Networks:</span>
+        <a href="/digital-marketing-company-in-south-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-brand-600 hover:border-brand-400">South Delhi Hub</a>
+        <a href="/digital-marketing-company-in-west-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-brand-600 hover:border-brand-400">West Delhi Hub</a>
+        <a href="/digital-marketing-company-in-north-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-brand-600 hover:border-brand-400">North Delhi Hub</a>
+        <a href="/best-digital-marketing-agency-in-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-slate-700 hover:border-brand-400">Delhi HQ Page</a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- DEMAND SNAPSHOT (REPLACES FAKE CLIENTS) -->
+  <section id="buyer-demand" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Okhla Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Trusted by Okhla Exporters, Printers & Tech Studios</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Real performance metrics from garment exporters, commercial printers and electronics manufacturers across Pin 110020.
+        <div class="badge-dark mb-3">PIN 110020 • Paid &amp; Organic Demand Snapshot</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Factory-Gate Search Triggers Mapped by Channel &amp; CRO
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Real procurement prompts across apparel exports, packaging presses, PCB assembly and infill logistics inside Okhla (110020).
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-900/90">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950 text-slate-200 border-b border-slate-800">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[24%]">Sourcing Query</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[19%] border-l border-slate-800">Decision Maker</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[25%] border-l border-slate-800">Active Channel Stack</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[32%] border-l border-slate-800">Landing-Page CRO / AI Play</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm text-slate-200">
+            {buyersMatrix.map((row) => (
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-semibold text-sky-300">“{row.query}”</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800">{row.buyer}</td>
+                <td class="py-4 px-5 text-emerald-300 font-medium border-l border-slate-800">{row.channels}</td>
+                <td class="py-4 px-5 text-slate-200 border-l border-slate-800 leading-relaxed">{row.croAngle}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {buyersMatrix.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5">
+            <p class="text-xs font-bold text-sky-300 leading-snug">“{row.query}”</p>
+            <div class="text-[11px] text-slate-300"><strong class="text-white">Buyer:</strong> {row.buyer}</div>
+            <div class="text-[11px] text-emerald-300"><strong class="text-white">Channels:</strong> {row.channels}</div>
+            <div class="text-[11px] text-slate-200 pt-2 border-t border-slate-800 leading-relaxed"><strong class="text-brand-300">CRO / AI:</strong> {row.croAngle}</div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- 6 AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Growth Playbooks</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Sector Playbooks for Okhla Industrial & Commercial Plants</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Tailored digital acquisition frameworks designed for the high-volume production reality of Okhla industrial phases.
+        <div class="badge-light mb-3">Six Estate Verticals</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Dedicated Playbooks for Okhla Manufacturing &amp; Logistics
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Engineered exclusively for industrial plants, exporters, OEMs and warehousing operators across Phases 1–3.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
-        {industries.map((ind) => (
-          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${ind.accentBorder} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
+        {sectors.map((sec) => (
+          <div class={`elevated-card rounded-2xl p-4 sm:p-7 border-t-4 ${sec.border} flex flex-col justify-between sm:hover:-translate-y-1 min-w-0`}>
             <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
-                  <Fragment set:html={ind.icon} />
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${sec.iconBox}`}>
+                  <Fragment set:html={sec.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{sec.tag}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{sec.title}</h3>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">Execution Mix</p>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4">{sec.plan}</p>
             </div>
-
-            <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {ind.outcome}
-              </p>
+            <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Expected Outcome</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{sec.result}</p>
             </div>
           </div>
         ))}
@@ -1155,149 +838,58 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Client Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Verified Outcomes from Okhla Industrial Leaders</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          How our industrial search frameworks transformed manufacturing and export contract acquisition across Pin 110020.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Okhla Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- PROCESS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage Execution Model</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Four-Stage Industrial Acceleration Framework for Okhla</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          A systematic execution roadmap designed to deliver verified corporate RFQs and long-term manufacturing contracts.
+        <div class="badge-light mb-3">12-Week Plant Rollout</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Four Sprints from Audit to Steady Container &amp; Press Orders
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear weekly milestones aligned with real production lead times and swatch-approval cycles.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7">
-        {stages.map((s) => (
+        {sprintPlan.map((sp) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${sp.grad}`}>{sp.label}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200">{sp.idx}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5">{sp.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{sp.text}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION SECTION (INDIGO CONTRAST + GROWTH IMAGE)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding Commercial &amp; Luxury Pipeline</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Establish Your Okhla Plant as a Global Manufacturing Benchmark</h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="badge-dark mb-3.5 sm:mb-4">Direct Margin Recovery</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Keep Your Lines Booked Directly With Serious Buyers
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              In an increasingly competitive industrial ecosystem, relying on middle brokers and third-party buying agents limits your factory to thin margins and vulnerable cash flows. Forward-thinking factory owners and creative studio heads in Okhla Industrial Area are leveraging precision search architecture to build direct relationships with corporate OEMs and global brand buyers.
+              Factories in Okhla Phases 1–3 invest heavily in high-speed machinery, ethical audits and skilled floor supervisors. Your customer-acquisition engine deserves the same engineering rigor instead of relying on broker handouts or shared listing sites.
             </p>
             <p>
-              At NK Digital Tech, we combine deep industrial manufacturing domain knowledge with advanced search architecture to ensure your Okhla enterprise dominates Google search, Google Maps and AI procurement engines across India and global markets.
+              Build a durable direct-order pipeline fueled by geo-split Google Ads, LinkedIn decision-maker outreach, real floor Reels and automated WhatsApp swatch recovery.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Unique Okhla Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/dm-okhla/digital-marketing-growth-okhla.webp"
-              alt="Digital Marketing Company in Okhla Reviewing Client Pipeline and Revenue Growth"
+              alt="Industrial growth analytics comparing export RFQ flow for Okhla factories"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1311,18 +903,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Okhla FAQs</div>
+        <div class="badge-light mb-3">Industrial DM FAQs</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions: Digital Marketing in Okhla
+          Answers for Okhla Exporters, Printers &amp; OEMs
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Direct answers covering deliverables, timelines, AI search citations, custom web architecture and monthly retainers across Okhla (110020).
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Practical guidance on export bidding, MOQ gates, factory video ads, WhatsApp swatch sequences and budget sizing in PIN 110020.
         </p>
       </div>
 
@@ -1331,29 +921,21 @@ const dmAreaSchemaFAQ = JSON.stringify({
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
             <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
               <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
-                </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">0{i + 1}</span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
-                </svg>
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {f.a}
-            </div>
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">{f.a}</div>
           </details>
         ))}
       </div>
     </div>
   </section>
 
-
+  <!-- RELATED LOCAL SERVICES (PRESERVED VERBATIM LINKS) -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
@@ -1387,85 +969,57 @@ const dmAreaSchemaFAQ = JSON.stringify({
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for SaaS & Technology Companies in Delhi</span>
+          <span class="truncate">Digital Marketing for SaaS &amp; Technology Companies in Delhi</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
-        <div class="relative z-10 max-w-2xl mx-auto">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15">
+        <div class="max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Ready to Scale With a Premier Digital Marketing Company in Okhla?
+            Fill Next Quarter’s Press &amp; Assembly Capacity Directly
           </h2>
-
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Schedule your free website, Google Map Pack and AI visibility audit across Okhla Industrial Estate Phases I, II and III, Modi Mill Tech Park, Harkesh Nagar and Mathura Road Corridor (110020).
+            Get a free search-term, LinkedIn audience, sample-follow-up and Maps-gate audit tailored to your Okhla Phase 1, 2 or 3 facility (110020).
           </p>
-
-          <a
-            href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
-          >
-            <span>Request Your Okhla Digital Audit</span>
-            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-            </svg>
+          <a href="/contact-us/" class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95">
+            <span>Schedule Okhla Funnel Audit</span>
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
-  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
+  <!-- Mobile Sticky CTA -->
+  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)]">
     <div class="flex items-center gap-2 min-w-0">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl"
-      >
-        <span class="truncate">Free Okhla Audit</span>
-        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-        </svg>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl">
+        <span class="truncate">Okhla RFQ Audit</span>
+        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Levers</span>
       </a>
     </div>
   </div>
 
   <style>
     @media (max-width: 639px) {
-      .glass-card {
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-      }
       #locations,
       #why-us,
-      #clients,
+      #buyer-demand,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;
         contain-intrinsic-size: auto 720px;
-      }
-      a,
-      button,
-      summary {
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
       }
     }
   </style>

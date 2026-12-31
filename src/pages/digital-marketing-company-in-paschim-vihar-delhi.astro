@@ -2,534 +2,365 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = "Digital Marketing Company in Paschim Vihar | NK Digital Tech";
-const pageDescription = 'Digital Marketing Company in Paschim Vihar, Delhi offering SEO, Google Maps ranking, AI search optimization, content marketing and website design for daily.';
+const pageTitle = "Digital Marketing Company in Paschim Vihar, Delhi | Ads, Reels & Growth | NK Digital Tech";
+const pageDescription = "Results-focused digital marketing company in Paschim Vihar (110063) driving banquet bookings, lab pickups, interior retainers and coaching admissions via Google Ads, Instagram Reels, WhatsApp retargeting and AI search.";
 const pageCanonical = "https://www.nkdigitaltech.net/digital-marketing-company-in-paschim-vihar-delhi/";
 
-const clients = [
+const demandSignals = [
   {
-    "name": "Grand Imperial Banquets",
-    "sector": "Luxury Wedding Banquets & Private Lawns",
-    "region": "Outer Ring Road Commercial Belt",
-    "logo": "/images/clients/propertyways.webp"
+    query: "Wedding banquet date availability near Radisson ORR",
+    buyerMoment: "Comparing plate costs & hall capacity",
+    mediaMix: "Google Search Ads + Instagram Decor Reels",
+    croHook: "Date-check card with guest slider & instant menu WhatsApp",
+    aiPresence: "EventVenue schema stating veg/non-veg tariffs & parking"
   },
   {
-    "name": "Aura Skin & Dental Care",
-    "sector": "Cosmetic Dentistry, Clear Aligners & Laser Aesthetics",
-    "region": "B-Block Main Road",
-    "logo": "/images/clients/aangan.webp"
+    query: "Home blood test & full-body checkup Paschim Vihar",
+    buyerMoment: "Morning pickup convenience",
+    mediaMix: "Call-First Search + Local Maps Promoted Pin",
+    croHook: "Transparent package table with same-day report badge",
+    aiPresence: "MedicalTest markup listing NABL checks & slot windows"
   },
   {
-    "name": "Kothi Craft Architects",
-    "sector": "Turnkey Residential Kothi Architecture & Interior Design",
-    "region": "A-Block Commercial Corridor",
-    "logo": "/images/clients/vp-infra.webp"
+    query: "Paediatrician & family clinic A/B Block or Sunder Vihar",
+    buyerMoment: "Walk-in evening consultation",
+    mediaMix: "Google Maps Ads + Brand Search Protection",
+    croHook: "Tap-to-book evening token strip showing consultation fee",
+    aiPresence: "Physician credentials & timing tables for AI Overviews"
   },
   {
-    "name": "Jwala Heri Bridal House",
-    "sector": "Designer Lehengas, Sarees & Bridal Trousseau",
-    "region": "Jwala Heri Main Market",
-    "logo": "/images/clients/creative-academy.webp"
+    query: "Turnkey modular kitchen & home interior studio 110063",
+    buyerMoment: "Post-possession renovation planning",
+    mediaMix: "Meta Carousel Ads + WhatsApp Quote Sequence",
+    croHook: "Room-size estimator triggering showroom visit calendar",
+    aiPresence: "Project portfolio notes cited inside ChatGPT responses"
   },
   {
-    "name": "Vihar Wealth Advisory",
-    "sector": "Chartered Accountants & Private Family Tax Planning",
-    "region": "Near Peeragarhi Junction",
-    "logo": "/images/clients/vision.webp"
+    query: "Class 10/12 tuition & foundation batch Meera Bagh",
+    buyerMoment: "New term or pre-board prep",
+    mediaMix: "Instagram Instant Forms + YouTube Retargeting",
+    croHook: "Free demo seat selector capturing subject & board",
+    aiPresence: "Structured batch schedules and faculty profiles"
   }
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Banquet & Healthcare Search SEO",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Search Engine Optimisation (SEO)",
-    "body": "We optimize banquet hall package showcases, cosmetic procedure hubs and architectural portfolios for Paschim Vihar venues, clinics and firms to secure page one Google rankings across West Delhi.",
-    "impact": "Predictable wedding venue inspections, scheduled dental appointments and high-value architectural consultations across Pin 110063.",
-    "cta": "Best SEO Company in Paschim Vihar",
-    "href": "/seo-company-in-paschim-vihar-delhi/"
+    num: "01",
+    category: "Search & Call Bidding",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>`,
+    iconStyle: "bg-sky-50 border-sky-200 text-brand-600",
+    impactStyle: "bg-sky-50/80 border-sky-200/80 text-slate-800",
+    badgeColor: "text-brand-600 bg-sky-100/80",
+    title: "Exact-Intent Google Search & Call Ads",
+    body: "Capture active wedding shoppers, early-morning lab callers, and sofa buyers along Outer Ring Road, Peeragarhi, and Jwala Heri. Day-part scheduling aligns ad spending strictly with staff pickup windows.",
+    impact: "Direct phone bookings from households ready to compare dates, fees, or furniture styles now.",
+    cta: "See Paschim Vihar Search Plan",
+    href: "/seo-company-in-paschim-vihar-delhi/"
   },
   {
-    "num": "02",
-    "category": "AI Venue & Clinic Recommendations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "AI SEO & Generative Search Visibility",
-    "body": "We structure plate pricing matrices, doctor credentials and LocalBusiness schema so ChatGPT, Gemini and Google AI Overviews cite your Paschim Vihar business when residents search for top venues or dermatologists.",
-    "impact": "Persistent inclusion in conversational AI recommendations when affluent families evaluate local services.",
-    "cta": "AI SEO Company in Delhi",
-    "href": "/ai-seo-company-in-delhi/"
+    num: "02",
+    category: "Instagram & Facebook Ads",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>`,
+    iconStyle: "bg-violet-50 border-violet-200 text-accent-600",
+    impactStyle: "bg-violet-50/80 border-violet-200/80 text-slate-800",
+    badgeColor: "text-accent-600 bg-violet-100/80",
+    title: "Reels Showcases & Instant Lead Forms",
+    body: "Visual storytelling built for high-consideration buys—chandeliers lit for winter sangeets, finished veneer kitchens, living-room sets, and classroom labs—paired with qualifying questions on Meta.",
+    impact: "Warm showroom walkthroughs and confirmed tasting appointments replacing unscreened DMs.",
+    cta: "Browse Delhi Growth Services",
+    href: "/best-digital-marketing-agency-in-delhi/"
   },
   {
-    "num": "03",
-    "category": "Jwala Heri & Outer Ring Road Maps",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-700 bg-emerald-100/80",
-    "title": "Local SEO & Google Business Profile",
-    "body": "We calibrate Google Business Profiles with accurate GPS pins, high-resolution banquet and clinic photography, weekly offer posts and automated review acquisition across Jwala Heri and Outer Ring Road.",
-    "impact": "Top three Google Map Pack placement driving navigation requests, telephone inquiries and weekend walk-in clients across Pin 110063.",
-    "cta": "Local SEO Services in Delhi",
-    "href": "/local-seo-services-in-delhi/"
+    num: "03",
+    category: "WhatsApp Follow-Up",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>`,
+    iconStyle: "bg-emerald-50 border-emerald-200 text-emerald-600",
+    impactStyle: "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
+    badgeColor: "text-emerald-700 bg-emerald-100/80",
+    title: "WhatsApp Date-Holds & Quote Nurturing",
+    body: "Automated chat threads share banquet menu sheets, home-collection slot confirmations, modular finish catalogues, and gentle follow-ups when families pause mid-decision.",
+    impact: "Noticeably more completed site visits and lab pickups out of every hundred enquiries.",
+    cta: "Request Automation Blueprint",
+    href: "/contact-us/"
   },
   {
-    "num": "04",
-    "category": "Position Zero Answer Cards",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-700 bg-amber-100/80",
-    "title": "Answer Engine Optimisation (AEO)",
-    "body": "We author concise 45 to 60 word answer cards, wedding package pricing matrices and dental treatment FAQ schema that capture Google Position Zero snippets for competitive local queries.",
-    "impact": "Direct answer authority that builds instant consumer trust before prospective shoppers evaluate competitors.",
-    "cta": "AEO Services in Delhi",
-    "href": "/aeo-services-in-delhi/"
+    num: "04",
+    category: "Map Pack Visibility",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>`,
+    iconStyle: "bg-amber-50 border-amber-200 text-amber-600",
+    impactStyle: "bg-amber-50/80 border-amber-200/80 text-slate-800",
+    badgeColor: "text-amber-700 bg-amber-100/80",
+    title: "Sponsored Pins & Local Profile Growth",
+    body: "Promoted map pins layered onto refreshed photos, accurate parking notes, and review-velocity nudges keep clinics, furniture showrooms, and banquets prominent across PIN 110063.",
+    impact: "Consistent direction requests from Meera Bagh, Bhera Enclave, and Punjabi Bagh neighbours.",
+    cta: "Explore Local SEO Delhi",
+    href: "/local-seo-services-in-delhi/"
   },
   {
-    "num": "05",
-    "category": "Generative Knowledge Authority",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-700 bg-indigo-100/80",
-    "title": "Generative Engine Optimisation (GEO)",
-    "body": "We author comprehensive wedding planning guides, skincare treatment whitepapers, llms.txt discovery manifests and local directory citations that anchor your Paschim Vihar brand within LLMs.",
-    "impact": "Dominant citation frequency in Perplexity, Claude, ChatGPT and Gemini when local buyers research luxury services.",
-    "cta": "GEO Services in Delhi",
-    "href": "/geo-services-in-delhi/"
+    num: "05",
+    category: "Conversion Rate Lifting",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>`,
+    iconStyle: "bg-indigo-50 border-indigo-200 text-indigo-600",
+    impactStyle: "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
+    badgeColor: "text-indigo-700 bg-indigo-100/80",
+    title: "Offer-Specific Landing Pages & CRO",
+    body: "Replacing slow image-heavy sites with focused mobile pages displaying real price anchors, parking specs, lab accreditations, and crisp one-tap inquiry strips.",
+    impact: "Stronger return on ad spend by converting existing traffic without inflating click costs.",
+    cta: "See Web Build Capabilities",
+    href: "/website-development-company-in-delhi/"
   },
   {
-    "num": "06",
-    "category": "Sub-Second Booking Portals",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
-    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
-    "badgeColor": "text-cyan-700 bg-cyan-100/80",
-    "title": "Website Design & Development",
-    "body": "Our developers build ultra-fast mobile booking portals, interactive hall virtual tours and clinic appointment platforms that pass Core Web Vitals with zero layout shift on mobile data.",
-    "impact": "Sub-second page speeds that convert mobile browsers into confirmed WhatsApp consultations and showroom walk-ins.",
-    "cta": "Website Development Company in Delhi",
-    "href": "/website-development-company-in-delhi/"
+    num: "06",
+    category: "AI Search Placement",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>`,
+    iconStyle: "bg-cyan-50 border-cyan-200 text-cyan-700",
+    impactStyle: "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
+    badgeColor: "text-cyan-700 bg-cyan-100/80",
+    title: "GEO & Answer-Box Citation Building",
+    body: "Turning menu tariffs, diagnostic bundles, showroom timings, and interior per-square-foot ranges into machine-readable markup cited by Gemini, Perplexity, and ChatGPT.",
+    impact: "Additional organic shortlist slots whenever families ask AI tools for neighbourhood recommendations.",
+    cta: "Check AEO Services Delhi",
+    href: "/aeo-services-in-delhi/"
   }
 ];
 
 const comparison = [
   {
-    "metric": "Account Leadership",
-    "typical": "Junior coordinators running generic social media posts across consumer brands",
-    "nk": "Senior digital marketing practitioners directing search architecture, web speed and map visibility"
+    metric: "Campaign Governance",
+    typical: "Templates copied blindly from unrelated restaurants or e-commerce stores",
+    nk: "Bespoke pacing crafted for Paschim Vihar wedding, clinic, lab, and decor cycles"
   },
   {
-    "metric": "Measurable Focus",
-    "typical": "Vanity impressions, social likes and irrelevant consumer traffic metrics",
-    "nk": "Verified banquet bookings, clinic appointments, architectural consultations and direct phone calls"
+    metric: "Inquiry Qualification Bar",
+    typical: "Open-ended forms stuffed with tire-kickers asking for unrelated discounts",
+    nk: "Event date, test package, or square-footage filters screening intent up front"
   },
   {
-    "metric": "AI Search Readiness",
-    "typical": "Keyword stuffing tactics that conversational AI models ignore or flag as spam",
-    "nk": "Structured AEO answer blocks, Event/Medical JSON-LD schema and llms.txt integration"
+    metric: "Seasonal Budget Pacing",
+    typical: "Flat monthly spend wasting cash in off-peak months and starving peak weeks",
+    nk: "Dynamic scaling ahead of wedding muhurats, winter checkups, and board exams"
   },
   {
-    "metric": "Mobile Performance",
-    "typical": "heavy readymade themes with uncompressed images that take over 4 seconds to load",
-    "nk": "Custom semantic HTML architected in-house for sub-second mobile page loads"
+    metric: "Page-to-Call Efficiency",
+    typical: "Heavy photo galleries taking five seconds to paint on cellular connections",
+    nk: "Lightweight mobile landing flows placing call and WhatsApp buttons above the fold"
   },
   {
-    "metric": "Hyper-Local Targeting",
-    "typical": "Generic city marketing that misses Jwala Heri Market vs Outer Ring Road demographics",
-    "nk": "Dedicated funnels built for Jwala Heri retail, Outer Ring Road banquets and A/B Block kothis"
+    metric: "AI Recommendation Strength",
+    typical: "Rate sheets hidden inside WhatsApp PDFs invisible to search crawlers",
+    nk: "Clean HTML pricing tables and LocalBusiness schema read by AI answer engines"
   },
   {
-    "metric": "Asset Ownership",
-    "typical": "Agency retains administrative locks over hosting, code or Google Business profiles",
-    "nk": "You hold 100% administrative ownership of your website, analytics and Google assets"
+    metric: "Property & Data Control",
+    typical: "Agency-locked pixels, ad accounts, and proprietary CRM exports",
+    nk: "Transparent admin ownership of Google Ads, Meta Manager, and analytics history"
   }
 ];
 
-const westCorridors = [
+const nearbyMarkets = [
   {
-    "hub": "Area 01",
-    "area": "Rajouri Garden",
-    "focus": "Digital Marketing Company in Rajouri Garden",
-    "pincode": "Pin 110027",
-    "desc": "For bridal couture flagships, fine jewellery showrooms, corporate consultancies and builder floor developers around Rajouri Garden Main Market and Ring Road, we drive top three Map Pack footfall and AI search citations.",
-    "cta": "Explore Rajouri Garden Digital Marketing",
-    "href": "/digital-marketing-company-in-rajouri-garden-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    hub: "Neighbour 01",
+    area: "Punjabi Bagh",
+    pincode: "110026",
+    note: "Club Road dining, luxury interiors & high-ticket advisory ads.",
+    href: "/digital-marketing-company-in-punjabi-bagh-delhi/",
+    cta: "Punjabi Bagh DM",
+    accent: "from-rose-500 to-orange-400"
   },
   {
-    "hub": "Area 02",
-    "area": "Janakpuri",
-    "focus": "Digital Marketing Company in Janakpuri",
-    "pincode": "Pin 110058",
-    "desc": "Centered on Janakpuri District Centre, we help Chartered Accountant chambers, overseas study visa consultants, IELTS academies and IT firms capture daily organic enquiries and consultation calls.",
-    "cta": "Explore Janakpuri Digital Marketing",
-    "href": "/digital-marketing-company-in-janakpuri-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    hub: "Neighbour 02",
+    area: "Rajouri Garden",
+    pincode: "110027",
+    note: "Bridal couture, jewellery footfall & Reels lead campaigns.",
+    href: "/digital-marketing-company-in-rajouri-garden-delhi/",
+    cta: "Rajouri Garden DM",
+    accent: "from-brand-500 to-sky-400"
   },
   {
-    "hub": "Area 03",
-    "area": "Dwarka Sub-City",
-    "focus": "Digital Marketing Company in Dwarka",
-    "pincode": "Pin 110075",
-    "desc": "Covering Sectors 1 to 23 and Ramphal Chowk Sector 7, we build local map dominance, fast corporate websites and AI visibility for B2B service firms, CGHS property advisors, District Court lawyers and schools.",
-    "cta": "Explore Dwarka Digital Marketing",
-    "href": "/digital-marketing-company-in-dwarka-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    hub: "Neighbour 03",
+    area: "Kirti Nagar",
+    pincode: "110015",
+    note: "Modular furniture showrooms, stone dealers & decor inquiries.",
+    href: "/digital-marketing-company-in-kirti-nagar-delhi/",
+    cta: "Kirti Nagar DM",
+    accent: "from-emerald-500 to-teal-400"
   },
   {
-    "hub": "Area 04",
-    "area": "Kirti Nagar",
-    "focus": "Digital Marketing Company in Kirti Nagar",
-    "pincode": "Pin 110015",
-    "desc": "In India’s largest furniture and interior design hub, we build fast visual lookbooks, modular kitchen cost guides, Map Pack authority and B2B timber/marble SEO across WHS Kirti Nagar and Rama Road.",
-    "cta": "Explore Kirti Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-kirti-nagar-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    hub: "Neighbour 04",
+    area: "Vikaspuri",
+    pincode: "110018",
+    note: "Schools, nursing clinics & household service calls.",
+    href: "/digital-marketing-company-in-vikaspuri-delhi/",
+    cta: "Vikaspuri DM",
+    accent: "from-indigo-500 to-blue-400"
   },
   {
-    "hub": "Area 05",
-    "area": "Punjabi Bagh",
-    "focus": "Digital Marketing Company in Punjabi Bagh",
-    "pincode": "Pin 110026",
-    "desc": "Along Club Road, Central Market and Rohtak Road, we position luxury builder floor promoters, turnkey architects, wealth CAs, corporate advisory practices and hospitality brands for high ticket client enquiries.",
-    "cta": "Explore Punjabi Bagh Digital Marketing",
-    "href": "/digital-marketing-company-in-punjabi-bagh-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    hub: "Neighbour 05",
+    area: "Dwarka",
+    pincode: "110075",
+    note: "Hospital OPDs, airport hotels & aviation academy funnels.",
+    href: "/digital-marketing-company-in-dwarka-delhi/",
+    cta: "Dwarka DM",
+    accent: "from-cyan-500 to-sky-400"
   },
   {
-    "hub": "Area 06",
-    "area": "Mayapuri Industrial Area",
-    "focus": "Digital Marketing Company in Mayapuri",
-    "pincode": "Pin 110064",
-    "desc": "For CNC machinery plants, auto component manufacturers, metal stockists and offset packaging presses in Mayapuri Phases 1 and 2, we build searchable HTML specification catalogues that generate B2B RFQs.",
-    "cta": "Explore Mayapuri Digital Marketing",
-    "href": "/digital-marketing-company-in-mayapuri-delhi/",
-    "accent": "from-violet-500 to-purple-400"
-  },
-  {
-    "hub": "Area 07",
-    "area": "Patel Nagar",
-    "focus": "Digital Marketing Company in Patel Nagar",
-    "pincode": "Pin 110008",
-    "desc": "Serving East, West and South Patel Nagar, we help competitive coaching institutes, CA practices, coworking hubs and B2B offices rank on Google page one and inside ChatGPT and Gemini answers.",
-    "cta": "Explore Patel Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-patel-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Paschim Vihar",
-    "focus": "Digital Marketing Company in Paschim Vihar",
-    "pincode": "Pin 110063",
-    "desc": "Across Jwala Heri Market, Sunder Vihar and Meera Bagh, we deliver local map pack top three rankings, conversion websites and AI citations for CA chambers, builder floor developers and interior studios.",
-    "cta": "Explore Paschim Vihar Digital Marketing",
-    "href": "/digital-marketing-company-in-paschim-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Tilak Nagar",
-    "focus": "Digital Marketing Company in Tilak Nagar",
-    "pincode": "Pin 110018",
-    "desc": "Along Jail Road furniture markets and Tilak Nagar commercial lanes, we grow modular furniture studios, IELTS/PTE coaching centres, visa consultants and CA chambers with high intent search funnels.",
-    "cta": "Explore Tilak Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-tilak-nagar-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Naraina Industrial Area",
-    "focus": "Digital Marketing Company in Naraina",
-    "pincode": "Pin 110028",
-    "desc": "Across Naraina Phases 1 and 2, we architect B2B industrial websites, technical specification SEO and AI procurement visibility for steel traders, electronics OEMs, garment exporters and packaging plants.",
-    "cta": "Explore Naraina Digital Marketing",
-    "href": "/digital-marketing-company-in-naraina-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Vikaspuri",
-    "focus": "Digital Marketing Company in Vikaspuri",
-    "pincode": "Pin 110018",
-    "desc": "Around Shankar Chowk and PVR Complex, we help IT & ERP consultancies, foundation coaching academies, CGHS property consultants and turnkey contractors capture daily neighbourhood calls.",
-    "cta": "Explore Vikaspuri Digital Marketing",
-    "href": "/digital-marketing-company-in-vikaspuri-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Uttam Nagar",
-    "focus": "Digital Marketing Company in Uttam Nagar",
-    "pincode": "Pin 110059",
-    "desc": "Along Najafgarh Road from Uttam Nagar East to West, we build fast lead capture pages and Google Map Pack authority for builder floor developers, home loan DSAs, computer institutes and hardware dealers.",
-    "cta": "Explore Uttam Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-uttam-nagar-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
-];
-
-const siblingZonalHubs = [
-  {
-    "zone": "West Delhi Parent Hub",
-    "title": "Digital Marketing Company in West Delhi",
-    "corridors": "Complete West Delhi Hub: All 12 Commercial & Industrial Corridors",
-    "href": "/digital-marketing-company-in-west-delhi/"
-  },
-  {
-    "zone": "East Delhi Hub",
-    "title": "Digital Marketing Company in East Delhi",
-    "corridors": "Laxmi Nagar, Preet Vihar, Mayur Vihar, Patparganj, Karkardooma & Nirman Vihar",
-    "href": "/digital-marketing-company-in-east-delhi/"
-  },
-  {
-    "zone": "South Delhi Hub",
-    "title": "Digital Marketing Company in South Delhi",
-    "corridors": "Nehru Place, Okhla, Saket, Greater Kailash, Hauz Khas & Vasant Vihar",
-    "href": "/digital-marketing-company-in-south-delhi/"
+    hub: "Zonal Hub",
+    area: "West Delhi",
+    pincode: "All Hubs",
+    note: "Unified paid search, Reels, WhatsApp & AI growth network.",
+    href: "/digital-marketing-company-in-west-delhi/",
+    cta: "West Delhi Hub",
+    accent: "from-violet-500 to-purple-400"
   }
 ];
 
 const industries = [
   {
-    "sector": "Wedding Banquets",
-    "title": "Banquet Halls, Wedding Lawns & Party Venues",
-    "focus": "Capacity visualizers, per-plate catering menus, 360-degree hall tours and top three Map Pack rankings for banquet halls along Outer Ring Road.",
-    "outcome": "High-ticket wedding inspection visits, corporate dinner bookings and anniversary party mandates.",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
+    sector: "Hospitality & Events",
+    title: "ORR Banquets & Celebration Venues",
+    focus: "High-intent wedding search ads around the Radisson and Peeragarhi stretch, showcase decor Reels, and automated WhatsApp date-check sequences.",
+    outcome: "Booked tasting tours and direct wedding mandates free from shared portal fees.",
+    accentBorder: "border-t-rose-500",
+    iconBg: "bg-rose-50 text-rose-600 border-rose-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>`
   },
   {
-    "sector": "Skin & Aesthetics",
-    "title": "Cosmetic Dermatology & Aesthetic Laser Clinics",
-    "focus": "Before-and-after photo galleries, anti-aging treatment FAQ cards and MedicalBusiness schema for skin clinics along B-Block Main Road.",
-    "outcome": "Daily cosmetic consultation bookings, laser hair removal packages and premium skin treatment appointments.",
-    "accentBorder": "border-t-cyan-500",
-    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z\"/></svg>"
+    sector: "Neighbourhood Care",
+    title: "Family Clinics & Specialist OPDs",
+    focus: "Promoted map pins and evening call extensions helping A/B Block, Sunder Vihar, and Meera Bagh families reach paediatric, dental, or ENT slots quickly.",
+    outcome: "Steadier weekday appointments backed by stronger local review counts.",
+    accentBorder: "border-t-cyan-500",
+    iconBg: "bg-cyan-50 text-cyan-700 border-cyan-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>`
   },
   {
-    "sector": "Kothi Architecture",
-    "title": "Luxury Kothi Architects & Turnkey Interior Studios",
-    "focus": "Completed kothi project portfolios, construction cost per square foot calculators and LocalBusiness schema for architects in A-Block.",
-    "outcome": "Full-kothi turnkey architectural design contracts and luxury interior styling mandates.",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    sector: "Preventive Health",
+    title: "Diagnostic & Pathology Labs",
+    focus: "Morning Google Call Ads for home sample collection, transparent panel pricing pages, and WhatsApp slot reminders reducing missed phlebotomy visits.",
+    outcome: "Recurring household health-package orders across PIN 110063 and neighbouring colonies.",
+    accentBorder: "border-t-teal-500",
+    iconBg: "bg-teal-50 text-teal-600 border-teal-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>`
   },
   {
-    "sector": "Bridal Fashion",
-    "title": "Bridal Lehengas, Designer Sarees & Sherwanis",
-    "focus": "High-resolution bridal lookbooks, trial appointment booking widgets and local shopping SEO for couture boutiques in Jwala Heri Market.",
-    "outcome": "Consistent bridal trial appointments, high-value wedding trousseau sales and retail footfall.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
+    sector: "Home Transformation",
+    title: "Interior Designers & Modular Studios",
+    focus: "Before-and-after Reels showcasing completed kothi and flat renovations, filtered lead forms requesting plot size, and retargeting across Instagram feeds.",
+    outcome: "Higher-value turnkey kitchen and full-home design briefs from ready homeowners.",
+    accentBorder: "border-t-indigo-500",
+    iconBg: "bg-indigo-50 text-indigo-600 border-indigo-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>`
   },
   {
-    "sector": "Dental Implants",
-    "title": "Multi-Specialty Dental & Clear Aligner Centres",
-    "focus": "Invisalign cost comparison tables, painless implant guides and Google review acceleration for dental clinics near Peeragarhi.",
-    "outcome": "Predictable clear aligner treatment starts and full-mouth rehabilitation consultations.",
-    "accentBorder": "border-t-teal-500",
-    "iconBg": "bg-teal-50 text-teal-600 border-teal-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
+    sector: "Showroom Retail",
+    title: "Furniture & Decor Showrooms",
+    focus: "Carousel catalog ads highlighting sofa sets, dining tables, and custom finishes linked straight to map directions and WhatsApp showroom bookings.",
+    outcome: "Measurable weekend footfall lift across Jwala Heri and nearby furniture strips.",
+    accentBorder: "border-t-amber-500",
+    iconBg: "bg-amber-50 text-amber-600 border-amber-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>`
   },
   {
-    "sector": "Residential Realty",
-    "title": "Builder Floors, Luxury Kothis & Real Estate Brokers",
-    "focus": "Floor layout microsites, ready-to-move kothi listings and neighborhood search optimization across Blocks A, B, BG and GH.",
-    "outcome": "Steady buyer site visits, verified luxury floor sale mandates and high-ticket investor inquiries.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  },
-  {
-    "sector": "CA & Wealth",
-    "title": "Chartered Accountants & Family Office Tax Advisory",
-    "focus": "Capital gains tax optimization hubs, HNI estate planning guides and AccountingService schema for CA chambers in Paschim Vihar.",
-    "outcome": "Recurring annual tax retainers, wealth preservation advisory clients and corporate incorporation briefs.",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
-  },
-  {
-    "sector": "Jewellery Retail",
-    "title": "Hallmarked Gold, Polki & Diamond Jewellery Showrooms",
-    "focus": "Gold rate update widgets, bridal jewellery collection pages and local review generation for jewellery houses in Jwala Heri.",
-    "outcome": "Steady showroom walk-ins, custom jewellery design inquiries and wedding gold booking orders.",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
-  },
-  {
-    "sector": "Child Education",
-    "title": "Preschools, Daycare Chains & Activity Centres",
-    "focus": "Safety amenity highlights, curriculum overview cards and nursery admission landing funnels across Paschim Vihar sectors.",
-    "outcome": "High volume of verified parent walk-ins, playgroup enrollments and daycare registrations.",
-    "accentBorder": "border-t-orange-500",
-    "iconBg": "bg-orange-50 text-orange-600 border-orange-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
-  },
-  {
-    "sector": "Fitness & Wellness",
-    "title": "Premium Gyms, Pilates Studios & Crossfit Arenas",
-    "focus": "Membership tariff tables, personal training trainer credentials and Google Business review acceleration on Outer Ring Road.",
-    "outcome": "Daily free-trial signups, annual fitness memberships and personal training packages.",
-    "accentBorder": "border-t-red-500",
-    "iconBg": "bg-red-50 text-red-600 border-red-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z\"/></svg>"
-  },
-  {
-    "sector": "Specialty Dining",
-    "title": "Multi-Cuisine Restaurants, Cafes & Bakeries",
-    "focus": "Digital visual menus, party catering packages and local map optimization for dining establishments in Paschim Vihar.",
-    "outcome": "Weekend table reservations, celebration cake pre-orders and catering mandates.",
-    "accentBorder": "border-t-blue-500",
-    "iconBg": "bg-blue-50 text-blue-600 border-blue-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
-  },
-  {
-    "sector": "Diagnostic Labs",
-    "title": "Pathology Collection Centres & Health Screening",
-    "focus": "Home blood sample collection funnels, routine test package pricing matrices and neighborhood map pack optimization.",
-    "outcome": "Daily home visit sample bookings and routine health checkup package orders.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
-  }
-];
-
-const testimonials = [
-  {
-    "name": "Mohit Grover",
-    "title": "Managing Director",
-    "company": "Grand Imperial Banquets",
-    "sector": "Hospitality & Events, Outer Ring Road",
-    "logo": "/images/clients/propertyways.webp",
-    "metrics": [
-      "280% increase in wedding date inspection inquiries",
-      "Top 3 Google Map ranking for banquet halls and wedding venues in West Delhi",
-      "0.5 second mobile virtual tour loading speed"
-    ],
-    "quote": "Before working with NK Digital Tech, we spent heavily on wedding portal listings that shared our leads with five competitors. NK Digital Tech rebuilt our digital presence with fast virtual tours and strong local map authority. We now receive direct inquiries from families who book our halls directly."
-  },
-  {
-    "name": "Dr. Neha Batra",
-    "title": "Chief Aesthetic Physician",
-    "company": "Aura Skin & Dental Care",
-    "sector": "Cosmetic Medicine, B-Block",
-    "logo": "/images/clients/aangan.webp",
-    "metrics": [
-      "240% increase in cosmetic consultation requests",
-      "Position Zero answer snippets for laser skincare in West Delhi",
-      "Featured in conversational AI recommendations on ChatGPT and Gemini"
-    ],
-    "quote": "NK Digital Tech transformed our clinic's patient acquisition. By structuring our procedure pages with semantic MedicalBusiness schema and accelerating authentic patient reviews, our clinic became the top choice for aesthetic procedures in Paschim Vihar."
+    sector: "Academic Prep",
+    title: "Coaching Centres & Tuition Academies",
+    focus: "Exam-calendar paid bursts, free demo-class registration ads, and parent reminder sequences filling new batches before school term openings.",
+    outcome: "Predictable seat fills without burning cash on broad flyer drops.",
+    accentBorder: "border-t-emerald-500",
+    iconBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>`
   }
 ];
 
 const stages = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Paschim Vihar Market & Competitor Audit",
-    "body": "We audit your mobile loading speed, review profiles and local keyword rankings across Jwala Heri Market, Outer Ring Road and A/B Blocks, benchmarking top competitors in Pin 110063.",
-    "duration": "Week 1",
-    "deliverable": "Comprehensive Technical Audit & Local Growth Roadmap",
-    "accent": "from-brand-500 to-sky-600"
+    num: "Sprint A",
+    step: "01",
+    title: "Baseline Audit & Conversion Plumbing",
+    body: "Reviewing past ad leakage, setting up call-tracking numbers, verifying Meta pixel events, and mapping realistic inquiry benchmarks inside 110063.",
+    duration: "Days 1–7",
+    deliverable: "Live Event Map & Seasonal Spend Calendar",
+    accent: "from-brand-500 to-sky-600"
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Mobile Speed Optimization & Schema Deployment",
-    "body": "We structure web assets, deploy Event/Medical schema, compress high-resolution photography and configure caching so your site opens in under 0.6 seconds on mobile networks.",
-    "duration": "Weeks 2 to 3",
-    "deliverable": "Passing Core Web Vitals & Sub-Second Mobile Architecture",
-    "accent": "from-emerald-500 to-teal-600"
+    num: "Sprint B",
+    step: "02",
+    title: "Search, Map Pins & Offer-Page Launch",
+    body: "Publishing tightly themed campaigns for priority dates, lab tests, or showroom categories feeding crisp mobile pages with friction-free call strips.",
+    duration: "Days 8–14",
+    deliverable: "Active Google & Maps Campaigns + Fast Landing Page",
+    accent: "from-emerald-500 to-teal-600"
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "Google Business Profile & Map Pack Optimization",
-    "body": "We calibrate GPS coordinates, align directory NAP listings, upload high-resolution media and automate authentic client review collection across Paschim Vihar.",
-    "duration": "Weeks 3 to 4",
-    "deliverable": "Top 3 Google Map Pack Presence & Local Citation Audit",
-    "accent": "from-amber-500 to-orange-600"
+    num: "Sprint C",
+    step: "03",
+    title: "Reels Creative & WhatsApp Drip Activation",
+    body: "Rolling out vertical video ads across Paschim Vihar and neighbouring pin codes while automated WhatsApp replies deliver tariffs and hold visit slots.",
+    duration: "Days 15–24",
+    deliverable: "Retargeting Audiences & Automated Chat Sequences",
+    accent: "from-amber-500 to-orange-600"
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "AEO Answer Snippets & AI Model Citation",
-    "body": "We author 45 to 60 word answer cards, structured service matrices and deploy llms.txt manifests so conversational AI tools quote your Paschim Vihar brand as an industry leader.",
-    "duration": "Weeks 5 to 6",
-    "deliverable": "Triple JSON-LD Schema & AI Recommendation Footprint",
-    "accent": "from-indigo-500 to-violet-600"
+    num: "Sprint D",
+    step: "04",
+    title: "Peak-Season Scaling & AI Markup Expansion",
+    body: "Shifting budget toward lowest-cost booked tours and home pickups, refreshing ad hooks fortnightly, and embedding structured facts for AI assistants.",
+    duration: "Day 25+",
+    deliverable: "Biweekly ROI Pacing Sheet & AI Citation Check",
+    accent: "from-indigo-500 to-violet-600"
   }
 ];
 
 const faqs = [
   {
-    "q": "Why is NK Digital Tech the leading Digital Marketing Company in Paschim Vihar?",
-    "a": "NK Digital Tech is the leading Digital Marketing Company in Paschim Vihar because we deliver verified business outcomes: wedding banquet bookings, aesthetic medical appointments, turnkey kothi contracts and retail footfall across Pin 110063. We unite technical SEO, Google Map Pack dominance, AI search visibility (AEO & GEO) and fast web development under one accountable in-house team."
+    q: "How do ads work differently for Outer Ring Road banquets compared to family clinics?",
+    a: "Banquet venues rely on early-season Instagram Reels, date-availability landing pages, and WhatsApp tasting reminders weeks before a muhurat. Family clinics and diagnostic labs depend heavily on urgent daytime Google Call Ads and promoted map pins converting within minutes."
   },
   {
-    "q": "Which commercial pockets in Paschim Vihar do your digital marketing services cover?",
-    "a": "Our digital marketing services cover Jwala Heri Market, Outer Ring Road banquet strip, Blocks A, B, BG, GH, Peeragarhi commercial hub and all adjacent West Delhi areas."
+    q: "Can you reduce our dependence on wedding and healthcare aggregator portals?",
+    a: "Yes. Aggregators resell identical phone numbers to five competitors simultaneously. Owning direct Google Search ads, Meta retargeting audiences, fast offer pages, and strong map reviews builds private inquiry flow without commission cuts."
   },
   {
-    "q": "How do you get Paschim Vihar banquet venues and clinics recommended on ChatGPT and Google AI Overviews?",
-    "a": "AI search platforms reference websites that publish concise 45 to 60 word answers, clear pricing tables, EventVenue or MedicalBusiness JSON-LD schema and consistent local citations. We integrate all of these technical layers directly into your Paschim Vihar website."
+    q: "Do we need professionally shot reels before starting Meta ads in Paschim Vihar?",
+    a: "Clean smartphone walkthroughs often outperform polished corporate commercials inside local feeds. We script 15-to-25-second shot lists covering decor lighting, kitchen hardware, sample collection hygiene, or showroom sofas so your team records usable footage in under an hour."
   },
   {
-    "q": "How quickly can our Paschim Vihar business expect an increase in inquiries and visits?",
-    "a": "Google Business Profile enhancements and mobile speed optimizations typically yield measurable increases in phone calls and directions within four to eight weeks. Competitive page one organic rankings and generative AI recommendations compound over three to six months."
+    q: "How do you stop casual price-shoppers from flooding WhatsApp enquiries?",
+    a: "We insert transparent starting price anchors right on the landing page, add quick qualification taps inside Meta lead forms (guest count, home size, or preferred batch), and route only matched leads to priority call callbacks."
   },
   {
-    "q": "Can you build custom websites for Paschim Vihar banquet venues and medical clinics?",
-    "a": "Yes. Our web specialists build ultra-fast banquet lookbooks, virtual tour showcases and patient appointment booking portals that pass Core Web Vitals and turn visitors into direct phone and WhatsApp inquiries."
+    q: "Will diagnostic labs and interior studios appear inside AI search answers too?",
+    a: "Alongside paid acquisition, we structure key facts—test package inclusions, square-foot finishing ranges, hall seating capacities, and clinic timings—into readable schema markup so ChatGPT, Gemini, and Google AI Overviews cite your business reliably."
   },
   {
-    "q": "What is the monthly retainer for digital marketing services in Paschim Vihar?",
-    "a": "Our Paschim Vihar digital marketing retainers generally range from ₹15,000 to ₹50,000+ per month based on local competition, target service categories, and whether custom web development or virtual tours are included."
+    q: "What happens to seasonal ad budgets during slower monsoon or exam months?",
+    a: "Rather than burning identical spend year-round, we pivot budgets toward evergreen earners—home blood tests, dental checkups, sofa re-upholstery, or foundation coaching—then scale back up ahead of peak festive and wedding windows."
   },
   {
-    "q": "How is NK Digital Tech different from standard digital marketing agencies in West Delhi?",
-    "a": "Unlike agencies that deliver opaque monthly PDFs with vanity social impressions, we provide 100% code and analytics ownership, direct access to senior practitioners and transparent tracking focused on phone calls and venue walk-ins."
-  },
-  {
-    "q": "Do you help Paschim Vihar businesses rank in the top three of Google Maps?",
-    "a": "Yes. We calibrate local categories, fix directory NAP inconsistencies and accelerate verified customer feedback to secure and maintain top three Google Map Pack placement across West Delhi."
+    q: "Who pays Google and Meta directly?",
+    a: "You attach your own card inside client-owned ad accounts. Our monthly fee stays strictly transparent for strategy, media buying, landing-page CRO, creative iteration, and reporting—never inflated with undisclosed spend margins."
   }
 ];
 
 const trustStrip = [
-  "Jwala Heri & Outer Ring Road (Pin 110063)",
-  "Page One Banquet & Clinic Rankings",
-  "Paschim Vihar Map Pack Top 3 Dominance",
-  "ChatGPT & Gemini Lifestyle Citations",
-  "Google AI Overview Medical Schema",
-  "Sub-Second Mobile Booking Portals",
-  "Luxury Kothi Architecture Funnels",
-  "100% Client Code & Asset Ownership"
+  "PIN 110063 Hyper-Local Targeting",
+  "ORR Banquet & Event Ad Funnels",
+  "Diagnostic Lab Call-First PPC",
+  "Instagram Reels Creative Iteration",
+  "WhatsApp Date-Hold Automation",
+  "Furniture & Interior CRO Pages",
+  "AI Overviews & Schema Readiness",
+  "Transparent Client Card Billing"
 ];
 
 const dmPaschimViharSchemaLocalBusiness = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "NK Digital Tech: Digital Marketing Company in Paschim Vihar",
+  "name": "NK Digital Tech — Performance Digital Marketing in Paschim Vihar",
   "url": "https://www.nkdigitaltech.net/digital-marketing-company-in-paschim-vihar-delhi/",
   "logo": "https://www.nkdigitaltech.net/images/dm-paschim-vihar/hero-digital-marketing-company-paschim-vihar.webp",
   "image": "https://www.nkdigitaltech.net/images/dm-paschim-vihar/hero-digital-marketing-company-paschim-vihar.webp",
-  "description": "NK Digital Tech is a trusted Digital Marketing Company in Paschim Vihar offering SEO, AI SEO, Google Map Packs, AEO, GEO and web development for steady leads.",
+  "description": pageDescription,
   "telephone": "+91-8052189051",
   "email": "nkdigitaltech1@gmail.com",
   "address": {
@@ -542,35 +373,33 @@ const dmPaschimViharSchemaLocalBusiness = JSON.stringify({
   },
   "areaServed": [
     "Paschim Vihar",
+    "Outer Ring Road Banquet Belt",
     "Jwala Heri Market",
     "Sunder Vihar",
     "Meera Bagh",
     "Bhera Enclave",
-    "Guru Harkishan Nagar",
-    "Peera Garhi",
-    "Mianwali Nagar",
+    "Peeragarhi",
     "West Delhi"
   ],
   "serviceType": [
-    "Digital Marketing Services in Paschim Vihar",
-    "Search Engine Optimisation (SEO)",
-    "AI SEO & ChatGPT Citation Optimisation",
-    "Local SEO & Google Business Profile",
-    "Answer Engine Optimisation (AEO)",
-    "Generative Engine Optimisation (GEO)",
-    "Website Design and Development"
+    "Google Search and Call Ads",
+    "Instagram Reels and Meta Lead Generation",
+    "WhatsApp Follow-Up Automation",
+    "Local Map Pack Advertising",
+    "Landing Page CRO",
+    "AI Brand Discovery (AEO & GEO)"
   ]
 });
 
 const dmPaschimViharSchemaFAQ = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
+  "mainEntity": faqs.map((f) => ({
     "@type": "Question",
-    "name": item.q,
+    "name": f.q,
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": item.a
+      "text": f.a
     }
   }))
 });
@@ -583,15 +412,17 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/dm-paschim-vihar/hero-digital-marketing-company-paschim-vihar.webp"
   preloadImage="/images/dm-paschim-vihar/hero-digital-marketing-company-paschim-vihar.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={dmPaschimViharSchemaLocalBusiness}
   customSchemaFAQ={dmPaschimViharSchemaFAQ}
-  utilityTagline="Digital Marketing Company in Paschim Vihar • Jwala Heri Market, Sunder Vihar & Meera Bagh (Pin 110063)"
-  brandSubtitle="Paschim Vihar • Search, AI & Web Growth"
-  footerBio="Digital Marketing Company in Paschim Vihar helping showrooms, corporate consultancies, coaching academies, builder floor developers and B2B factories win Google rankings, Map Pack calls and AI citations."
+  utilityTagline="Paschim Vihar 110063 • Google Ads, Reels, WhatsApp & Local Map Growth"
+  brandSubtitle="Paschim Vihar • Booking & Walk-In Growth"
+  footerBio="Performance marketing team helping Paschim Vihar banquets, clinics, pathology labs, interior studios, furniture showrooms and coaching centres convert local attention into booked revenue."
   footerCoreDisciplines={[
     { label: 'Best Digital Marketing Agency in Delhi', href: '/best-digital-marketing-agency-in-delhi/' },
     { label: 'Digital Marketing Company in West Delhi', href: '/digital-marketing-company-in-west-delhi/' },
-    { label: 'Best SEO Company in Paschim Vihar', href: '/seo-company-in-paschim-vihar-delhi/' },
+    { label: 'SEO Company in Paschim Vihar', href: '/seo-company-in-paschim-vihar-delhi/' },
     { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
     { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
     { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
@@ -599,12 +430,10 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     { label: 'Website Designing Company in Paschim Vihar', href: '/website-designing-company-in-paschim-vihar-delhi/' },
     { label: 'Website Development Company in West Delhi', href: '/website-development-company-in-west-delhi/' },
   ]}
-  footerTagline="Digital Marketing Company in Paschim Vihar • full funnel Search & AI Growth"
+  footerTagline="Paschim Vihar 110063 • Paid Media, CRO & AI Visibility"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE PASCHIM VIHAR DM HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
@@ -613,35 +442,33 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Jwala Heri Market • Outer Ring Road • B-Block • Pin 110063</span>
+            <span class="min-w-0 break-words">Radisson / ORR Banquets • Jwala Heri • Meera Bagh • PIN 110063</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.62rem,6.5vw,2.35rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow break-words">
-            Digital Marketing Company <br />
-            <span class="gradient-text-light">in Paschim Vihar, Delhi</span>
+            Digital Marketing That Fills <br />
+            <span class="gradient-text-light">Paschim Vihar Calendars</span>
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Partner with a premier <strong class="text-white font-semibold">Digital Marketing Company in Paschim Vihar</strong> built to turn banquet venue searches, cosmetic clinic inquiries and luxury kothi architecture mandates into booked appointments and qualified phone calls. We deliver page one Google rankings, top three Map Pack visibility, ChatGPT and Gemini citations, and sub-second websites across Jwala Heri Market, Outer Ring Road and A/B Blocks.
+            From wedding date tastings along Outer Ring Road to morning home lab pickups, showroom sofa visits, and turnkey kitchen consultations—our <strong class="text-white font-semibold">digital marketing company in Paschim Vihar</strong> unifies Search Ads, Instagram Reels, WhatsApp follow-ups, promoted Map pins, and conversion-focused landing pages to keep enquiry queues steady across seasons.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Your Paschim Vihar Growth Audit</span>
+              <span>Plan My Seasonal Ad Mix</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Our Six Core Services</span>
+            <a href="#demand-snapshot" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
+              <span>Review 110063 Demand Matrix</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -653,13 +480,12 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Paschim Vihar DM Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/dm-paschim-vihar/hero-digital-marketing-company-paschim-vihar.webp"
-                alt="Digital Marketing Company in Paschim Vihar Strategists Reviewing Search Rankings and Map Pack Growth"
+                alt="Paid media planners reviewing Paschim Vihar banquet and showroom ad bookings"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -671,14 +497,14 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Paschim Vihar Lifestyle & Clinic Growth</span>
+                <span class="text-xs font-bold text-white">Event &amp; Household Velocity</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Daily Enquiries
+                  Direct Walk-In Focus
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left] leading-relaxed">
-                Scaling Paschim Vihar wedding banquet halls, aesthetic clinics, luxury kothi architects and retail showrooms across Jwala Heri and Outer Ring Road.
+              <p class="text-[11px] sm:text-xs text-slate-300 text-left leading-relaxed">
+                Structured around seasonal surges, family clinic visits, lab pickups, and home-renovation spending in PIN 110063.
               </p>
             </div>
           </div>
@@ -687,45 +513,41 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110063 Commercial Growth Partner</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Household Spend &amp; Event Hub</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Paschim Vihar Showrooms, Builder Floor Promoters &amp; CAs Choose Our <span class="gradient-text-dark">Digital Marketing Company</span>
+            Capturing High-Value Buyers Across <span class="gradient-text-dark">Outer Ring Road &amp; Residential Blocks</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
             <p>
-              Anchored by the bustling Jwala Heri Market and surrounded by upscale residential enclaves like Sunder Vihar, Meera Bagh and Bhera Enclave, Paschim Vihar is a premier West Delhi hub for jewellery and retail flagships, luxury builder floor developers, turnkey interior studios and CA practices. Before affluent families visit a showroom or hire a consultant, they check Google Map Packs and AI recommendations.
+              Paschim Vihar blends celebratory spending—weddings near Radisson Blu, anniversaries, festive dining—with steady household services spanning labs, paediatricians, furniture upgrades, modular kitchens, and coaching batches. Each category demands its own ad rhythm and follow-up timing.
             </p>
             <p>
-              As a performance focused <strong>Digital Marketing Company in Paschim Vihar</strong> backed by our <a href="/digital-marketing-company-in-west-delhi/" class="text-brand-600 font-semibold">Digital Marketing Company in West Delhi</a> hub, NK Digital Tech turns local search intent into steady walk ins and calls.
+              Backed by our <a href="/digital-marketing-company-in-west-delhi/" class="text-brand-600 font-semibold">West Delhi digital marketing division</a>, we coordinate search intent, visual Reels, WhatsApp replies, and AI citations so prospective families choose you directly instead of browsing commission-heavy listing apps.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Paschim Vihar Strategist</span>
+              <span>Book a Strategy Call</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>Compare Our Execution Model</span>
+              <span>See Operating Standards</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Paschim Vihar Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/dm-paschim-vihar/digital-marketing-team-paschim-vihar.webp"
-              alt="Digital Marketing Agency in Paschim Vihar Team Planning 90 day Growth Sprints"
+              alt="Paschim Vihar campaign team aligning Meta Reels and search budgets"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -736,10 +558,10 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '3.9x', label: 'Inbound Enquiry Lift', sub: 'Across Pin 110063 corridors' },
-              { val: '90 Days', label: 'Sprint Roadmap', sub: 'Biweekly milestone reviews' },
-              { val: 'Top 3', label: 'Google Map Focus', sub: 'Jwala Heri & Outer Ring Road' },
-              { val: '100%', label: 'Asset Ownership', sub: 'You own code & analytics' },
+              { val: '110063', label: 'Core Pin Focus', sub: 'ORR to Jwala Heri' },
+              { val: 'Direct', label: 'Booking Path', sub: 'Skip shared portal leads' },
+              { val: 'Seasonal', label: 'Budget Pacing', sub: 'Muhurat & exam cycles' },
+              { val: 'Verified', label: 'Call Attribution', sub: 'Mapped to real visits' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -753,51 +575,44 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
-            <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-            </svg>
-            <span>Why Paschim Vihar Leads Leak</span>
+            <span>Conversion Reality Check</span>
           </div>
 
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Why Legacy Paschim Vihar Banquet Halls, Clinics & Design Studios Lose High-Budget Clients</h2>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Why Boosted Posts &amp; Wedding Directories Drain Margins
+          </h2>
 
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            <p>Even if your banquet hall on Outer Ring Road or your aesthetic clinic in B-Block has served families for years, modern West Delhi residents compare photo galleries, pricing packages and Google reviews online before picking up the phone.</p>
-            <p>Most Paschim Vihar websites lose potential clients because mobile pages load slowly, wedding menus or treatment rates are trapped inside unindexed PDFs, and map profiles lack neighborhood schema. We transform your web presence into an automated client acquisition engine.</p>
+            <p>
+              Hitting "boost" on a banquet decor photo or paying annual directory renewals often feels productive until reception counts actual booked dates. Most boosted clicks vanish without opening WhatsApp, and directory brokers hand the exact same phone number to competing halls or interior firms ten minutes down Outer Ring Road.
+            </p>
+            <p>
+              Pairing focused Search Ads, screened Meta forms, fast single-offer pages, and automated chat reminders keeps your pricing story controlled and stops prospective households from drifting to whoever called back faster.
+            </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Execution Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Traffic Without Walk ins</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Slow Mobile Pages, PDF Brochures & Weak Map Signals</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Fails to appear when brides, patients and homeowners across Paschim Vihar check Google Map Packs or ask conversational AI tools for advice.
+            <span class="text-[11px] font-bold uppercase tracking-wider text-rose-400 block mb-1.5">Fragmented Spending</span>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Shared Broker Inquiries &amp; Slow Galleries</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left">
+              Splits buyer attention across ten quotes while uncompressed wedding or sofa photos stall mobile screens before inquiry taps happen.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Daily Calls &amp; Showroom Visits</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Sub-Second HTML, Local Map Dominance & AI Citations</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Unites fast mobile code, verified Google Business Profiles, Event/Medical schema and structured AEO tables that convert searchers into clients.
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 block mb-1.5">Owned Acquisition</span>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Exclusive Calls, Reels &amp; WhatsApp Nudges</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left">
+              Captures families directly from search results and Instagram feeds, anchoring pricing expectations cleanly before the showroom visit.
             </p>
           </div>
         </div>
@@ -805,26 +620,24 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Integrated Growth Pillars</div>
+          <div class="badge-light mb-3">Six Revenue Drivers</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Complete Digital Marketing Services in Paschim Vihar
+            Paid &amp; Organic Growth Channels for Paschim Vihar
           </h2>
           <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Our digital marketing services in Paschim Vihar combine organic SEO, Google Business Profile growth, AEO Services in Delhi, GEO Services in Delhi and conversion-focused web development so your brand dominates every search touchpoint in Pin 110063.
+            A tightly connected mix covering live search urgency, visual inspiration, chat nurturing, local map prominence, landing-page speed, and conversational AI visibility.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/dm-paschim-vihar/technical-digital-marketing-paschim-vihar.webp"
-              alt="Digital Marketing Company in Paschim Vihar specialists Optimising Web Speed and AI Schema"
+              alt="Team fine-tuning Paschim Vihar landing pages and AI search schema"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -836,7 +649,6 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -857,7 +669,7 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
                 {s.title}
               </h3>
 
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left">
                 {s.body}
               </p>
             </div>
@@ -868,11 +680,9 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
                   <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                   </svg>
-                  <span>Paschim Vihar Impact</span>
+                  <span>Commercial Payoff</span>
                 </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {s.impact}
-                </p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left">{s.impact}</p>
               </div>
 
               <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
@@ -888,83 +698,50 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent Execution</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Why NK Digital Tech Is the Preferred Digital Marketing Partner in Paschim Vihar</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">Choosing a Digital Marketing Company in Paschim Vihar comes down to who executes the campaign and how success is quantified. At NK Digital Tech, senior search specialists manage your campaign directly while you keep 100% ownership of every digital asset.</p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">Compare our Paschim Vihar operating model against a typical local vendor:</p>
+        <div class="badge-light mb-3">Execution Standards</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Six Metrics Separating Real Growth From Routine Ad Management
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Evaluate how campaigns inside PIN 110063 stay aligned with walk-ins, bookings, and margin protection.
+        </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Paschim Vihar Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Paschim Vihar
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Yardstick</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Off-The-Shelf Vendor</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Our Execution</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.metric}</td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">{row.typical}</td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.nk}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
             <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Paschim Vihar Vendor</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Off-The-Shelf Vendor</p>
               <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Paschim Vihar</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Our Execution</p>
               <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
             </div>
           </div>
@@ -973,127 +750,83 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: 12 WEST DELHI COMMERCIAL CORRIDORS COVERAGE
-  ===================================================================== -->
-  <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
-    <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">12 West Delhi Micro-Markets</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Paschim Vihar & Neighbouring West Delhi Commercial Corridors We Serve</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Alongside our deep commercial campaigns in Paschim Vihar (Jwala Heri, Outer Ring Road & A/B Blocks), we architect localized search, map and web funnels across all 12 West Delhi business hubs.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {westCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
-            <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
-              </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {c.desc}
-              </p>
-            </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center justify-between sm:justify-start gap-1.5 group/link transition-all">
-                <span class="leading-snug">{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        ))}
-      </div>
-
-      <!-- Sibling Zonal Digital Marketing Hubs Directory -->
-      <div class="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-slate-200/90">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
-            Explore West Delhi &amp; Other Delhi Zonal Digital Marketing Hubs
-          </h3>
-          <a href="/best-digital-marketing-agency-in-delhi/" class="min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">Best Digital Marketing Agency in Delhi</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {siblingZonalHubs.map((hub) => (
-            <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all group block">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block mb-1">{hub.zone}</span>
-              <div class="font-display font-bold text-sm sm:text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">
-                {hub.title}
-              </div>
-              <p class="text-xs text-slate-500 leading-relaxed">{hub.corridors}</p>
-            </a>
-          ))}
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- DEMAND SNAPSHOT -->
+  <section id="demand-snapshot" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Paschim Vihar Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Paschim Vihar Brands Scaling Through Search & AI Visibility</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          From luxury banquet halls and aesthetic clinics to residential kothi architects and bridal boutiques across Pin 110063, Paschim Vihar enterprises rely on NK Digital Tech.
+        <div class="badge-dark mb-3">PIN 110063 Snapshot</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Paschim Vihar Paid &amp; Organic Demand Snapshot
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Realistic local queries illustrating how households compare venues, labs, clinics, interiors, and coaching before calling.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <div class="hidden lg:block overflow-hidden rounded-2xl border border-slate-700/80 bg-slate-950/70 shadow-2xl">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-slate-900 text-slate-200 border-b border-slate-800">
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest">Local Buyer Trigger</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">What They Compare</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">Channel Pairing</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">Page CRO Hook</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">AI Discovery Angle</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/80">
+            {demandSignals.map((row) => (
+              <tr class="hover:bg-slate-900/50 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">{row.query}</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800/80">{row.buyerMoment}</td>
+                <td class="py-4 px-5 text-brand-300 font-medium border-l border-slate-800/80">{row.mediaMix}</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800/80">{row.croHook}</td>
+                <td class="py-4 px-5 text-emerald-300 border-l border-slate-800/80">{row.aiPresence}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="lg:hidden space-y-3.5">
+        {demandSignals.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5 min-w-0">
+            <h3 class="font-display font-bold text-white text-[15px] leading-snug">{row.query}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">Comparing</span>
+                <span class="text-slate-200">{row.buyerMoment}</span>
+              </div>
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-brand-400 mb-0.5">Channels</span>
+                <span class="text-slate-200">{row.mediaMix}</span>
+              </div>
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-amber-300 mb-0.5">CRO Hook</span>
+                <span class="text-slate-200">{row.croHook}</span>
+              </div>
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-emerald-400 mb-0.5">AI Angle</span>
+                <span class="text-slate-200">{row.aiPresence}</span>
+              </div>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- 6 INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Growth Playbooks</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Twelve Paschim Vihar Business Sectors We Help Rank & Convert</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We tailor our digital marketing services in Paschim Vihar around the exact wedding booking seasons, clinic consultation cycles, home renovation schedules and festive retail surges of twelve key business sectors.
+        <div class="badge-light mb-3">Local Verticals</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Six Paschim Vihar Categories Built for Paid Scaling
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Focused playbooks matching how Outer Ring Road venues, clinics, labs, decor studios, and tutors actually win customers.
         </p>
       </div>
 
@@ -1109,28 +842,12 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
                   {ind.sector}
                 </span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{ind.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-5 text-left">{ind.focus}</p>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Business Goal</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1138,96 +855,42 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Client Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Feedback From Paschim Vihar Banquet Venues, Clinics & Enterprises</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Verified booking growth, Map Pack dominance and AI citations reported by business leaders operating across Jwala Heri Market and Outer Ring Road.
-        </p>
+  <!-- NEIGHBOURING MARKETS -->
+  <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-16 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-7 sm:mb-10 text-left">
+        <div class="badge-light mb-2.5">Surrounding West Delhi</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.3rem,5vw,1.65rem)] sm:text-3xl text-slate-900 tracking-tight leading-snug">
+          Adjacent Markets Served Beyond 110063
+        </h2>
       </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Paschim Vihar Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5">
+        {nearbyMarkets.map((c) => (
+          <a href={c.href} class="elevated-card rounded-2xl p-4 sm:p-5 hover:border-brand-400 transition-all group block min-w-0">
+            <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3`}></div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[10.5px] font-bold uppercase tracking-wider text-brand-600">{c.hub}</span>
+              <span class="text-[11px] font-semibold text-slate-500">{c.pincode}</span>
             </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
+            <h3 class="font-display font-bold text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">{c.area}</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-2.5">{c.note}</p>
+            <span class="text-xs font-bold text-brand-600 inline-flex items-center gap-1">{c.cta} &rarr;</span>
+          </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- 4 SPRINTS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage Execution Model</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">How We Launch & Scale Your Paschim Vihar Digital Marketing Campaign</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We execute in structured 90-day sprints, resolving mobile speed bottlenecks and local map rankings first while building compounding page one rankings and AI citations across Pin 110063.
+        <div class="badge-light mb-3">Sprint Sequence</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          How Campaigns Go Live Inside Four Focused Sprints
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          No drawn-out onboarding decks—tracking, offer pages, ads, and WhatsApp scripts ship sequentially inside the first month.
         </p>
       </div>
 
@@ -1236,17 +899,14 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
               <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
+                {s.num} • {s.duration}
               </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {s.body}
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-3 text-left">{s.body}</p>
+            <p class="text-xs font-semibold text-brand-700 bg-sky-50 border border-sky-200/70 rounded-lg px-3 py-2">
+              Output: {s.deliverable}
             </p>
           </div>
         ))}
@@ -1254,33 +914,31 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION SECTION (INDIGO CONTRAST + GROWTH IMAGE)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding Commercial Enquiries</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Scale Your Business With a Trusted Digital Marketing Company in Paschim Vihar</h2>
+          <div class="badge-dark mb-3.5 sm:mb-4">Direct Demand Ownership</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Build Repeat Showroom &amp; Booking Flow Without Portal Dependency
+          </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
             <p>
-              Capturing steady banquet bookings, clinic appointments and luxury retail walk-ins across Paschim Vihar (Jwala Heri & Outer Ring Road) demands more than occasional social posts. Every day, affluent residents across Pin 110063 search Google, compare Google Map listings and consult ChatGPT before selecting a local provider.
+              Whether families are choosing an Outer Ring Road wedding hall, booking morning blood tests, or finalising modular kitchen veneers, buying attention smartly beats paying endless brokerage fees on shared lead marketplaces.
             </p>
             <p>
-              When you choose NK Digital Tech as your <strong>Digital Marketing Company in Paschim Vihar</strong>, our senior search strategists and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> specialists upgrade your web speed, service pages, local citations and structured data directly. Book your free Paschim Vihar growth audit today.
+              Supported by our <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Delhi web engineering specialists</a>, we hand you clean campaign infrastructure, verified call logs, and compounding AI visibility you fully control.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Paschim Vihar Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/dm-paschim-vihar/digital-marketing-growth-paschim-vihar.webp"
-              alt="Digital Marketing Company in Paschim Vihar Reviewing Client Lead Growth"
+              alt="Paschim Vihar growth analysts tracking showroom visits and booked events"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1294,18 +952,16 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Paschim Vihar FAQs</div>
+        <div class="badge-light mb-3">Paschim Vihar Q&amp;A</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions: Digital Marketing in Paschim Vihar
+          Common Questions About Paid Media &amp; Local Growth
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Direct answers covering deliverables, timelines, AI search visibility, website speed and monthly retainers across Paschim Vihar (Pin 110063).
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Clear details on seasonal pacing, Reels shoots, WhatsApp filtering, billing, and AI search placement.
         </p>
       </div>
 
@@ -1317,9 +973,7 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
                 <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                   0{i + 1}
                 </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1327,7 +981,7 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left">
               {f.a}
             </div>
           </details>
@@ -1336,68 +990,66 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
+  <!-- RELATED LOCAL SERVICES -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Paschim Vihar Growth Services</div>
+          <div class="badge-light mb-2">Paschim Vihar Resources</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Web Design, SEO &amp; Industry Marketing in Paschim Vihar
+            Related Web Design, SEO &amp; Sector Pages
           </h2>
         </div>
-        <a href="/digital-marketing-company-in-west-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Digital Marketing Company in West Delhi &rarr;</a>
+        <a href="/digital-marketing-company-in-west-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">West Delhi Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
         <a href="/website-designing-company-in-paschim-vihar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Paschim Vihar, Delhi</span>
+          <span class="truncate">Website Designing in Paschim Vihar</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/seo-company-in-paschim-vihar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO Company in Paschim Vihar, Delhi</span>
+          <span class="truncate">SEO Company in Paschim Vihar</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Hospitals-Healthcare/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Hospitals & Healthcare in Delhi</span>
+          <span class="truncate">Healthcare Digital Growth</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Hotels-Hospitality/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Hotels & Hospitality in Delhi</span>
+          <span class="truncate">Hospitality &amp; Banquets</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Interior-Design-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Interior Design Studios in Delhi</span>
+          <span class="truncate">Interior Studios Marketing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Law-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Law Firms & Advocates in Delhi</span>
+          <span class="truncate">Law Firms Digital Marketing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
       <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
         <div class="relative z-10 max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Ready to Scale With a Trusted Digital Marketing Company in Paschim Vihar?
+            Ready to Lock In Peak Bookings Inside 110063?
           </h2>
 
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Schedule your free website, Google Map Pack and AI visibility audit across Jwala Heri Market, Sunder Vihar & Meera Bagh (Pin 110063).
+            Ask for a quick video audit mapping wasted search terms, Reels hooks, WhatsApp gaps, and local map opportunities around ORR and Jwala Heri.
           </p>
 
           <a
             href="/contact-us/"
             class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
           >
-            <span>Request Your Paschim Vihar Digital Audit</span>
+            <span>Claim My 110063 Audit</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1407,23 +1059,16 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
   <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
     <div class="flex items-center gap-2 min-w-0">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl"
-      >
-        <span class="truncate">Free Paschim Vihar Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl">
+        <span class="truncate">110063 Growth Audit</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Mix</span>
       </a>
     </div>
   </div>
@@ -1436,9 +1081,8 @@ const dmPaschimViharSchemaFAQ = JSON.stringify({
       }
       #locations,
       #why-us,
-      #clients,
+      #demand-snapshot,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;

@@ -3,592 +3,360 @@ import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
 const pageTitle = 'Digital Marketing Company in Lajpat Nagar | NK Digital Tech';
-const pageDescription = 'Digital Marketing Company in Lajpat Nagar, Delhi offering SEO, Google Maps ranking, AI search optimization, content marketing and website design for daily.';
+const pageDescription = 'Omni-channel performance marketing for Lajpat Nagar (110024) Central Market bridal houses, fabric wholesalers, footwear/jewellery showrooms, travel desks and skin clinics: Reels, video shopping, Search Ads and Maps.';
 const pageCanonical = 'https://www.nkdigitaltech.net/digital-marketing-company-in-lajpat-nagar-delhi/';
 
-const clients = [
+const intentRadar = [
   {
-    "name": "Heritage Silk & Zari Weavers",
-    "sector": "Banarasi, Kanjivaram & Raw Silk Bridal Textiles Wholesale",
-    "region": "Central Market Part 2 Lajpat Nagar",
-    "logo": "/images/clients/vision.webp"
+    signal: 'Bridal lehengas, silk saris & trousseau video calls',
+    audience: 'Wedding families in NCR and NRI brides pre-shortlisting outfits remotely',
+    channels: 'Meta Reels lookbooks • Click-to-WhatsApp styling • Wedding-season Search',
+    croAngle: 'Slot-based video shopping card capturing wedding date and budget tier.'
   },
   {
-    "name": "Lajpat Jewellers & Solitaire Gem",
-    "sector": "Certified Gold, Polki & Diamond Bridal Jewelry",
-    "region": "Veer Savarkar Marg Commercial Corridor",
-    "logo": "/images/clients/propertyways.webp"
+    signal: 'Wholesale yardage, dyed fabrics & boutique sourcing',
+    audience: 'Designers, tailors and resellers comparing minimum lot pricing',
+    channels: 'B2B Search exact-match • Catalog retargeting • WhatsApp swatch dispatch',
+    croAngle: 'Bulk-inquiry drawer separating trade buyers from single-metre retail shoppers.'
   },
   {
-    "name": "Grandeur Solid Teak Furniture",
-    "sector": "Luxury Living Room & Bedroom Teak Furniture Collections",
-    "region": "Ring Road Furniture Market Lajpat Nagar",
-    "logo": "/images/clients/aangan.webp"
+    signal: 'Polki, bridal gold, juttis & festive footwear drops',
+    audience: 'Festive shoppers hunting BIS hallmarking trust and ready stock sizes',
+    channels: 'Dynamic catalog ads • Maps promoted showroom pins • Festive countdown Stories',
+    croAngle: 'Instant parking gate pin, BIS trust badges and VIP counter RSVP.'
   },
   {
-    "name": "Central Diagnostic & Imaging Centre",
-    "sector": "High-Resolution 3T MRI, Multi-Slice CT Scan & Ultrasound",
-    "region": "Lajpat Nagar 4 Medical Belt",
-    "logo": "/images/clients/creative-academy.webp"
+    signal: 'Holiday packages, visa help & honeymoon itineraries',
+    audience: 'Families booking seasonal long-weekend trips and Europe/SEA departures',
+    channels: 'Route-specific Google Ads • Destination Reels • Itinerary-PDF lead ads',
+    croAngle: 'One-step quote builder collecting travel month and headcount cleanly.'
   },
   {
-    "name": "Saffron Royal Catering & Banquets",
-    "sector": "Destination Wedding Catering & Traditional North Indian Banqueting",
-    "region": "Lajpat Nagar 1 Commercial Arcade",
-    "logo": "/images/clients/vp-infra.webp"
+    signal: 'Laser hair reduction, acne & bridal glow plans',
+    audience: 'Brides, grooms and working professionals planning pre-event dermatology',
+    channels: 'Procedure-led Search Ads • Doctor Reels proofs • WhatsApp photo intake',
+    croAngle: 'Transparent session-count explainer paired with EMI and consult slots.'
   }
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Ethnic Retail & Bridal Wear SEO",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Search Engine Optimisation (SEO)",
-    "body": "We position Lajpat Nagar bridal wear boutiques, textile wholesalers and jewelry showrooms at rank one on Google when wedding families, ethnic fashion shoppers and interior decorators search for premium collections and volume wholesale pricing.",
-    "impact": "High-volume showroom walk-ins, scheduled bridal styling sessions and bulk textile orders.",
-    "cta": "Best SEO Company in Lajpat Nagar",
-    "href": "/seo-company-in-lajpat-nagar-delhi/"
+    num: '01',
+    lane: 'Video Commerce',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    badgeColor: 'text-brand-600 bg-sky-100/80',
+    title: 'Reels Lookbooks & Dynamic Catalog Ads',
+    body: 'Fabric drape, zari sparkle and footwear craftsmanship deserve motion. We run Advantage+ catalog carousels paired with stylist-led vertical Reels so bridal shoppers and festive buyers browse fresh arrivals right inside their feed.',
+    impact: 'Higher video-call bookings and bigger average trousseau basket size.',
+    cta: 'Build Reels Catalog',
+    href: '/contact-us/'
   },
   {
-    "num": "02",
-    "category": "AI Retail Sourcing Citations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "AI Overview & Perplexity Visibility",
-    "body": "When wedding shoppers query Gemini or ChatGPT for top bridal lehenga shops, authentic Banarasi silk wholesalers or teak furniture showrooms in Central Market, our structured schema ensures your store is cited as the premier shopping destination.",
-    "impact": "Zero competition AI recommendations capturing high-intent retail buyers.",
-    "cta": "Dominate AI Retail Search",
-    "href": "/seo-company-in-lajpat-nagar-delhi/"
+    num: '02',
+    lane: 'Seasonal Search',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>',
+    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    badgeColor: 'text-accent-600 bg-violet-100/80',
+    title: 'Festive, Travel & Procedure Search Ads',
+    body: 'Central Market spikes wildly across Karwa Chauth, Diwali and wedding dates. Pre-built seasonal Search and Call ad sets scale bids swiftly during peak shopping windows while isolating NRI, wholesale and clinic-treatment intent.',
+    impact: 'Captures urgent peak-week shoppers ahead of competing lane stores.',
+    cta: 'Plan Seasonal Surge',
+    href: '/contact-us/'
   },
   {
-    "num": "03",
-    "category": "Central Market Map Pack Dominance",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-600 bg-emerald-100/80",
-    "title": "Google Business Profile & Market Maps",
-    "body": "We dominate Google Maps across Central Market Part 2, Ring Road furniture belts and Veer Savarkar Marg with verified shop locations, parking guidance and authentic customer reviews.",
-    "impact": "Direct footfall, verified phone inquiries and seamless shopper navigation.",
-    "cta": "Dominate Lajpat Nagar Map Pack",
-    "href": "/contact-us/"
+    num: '03',
+    lane: 'Remote Styling',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    badgeColor: 'text-emerald-600 bg-emerald-100/80',
+    title: 'Click-to-WhatsApp Video Shopping',
+    body: 'Outstation brides and overseas families convert fastest over live video. Our automated WhatsApp booking desks schedule floor stylists, dispatch swatch PDFs, send payment links and chase undecided carts gently.',
+    impact: 'Turns crowded showroom floors into nationwide and diaspora sales engines.',
+    cta: 'Launch Video Desk',
+    href: '/contact-us/'
   },
   {
-    "num": "04",
-    "category": "High-Speed Retail Catalog Architecture",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-rose-50 border-rose-200 text-rose-600",
-    "impactStyle": "bg-rose-50/80 border-rose-200/80 text-slate-800",
-    "badgeColor": "text-rose-600 bg-rose-100/80",
-    "title": "High-Speed Visual Retail Portals",
-    "body": "We build ultra-fast static web portals equipped with high-resolution collection lookbooks, live WhatsApp video shopping desks and private appointment booking desks.",
-    "impact": "Over 4.9x lift in scheduled private styling appointments compared to generic websites.",
-    "cta": "Explore Retail Web Design",
-    "href": "/contact-us/"
+    num: '04',
+    lane: 'Lane Footfall',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
+    iconStyle: 'bg-rose-50 border-rose-200 text-rose-600',
+    impactStyle: 'bg-rose-50/80 border-rose-200/80 text-slate-800',
+    badgeColor: 'text-rose-600 bg-rose-100/80',
+    title: 'Central Market Maps Ads & Footfall Pins',
+    body: 'Narrow blocks between Veer Savarkar Marg and metro exits confuse first-time visitors. Paid map placement, exact block numbers, multi-level parking hints and steady review refreshes pull confused shoppers straight through your doorway.',
+    impact: 'More qualified walk-ins instead of shoppers drifting into neighboring lanes.',
+    cta: 'Sharpen Market Pins',
+    href: '/local-seo-services-in-delhi/'
   },
   {
-    "num": "05",
-    "category": "Retail Authority & Fashion PR",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-600 bg-amber-100/80",
-    "title": "Retail Authority & Trend PR",
-    "body": "We showcase your seasonal bridal collections, textile craftsmanship and diamond hallmarking standards in leading lifestyle publications, establishing your store as an undisputed trendsetter.",
-    "impact": "Authoritative backlink profile from fashion media and shopping publications.",
-    "cta": "Build Retail Authority",
-    "href": "/contact-us/"
+    num: '05',
+    lane: 'Checkout CRO',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    badgeColor: 'text-amber-600 bg-amber-100/80',
+    title: 'Lookbook & Showroom RSVP Optimization',
+    body: 'Shoppers navigating bustling alleys on patchy mobile data quit sluggish stores instantly. We build featherweight lookbooks highlighting fabric specs, hallmark seals, sizing charts, travel itineraries and one-tap RSVP confirmations.',
+    impact: 'Lifts online checkout rate and pre-booked private counter appointments.',
+    cta: 'Upgrade Storefront',
+    href: '/website-designing-company-in-lajpat-nagar-delhi/'
   },
   {
-    "num": "06",
-    "category": "High-Intent Bridal Acquisition Funnels",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-600 bg-indigo-100/80",
-    "title": "Performance Marketing for Retail Brands",
-    "body": "Laser-targeted Google Ads and visual Meta campaigns reaching wedding families, bridal trousseau shoppers and homeowners across Delhi NCR and international NRI markets.",
-    "impact": "Predictable stream of scheduled showroom visits and WhatsApp video shopping orders.",
-    "cta": "Scale Bridal Shopper Inquiries",
-    "href": "/contact-us/"
+    num: '06',
+    lane: 'AI Shopping Proof',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    badgeColor: 'text-indigo-600 bg-indigo-100/80',
+    title: 'AI Retail Discovery & Brand Citations',
+    body: 'Planning groups increasingly prompt ChatGPT or Perplexity for trusted silk stores, BIS-certified jewellers, holiday agents or skin clinics around 110024. Rich product schema and fresh customer sentiment keep your showroom shortlisted.',
+    impact: 'Earns uncontested buyer trust long before shoppers step off the metro.',
+    cta: 'See Retail SEO',
+    href: '/seo-company-in-lajpat-nagar-delhi/'
   }
 ];
 
 const comparison = [
   {
-    "metric": "Retail Search Strategy",
-    "oldWay": "Chasing generic discount keywords that bring window shoppers looking for basic street bargains.",
-    "newWay": "Ranking for authentic bridal lehengas, pure silk saris and certified diamond jewelry in Lajpat Nagar."
+    axis: 'Peak Season Readiness',
+    boosted: 'Scrambles to slap together ads mid-Diwali while auction CPMs already triple.',
+    retailMachine: 'Pre-warms audiences, lookbooks and negative lists weeks before wedding rush.'
   },
   {
-    "metric": "AI Sourcing Visibility",
-    "oldWay": "Zero structured data, leaving showrooms invisible to AI shopping recommendations.",
-    "newWay": "Nested ClothingStore, JewelryStore and FurnitureStore schema specifying product lines, hallmarks and price ranges."
+    axis: 'Bargain vs. Buyer Split',
+    boosted: 'Optimizes for cheap clicks flooded by street-bargain browsers.',
+    retailMachine: 'Separates wholesale lots, VIP bridal appointments and NRI remote orders cleanly.'
   },
   {
-    "metric": "Central Market Navigation",
-    "oldWay": "Generic map pins dropping drivers into congested Ring Road traffic jams without market block details.",
-    "newWay": "Pinpoint GPS directions guiding shoppers directly to specific market blocks, multi-level parking and metro gates."
+    axis: 'Showroom Walk-In Guidance',
+    boosted: 'Drops vague market-level pins leaving families lost near Ring Road traffic.',
+    retailMachine: 'Embeds lane directions, block tags and multi-level parking cues in every ad.'
   },
   {
-    "metric": "Speed & Mobile Usability",
-    "oldWay": "heavy readymade templates taking 8 seconds to load on mobile connections in crowded market lanes.",
-    "newWay": "Astro static architecture delivering instant visual catalog renders in under 550ms worldwide."
+    axis: 'Remote Closing Stack',
+    boosted: 'Forces DMs into raw manual replies with zero slot scheduling or payment tracking.',
+    retailMachine: 'Runs WhatsApp video appointments, swatch PDFs and follow-up payment reminders.'
   },
   {
-    "metric": "Private Appointment Booking",
-    "oldWay": "Passive contact forms that sit unread while bridal families visit competing showrooms.",
-    "newWay": "Instant multi-channel booking routing appointment requests directly to showroom floor managers in 60 seconds."
+    axis: 'Catalog Speed on Crowded 4G',
+    boosted: 'Heavy slideshow themes freeze inside dense market tower basements.',
+    retailMachine: 'Ultra-light mobile galleries rendering embroidery detail almost instantly.'
   },
   {
-    "metric": "Asset Ownership & Code Freedom",
-    "oldWay": "Agencies retaining domain rights and locking code to force monthly retainer renewals.",
-    "newWay": "100% full ownership of source code, domains, analytics and customer databases transferred to you."
+    axis: 'Account Ownership',
+    boosted: 'Retains customer databases, Reels raw files and ad manager rights hostage.',
+    retailMachine: 'Store retains full custody of buyer lists, pixels, domains and creative edits.'
   }
 ];
 
-const southCorridors = [
+const corridorLinks = [
   {
-    "hub": "Area 01",
-    "area": "Nehru Place",
-    "focus": "Digital Marketing Company in Nehru Place",
-    "pincode": "Pin 110019",
-    "desc": "Across Nehru Place corporate towers and IT hardware exchanges, we help SaaS companies, enterprise IT distributors, Chartered Accountants and B2B consultancies win page one rankings and ChatGPT citations.",
-    "cta": "Explore Nehru Place Digital Marketing",
-    "href": "/digital-marketing-company-in-nehru-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    side: 'North Border',
+    hub: 'Defence Colony',
+    pin: '110024',
+    detail: 'Shared PIN market attracting affluent brides, dermatology regulars and international holiday bookings.',
+    href: '/digital-marketing-company-in-defence-colony-delhi/'
   },
   {
-    "hub": "Area 02",
-    "area": "Okhla Industrial Estate",
-    "focus": "Digital Marketing Company in Okhla",
-    "pincode": "Pin 110020",
-    "desc": "Spanning Okhla Phases I, II and III, we architect B2B product catalogues, technical SEO and AI procurement visibility for garment exporters, SaaS studios, printing presses, packaging units and luxury auto showrooms.",
-    "cta": "Explore Okhla Digital Marketing",
-    "href": "/digital-marketing-company-in-okhla-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    side: 'South Link',
+    hub: 'Greater Kailash',
+    pin: '110048',
+    detail: 'High-ticket shoppers browsing heirloom jewellery, couture appointments and skin clinics.',
+    href: '/digital-marketing-company-in-greater-kailash-delhi/'
   },
   {
-    "hub": "Area 03",
-    "area": "Saket",
-    "focus": "Digital Marketing Company in Saket",
-    "pincode": "Pin 110017",
-    "desc": "Around Saket District Centre, Press Enclave Road and MGF Metropolitan, we build high converting search, map pack and AI citation funnels for corporate offices, law chambers, B2B consultancies and retail flagships.",
-    "cta": "Explore Saket Digital Marketing",
-    "href": "/digital-marketing-company-in-saket-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    side: 'East Link',
+    hub: 'Nehru Place',
+    pin: '110019',
+    detail: 'Corporate offices powering group travel tours, festive gifting hampers and weekday clinic traffic.',
+    href: '/digital-marketing-company-in-nehru-place-delhi/'
   },
   {
-    "hub": "Area 04",
-    "area": "Greater Kailash (GK 1 & 2)",
-    "focus": "Digital Marketing Company in Greater Kailash",
-    "pincode": "Pin 110048",
-    "desc": "Across M Block and N Block markets, Pamposh Enclave and Masjid Moth, we position turnkey interior studios, CA chambers, luxury couture designers, wealth advisors and fine dining venues in the top three Map Pack.",
-    "cta": "Explore Greater Kailash Digital Marketing",
-    "href": "/digital-marketing-company-in-greater-kailash-delhi/",
-    "accent": "from-emerald-500 to-green-400"
-  },
-  {
-    "hub": "Area 05",
-    "area": "Hauz Khas",
-    "focus": "Digital Marketing Company in Hauz Khas",
-    "pincode": "Pin 110016",
-    "desc": "Along Aurobindo Marg, SDA Market and Hauz Khas Enclave, we help IIT JEE and GATE coaching academies, design studios, IT consultancies and hospitality brands capture daily organic calls and AI recommendations.",
-    "cta": "Explore Hauz Khas Digital Marketing",
-    "href": "/digital-marketing-company-in-hauz-khas-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
-  },
-  {
-    "hub": "Area 06",
-    "area": "Defence Colony",
-    "focus": "Digital Marketing Company in Defence Colony",
-    "pincode": "Pin 110024",
-    "desc": "For Senior Advocates, arbitration chambers, wealth advisory practices, luxury builder floor developers and fine dining venues in Defence Colony, we architect authoritative websites and entity verified SEO.",
-    "cta": "Explore Defence Colony Digital Marketing",
-    "href": "/digital-marketing-company-in-defence-colony-delhi/",
-    "accent": "from-violet-500 to-purple-400"
-  },
-  {
-    "hub": "Area 07",
-    "area": "Lajpat Nagar",
-    "focus": "Digital Marketing Company in Lajpat Nagar",
-    "pincode": "Pin 110024",
-    "desc": "Covering Central Market, Ring Road Phases I to IV and Amar Colony furniture/apparel lanes, we drive showroom walk ins and pan India D2C orders for bridal couture brands, jewellers, interior stores and B2B traders.",
-    "cta": "Explore Lajpat Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-lajpat-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Vasant Vihar",
-    "focus": "Digital Marketing Company in Vasant Vihar",
-    "pincode": "Pin 110057",
-    "desc": "Around Basant Lok Priory Market and diplomatic residential enclaves, we build discreet, high trust digital authority for embassy facing consultancies, luxury realtors, wealth advisory firms and bespoke architects.",
-    "cta": "Explore Vasant Vihar Digital Marketing",
-    "href": "/digital-marketing-company-in-vasant-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Jasola District Centre",
-    "focus": "Digital Marketing Company in Jasola",
-    "pincode": "Pin 110025",
-    "desc": "Across DLF Towers A & B, Baani Corporate One and Splendor Forum, we help multinational offices, EPC contractors, logistics firms, CA practices and commercial realtors capture B2B corporate enquiries.",
-    "cta": "Explore Jasola Digital Marketing",
-    "href": "/digital-marketing-company-in-jasola-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Malviya Nagar",
-    "focus": "Digital Marketing Company in Malviya Nagar",
-    "pincode": "Pin 110017",
-    "desc": "Serving Shivalik Road, Geetanjali Enclave and Sarvapriya Vihar, we deliver top three Google Map Pack rankings and fast inquiry portals for corporate consultancies, coaching centres, design studios and boutique retailers.",
-    "cta": "Explore Malviya Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-malviya-nagar-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Green Park",
-    "focus": "Digital Marketing Company in Green Park",
-    "pincode": "Pin 110016",
-    "desc": "Around Green Park Main Market, Yusuf Sarai and Gulmohar Park, we build B2B consulting SEO, architect portfolio sites and professional advisory funnels that generate daily phone consultations.",
-    "cta": "Explore Green Park Digital Marketing",
-    "href": "/digital-marketing-company-in-green-park-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Chhatarpur & MG Road",
-    "focus": "Digital Marketing Company in Chhatarpur",
-    "pincode": "Pin 110074",
-    "desc": "Along MG Road Design Mile, 100 Feet Road and Chhatarpur Farms, we build visual lookbooks, commission free wedding venue pages and luxury real estate funnels for marble galleries, interior flagships and resorts.",
-    "cta": "Explore Chhatarpur Digital Marketing",
-    "href": "/digital-marketing-company-in-chhatarpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
+    side: 'West Reach',
+    hub: 'Green Park',
+    pin: '110016',
+    detail: 'Residential base overlapping heavily on wedding shopping trips and aesthetic skin packages.',
+    href: '/digital-marketing-company-in-green-park-delhi/'
   }
-];
-
-const siblingZonalHubs = [
-  {
-    zone: 'South Delhi Parent Hub',
-    title: 'Digital Marketing Company in South Delhi',
-    corridors: 'Nehru Place, Okhla, Saket, Greater Kailash, Hauz Khas & Vasant Vihar',
-    href: '/digital-marketing-company-in-south-delhi/',
-  },
-  {
-    zone: 'West Delhi Hub',
-    title: 'Digital Marketing Company in West Delhi',
-    corridors: 'Rajouri Garden, Janakpuri, Dwarka, Kirti Nagar, Punjabi Bagh & Mayapuri',
-    href: '/digital-marketing-company-in-west-delhi/',
-  },
-  {
-    zone: 'North Delhi Hub',
-    title: 'Digital Marketing Company in North Delhi',
-    corridors: 'Netaji Subhash Place, Pitampura, Rohini, Model Town, Mukherjee Nagar & Wazirpur',
-    href: '/digital-marketing-company-in-north-delhi/',
-  },
 ];
 
 const industries = [
   {
-    "sector": "Bridal Lehengas & Ethnic Couture",
-    "title": "Designer Bridal Lehengas & Wedding Trousseau Boutiques",
-    "focus": "Targeted luxury SEO ranking for handcrafted zardozi lehengas, bridal trousseau styling and destination wedding couture.",
-    "outcome": "Tripled scheduled private bridal consultations for wedding families from NCR and abroad (3.6x Private Bridal Consults).",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
+    sector: 'Bridal & Fabrics',
+    title: 'Central Market Couture & Silk Houses',
+    focus: 'Dynamic Reels lookbooks, NRI split targeting and automated WhatsApp video-call booking separating bulk trade from trousseau.',
+    outcome: 'Stronger high-ticket bridal calendar and repeat boutique accounts.',
+    accentBorder: 'border-t-sky-500',
+    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>'
   },
   {
-    "sector": "Textile Wholesale & Silk Fabrics",
-    "title": "Authentic Banarasi, Kanjivaram & Raw Silk Wholesalers",
-    "focus": "B2B and retail search campaigns targeting boutique owners, fashion designers and bulk fabric buyers across India.",
-    "outcome": "Secured recurring wholesale fabric orders from regional bridal boutiques across North India (+140% Wholesale Tonnage).",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
+    sector: 'Footwear & Apparel',
+    title: 'Juttis, Shoes & Fast-Turn Fashion Retail',
+    focus: 'Catalog carousel retargeting, seasonal drop countdowns and fast size-selector landing pages cutting cart drop-offs.',
+    outcome: 'Faster inventory turn across festive peaks and online shipments.',
+    accentBorder: 'border-t-violet-500',
+    iconBg: 'bg-violet-50 text-accent-600 border-violet-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>'
   },
   {
-    "sector": "Bridal Jewelry & Solitaires",
-    "title": "Certified Gold, Polki & Solitaire Diamond Showrooms",
-    "focus": "Educational diamond buying guides, BIS hallmarking trust schema and custom bridal jewelry design desks.",
-    "outcome": "Commissioned bespoke diamond solitaire sets and heirloom bridal polki jewelry (Rs 16 Cr Commissions).",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
+    sector: 'Jewellery',
+    title: 'Gold, Polki & Solitaire Showrooms',
+    focus: 'Hallmark-first Search Ads, private counter RSVP forms and festive Stories sequences building trust before showroom visits.',
+    outcome: 'More scheduled family appointments ahead of key auspicious dates.',
+    accentBorder: 'border-t-emerald-500',
+    iconBg: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>'
   },
   {
-    "sector": "Solid Teak & Home Furniture",
-    "title": "Solid Teak Wood Furniture & Luxury Home Decor Showrooms",
-    "focus": "Search campaigns for custom dining tables, solid teak beds and architectural interior furniture packages.",
-    "outcome": "Furnished luxury residential kothis and apartments across South Delhi (42 Turnkey Furniture Orders).",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
+    sector: 'Travel Desks',
+    title: 'Holiday Operators & Visa Consultants',
+    focus: 'Destination-specific Google Ads, short itinerary Reels and PDF-download lead flows feeding quick counselor callbacks.',
+    outcome: 'Steady quote pipeline ahead of summer and year-end flight spikes.',
+    accentBorder: 'border-t-amber-500',
+    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>'
   },
   {
-    "sector": "Advanced Diagnostics",
-    "title": "Multi-Slice CT Scan & 3T MRI Diagnostic Imaging Labs",
-    "focus": "Local medical SEO for rapid diagnostic imaging, walk-in digital X-rays and comprehensive health screenings.",
-    "outcome": "Scaled daily patient diagnostic scan volume with direct doctor referral integration (+80% Daily Scan Volume).",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
+    sector: 'Dermatology',
+    title: 'Skin, Laser & Hair Aesthetic Clinics',
+    focus: 'Compliant procedure-led Search Ads, pre-bridal package Reels and discreet WhatsApp consultation triage.',
+    outcome: 'Consistent multi-session package bookings with lower ad churn.',
+    accentBorder: 'border-t-rose-500',
+    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>'
   },
   {
-    "sector": "Wedding Catering & Banquets",
-    "title": "Traditional Wedding Catering & Banquet Event Services",
-    "focus": "High-intent search campaigns for destination wedding catering, traditional chaat counters and luxury live food stations.",
-    "outcome": "Catered high-profile wedding events and corporate celebrations across Delhi NCR (36 Mega Wedding Events).",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
-  },
-  {
-    "sector": "Commercial Printing & Signage",
-    "title": "Large-Format Signage & Luxury Retail Display Fabricators",
-    "focus": "B2B search campaigns targeting acrylic LED letters, retail showroom branding and commercial vinyl graphics.",
-    "outcome": "Equipped retail showroom branding across Central Market and South Delhi high streets (55 Retail Store Fitouts).",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
-  },
-  {
-    "sector": "Bespoke Footwear & Juttis",
-    "title": "Handcrafted Bridal Juttis & Custom Leather Shoes",
-    "focus": "Visual product showcase for embroidered bridal juttis, custom leather mojaris and international e-commerce delivery.",
-    "outcome": "Shipped handcrafted bridal footwear to wedding clients across the USA, UK and Canada (+120% Overseas Orders).",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
-  },
-  {
-    "sector": "Aesthetic Dental Care",
-    "title": "Cosmetic Dentistry & Clear Dental Aligner Clinics",
-    "focus": "Visual smile makeover galleries, clear aligner simulation schema and bridal smile transformation packages.",
-    "outcome": "Treated pre-wedding brides and grooms seeking rapid aesthetic smile makeovers (+90% Aesthetic Cases).",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
-  },
-  {
-    "sector": "Traditional Sweet Confectionery",
-    "title": "Heritage North Indian Sweet Shops & Festive Gifting",
-    "focus": "Hyper-local search campaigns for artisanal dry fruit sweets, pure ghee delicacies and corporate Diwali hampers.",
-    "outcome": "Supplied luxury confectionery hampers for high-society weddings and corporate festivities (+150% Festive Volumes).",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
-  },
-  {
-    "sector": "Curtain & Upholstery Fabrics",
-    "title": "Luxury Velvet, Linen & Upholstery Fabric Merchants",
-    "focus": "Technical fabric guides, motorized curtain track demonstrations and custom drapery stitching desks.",
-    "outcome": "Supplied bespoke curtains and luxury upholstery fabrics for residential kothi projects (28 Kothi Drapery Contracts).",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
-  },
-  {
-    "sector": "Commercial Office Space",
-    "title": "High-Street Retail Shop & Office Leasing Advisory",
-    "focus": "Targeted commercial real estate funnels for retail brand flagships, franchise outlets and commercial floor leasing.",
-    "outcome": "Leased prime retail shop spaces in Central Market to national retail fashion brands (35,000 Sq Ft Leased).",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  }
-];
-
-const testimonials = [
-  {
-    "name": "Harvinder Singh Sahni",
-    "title": "Managing Partner",
-    "company": "Heritage Silk & Zari Weavers, Central Market Part 2",
-    "sector": "Textile Wholesale & Silk Fabrics",
-    "logo": "/images/clients/vision.webp",
-    "metrics": [
-      "3.6x increase in scheduled bridal trousseau consultations",
-      "Page one Google ranking for authentic silk saris in Lajpat Nagar",
-      "Sub-second mobile lookbook portal with WhatsApp video shopping"
-    ],
-    "quote": "With intense competition in Central Market, we wanted to attract serious wedding families rather than window shoppers. NK Digital Tech created our digital silk lookbook and positioned our weaving heritage on Google. We now have scheduled bridal appointments every single day."
-  },
-  {
-    "name": "Pradeep Rastogi",
-    "title": "Director",
-    "company": "Lajpat Jewellers & Solitaire Gem, Veer Savarkar Marg",
-    "sector": "Bridal Jewelry & Solitaires",
-    "logo": "/images/clients/propertyways.webp",
-    "metrics": [
-      "Rs 16 Cr in bespoke bridal jewelry commissions",
-      "Top 3 Google Map ranking for bridal jewelry in Lajpat Nagar",
-      "Zero reliance on discounting platforms"
-    ],
-    "quote": "Selling certified bridal jewelry requires immense trust and transparent hallmarking standards. NK Digital Tech built our diamond specification hub and ranked us on page one for bridal jewelry. We closed multiple bespoke bridal polki commissions totaling over 16 Crores."
-  },
-  {
-    "name": "Amritpal Chawla",
-    "title": "Founder & Principal Designer",
-    "company": "Grandeur Solid Teak Furniture, Ring Road Market",
-    "sector": "Solid Teak & Home Furniture",
-    "logo": "/images/clients/aangan.webp",
-    "metrics": [
-      "42 turnkey residential furniture contracts closed in 9 months",
-      "Top 3 Map Pack ranking for solid teak furniture Delhi",
-      "Seamless catalog download desk generating verified homeowner leads"
-    ],
-    "quote": "The Ring Road furniture market has dozens of shops, but homeowners researching online want proof of solid wood quality. NK Digital Tech built our spec catalog and launched targeted search campaigns. We closed 42 turnkey kothi furniture orders across South Delhi."
+    sector: 'Home & Decor',
+    title: 'Amar Colony Furnishings & Drapery',
+    focus: 'Room-makeover video ads, swatch-request lead forms and precise lane Maps pinning guiding visiting architects.',
+    outcome: 'Bigger full-home furnishing orders from renovating South Delhi flats.',
+    accentBorder: 'border-t-indigo-500',
+    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>'
   }
 ];
 
 const stages = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Retail Store Audit & Market Positioning",
-    "body": "Comprehensive review of your showroom digital assets, collection lookbooks, Central Market GPS navigation and competitor search presence across Lajpat Nagar.",
-    "duration": "Week 1 to 2",
-    "deliverable": "High-Intent Search Keyword Matrix • Central Market Competitor Audit • Retail Prestige Blueprint",
-    "accent": "from-brand-500 to-sky-600"
+    num: 'Step 01',
+    step: '01',
+    title: 'Merchandising Audit & Festive Calendar',
+    body: 'We benchmark top-margin SKUs, NRI vs local buyer splits, market parking pins and upcoming wedding/holiday peaks so campaigns never launch late.',
+    accent: 'from-brand-500 to-sky-600'
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Sub-Second Visual Portal & Schema Architecture",
-    "body": "Developing an ultra-fast static website featuring high-resolution collection lookbooks, WhatsApp video shopping desks and nested retail JSON-LD schema.",
-    "duration": "Week 3 to 4",
-    "deliverable": "Sub-Second Static Catalog Portal • Nested Retail Schema • Market Multi-Level Parking GPS Mapping",
-    "accent": "from-violet-500 to-purple-600"
+    num: 'Step 02',
+    step: '02',
+    title: 'Video Shoot Hooks & Fast Lookbooks',
+    body: 'Stylist Reels briefs, catalog feeds and lightweight RSVP or quote pages connect straight to WhatsApp floor teams for seamless remote selling.',
+    accent: 'from-violet-500 to-purple-600'
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "Search Dominance & Wedding Shopper Acquisition",
-    "body": "Launching targeted Google search campaigns, optimizing Lajpat Nagar Map Pack visibility and initiating high-precision outreach to bridal wedding families.",
-    "duration": "Week 5 to 8",
-    "deliverable": "Top 3 Map Pack Placements • Bridal Shopper Lead Funnels • Seasonal Collection Publishing",
-    "accent": "from-emerald-500 to-teal-600"
+    num: 'Step 03',
+    step: '03',
+    title: 'Omni-Channel Rollout & Bid Pacing',
+    body: 'Reels carousels, seasonal Search sets and Maps pins activate together while junk bargain terms get blocked aggressively across daily checks.',
+    accent: 'from-emerald-500 to-teal-600'
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "Appointment Desk Optimization & Sales Scaling",
-    "body": "Refining private styling appointment forms, integrating instant CRM notifications for showroom floor managers and scaling high-margin bridal and wholesale lines.",
-    "duration": "Week 9 to 12",
-    "deliverable": "Closed-Loop Appointment Tracking • Showroom Revenue Dashboards • Long-Term Shopper Pipelines",
-    "accent": "from-amber-500 to-orange-600"
+    num: 'Step 04',
+    step: '04',
+    title: 'Repeat Loops & AI Storefront Proof',
+    body: 'VIP broadcasts, abandoned-inquiry nudges and structured product/service schema push repeat purchases alongside organic AI shortlist appearances.',
+    accent: 'from-amber-500 to-orange-600'
   }
 ];
 
 const faqs = [
   {
-    "q": "How does digital marketing help a bridal wear showroom in Central Market Lajpat Nagar?",
-    "a": "We optimize your website for high-intent search queries such as \"bridal lehenga shop Lajpat Nagar\" and \"pure silk sari wholesale South Delhi\". By displaying high-resolution collection lookbooks, price transparency and private appointment booking, we connect you directly with wedding families seeking premium collections."
+    q: 'How can Central Market bridal stores reach overseas NRI brides effectively?',
+    a: 'Run separate Meta Reels and Search campaigns geo-targeted at UK, US, Canada and Gulf diaspora hubs highlighting live WhatsApp video-call slots, custom sizing and insured DHL shipping. Keeping NRI ad sets separated stops domestic INR clicks from distorting delivery.'
   },
   {
-    "q": "Can digital marketing help our furniture showroom on Ring Road attract kothi homeowners?",
-    "a": "Yes. By targeting search queries used specifically by homeowners and interior decorators (e.g. \"solid teak wood furniture Delhi\", \"custom dining table South Delhi\"), our campaigns bypass bargain seekers and attract clients seeking investment-grade furniture."
+    q: 'Why do boosted Instagram posts underperform during wedding season?',
+    a: 'Simple boosts optimize for likes or profile taps inside broad audiences. Structured Advantage+ catalog ads and Click-to-WhatsApp objectives track actual chat initiations and purchases while excluding window-shoppers who never finish an inquiry.'
   },
   {
-    "q": "How do you drive footfall to our physical showroom from online searches?",
-    "a": "We combine Google Maps top-3 optimization, accurate multi-level parking directions, virtual collection previews and direct WhatsApp appointment desks, making it effortless for shoppers to plan a visit to your showroom."
+    q: 'How do wholesale fabric sellers avoid retail-metre inquiries clogging phones?',
+    a: 'Split landing pages and ad copy clearly: state minimum yardage or roll counts up front inside wholesale Search headlines and ask business-name or GST questions inside Meta forms before sending rate cards.'
   },
   {
-    "q": "Why is Google Maps optimization critical for a store inside Central Market Part 2?",
-    "a": "Central Market has hundreds of stores across narrow, crowded lanes. An optimized Google Business Profile provides exact shop numbers, landmark references and walking directions from the nearest metro gate, preventing customers from wandering into rival stores."
+    q: 'What makes Google Maps ads vital along Veer Savarkar Marg?',
+    a: 'Weekend shoppers often search block-specific jewellery, footwear or skin-clinic names from a cab already approaching Ring Road. Promoted pins showing parking gates and exact shop floors pull those buyers directly to your counter.'
   },
   {
-    "q": "Do you create high-resolution digital lookbooks and WhatsApp shopping integration?",
-    "a": "Yes. We build lightning-fast digital lookbook portals where clients can browse collections, view fabric details and schedule private video shopping consultations directly with your sales team."
+    q: 'Can travel agencies run profitable Google Ads against giant OTAs?',
+    a: 'Avoid ultra-generic flight words dominated by portals. Focus budgets on customized international packages, honeymoon planning, group visas and long-weekend curated itineraries where human counsel beats automated checkout apps.'
   },
   {
-    "q": "How long does it take for a Lajpat Nagar business to see verified results?",
-    "a": "With targeted Google Ads and localized SEO optimization, most retail and showroom clients begin receiving verified consultation appointments and footfall within 30 to 45 days of campaign activation."
+    q: 'How do dermatology clinics manage ad safety on Meta and Google?',
+    a: 'Stick to clear, factual treatment education without dramatic before–after distortion or guaranteed outcome wording. Pair compliant Reels with fast consultation landers stating dermatologist credentials and transparent session counts.'
   },
   {
-    "q": "Do we own all website code, content and customer databases completely?",
-    "a": "Yes, 100%. All source code, design assets, analytics accounts and customer databases are completely your property. We never charge ongoing licensing fees or restrict access to your assets."
-  },
-  {
-    "q": "What makes NK Digital Tech different from standard advertising agencies?",
-    "a": "We understand high-volume retail, bridal trousseau fashion and furniture merchandising. We do not use frivolous mass-market marketing; we focus strictly on showroom authority, customer trust and verified high-value sales generation."
+    q: 'Do store owners retain complete control of WhatsApp buyer lists and catalogs?',
+    a: 'Yes. Every buyer contact sheet, product feed, pixel history and Google Ads container stays strictly inside your own business logins with unrestricted export access.'
   }
 ];
 
 const trustStrip = [
-  "Lajpat Nagar Central Market (Pin 110024)",
-  "Page One Ethnic Fashion & Retail Rankings",
-  "Central Market Map Pack Top 3 Dominance",
-  "ChatGPT & Perplexity Retail Citations",
-  "Google AI Overview Retail Schema",
-  "Sub-Second Mobile Lookbook Portals",
-  "High-Volume Shopper & Wholesale Pipelines",
-  "100% Client Code & Customer Data Privacy"
+  'Central Market & Amar Colony (110024)',
+  'Bridal Reels & Catalog Carousels',
+  'WhatsApp Video-Call Shopping',
+  'NRI & Wholesale Campaign Splits',
+  'Promoted Lane Footfall Pins',
+  'Festive Peak ROAS Control'
 ];
 
 const dmAreaSchemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech: Digital Marketing Company in Lajpat Nagar",
-  "url": "https://www.nkdigitaltech.net/digital-marketing-company-in-lajpat-nagar-delhi/",
-  "logo": "https://www.nkdigitaltech.net/images/dm-lajpat-nagar/hero-digital-marketing-company-lajpat-nagar.webp",
-  "image": "https://www.nkdigitaltech.net/images/dm-lajpat-nagar/hero-digital-marketing-company-lajpat-nagar.webp",
-  "description": "NK Digital Tech is a premier Digital Marketing Company in Lajpat Nagar (110024) delivering SEO, AI SEO, Google Map Packs, AEO, GEO and custom websites across Lajpat Nagar Central Market, Phases I, II, III and IV, Amar Colony Furniture and Design Hub, Veer Savarkar Marg and Ring Road.",
-  "telephone": "+91-8052189051",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech: Retail & Commerce Marketing in Lajpat Nagar',
+  url: pageCanonical,
+  logo: 'https://www.nkdigitaltech.net/images/dm-lajpat-nagar/hero-digital-marketing-company-lajpat-nagar.webp',
+  image: 'https://www.nkdigitaltech.net/images/dm-lajpat-nagar/hero-digital-marketing-company-lajpat-nagar.webp',
+  description: 'Omni-channel performance marketing for Lajpat Nagar (110024) bridal retail, textile wholesale, footwear, jewellery, travel agencies and dermatology clinics.',
+  telephone: '+91-8052189051',
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN'
   },
-  "areaServed": [
-    "Lajpat Nagar",
-    "South Delhi",
-    "Nehru Place",
-    "Okhla",
-    "Saket",
-    "Greater Kailash",
-    "Hauz Khas",
-    "Defence Colony",
-    "Lajpat Nagar",
-    "Vasant Vihar",
-    "Jasola",
-    "Malviya Nagar",
-    "Green Park",
-    "Chhatarpur"
+  areaServed: [
+    'Lajpat Nagar Central Market',
+    'Amar Colony',
+    'Veer Savarkar Marg',
+    'Lajpat Nagar II',
+    'Lajpat Nagar IV',
+    'South Delhi'
   ],
-  "serviceType": [
-    "Digital Marketing Services in Lajpat Nagar",
-    "Search Engine Optimisation (SEO)",
-    "AI SEO & ChatGPT Citation Optimisation",
-    "Local SEO & Google Business Profile",
-    "Answer Engine Optimisation (AEO)",
-    "Generative Engine Optimisation (GEO)",
-    "Website Design and Development"
+  serviceType: [
+    'Instagram Reels and Dynamic Catalog Ads',
+    'Seasonal Google Search Campaigns',
+    'WhatsApp Video Shopping Funnels',
+    'Local Maps Footfall Advertising',
+    'Lookbook and RSVP Landing CRO',
+    'AI Retail Brand Discovery'
   ]
 });
 
 const dmAreaSchemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
-    "@type": "Question",
-    "name": item.q,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": item.a
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a
     }
   }))
 });
@@ -601,27 +369,25 @@ const dmAreaSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/dm-lajpat-nagar/hero-digital-marketing-company-lajpat-nagar.webp"
   preloadImage="/images/dm-lajpat-nagar/hero-digital-marketing-company-lajpat-nagar.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={dmAreaSchemaLocalBusiness}
   customSchemaFAQ={dmAreaSchemaFAQ}
-  utilityTagline="Digital Marketing Company in Lajpat Nagar • Central Market Lajpat Nagar, Amar Colony Furniture Hub & South Delhi"
-  brandSubtitle="Lajpat Nagar • Search, AI & Web Growth"
-  footerBio="Digital Marketing Company in Lajpat Nagar (110024) helping local corporate offices, B2B enterprises, legal chambers, consultancies and luxury showrooms win Google rankings, Map Pack calls and AI citations."
+  utilityTagline="Retail & Video Commerce Desk • Central Market & Amar Colony • 110024"
+  brandSubtitle="Lajpat Nagar • Omni-Channel Retail Ads"
+  footerBio="Omni-channel digital growth studio for Lajpat Nagar (110024) bridal houses, fabric merchants, footwear/jewellery retailers, travel operators and skin clinics."
   footerCoreDisciplines={[
-    { label: 'Digital Marketing Company in South Delhi', href: '/digital-marketing-company-in-south-delhi/' },
-    { label: 'SEO Company in Lajpat Nagar', href: '/seo-company-in-lajpat-nagar-delhi/' },
-    { label: 'Best Digital Marketing Agency in Delhi', href: '/best-digital-marketing-agency-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'Website Designing Company in Lajpat Nagar', href: '/website-designing-company-in-lajpat-nagar-delhi/' },
-    { label: 'Website Development Company in South Delhi', href: '/website-development-company-in-south-delhi/' },
+    { label: 'South Delhi Growth Network', href: '/digital-marketing-company-in-south-delhi/' },
+    { label: 'Lajpat Nagar Retail SEO', href: '/seo-company-in-lajpat-nagar-delhi/' },
+    { label: 'Lajpat Nagar Storefronts', href: '/website-designing-company-in-lajpat-nagar-delhi/' },
+    { label: 'Delhi Full-Funnel Agency', href: '/best-digital-marketing-agency-in-delhi/' },
+    { label: 'AI Shopping Visibility', href: '/ai-seo-company-in-delhi/' },
+    { label: 'Market Maps Footfall', href: '/local-seo-services-in-delhi/' },
   ]}
-  footerTagline="Digital Marketing Company in Lajpat Nagar • full funnel Search & AI Growth"
+  footerTagline="Lajpat Nagar Studio • Reels, Video Shopping & Peak ROAS"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE LAJPAT NAGAR DM HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
@@ -630,35 +396,33 @@ const dmAreaSchemaFAQ = JSON.stringify({
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Central Market Part 2 • Ring Road Furniture Belt • Veer Savarkar Marg • Pin 110024</span>
+            <span class="min-w-0 break-words">Bridal &amp; Fabrics • Footwear • Jewellery • Travel • Skin • 110024</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.62rem,6.5vw,2.35rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow break-words">
-            Digital Marketing Company <br />
-            <span class="gradient-text-light">in Lajpat Nagar, Delhi</span>
+            Omni-Channel Marketing <br />
+            <span class="gradient-text-light">for Lajpat Nagar Retail</span>
           </h1>
 
-          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Scale your retail volume and commercial enterprise with a premier <strong class="text-white font-semibold">Digital Marketing Company in Lajpat Nagar</strong> built for ethnic bridal fashion houses, textile wholesalers, jewelry showrooms and furniture merchants across Central Market Part 2 and the Ring Road commercial corridors. We deliver page one Google rankings, top three Map Pack visibility, ChatGPT and Gemini citations, and sub-second retail web portals for Pin 110024 merchants.
+          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal">
+            Crowded alleys around Central Market win on speed, showcase craft and repeat trust. Our commerce stack weaves dynamic Reels lookbooks, Click-to-WhatsApp video styling, seasonal Google Search surges, promoted Maps lane pins, fast mobile checkout CRO and AI shortlist visibility—turning walk-in buzz into steady nationwide and NRI orders.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Your Lajpat Nagar Retail Audit</span>
+              <span>Plan Your Next Seasonal Surge</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Our Six Core Services</span>
+              <span>See Six Accelerators</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -670,13 +434,12 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Lajpat Nagar DM Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/dm-lajpat-nagar/hero-digital-marketing-company-lajpat-nagar.webp"
-                alt="Digital Marketing Company in Lajpat Nagar Strategists Reviewing Enterprise Search and AI Analytics"
+                alt="Retail marketers tracking bridal Reels conversions, video shopping calls and Central Market pins"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -688,14 +451,14 @@ const dmAreaSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Retail Volume & Bridal Trousseau Scale</span>
+                <span class="text-xs font-bold text-white">Showroom + Remote Scale</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Enterprise &amp; HNI Leads
+                  NCR + NRI Splits
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left] leading-relaxed">
-                Scaling ethnic bridal wear showrooms, textile wholesale houses, fine jewelry merchants and furniture retailers across Lajpat Nagar.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Video-first campaigns powering Central Market, Veer Savarkar Marg and Amar Colony.
               </p>
             </div>
           </div>
@@ -704,45 +467,41 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Lajpat Nagar Commercial &amp; Luxury Growth Partner</div>
+          <div class="badge-light mb-3.5 sm:mb-4">High-Velocity Shopping District</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Lajpat Nagar Enterprises &amp; Flagships Choose Our <span class="gradient-text-dark">Digital Marketing Company</span>
+            Sell Past the Lane — <span class="gradient-text-dark">Showroom, Video &amp; Worldwide</span>
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              Lajpat Nagar (110024) spans Central Market, Ring Road Phases I to IV and Amar Colony’s bespoke furniture and interior hub, attracting thousands of retail shoppers and B2B trade buyers daily. Before visiting a showroom or booking a consultation in Lajpat Nagar, customers check Google Maps, compare reviews and search on Google and AI assistants.
+              Shoppers arrive in 110024 with phones already open. Brides screen Reels for drape quality days before booking a cab, fabric resellers ask WhatsApp desks for bulk roll rates, and families compare tour itineraries or laser clinic packages over lunch.
             </p>
             <p>
-              As your dedicated <strong>Digital Marketing Company in Lajpat Nagar</strong> backed by our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">Digital Marketing Company in South Delhi</a> hub and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Best Digital Marketing Agency in Delhi</a> team, NK Digital Tech upgrades your mobile catalogue speed, ranks your store in the top three Map Pack and builds AI search authority to grow footfall and pan India orders.
+              Working alongside our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">South Delhi retail network</a>, we align creative shoots, catalog feeds, Search surge budgets and booking flows so your store wins both crowded weekend walk-ins and quiet weekday video orders.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Lajpat Nagar Strategist</span>
+              <span>Speak With a Retail Lead</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>Compare Our Execution Model</span>
+            <a href="#demand-snapshot" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
+              <span>Check Intent Radar</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Lajpat Nagar Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/dm-lajpat-nagar/digital-marketing-team-lajpat-nagar.webp"
-              alt="Digital Marketing Agency in Lajpat Nagar Team Designing Enterprise and Luxury Growth Funnels"
+              alt="Merchandising strategists organizing festive catalog feeds and WhatsApp video queues"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -753,10 +512,10 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '4.3x', label: 'Qualified Pipeline Lift', sub: 'Across Lajpat Nagar (110024)' },
-              { val: '90 Days', label: 'Sprint Architecture', sub: 'Biweekly executive reviews' },
-              { val: 'Top 3', label: 'Map Pack Authority', sub: 'Central Market & Amar Colony' },
-              { val: '100%', label: 'Asset Ownership', sub: 'You own code & analytics' },
+              { val: 'Reels+', label: 'Dynamic Catalogs', sub: 'Shows live SKU stock' },
+              { val: 'Video', label: 'Remote Styling', sub: 'Closes diaspora buyers' },
+              { val: 'Peaks', label: 'Pre-Warm Bids', sub: 'Beats Diwali CPM jumps' },
+              { val: '100%', label: 'Owned CRM', sub: 'Full shopper list rights' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -770,51 +529,53 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC PROBLEM -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>The Modern Retail Transition</span>
+            <span>Showroom Conversion Check</span>
           </div>
 
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Are Rising Rents Outpacing Your Lajpat Nagar Store Footfall?</h2>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Rising Market Rents Punish Untracked Boosted Posts
+          </h2>
 
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            <p>Relying exclusively on street footfall in Central Market leaves your retail business vulnerable to weather extremes, traffic congestion and parking shortages that discourage affluent buyers. When wedding families search for the best bridal lehenga designers, diamond jewelers or solid teak furniture in South Delhi, does your Lajpat Nagar showroom appear in the top three Google results, or are you losing customers to rival malls and high-street markets?</p>
-            <p>Our digital growth framework transforms your Lajpat Nagar store into a verified destination of choice, driving a predictable stream of pre-scheduled private styling sessions, showroom walk-ins and high-value wholesale orders.</p>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+            <p>
+              Relying purely on passing lane crowds leaves revenues vulnerable to monsoon afternoons, traffic jams and festival price wars. Worse, raw "Boost Post" buttons dump cash onto passive scrollers while wholesale, bridal and NRI chats pile up unanswered in DMs.
+            </p>
+            <p>
+              Separating domestic walk-ins, bulk trade forms and diaspora video-call queues unlocks predictable margins without opening a second storefront.
+            </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Execution Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Conventional Retainer Agency</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Aesthetics Without Pipeline</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Boosted-Post Noise</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">Unqualified Traffic</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Street Footfall Vulnerability</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Paying astronomical market rents while competing for casual window shoppers with razor-thin margins and unpredictable foot traffic.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Chaotic DMs &amp; Lost Peak Bids</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Price-only comments drowning real wedding families, late Diwali ad launches and zero parking clarity dropping walk-ins at Ring Road.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech Architecture</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Enterprise RFQs &amp; HNI Consultations</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">Full-Funnel Machine</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">Segmented ROAS</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The High-Value Shopper Pipeline</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Pre-scheduled bridal consultations, high-ticket trousseau sales, dominant Google rankings and 100% proprietary digital asset ownership.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Booked Counters &amp; Video Carts</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Dynamic product feeds, dedicated wholesale vs bridal gates, Maps lane pins and structured WhatsApp video styling closing orders worldwide.
             </p>
           </div>
         </div>
@@ -822,26 +583,24 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Integrated Growth Pillars</div>
+          <div class="badge-light mb-3">Six Commerce Accelerators</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Comprehensive Digital Marketing Services in Lajpat Nagar
+            Built for High-Volume Retail, Travel &amp; Aesthetic Clinics
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Six precision retail marketing pillars designed to maximize showroom walk-ins, schedule private styling appointments and establish market leadership across Lajpat Nagar.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Every lever engineered around motion creative, seasonal demand spikes, remote video closing and fast lane discovery.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/dm-lajpat-nagar/technical-digital-marketing-lajpat-nagar.webp"
-              alt="Digital Marketing Company in Lajpat Nagar specialists Optimising Structured Data and Web Performance"
+              alt="Store analytics screen reviewing Reels catalog performance and festive Search bids"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -853,7 +612,6 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -863,20 +621,13 @@ const dmAreaSchemaFAQ = JSON.stringify({
                   <Fragment set:html={s.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
+                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>{s.lane}</span>
                   <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
                 </div>
               </div>
 
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{s.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">{s.body}</p>
             </div>
 
             <div>
@@ -885,11 +636,9 @@ const dmAreaSchemaFAQ = JSON.stringify({
                   <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                   </svg>
-                  <span>Lajpat Nagar Impact</span>
+                  <span>Retail Upside</span>
                 </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {s.impact}
-                </p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{s.impact}</p>
               </div>
 
               <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
@@ -905,46 +654,38 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent architecture</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Strategic Contrast: Generic Marketing Agencies vs. NK Digital Tech in Lajpat Nagar</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">Generic agencies run basic discount-driven social media ads that attract bargain hunters while degrading your showroom brand prestige.</p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">NK Digital Tech builds institutional retail search funnels designed specifically for bridal trousseau authority, diamond authenticity and high-ticket sales generation.</p>
+        <div class="badge-light mb-3">Side-by-Side Margin Check</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Boosted Posts vs. Full-Funnel Retail Machine
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Why fast-moving Central Market brands graduate to segmented ad stacks before peak wedding months hit.
+        </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Lajpat Nagar Agency
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Lajpat Nagar
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Commerce Axis</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Boosted-Post Vendor</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Retail Machine</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.axis}</td>
                 <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
                   <div class="flex items-start gap-2.5">
                     <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
                     </svg>
-                    <span>{row.typical}</span>
+                    <span>{row.boosted}</span>
                   </div>
                 </td>
                 <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
@@ -952,7 +693,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
                     <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                     </svg>
-                    <span>{row.nk}</span>
+                    <span>{row.retailMachine}</span>
                   </div>
                 </td>
               </tr>
@@ -961,28 +702,17 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
+            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.axis}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Lajpat Nagar Agency</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Boosted-Post Vendor</p>
+              <p class="text-xs text-slate-700 leading-relaxed">{row.boosted}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Lajpat Nagar</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Retail Machine</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.retailMachine}</p>
             </div>
           </div>
         ))}
@@ -990,127 +720,102 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: 12 SOUTH DELHI COMMERCIAL CORRIDORS COVERAGE
-  ===================================================================== -->
+  <!-- NEIGHBORING SHOPPING FEEDERS -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">12 South Delhi Micro-Markets</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Connecting Lajpat Nagar Retailers to NCR Shopping Corridors</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We position your Lajpat Nagar store to attract wedding shoppers and homeowners across South Delhi, Noida, Faridabad, Gurugram and international NRI markets.
-        </p>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8 sm:mb-12">
+        <div class="max-w-2xl">
+          <div class="badge-light mb-3">Shopper Feeder Ring</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight">
+            High-Spend Colonies Driving Traffic Into 110024
+          </h2>
+        </div>
+        <a href="/digital-marketing-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 whitespace-nowrap">South Delhi Index &rarr;</a>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {southCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        {corridorLinks.map((item) => (
+          <a href={item.href} class="elevated-card rounded-2xl p-5 flex flex-col justify-between hover:border-brand-400 transition-all group no-underline">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">{item.side}</span>
+                <span class="text-[11px] font-semibold text-slate-500">PIN {item.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-lg text-slate-900 group-hover:text-brand-600 transition-colors mb-2">{item.hub}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{item.detail}</p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center justify-between sm:justify-start gap-1.5 group/link transition-all">
-                <span class="leading-snug">{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </a>
-            </div>
-          </div>
+            <span class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-brand-600 inline-flex items-center gap-1.5">
+              See Market Guide &rarr;
+            </span>
+          </a>
         ))}
-      </div>
-
-      <!-- Sibling Zonal Digital Marketing Hubs Directory -->
-      <div class="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-slate-200/90">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
-            Explore South Delhi &amp; Other Delhi Zonal Digital Marketing Hubs
-          </h3>
-          <a href="/best-digital-marketing-agency-in-delhi/" class="min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">Best Digital Marketing Agency in Delhi</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {siblingZonalHubs.map((hub) => (
-            <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all group block">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block mb-1">{hub.zone}</span>
-              <div class="font-display font-bold text-sm sm:text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">
-                {hub.title}
-              </div>
-              <p class="text-xs text-slate-500 leading-relaxed">{hub.corridors}</p>
-            </a>
-          ))}
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- COLONY PAID & ORGANIC DEMAND SNAPSHOT -->
+  <section id="demand-snapshot" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Lajpat Nagar Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Trusted by Lajpat Nagar Boutiques, Jewelers & Merchants</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Real performance metrics from bridal showrooms, textile wholesalers and furniture retailers across Pin 110024.
+        <div class="badge-dark mb-3">Intent Radar • PIN 110024</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Central Market Intent Radar: Lajpat Nagar
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Five high-value shopping, wholesale, holiday and aesthetic clinic signals shaping creative hooks, bidding windows and checkout CRO in 110024.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-950/60">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900/95 text-slate-200 border-b border-slate-700/80">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[24%]">Commercial Signal</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[24%] border-l border-slate-800">Shopper Segment</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[25%] border-l border-slate-800">Media Pairing</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[27%] border-l border-slate-800">CRO &amp; AI Angle</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            {intentRadar.map((row) => (
+              <tr class="hover:bg-slate-900/60 transition-colors">
+                <td class="py-4 px-5 font-display font-bold text-white align-top">{row.signal}</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800/80 align-top">{row.audience}</td>
+                <td class="py-4 px-5 text-brand-300 font-medium border-l border-slate-800/80 align-top">{row.channels}</td>
+                <td class="py-4 px-5 text-emerald-200 border-l border-slate-800/80 align-top">{row.croAngle}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {intentRadar.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-display font-bold text-white text-[15px] leading-snug">{row.signal}</h3>
+            <p class="text-xs text-slate-300 leading-relaxed"><strong class="text-slate-100">Segment:</strong> {row.audience}</p>
+            <p class="text-xs text-brand-300 leading-relaxed"><strong class="text-slate-100">Media:</strong> {row.channels}</p>
+            <div class="rounded-xl bg-slate-900/80 border border-slate-700/80 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 mb-1">CRO &amp; AI Angle</p>
+              <p class="text-xs text-slate-200 leading-relaxed">{row.croAngle}</p>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- 6 INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Growth Playbooks</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Sector Playbooks for Lajpat Nagar Retail & Commercial Hubs</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Tailored digital acquisition frameworks designed for the high-volume reality of Lajpat Nagar premier shopping districts.
+        <div class="badge-light mb-3">High-Volume Retail Segments</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Six Flagship Categories Defining Lajpat Nagar
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Precision ad templates written exclusively for bridal couture, fabric trade, footwear, gold, travel and dermatology.
         </p>
       </div>
 
@@ -1122,32 +827,20 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.sector}</span>
               </div>
 
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">{ind.title}</h3>
 
               <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {ind.focus}
-                </p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">Media Blueprint</p>
+                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{ind.focus}</p>
               </div>
             </div>
 
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Revenue Lift</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1155,96 +848,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Client Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Verified Outcomes from Lajpat Nagar Retail Leaders</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          How our digital growth frameworks transformed showroom footfall and bridal sales across Pin 110024.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Lajpat Nagar Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- 4 STAGES -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage Execution Model</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Four-Stage Retail Acceleration Framework for Lajpat Nagar</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          A systematic execution roadmap designed to deliver verified showroom appointments and high-value retail sales.
+        <div class="badge-light mb-3">Launch Calendar</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          How We Build Before the Next Shopping Wave Arrives
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Structured rollout syncing stock arrivals, Reels shoots, WhatsApp video desks and holiday Search bids cleanly.
         </p>
       </div>
 
@@ -1252,52 +865,42 @@ const dmAreaSchemaFAQ = JSON.stringify({
         {stages.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>{s.num}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{s.body}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION SECTION (INDIGO CONTRAST + GROWTH IMAGE)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding Commercial &amp; Luxury Pipeline</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Establish Your Lajpat Nagar Showroom as an Undisputed Retail Destination</h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="badge-dark mb-3.5 sm:mb-4">Year-Round Momentum</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Keep Counters Busy Long After the Festive Week Ends
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              In a bustling retail corridor like Lajpat Nagar, relying solely on street footfall in Central Market limits your store to unpredictable seasonal traffic and escalating commercial overheads. Forward-thinking boutique founders, jewelers and furniture merchants in Lajpat Nagar are leveraging strategic search architecture to attract discerning bridal and wholesale clients.
+              Great Central Market labels outgrow footpath traffic the moment they pair sharp short-form video, honest search targeting and attentive WhatsApp closing desks.
             </p>
             <p>
-              At NK Digital Tech, we combine deep retail and bridal domain expertise with advanced search architecture to ensure your Lajpat Nagar store dominates Google search, Google Maps and AI recommendation engines across Delhi NCR.
+              Own your buyer contacts, keep peak-season ROAS steady and serve overseas families, trade resellers and South Delhi walk-ins from one coordinated commerce system.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Lajpat Nagar Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/dm-lajpat-nagar/digital-marketing-growth-lajpat-nagar.webp"
-              alt="Digital Marketing Company in Lajpat Nagar Reviewing Client Pipeline and Revenue Growth"
+              alt="Showroom partners reviewing omni-channel bridal and wholesale sales reports"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1311,18 +914,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Lajpat Nagar FAQs</div>
+        <div class="badge-light mb-3">Merchant FAQs</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions: Digital Marketing in Lajpat Nagar
+          Questions on Reels, NRI Video Calls &amp; Retail Ads in 110024
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Direct answers covering deliverables, timelines, AI search citations, custom web architecture and monthly retainers across Lajpat Nagar (110024).
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear operational answers for bridal boutiques, fabric wholesalers, travel desks and dermatology practices.
         </p>
       </div>
 
@@ -1334,9 +935,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                   0{i + 1}
                 </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1344,77 +943,71 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {f.a}
-            </div>
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">{f.a}</div>
           </details>
         ))}
       </div>
     </div>
   </section>
 
-
+  <!-- RELATED LOCAL SERVICES (preserved exact hrefs) -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Lajpat Nagar Growth Services</div>
+          <div class="badge-light mb-2">Explore Nearby Playbooks</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Web Design, SEO &amp; Industry Marketing in Lajpat Nagar
+            Lajpat Nagar Web, Organic &amp; Industry Resources
           </h2>
         </div>
-        <a href="/digital-marketing-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Digital Marketing Company in South Delhi &rarr;</a>
+        <a href="/digital-marketing-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">South Delhi Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/website-designing-company-in-lajpat-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Lajpat Nagar, Delhi</span>
+        <a href="/website-designing-company-in-lajpat-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Lajpat Nagar Storefront Design</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/seo-company-in-lajpat-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO Company in Lajpat Nagar, Delhi</span>
+        <a href="/seo-company-in-lajpat-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Lajpat Nagar Retail SEO</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Manufacturing Businesses in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Manufacturing-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">B2B Textile &amp; Manufacturing Ads</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Professional-Services-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Professional Services Firms in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Professional-Services-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Service Firms &amp; Travel Desks</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Real Estate Businesses in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Real-Estate-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Commercial Leasing &amp; Realty</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for SaaS & Technology Companies in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/SaaS-Technology-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Tech &amp; Software Commerce</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
       <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
         <div class="relative z-10 max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Ready to Scale With a Premier Digital Marketing Company in Lajpat Nagar?
+            Ready to Scale Beyond Passing Central Market Footfall?
           </h2>
-
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Schedule your free website, Google Map Pack and AI visibility audit across Lajpat Nagar Central Market, Phases I, II, III and IV, Amar Colony Furniture and Design Hub, Veer Savarkar Marg and Ring Road (110024).
+            Send your showroom link or Instagram handle to map out dynamic catalog Reels, WhatsApp video-shopping flows and seasonal Search campaigns across 110024.
           </p>
-
           <a
             href="/contact-us/"
             class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
           >
-            <span>Request Your Lajpat Nagar Digital Audit</span>
+            <span>Map My Retail Campaign</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1424,23 +1017,17 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
+  <!-- Mobile Sticky Bar -->
   <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
     <div class="flex items-center gap-2 min-w-0">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl"
-      >
-        <span class="truncate">Free Lajpat Nagar Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl">
+        <span class="truncate">Map Retail Campaign</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Accelerators</span>
       </a>
     </div>
   </div>
@@ -1453,9 +1040,8 @@ const dmAreaSchemaFAQ = JSON.stringify({
       }
       #locations,
       #why-us,
-      #clients,
+      #demand-snapshot,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;

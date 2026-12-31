@@ -3,594 +3,374 @@ import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
 const pageTitle = 'Digital Marketing Company in Azadpur | NK Digital Tech';
-const pageDescription = 'Digital Marketing Company in Azadpur, Delhi offering SEO, Google Maps ranking, AI search optimization, content marketing and website design for daily leads.';
+const pageDescription = 'High-velocity digital marketing in Azadpur (110033) for Mandi commission agents, cold storages, ripening rooms, reefer fleets & crate makers via Call Ads, Reels & WhatsApp.';
 const pageCanonical = 'https://www.nkdigitaltech.net/digital-marketing-company-in-azadpur-delhi/';
 
-const clients = [
+const trustStrip = [
+  'Azadpur Mandi & GT Road • 110033',
+  'Dawn-Hour Call Dayparting',
+  'Reefer Backhaul Geo-Ads',
+  'Arrival & Chamber Reels',
+  'WhatsApp Rate-Ticker Flows',
+  'Gate & Shed Maps Pins',
+  'Bulk-Ton Inquiry Filters',
+  'Zero Vendor Lock-In',
+];
+
+const demandSnapshot = [
   {
-    "name": "Kissan Royal Agro Traders",
-    "sector": "Nationwide Apple & Citrus Wholesale Brokerage",
-    "region": "New Subzi Mandi Block B",
-    "logo": "/images/clients/vision.webp"
+    intent: 'Wholesale Apple, Citrus & Seasonal Lots',
+    query: '"wholesale apple commission agent azadpur" • supermarket & state buyers',
+    channels: 'Dayparted Search Ads + WhatsApp Morning Arrival Broadcast',
+    croAngle: 'Grade/box-size strip linked to instant WhatsApp trade desk, explicitly stating truckload minimums to skip 2-kg shoppers.',
   },
   {
-    "name": "FrostTech Cold Chain Solutions",
-    "sector": "Multi-Chamber Temperature Controlled Warehousing",
-    "region": "GT Karnal Road Industrial Belt",
-    "logo": "/images/clients/propertyways.webp"
+    intent: 'CA Cold-Storage Pallet & Chamber Leases',
+    query: '"cold storage space gt karnal road" • seed, dairy & fruit holders',
+    channels: 'Google Search + LinkedIn Outreach + Promoted Maps Pin',
+    croAngle: 'Temp-range & capacity table paired with FSSAI/pallet-slot enquiry form optimized for rapid off-season occupancy.',
   },
   {
-    "name": "GreenRipen Ethylene Chambers",
-    "sector": "Controlled Atmosphere Banana Ripening Facilities",
-    "region": "Azadpur Mandi Shed 4",
-    "logo": "/images/clients/aangan.webp"
+    intent: 'Ethylene Banana & Mango Ripening Contracts',
+    query: '"banana ripening chamber azadpur mandi" • quick-commerce vendors',
+    channels: 'Click-to-Call Ads + Meta Short Reels + Remarketing Cards',
+    croAngle: 'Quick chamber walkthrough clip highlighting uniform humidity logs beside a one-tap weekly-retainer call button.',
   },
   {
-    "name": "North Express Freight Lines",
-    "sector": "Refrigerated Inter-State Agro Fleet Logistics",
-    "region": "Kewal Park Commercial Complex",
-    "logo": "/images/clients/creative-academy.webp"
+    intent: 'Inter-State Reefer Freight & Backhauls',
+    query: '"reefer truck hire delhi to himachal" • dispatch coordinators',
+    channels: 'Route Geo-Fenced Call Ads + WhatsApp Empty-Truck Alerts',
+    croAngle: 'Origin/destination quick selector routes return-load cargo straight to your fleet dispatcher inside sixty seconds.',
   },
   {
-    "name": "Mandi Audit & Tax Associates",
-    "sector": "APMC Mandi Commission Agent GST & Tax Compliance",
-    "region": "Azadpur Commercial Enclave",
-    "logo": "/images/clients/vp-infra.webp"
-  }
+    intent: 'Fruit Crates, Ventilated Cartons & Trays',
+    query: '"apple carton box manufacturer wholesale" • orchard cooperatives',
+    channels: 'Harvest-Season Meta Reels + Search Ads + WhatsApp Catalog',
+    croAngle: 'Burst-strength spec tiles targeting Kashmir, Himachal and Nashik packing houses ahead of peak harvest windows.',
+  },
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Agricultural Wholesale B2B SEO",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Search Engine Optimisation (SEO)",
-    "body": "We position wholesale fruit and vegetable commission agents, apple brokers and grain distributors at rank one on Google when supermarket procurement heads and regional stockists search for direct supply contracts.",
-    "impact": "High-tonnage B2B purchase inquiries and bulk spot orders across Delhi NCR and northern agricultural states.",
-    "cta": "Best SEO Company in Azadpur",
-    "href": "/seo-company-in-azadpur-delhi/"
+    num: '01',
+    category: 'Harvest-Timed PPC',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    badgeColor: 'text-brand-600 bg-sky-100/80',
+    title: 'Peak-Season Google Search Bidding',
+    body: 'Produce trade shifts week by week from Himachali apples to Nashik grapes and mango ripening. Dynamic search schedules raise bids ahead of fresh arrivals and pull back instantly when seasonal lots close.',
+    impact: 'Matches ad rupees tightly to perishable inventory rather than wasting flat budgets year-round.',
+    cta: 'Sync Harvest Ads',
+    href: '/contact-us/',
   },
   {
-    "num": "02",
-    "category": "AI Sourcing & Supply Citations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "AI Overview & Perplexity Visibility",
-    "body": "When food processing corporates and institutional buyers ask Gemini or ChatGPT for verified cold storage facilities and high-volume produce brokers in Azadpur Mandi, our structured data positions your firm as the trusted supplier.",
-    "impact": "Zero competition AI citations establishing your trading house as the benchmark wholesale partner.",
-    "cta": "Dominate AI Sourcing Results",
-    "href": "/seo-company-in-azadpur-delhi/"
+    num: '02',
+    category: 'Dawn Auction Calls',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.949.684V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    badgeColor: 'text-emerald-700 bg-emerald-100/80',
+    title: '4 AM–8 PM Click-to-Call Dispatch Ads',
+    body: 'Azadpur wakes before sunrise. Our call-only campaigns track actual shed hours—putting cold-room managers, commission agents and reefer dispatchers on the line while perishable deals are genuinely active.',
+    impact: 'Faster freight bookings and higher chamber turnover without paying for midnight misdials.',
+    cta: 'Schedule Call Windows',
+    href: '/contact-us/',
   },
   {
-    "num": "03",
-    "category": "Azadpur Mandi Map Pack Dominance",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-600 bg-emerald-100/80",
-    "title": "Google Business Profile & Trade Maps",
-    "body": "We dominate Google Maps for Azadpur Mandi gate entries, Shed locations, cold chain depots and GT Karnal Road warehouses with localized geocoordinates and daily verified wholesale dispatch reviews.",
-    "impact": "Consistent walk-in trade visits, truck driver route lookups and immediate buyer phone calls.",
-    "cta": "Dominate Azadpur Map Pack",
-    "href": "/contact-us/"
+    num: '03',
+    category: 'Grower & Buyer Video',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>',
+    iconStyle: 'bg-rose-50 border-rose-200 text-rose-600',
+    impactStyle: 'bg-rose-50/80 border-rose-200/80 text-slate-800',
+    badgeColor: 'text-rose-700 bg-rose-100/80',
+    title: 'Meta Reels for Growers & Retail Chains',
+    body: 'Orchard cooperatives in Kashmir and Himachal trust visible dispatch speed. Short Facebook and Instagram Reels show spotless cold chambers, ventilated crates, live sorting and sealed reefer loading directly to upstream partners.',
+    impact: 'Wins direct orchard consignments and quick-commerce supply introductions.',
+    cta: 'Film Trade Reels',
+    href: '/contact-us/',
   },
   {
-    "num": "04",
-    "category": "Trade Lead Conversion Web Design",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-rose-50 border-rose-200 text-rose-600",
-    "impactStyle": "bg-rose-50/80 border-rose-200/80 text-slate-800",
-    "badgeColor": "text-rose-600 bg-rose-100/80",
-    "title": "Wholesale Trade & Logistics Portals",
-    "body": "We build ultra-fast, mobile-first wholesale web portals equipped with daily Mandi price ticker feeds, chamber storage booking inquiry forms and instant WhatsApp dispatch desks.",
-    "impact": "Over 4.5x improvement in visitor-to-RFQ conversions compared to generic brochure sites.",
-    "cta": "Explore Trade Web Design",
-    "href": "/contact-us/"
+    num: '04',
+    category: 'Real-Time Trade Desk',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    badgeColor: 'text-amber-700 bg-amber-100/80',
+    title: 'WhatsApp Arrival Tickers & Retargeting',
+    body: 'Wholesale pricing expires fast. Opt-in WhatsApp sequences push morning arrival lists, open cold-room pallet counts and discounted return-haul truck slots to verified buyers who tapped earlier ads.',
+    impact: 'Clears perishable inventory rapidly and cuts costly empty reefer backhauls.',
+    cta: 'Wire WhatsApp Desk',
+    href: '/contact-us/',
   },
   {
-    "num": "05",
-    "category": "APMC Regulatory & Tax Authority",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-600 bg-amber-100/80",
-    "title": "Mandi Regulatory & Trade Authority PR",
-    "body": "We publish high-authority industry analyses covering APMC mandi bylaws, interstate agriculture cess exemptions and cold chain subsidy schemes, establishing your brand as a market leader.",
-    "impact": "Authoritative backlink profile and top tier corporate trust for institutional buyer contracts.",
-    "cta": "Scale Wholesale Authority",
-    "href": "/contact-us/"
+    num: '05',
+    category: 'Shed & Gate Accuracy',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    badgeColor: 'text-indigo-700 bg-indigo-100/80',
+    title: 'Promoted Maps Pins for Mandi & GT Road',
+    body: 'Sponsored Maps placements lift your exact shed number, gate entry and cold-storage dock above cluttered Azadpur listings so visiting retail scouts and highway truckers land at the right bay first try.',
+    impact: 'Increases walk-in institutional visits while saving driver turnaround hours.',
+    cta: 'Pin Your Gate',
+    href: '/seo-company-in-azadpur-delhi/',
   },
   {
-    "num": "06",
-    "category": "Interstate Bulk Procurement Funnels",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-600 bg-indigo-100/80",
-    "title": "Performance Media & Wholesale Funnels",
-    "body": "Laser-focused Google Ads and WhatsApp Business campaigns targeted at procurement officers of retail hypermarkets, food processing factories and regional distribution centers across North India.",
-    "impact": "Lowest customer acquisition cost with verified bulk order delivery volumes.",
-    "cta": "Launch Bulk Buyer Campaigns",
-    "href": "/contact-us/"
-  }
+    num: '06',
+    category: 'Speed CRO & AI Trust',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>',
+    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    badgeColor: 'text-accent-600 bg-violet-100/80',
+    title: 'Fast Mobile CRO & AI Trade Discovery',
+    body: 'Busy Mandi networks stall heavy pages. Clean mobile screens present cold-room temp logs, APMC license credibility and instant WhatsApp routing—while concise entity facts help AI tools surface your yard to national grocery buyers.',
+    impact: 'Higher mobile inquiry completion plus stronger visibility across generative sourcing answers.',
+    cta: 'Review Trade UX',
+    href: '/website-designing-company-in-azadpur-delhi/',
+  },
 ];
 
 const comparison = [
   {
-    "metric": "Wholesale Commodity SEO",
-    "typical": "Targeting generic retail vegetable terms that bring household shoppers asking for 2 kg onions.",
-    "nk": "Ranking exclusively for 20-ton refrigerated truckload keywords, institutional supply contracts and Mandi broker codes. - Attracts genuine institutional buyers and supermarket procurement directors."
+    metric: 'Perishable-Hour Dayparting',
+    typical: 'Standard 10 AM–6 PM ads miss dawn Mandi buyers and burn rupees overnight.',
+    nk: 'Custom schedules follow active arrival, auction and reefer dispatch windows tightly.',
   },
   {
-    "metric": "AI Sourcing Citations",
-    "typical": "Zero structured data, leaving trading firms completely invisible in ChatGPT and Gemini procurement queries.",
-    "nk": "Nested WholesaleStore and LogisticsService schema positioning your facility as the premier cold chain hub in Azadpur. - Earns primary vendor recommendation across AI search platforms."
+    metric: 'Deadhead Freight Reduction',
+    typical: 'Zero upstream geo-targeting leaves refrigerated trucks returning half-empty.',
+    nk: 'Origin-state call ads book return loads along Himachal, Punjab and Maharashtra lanes.',
   },
   {
-    "metric": "Mandi Location Precision",
-    "typical": "Vague Azadpur address that drops buyers miles away in residential model town streets.",
-    "nk": "Pinpoint GPS coordinates to your specific Mandi Gate, Shed number and loading bay with truck entry directions. - Eliminates lost truck dispatches and drives direct buyer walk-ins."
+    metric: 'Arrival Reel Storytelling',
+    typical: 'Plain text flyers cannot prove cold-room hygiene, temperature logs or pack speed.',
+    nk: 'Real clips of sealed chambers, crate stacking and dock sorting win grower confidence.',
   },
   {
-    "metric": "Speed & Mobile Usability",
-    "typical": "Bloated template websites that take 7 seconds to load on congested Mandi 4G mobile networks.",
-    "nk": "Clean Astro static architecture loading in under 650ms on any mobile device inside the Mandi sheds. - Traders and buyers browse stock sheets instantly without bounce-offs."
+    metric: 'WhatsApp Dispatch Speed',
+    typical: 'Static email boxes leave perishable spot inquiries cold for hours.',
+    nk: 'Direct chat triggers route crate counts, routes and quotes to dispatch phones rapidly.',
   },
   {
-    "metric": "Lead Qualification Desk",
-    "typical": "Unmonitored contact forms that sit unread in spam folders for days while perishable deals expire.",
-    "nk": "Instant WhatsApp trade desks routing spot price inquiries and dispatch requests within 60 seconds. - Captures urgent commodity orders ahead of competitor commission agents."
+    metric: 'Retail-Buyer Exclusion',
+    typical: 'Generic produce keywords flood phone lines with 2-kg kitchen delivery requests.',
+    nk: 'Aggressive negative filters plus truckload/pallet minimums keep trade desks uncluttered.',
   },
   {
-    "metric": "Code & Data Ownership",
-    "typical": "Agencies retaining domain and buyer database passwords to trap businesses in monthly fee lock-ins.",
-    "nk": "100% complete ownership of all web assets, analytics properties and CRM databases transferred to you. - Full commercial independence and zero agency extortion."
-  }
+    metric: 'Complete Asset Independence',
+    typical: 'Vendor-held ad logins wipe historical data whenever contracts wrap up.',
+    nk: 'Every ad account, WhatsApp template, creative reel and domain belongs strictly to you.',
+  },
 ];
 
-const northCorridors = [
+const azadpurCatchment = [
   {
-    "hub": "Area 01",
-    "area": "Netaji Subhash Place (NSP)",
-    "focus": "Digital Marketing Company in Netaji Subhash Place",
-    "pincode": "Pin 110034",
-    "desc": "Across NSP corporate towers, Aggarwal Cyber Plaza and Ring Road, we help Chartered Accountants, IT SaaS companies, wealth managers, visa consultancies and coworking hubs win page one rankings and AI citations.",
-    "cta": "Explore Netaji Subhash Place Digital Marketing",
-    "href": "/digital-marketing-company-in-netaji-subhash-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    tag: 'Mandi Border',
+    name: 'Adarsh Nagar & Panchwati Strip',
+    detail: 'Serving commission agencies, trade accountants and crate offices clustered beside the eastern Mandi entrance.',
+    href: '/seo-company-in-azadpur-delhi/',
+    label: 'Azadpur SEO Companion',
   },
   {
-    "hub": "Area 02",
-    "area": "Pitampura",
-    "focus": "Digital Marketing Company in Pitampura",
-    "pincode": "Pin 110034",
-    "desc": "Serving Kohat Enclave, Rani Bagh, Harsh Vihar and Saraswati Vihar, we drive top three Google Map Pack calls and fast mobile conversions for bridal boutiques, corporate consultancies, jewellers and builder floor developers.",
-    "cta": "Explore Pitampura Digital Marketing",
-    "href": "/digital-marketing-company-in-pitampura-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    tag: 'Cold-Chain Row',
+    name: 'Kewal Park & GT Karnal Road',
+    detail: 'Maps ads and call-only reach tailored for multi-chamber cold rooms, ripening plants and inter-state logistics yards.',
+    href: '/website-designing-company-in-azadpur-delhi/',
+    label: 'Azadpur Web Design',
   },
   {
-    "hub": "Area 03",
-    "area": "Rohini (Sectors 1 to 28)",
-    "focus": "Digital Marketing Company in Rohini",
-    "pincode": "Pin 110085",
-    "desc": "Around DC Chowk Sector 9, Prashant Vihar and Rohini Court, we build local map dominance, fast service portals and AI search visibility for CA chambers, IT firms, advocates, coaching centres and property advisors.",
-    "cta": "Explore Rohini Digital Marketing",
-    "href": "/digital-marketing-company-in-rohini-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    tag: 'Freight Gate',
+    name: 'Jahangirpuri & Bypass Link',
+    detail: 'Geo-fenced reefer load ads capturing highway hauliers and packaging shippers moving north toward Sonipat and Ambala.',
+    href: '/digital-marketing-company-in-narela-delhi/',
+    label: 'Narela DM Page',
   },
   {
-    "hub": "Area 04",
-    "area": "Model Town",
-    "focus": "Digital Marketing Company in Model Town",
-    "pincode": "Pin 110009",
-    "desc": "Across Model Town 1, 2 & 3 and Gujranwala Town, we position luxury builder floor developers, designer couture showrooms, turnkey architecture studios and fine dining brands for high value neighbourhood enquiries.",
-    "cta": "Explore Model Town Digital Marketing",
-    "href": "/digital-marketing-company-in-model-town-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    tag: 'HoReCa Pocket',
+    name: 'Model Town & Gujranwala Town',
+    detail: 'Meta and search targeting reaching boutique restaurants, caterers and premium fruit grocers ordering imported produce.',
+    href: '/digital-marketing-company-in-model-town-delhi/',
+    label: 'Model Town DM Page',
   },
-  {
-    "hub": "Area 05",
-    "area": "Shalimar Bagh",
-    "focus": "Digital Marketing Company in Shalimar Bagh",
-    "pincode": "Pin 110088",
-    "desc": "Covering BQ Market, AL Block and Ring Road banquet corridors, we help B2B consultancies, wedding banquet venues, interior designers and coaching institutes capture daily phone calls and route requests.",
-    "cta": "Explore Shalimar Bagh Digital Marketing",
-    "href": "/digital-marketing-company-in-shalimar-bagh-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
-  },
-  {
-    "hub": "Area 06",
-    "area": "Ashok Vihar",
-    "focus": "Digital Marketing Company in Ashok Vihar",
-    "pincode": "Pin 110052",
-    "desc": "Across Phases 1 to 4, Deep Market and Montfort Lane, we deliver local Map Pack top three placement, fast web design and ChatGPT citations for corporate advisories, CA practices, boutique retailers and turnkey architects.",
-    "cta": "Explore Ashok Vihar Digital Marketing",
-    "href": "/digital-marketing-company-in-ashok-vihar-delhi/",
-    "accent": "from-violet-500 to-purple-400"
-  },
-  {
-    "hub": "Area 07",
-    "area": "Wazirpur Industrial Area",
-    "focus": "Digital Marketing Company in Wazirpur",
-    "pincode": "Pin 110052",
-    "desc": "For stainless steel rolling mills, kitchenware exporters, utensil OEMs and computer hardware distributors in Wazirpur, we architect searchable HTML specification catalogues that generate pan India B2B RFQs.",
-    "cta": "Explore Wazirpur Digital Marketing",
-    "href": "/digital-marketing-company-in-wazirpur-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Mukherjee Nagar",
-    "focus": "Digital Marketing Company in Mukherjee Nagar",
-    "pincode": "Pin 110009",
-    "desc": "In India’s premier UPSC, IAS, PCS and SSC coaching belt around Batra Cinema and GTB Nagar, we build course comparison pages, AEO fee snippets, YouTube/search funnels and PG hostel map rankings.",
-    "cta": "Explore Mukherjee Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-mukherjee-nagar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Narela Industrial Area",
-    "focus": "Digital Marketing Company in Narela",
-    "pincode": "Pin 110040",
-    "desc": "Across DSIDC Narela agro processing units, footwear plants, plastic polymer extruders and cold storage facilities, we build B2B industrial websites and procurement SEO that attract institutional bulk orders.",
-    "cta": "Explore Narela Digital Marketing",
-    "href": "/digital-marketing-company-in-narela-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Civil Lines",
-    "focus": "Digital Marketing Company in Civil Lines",
-    "pincode": "Pin 110054",
-    "desc": "Around Tis Hazari Courts, Sham Nath Marg and Alipur Road, we build Bar Council compliant legal chamber websites, luxury real estate portals and heritage hospitality funnels with strong entity authority.",
-    "cta": "Explore Civil Lines Digital Marketing",
-    "href": "/digital-marketing-company-in-civil-lines-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Bawana Industrial Area",
-    "focus": "Digital Marketing Company in Bawana",
-    "pincode": "Pin 110039",
-    "desc": "Across DSIDC Bawana Sectors 1 to 5, we help electrical cable OEMs, auto part manufacturers, packaging presses and hardware factories replace static PDFs with fast B2B specification pages that win pan India dealers.",
-    "cta": "Explore Bawana Digital Marketing",
-    "href": "/digital-marketing-company-in-bawana-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Azadpur Commercial Belt",
-    "focus": "Digital Marketing Company in Azadpur",
-    "pincode": "Pin 110033",
-    "desc": "Serving Asia’s largest agricultural trade hub at Azadpur Mandi, Panchwati and GT Karnal Road, we build digital visibility for cold chain logistics, fruit/grain importers, transport fleets and agro machinery suppliers.",
-    "cta": "Explore Azadpur Digital Marketing",
-    "href": "/digital-marketing-company-in-azadpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
 ];
 
-const siblingZonalHubs = [
-  {
-    zone: 'North Delhi Parent Hub',
-    title: 'Digital Marketing Company in North Delhi',
-    corridors: 'Netaji Subhash Place, Pitampura, Rohini, Model Town, Mukherjee Nagar & Bawana',
-    href: '/digital-marketing-company-in-north-delhi/',
-  },
-  {
-    zone: 'East Delhi Hub',
-    title: 'Digital Marketing Company in East Delhi',
-    corridors: 'Laxmi Nagar, Preet Vihar, Mayur Vihar, Patparganj, Karkardooma & Nirman Vihar',
-    href: '/digital-marketing-company-in-east-delhi/',
-  },
-  {
-    zone: 'West Delhi Hub',
-    title: 'Digital Marketing Company in West Delhi',
-    corridors: 'Rajouri Garden, Janakpuri, Dwarka, Kirti Nagar, Punjabi Bagh & Mayapuri',
-    href: '/digital-marketing-company-in-west-delhi/',
-  },
+const zonalDirectory = [
+  { label: 'North Delhi Performance Hub', href: '/digital-marketing-company-in-north-delhi/', note: 'Wholesale & agro campaigns spanning Azadpur, Narela and Bawana.' },
+  { label: 'East Delhi Growth Hub', href: '/digital-marketing-company-in-east-delhi/', note: 'Hyper-local search, Reels and WhatsApp funnels across East Delhi.' },
+  { label: 'West Delhi Growth Hub', href: '/digital-marketing-company-in-west-delhi/', note: 'Commercial lead generation from Punjabi Bagh to Dwarka.' },
 ];
 
 const industries = [
   {
-    "sector": "Bulk Commodity Brokerage",
-    "title": "Fresh Fruit & Vegetable Commission Agents",
-    "focus": "Commission agents face intense local competition, price suppression and slow turnover of high-volume seasonal fruit shipments. Targeted Google B2B search campaigns ranking for bulk fruit purchase, state-wise crop arrivals and wholesale Mandi quotes.",
-    "outcome": "Captured verified bulk supply orders from supermarket retail chains across Punjab, Haryana and Uttar Pradesh. (3.8x Volume)",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
+    sector: 'Produce Trade',
+    title: 'Fruit & Vegetable Commission Agents',
+    focus: 'Run dawn-hour search ads and morning WhatsApp arrival tickers aimed at regional stockists and supermarket buyers.',
+    outcome: 'Faster turnover of seasonal lots with verified bulk order inquiries.',
+    accentBorder: 'border-t-emerald-500',
+    iconBg: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>',
   },
   {
-    "sector": "Temperature-Controlled Storage",
-    "title": "Controlled Atmosphere Cold Storage Facilities",
-    "focus": "Multi-chamber cold warehouses struggle with empty pallet slots and low off-season capacity utilization along GT Karnal Road. B2B SEO targeting pharmaceutical cold storage, seed preservation and off-season fruit holding inquiries with temperature compliance schema.",
-    "outcome": "Filled multi-chamber capacity with long-term 12-month commercial storage contracts. (96% Occupancy)",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    sector: 'Cold Storage',
+    title: 'CA Cold Rooms & Multi-Temp Yards',
+    focus: 'Pair GT Karnal Road Maps ads with LinkedIn outreach to seed, dairy and grocery operators needing annual pallet slots.',
+    outcome: 'Steadier off-season occupancy driven by multi-month commercial leases.',
+    accentBorder: 'border-t-sky-500',
+    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>',
   },
   {
-    "sector": "Ripening Infrastructure",
-    "title": "Commercial Ethylene Ripening Chambers",
-    "focus": "Ripening facilities face high electricity overheads and depend on unpredictable day-to-day trader batches for banana and mango ripening. Positioning ripening facilities for institutional supermarket vendors requiring certified ethylene fruit conditioning.",
-    "outcome": "Secured recurring daily ripening contracts with quick-commerce fulfillment operators. (+140% Retainers)",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
+    sector: 'Fruit Ripening',
+    title: 'Commercial Ethylene Ripening Units',
+    focus: 'Showcase uniform ripening logs in short Reels paired with call ads aimed at quick-commerce and retail fulfillment teams.',
+    outcome: 'Recurring daily chamber schedules smoothing electricity overheads.',
+    accentBorder: 'border-t-amber-500',
+    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>',
   },
   {
-    "sector": "Reefer Logistics",
-    "title": "Refrigerated Agro Transport Fleets",
-    "focus": "Reefer truck operators suffer from dead-haul empty return trips between North Delhi Mandis and producing states like Himachal and Maharashtra. Geotargeted logistics marketing connecting Azadpur transport desks with return-cargo freight managers and food processors.",
-    "outcome": "Maximized fleet utilization with scheduled two-way temperature-controlled transit. (42% Deadhead Drop)",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>"
+    sector: 'Reefer Fleets',
+    title: 'Temperature-Controlled Agro Logistics',
+    focus: 'Geo-target Himachal, Punjab and Nashik dispatchers with Call Ads and WhatsApp empty-truck broadcasts to fill backhauls.',
+    outcome: 'Higher two-way truck utilization with quicker route confirmations.',
+    accentBorder: 'border-t-indigo-500',
+    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>',
   },
   {
-    "sector": "Industrial Packaging",
-    "title": "Corrugated Wooden Box & Packaging Suppliers",
-    "focus": "Manufacturers of heavy-duty fruit packing boxes and wooden crates struggle to reach growers and packing houses directly. Targeted B2B manufacturing SEO for wholesale fruit packaging, moisture-resistant cartons and bulk crate orders.",
-    "outcome": "Acquired steady seasonal crate supply contracts with apple grower cooperatives in Kashmir and Himachal. (4.2x RFQs)",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    sector: 'Crates & Boxes',
+    title: 'Fruit Cartons & Plastic Crate Makers',
+    focus: 'Target orchard cooperatives and packing houses through Meta Reels highlighting crush strength and fast seasonal dispatch.',
+    outcome: 'Bulk pre-harvest packaging contracts locked ahead of peak picking.',
+    accentBorder: 'border-t-rose-500',
+    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>',
   },
   {
-    "sector": "Mandi Financial Advisory",
-    "title": "APMC Mandi Commission Tax & Audit Consultancies",
-    "focus": "CA firms in Azadpur struggle to communicate specialized expertise in APMC mandi tax laws, mandi cess litigation and trader books. Local legal and tax authority SEO focused on Mandi trader GST audits, agricultural income litigation and book compliance.",
-    "outcome": "Onboarded top-tier Mandi commission firms on annual accounting retainers. (65+ New Mandate)",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    sector: 'Exotic Produce',
+    title: 'Imported Greens & Berry Wholesalers',
+    focus: 'Run crisp Instagram carousels and search retargeting tailored for hotel chefs, caterers and gourmet grocers across Delhi.',
+    outcome: 'Steady standing orders for high-margin imported fruit and salad lines.',
+    accentBorder: 'border-t-violet-500',
+    iconBg: 'bg-violet-50 text-accent-600 border-violet-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>',
   },
-  {
-    "sector": "High-Margin Greens",
-    "title": "Exotic & Hydroponic Produce Importers",
-    "focus": "Importers of berries, avocados and hydroponic greens need direct access to luxury Delhi NCR restaurants and modern trade grocers. B2B digital showcase ranking for imported fruit distribution, organic salad supply and luxury culinary produce.",
-    "outcome": "Connected directly with executive chefs and premium retail buyers across South Delhi and Gurgaon. (2.9x Inquiries)",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
-  },
-  {
-    "sector": "Bulk Commodity Trading",
-    "title": "Grain, Pulses & Seed Merchants",
-    "focus": "High working capital requirements make slow-moving grain inventory a severe drag on trading profitability. High-intent search campaigns capturing institutional flour mills, animal feed plants and institutional export buyers.",
-    "outcome": "Accelerated commodity turnover with verified payment terms and direct factory dispatches. (+220% Deal Flow)",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
-  },
-  {
-    "sector": "Industrial Solar EPC",
-    "title": "Solar Rooftop Installers for Cold Chains",
-    "focus": "Renewable energy installers struggle to reach cold storage owners seeking to slash massive commercial power bills. Targeted B2B lead funnels demonstrating solar ROI, captive power savings and accelerated depreciation for cold storage owners.",
-    "outcome": "Closed mega rooftop solar EPC projects across GT Karnal Road industrial cold hubs. (18 MW Pipeline)",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
-  },
-  {
-    "sector": "Weighing Systems",
-    "title": "Agricultural Weighbridge & Electronic Scales",
-    "focus": "Mandi weighing automation suppliers face difficulty reaching private warehouse owners and logistics parks. Industrial search optimization for weighbridge calibration, heavy truck scales and automated Mandi slip software.",
-    "outcome": "Installed automated weigh systems across new warehouse parks in North Delhi. (+85% Inquiries)",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  },
-  {
-    "sector": "Mandi C&F Operations",
-    "title": "Agro Commodity Clearing & Forwarding Desks",
-    "focus": "Customs and Mandi clearing agents face price undercutting from informal unorganized brokers. Authority positioning highlighting licensed APMC accreditation, dispute resolution records and transit insurance tracking.",
-    "outcome": "Won logistics clearing mandates for major interstate commodity cooperatives. (3.4x Retainers)",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>"
-  },
-  {
-    "sector": "Agri Fintech & Credit",
-    "title": "Agricultural Lending & Warehouse Receipt Financing",
-    "focus": "Fintech and NBFC lenders struggle to identify verified Mandi commission houses with clean commodity trade collateral. Inbound digital acquisition funnels qualifying Mandi traders against verifiable inventory turnover metrics.",
-    "outcome": "Expanded secure inventory-backed credit lines across reputable Azadpur trading houses. (Rs 45Cr Disbursed)",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
-  }
-];
-
-const testimonials = [
-  {
-    "name": "Harpreet Singh Narula",
-    "title": "Managing Director",
-    "company": "FrostTech Cold Chain Solutions, GT Karnal Road",
-    "sector": "Cold Chain Infrastructure",
-    "logo": "/images/clients/vision.webp",
-    "metrics": [
-      "96% Annual Occupancy (+36% Lift)",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "Before working with NK Digital Tech, our cold storage along GT Karnal Road operated at 60% capacity during off-seasons. Their B2B search campaign and structured schema brought institutional seed corporations and pharmaceutical logistics managers straight to our desk. We are now running at 96% occupancy year-round."
-  },
-  {
-    "name": "Sanjay Aggarwal",
-    "title": "Chief Trade Officer",
-    "company": "Kissan Royal Agro Traders, New Subzi Mandi",
-    "sector": "Agro Commodity Trading",
-    "logo": "/images/clients/propertyways.webp",
-    "metrics": [
-      "Rs 14.5 Cr Direct Supply Contracts",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "As an apple commission house in Azadpur Mandi, we used to rely strictly on traditional fruit agents. NK Digital Tech built our wholesale portal and ranked us at rank one for bulk apple procurement in North India. We closed direct seasonal supply contracts with two major retail hypermarkets without middle brokers."
-  },
-  {
-    "name": "Vikas Manchanda",
-    "title": "Operations Head",
-    "company": "GreenRipen Ethylene Chambers, Azadpur",
-    "sector": "Fruit Processing Facility",
-    "logo": "/images/clients/aangan.webp",
-    "metrics": [
-      "140% Surge in Monthly Chamber Turnover",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "Our ethylene ripening chambers were burning power without consistent volume. NK Digital Tech deployed an instant WhatsApp dispatch desk and localized Google Ads. We now have long-term ripening retainers with three quick-commerce giants delivering fruit across Delhi NCR every night."
-  }
 ];
 
 const stages = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Trade Corridor Audit & Competitor Mapping",
-    "body": "Comprehensive technical examination of your existing web assets, Mandi shed geolocations, APMC compliance credentials and search landscape across GT Karnal Road wholesale corridors.",
-    "duration": "Week 1 to 2",
-    "deliverable": "Wholesale Keyword Opportunity Matrix • Mandi GBP Audit • Competitor Sourcing Analysis",
-    "accent": "from-brand-500 to-sky-600"
+    num: 'Sprint 01',
+    step: '01',
+    title: 'Seasonal Demand & Hour Map',
+    body: 'Weeks 1–2: Chart active crop cycles, cold-room vacancy months, truck lanes and shed operating hours so every bid matches real Mandi velocity.',
+    accent: 'from-amber-500 to-orange-600',
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "High-Speed Architecture & B2B Schema Integration",
-    "body": "Developing an ultra-responsive, mobile-first trade portal equipped with APMC verification badges, cold chain temperature certifications and nested wholesale JSON-LD schema.",
-    "duration": "Week 3 to 4",
-    "deliverable": "Sub-Second Static Trade Portal • Wholesale Schema Markup • Mandi Gate GPS Mapping",
-    "accent": "from-violet-500 to-purple-600"
+    num: 'Sprint 02',
+    step: '02',
+    title: 'Dispatch Funnel & Reel Setup',
+    body: 'Weeks 3–4: Capture cold-room/dock clips, build light mobile inquiry pages with ton/pallet minimums and wire WhatsApp arrival broadcasts.',
+    accent: 'from-emerald-500 to-teal-600',
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "B2B Procurement Funnels & Search Authority Rollout",
-    "body": "Publishing comprehensive wholesale crop sourcing guides, cold storage capacity registries and launching targeted Google B2B ads to capture supermarket procurement teams.",
-    "duration": "Week 5 to 8",
-    "deliverable": "Bulk Buyer Content Hubs • High-Intent Google B2B Campaigns • WhatsApp Trade Desks",
-    "accent": "from-emerald-500 to-teal-600"
+    num: 'Sprint 03',
+    step: '03',
+    title: 'Mandi-Belt Media Activation',
+    body: 'Weeks 5–8: Roll out dawn-to-evening Call Ads, highway reefer geo-sets, promoted Maps gate pins and grower/retail Meta Reels.',
+    accent: 'from-brand-500 to-sky-600',
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "Institutional Pipeline Expansion & Conversion Tracking",
-    "body": "Analyzing buyer inquiries, optimizing wholesale inquiry forms, setting up CRM routing for dispatch desks and scaling campaigns into high-value seasonal agricultural cycles.",
-    "duration": "Week 9 to 12",
-    "deliverable": "Closed-Loop RFQ Tracking • Seasonal Sourcing Campaigns • Executive Revenue Dashboards",
-    "accent": "from-amber-500 to-orange-600"
-  }
+    num: 'Sprint 04',
+    step: '04',
+    title: 'Peak-Cycle Scaling & Reallocation',
+    body: 'Weeks 9–12: Shift budget seamlessly into incoming harvests, tighten negative retail lists and expand winning lanes across producing states.',
+    accent: 'from-violet-500 to-purple-600',
+  },
 ];
 
 const faqs = [
   {
-    "q": "Why does an agricultural commission agent in Azadpur Mandi need digital marketing?",
-    "a": "Modern institutional buyers such as retail supermarket chains, online grocery apps and food processors do not browse physical Mandi sheds; they search online for verified suppliers with certified cold chain storage and tax compliance. Digital marketing connects you directly with these high-volume corporate accounts."
+    q: 'Why does ad timing matter so much for Azadpur Mandi businesses?',
+    a: 'Trade surges between early morning and late afternoon. Dayparting Google Search and Call-Only ads to match real shed and dispatch shifts prevents wasted spend during dead hours.',
   },
   {
-    "q": "How fast can our cold storage facility rank on Google Maps for GT Karnal Road?",
-    "a": "With our targeted Google Business Profile optimization, localized geocoordinates and structured review acquisition systems, most cold storage clients achieve top 3 Map Pack rankings within 45 to 60 days."
+    q: 'Can digital ads actually reduce empty return trips for reefer fleets?',
+    a: 'Yes. Route-targeted Call Ads and WhatsApp empty-truck alerts running inside producing states such as Himachal, Punjab and Maharashtra let dispatchers lock return freight before departing.',
   },
   {
-    "q": "Can digital marketing help us reduce empty return trips for our reefer fleet?",
-    "a": "Yes. We run geo-fenced search and performance media campaigns targeting dispatch managers and freight consolidators in northern agricultural states, securing pre-booked return freight before your trucks even leave Azadpur."
+    q: 'How do you block household buyers searching for small fruit quantities?',
+    a: 'Negative terms filter out retail phrasing such as "per kg", "home delivery" and "online order", while headlines and quick forms explicitly state pallet, crate or truckload minimums.',
   },
   {
-    "q": "Do you help with APMC mandi license and tax compliance messaging on our website?",
-    "a": "Yes. We highlight your official APMC licenses, GST compliance and food safety certifications using schema markup and trust badges to build immediate credibility with institutional procurement executives."
+    q: 'Do Facebook and Instagram Reels help reach orchard growers outside Delhi?',
+    a: 'Grower cooperatives respond strongly to visible speed and cleanliness. Short clips of active cold rooms, sorting lines and quick unloading build upstream trust for fresh consignments.',
   },
   {
-    "q": "Will inquiries come through WhatsApp or email?",
-    "a": "We configure instant multi-channel lead routing. For spot wholesale trades, inquiries are directed instantly to your WhatsApp dispatch desk; for long-term corporate tenders, formal RFQs are routed directly to your executive email and CRM."
+    q: 'How does WhatsApp retargeting fit fast-moving perishable wholesale trade?',
+    a: 'Static emails move too slowly for daily rates. Opt-in WhatsApp broadcasts deliver fresh arrival lots, pallet availability and backhaul discounts directly into buyer phones within minutes.',
   },
   {
-    "q": "How do you prevent retail shoppers from wasting our time with small vegetable inquiries?",
-    "a": "We implement strict B2B negative keyword filters (e.g. banning \"retail\", \"per kg\", \"home delivery\") and mandate minimum order quantities (e.g., minimum 5 metric tons) directly in ad copy and inquiry forms."
+    q: 'Why promote Google Maps pins for Azadpur sheds and GT Karnal cold rooms?',
+    a: 'Exact gate and bay pins stop visiting supermarket scouts and highway trailers from stalling in wrong lanes while keeping your cold storage visible ahead of crowded listings.',
   },
   {
-    "q": "Do we own our website and trade inquiry database completely?",
-    "a": "Yes, 100%. We transfer complete ownership of your website domain, hosting, code repositories and buyer CRM data. We never lock you into proprietary platforms."
+    q: 'How do paid ads help modern grocery apps or AI tools discover our trading house?',
+    a: 'Mobile-fast landing pages displaying APMC credibility, storage temperature ranges and clean schema improve ad conversion today and provide structured proof for AI vendor recommendations.',
   },
   {
-    "q": "What is the minimum engagement period to see verified revenue results in Azadpur?",
-    "a": "Our standard acceleration program runs for 90 days. Most clients start receiving qualified B2B procurement inquiries within the first 30 days of campaign activation."
-  }
-];
-
-const trustStrip = [
-  "Azadpur Mandi Complex (Pin 110033)",
-  "Page One Bulk Commodity Rankings",
-  "Mandi Gate Map Pack Top 3 Dominance",
-  "ChatGPT & Perplexity B2B Citations",
-  "Google AI Overview Wholesale Schema",
-  "Sub-Second Mobile Trade Portals",
-  "Pan-India Agro Buyer Lead Pipelines",
-  "100% Client Code & Trade Data Privacy"
+    q: 'Do we keep ownership of all ad logins, phone lists and reel footage?',
+    a: 'Yes. Campaigns run inside accounts registered to your firm, so every contact list, template, raw video clip and landing file stays wholly yours.',
+  },
 ];
 
 const dmAreaSchemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech: Digital Marketing Company in Azadpur",
-  "url": "https://www.nkdigitaltech.net/digital-marketing-company-in-azadpur-delhi/",
-  "logo": "https://www.nkdigitaltech.net/images/dm-azadpur/hero-digital-marketing-company-azadpur.webp",
-  "image": "https://www.nkdigitaltech.net/images/dm-azadpur/hero-digital-marketing-company-azadpur.webp",
-  "description": "NK Digital Tech is a top Digital Marketing Company in Azadpur (110033) providing SEO, AI SEO, Local Map Packs, AEO, GEO and web development across Azadpur New Fruit and Vegetable Mandi, GT Karnal Road Industrial Area, Panchwati, Adarsh Nagar and Kewal Park.",
-  "telephone": "+91-8052189051",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech: Digital Marketing Company in Azadpur',
+  url: 'https://www.nkdigitaltech.net/digital-marketing-company-in-azadpur-delhi/',
+  logo: 'https://www.nkdigitaltech.net/images/dm-azadpur/hero-digital-marketing-company-azadpur.webp',
+  image: 'https://www.nkdigitaltech.net/images/dm-azadpur/hero-digital-marketing-company-azadpur.webp',
+  description: pageDescription,
+  telephone: '+91-8052189051',
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN',
   },
-  "areaServed": [
-    "Azadpur",
-    "North Delhi",
-    "Netaji Subhash Place",
-    "Pitampura",
-    "Rohini",
-    "Model Town",
-    "Shalimar Bagh",
-    "Ashok Vihar",
-    "Wazirpur",
-    "Mukherjee Nagar",
-    "Narela",
-    "Civil Lines",
-    "Bawana",
-    "Azadpur"
+  areaServed: [
+    'Azadpur',
+    'Azadpur Mandi',
+    'GT Karnal Road',
+    'Kewal Park',
+    'Adarsh Nagar',
+    'North Delhi',
   ],
-  "serviceType": [
-    "Digital Marketing Services in Azadpur",
-    "Search Engine Optimisation (SEO)",
-    "AI SEO & ChatGPT Citation Optimisation",
-    "Local SEO & Google Business Profile",
-    "Answer Engine Optimisation (AEO)",
-    "Generative Engine Optimisation (GEO)",
-    "Website Design and Development"
-  ]
+  serviceType: [
+    'Peak-Season Wholesale Search Ads',
+    'Dawn-Hour Click-to-Call Dispatch Ads',
+    'Agro & Cold-Chain Meta Reels',
+    'WhatsApp Arrival Ticker Retargeting',
+    'Mandi Gate Google Maps Ads',
+    'Fast Mobile CRO & AI Discovery',
+  ],
 });
 
 const dmAreaSchemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
-    "@type": "Question",
-    "name": item.q,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": item.a
-    }
-  }))
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a,
+    },
+  })),
 });
 ---
 
@@ -601,11 +381,13 @@ const dmAreaSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/dm-azadpur/hero-digital-marketing-company-azadpur.webp"
   preloadImage="/images/dm-azadpur/hero-digital-marketing-company-azadpur.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={dmAreaSchemaLocalBusiness}
   customSchemaFAQ={dmAreaSchemaFAQ}
-  utilityTagline="Digital Marketing Company in Azadpur • Azadpur Sabzi Mandi, GT Karnal Road Industrial Area & North Delhi"
-  brandSubtitle="Azadpur • Search, AI & Web Growth"
-  footerBio="Digital Marketing Company in Azadpur (110033) helping local corporate offices, B2B manufacturers, coaching academies, consultancies and retail showrooms win Google rankings, Map Pack calls and AI citations."
+  utilityTagline="Mandi Trade & Cold-Chain Growth • Azadpur (110033)"
+  brandSubtitle="Azadpur • High-Velocity Trade Ads"
+  footerBio="Performance digital marketing company in Azadpur (110033) driving wholesale bookings for Mandi commission agents, cold storages, ripening chambers, reefer fleets and crate suppliers."
   footerCoreDisciplines={[
     { label: 'Digital Marketing Company in North Delhi', href: '/digital-marketing-company-in-north-delhi/' },
     { label: 'SEO Company in Azadpur', href: '/seo-company-in-azadpur-delhi/' },
@@ -616,25 +398,22 @@ const dmAreaSchemaFAQ = JSON.stringify({
     { label: 'Website Designing Company in Azadpur', href: '/website-designing-company-in-azadpur-delhi/' },
     { label: 'Website Development Company in North Delhi', href: '/website-development-company-in-north-delhi/' },
   ]}
-  footerTagline="Digital Marketing Company in Azadpur • full funnel Search & AI Growth"
+  footerTagline="Azadpur Wholesale Call Ads, Reels & WhatsApp Dispatch"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE AZADPUR DM HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
-    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-brand-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
-    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-accent-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 sm:-top-36 sm:-left-36 w-56 h-56 sm:w-96 sm:h-96 bg-amber-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
+    <div class="absolute top-1/4 -right-24 sm:-right-36 w-56 h-56 sm:w-96 sm:h-96 bg-emerald-500/20 rounded-full blur-[80px] sm:blur-[130px] pointer-events-none"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
-            <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Azadpur Fruit & Veg Mandi • GT Karnal Road • Kewal Park • Pin 110033</span>
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping flex-shrink-0"></span>
+            <span class="min-w-0 break-words">Azadpur Mandi • Panchwati • GT Karnal Road • 110033</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.62rem,6.5vw,2.35rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow break-words">
@@ -643,22 +422,19 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Partner with a high-performance <strong class="text-white font-semibold">Digital Marketing Company in Azadpur</strong> built to convert nationwide agricultural wholesale buyers, cold storage operators and commodity traders into high-volume purchase contracts and verified supplier relationships. We deliver page one Google rankings, top three Map Pack visibility across Mandi gate complexes, Perplexity and Gemini citations, and sub-second trade portals for Azadpur commercial operators.
+            Perishable margins move by the hour. Our <strong class="text-white font-semibold">Digital Marketing Company in Azadpur</strong> pairs dawn-hour Click-to-Call Ads, harvest-timed Search bidding, grower Reels and instant WhatsApp arrival tickers so commission houses, CA cold storages, ripening units, reefer fleets and crate suppliers book volume faster.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Your Azadpur Mandi SEO Audit</span>
-              <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-              </svg>
+              <span>Launch Fast Trade Ads</span>
+              <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
             </a>
-            <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Our Six Core Services</span>
+            <a href="#demand-snapshot" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
+              <span>View Live Ad Board</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -670,13 +446,12 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Azadpur DM Hero Image -->
         <div class="lg:col-span-5 min-w-0">
-          <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
+          <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-amber-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/dm-azadpur/hero-digital-marketing-company-azadpur.webp"
-                alt="Digital Marketing Company in Azadpur Strategists Reviewing Search and AI Growth Dashboards"
+                alt="Agro-trade and cold-chain ad performance desk in Azadpur"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -688,14 +463,14 @@ const dmAreaSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Agro-Trade & Mandi B2B Growth</span>
-                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Daily Enquiries
+                <span class="text-xs font-bold text-white">Real-Time Wholesale Velocity</span>
+                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-amber-400">
+                  <span class="w-2 h-2 rounded-full bg-amber-400 flex-shrink-0"></span>
+                  4 AM–8 PM Active
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left] leading-relaxed">
-                Scaling wholesale commission agents, cold storage facilities, fruit ripening plants and inter-state logistics networks across Azadpur Mandi and GT Karnal Road.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Timed search, route-targeted reefer calls and WhatsApp arrival tickers built around Asia’s busiest produce belt.
               </p>
             </div>
           </div>
@@ -704,45 +479,39 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Azadpur Commercial Growth Engine</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Speed Over Guesswork</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Azadpur Businesses Partner With Our <span class="gradient-text-dark">Digital Marketing Company for Qualified Leads</span>
+            Digital Velocity Built for <span class="gradient-text-dark">Mandi Trade &amp; Cold-Chain Yards</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
             <p>
-              Azadpur (110033) is a high velocity North Delhi commercial hub spanning Azadpur New Fruit and Vegetable Mandi, GT Karnal Road Industrial Area, Panchwati, Adarsh Nagar and Kewal Park, where cold chain logistics operators, agricultural importers, transport fleet owners, agro machinery suppliers and wholesale traders compete for high value buyers every day. When corporate decision makers, students and B2B procurement heads evaluate providers in Azadpur, they consult Google Search, Google Maps and AI answer engines first.
+              Azadpur runs on tight clocks. Supermarkets, quick-commerce procurement desks, orchard growers and fleet hauliers no longer walk shed to shed guessing rates—they search Maps at dawn, watch quick chamber clips on Facebook and expect replies on WhatsApp within minutes.
             </p>
             <p>
-              As a results driven <strong>Digital Marketing Company in Azadpur</strong> connected to our <a href="/digital-marketing-company-in-north-delhi/" class="text-brand-600 font-semibold">Digital Marketing Company in North Delhi</a> hub and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Best Digital Marketing Agency in Delhi</a> architecture, NK Digital Tech turns local search visibility into verified daily calls and RFQs.
+              Backed by our <a href="/digital-marketing-company-in-north-delhi/" class="text-brand-600 font-semibold">North Delhi digital marketing hub</a> and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Delhi performance group</a>, we align media spend tightly with arrivals, empty cold pallets and return-freight routes. Need organic rankings or portal builds? Visit our <a href="/seo-company-in-azadpur-delhi/" class="text-brand-600 font-semibold">Azadpur SEO</a> and <a href="/website-designing-company-in-azadpur-delhi/" class="text-brand-600 font-semibold">Azadpur web design</a> pages.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Azadpur Strategist</span>
-              <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-              </svg>
+              <span>Plan Trade Campaigns</span>
+              <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
             </a>
             <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>Compare Our Execution Model</span>
+              <span>Compare Approaches</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Azadpur Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/dm-azadpur/digital-marketing-team-azadpur.webp"
-              alt="Digital Marketing Agency in Azadpur Strategists Collaborating on Search and Web Funnels"
+              alt="Strategists designing dayparted ads and WhatsApp alerts for Azadpur"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -753,10 +522,10 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '4.1x', label: 'Qualified Lead Growth', sub: 'Across Azadpur (110033)' },
-              { val: '90 Days', label: 'Sprint Execution', sub: 'Biweekly milestone tracking' },
-              { val: 'Top 3', label: 'Map Pack Rankings', sub: 'Azadpur Mandi & GT Karnal Road' },
-              { val: '100%', label: 'Client Ownership', sub: 'Full code & data control' },
+              { val: '4 AM', label: 'Dawn Bid Scheduling', sub: 'Follows Mandi hours' },
+              { val: '2-Way', label: 'Reefer Load Ads', sub: 'Cuts empty backhauls' },
+              { val: 'Instant', label: 'WhatsApp Tickers', sub: 'Daily lot broadcasts' },
+              { val: '100%', label: 'Owned Contact Lists', sub: 'No agency lock-ins' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -770,51 +539,41 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
-            <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-            </svg>
-            <span>The Perishable Wholesale Dilemma</span>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider bg-amber-500/10 border border-amber-500/30 text-amber-300 mb-4 sm:mb-5">
+            <span>Timing &amp; Vacancy Drain</span>
           </div>
-
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Are Outdated Trade Practices Choking Your Azadpur Business Margins?</h2>
-
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            <p>Relying exclusively on traditional broker networks leaves your trading house vulnerable to market volatility, delayed payments and predatory price cutting. When regional wholesale buyers search for direct produce sourcing or cold storage capacity in North Delhi, does your business appear in the top three Google results, or are you losing deals to rival yards across GT Karnal Road?</p>
-            <p>Our digital marketing architecture replaces guesswork with a predictable stream of verified wholesale inquiries, positioning your operations directly in front of enterprise decision-makers across northern India.</p>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Slow Lead Handling Costs Cold-Chain Yards Every Season
+          </h2>
+          <div class="space-y-4 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+            <p>
+              Empty pallet space, idle ethylene chambers and trucks running home unladen eat profits far faster than ad spend ever will. Standard office-hour campaigns miss peak morning demand and dump small retail calls straight onto busy trade phones.
+            </p>
+            <p>
+              Structured dayparting, crisp grower Reels and instant WhatsApp routing keep chambers fuller, crates moving before harvest and trucks booked both directions.
+            </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Execution Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Conventional Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Impressions Without Calls</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Traditional Mandi Hustle</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Dependence on middle brokers, high credit default risks, zero digital visibility and constant price wars on perishable stock with zero brand leverage.
+            <span class="text-[11px] font-bold uppercase tracking-wider text-rose-400 block mb-1.5">Slow Offline Cycle</span>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2">Vacant Off-Season Bays</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Word-of-mouth brokerage stalls between crop waves, leaving heavy refrigeration bills running against patchy occupancy.
             </p>
           </div>
-
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech Architecture</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Daily Calls, Walk ins &amp; RFQs</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Institutional Digital Advantage</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Direct supply contracts with supermarket chains, upfront advance payments, dominant Google rankings and 24/7 automated trade inquiries.
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 block mb-1.5">Responsive Trade Funnel</span>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2">Active Year-Round Bookings</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Seasonal search shifts, direct dispatch calls and chat alerts pull corporate retainers, pallet leases and return freight consistently.
             </p>
           </div>
         </div>
@@ -822,26 +581,24 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Integrated Growth Pillars</div>
+          <div class="badge-light mb-3">Six Trade Engines</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            end to end Digital Marketing Services in Azadpur
+            Full-Funnel Growth Services for Azadpur PIN 110033
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Six precision digital growth pillars designed to expand bulk supply contracts, optimize cold chain capacity utilization and maximize wholesale trading margins across Azadpur Mandi and North Delhi.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Built around early-morning arrivals, cold-storage utilization, reefer return loads and bulk carton packaging.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/dm-azadpur/technical-digital-marketing-azadpur.webp"
-              alt="Digital Marketing Company in Azadpur specialists Auditing Core Web Vitals and Schema"
+              alt="Ad technicians optimizing mobile speed and call extensions for Azadpur"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -853,7 +610,6 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -863,40 +619,21 @@ const dmAreaSchemaFAQ = JSON.stringify({
                   <Fragment set:html={s.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
+                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>{s.category}</span>
                   <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
                 </div>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{s.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">{s.body}</p>
             </div>
-
             <div>
               <div class={`rounded-xl border p-3.5 sm:p-4 mb-3.5 sm:mb-5 ${s.impactStyle}`}>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">
-                  <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                  </svg>
-                  <span>Azadpur Impact</span>
-                </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {s.impact}
-                </p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-900 mb-1">Mandi Result</p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{s.impact}</p>
               </div>
-
-              <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
+              <a href={s.href} class="inline-flex items-center gap-2 text-xs font-bold text-brand-600 hover:text-brand-700">
                 <span>{s.cta}</span>
-                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
+                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
               </a>
             </div>
           </div>
@@ -905,83 +642,50 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent Execution</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Strategic Contrast: Generic Marketing Agencies vs. NK Digital Tech in Azadpur</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">Generalist agencies treat an Azadpur wholesale produce brokerage like a neighborhood boutique cafe, wasting budgets on irrelevant social media likes that yield zero commercial value.</p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">NK Digital Tech builds institutional trade funnels designed specifically for high-tonnage commodity trade, cold chain compliance and agricultural logistics.</p>
+        <div class="badge-light mb-3">Channel Discipline</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Retail Cafe Marketing vs. Wholesale Mandi Performance
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Wholesale lots, reefer lanes and palletized storage run on speed, timing and minimum volume filters.
+        </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Azadpur Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Azadpur
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Operational Factor</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Off-The-Shelf Agency</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Azadpur Trade Engine</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.metric}</td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">{row.typical}</td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.nk}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
+            <h3 class="font-display font-bold text-slate-900 text-[15px] pb-2 border-b border-slate-100">{row.metric}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Azadpur Vendor</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Off-The-Shelf Agency</p>
               <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Azadpur</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Azadpur Trade Engine</p>
               <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
             </div>
           </div>
@@ -990,127 +694,106 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: 12 NORTH DELHI COMMERCIAL CORRIDORS COVERAGE
-  ===================================================================== -->
+  <!-- CATCHMENT -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">12 North Delhi Micro-Markets</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Targeting North Delhi Agricultural Corridors & Logistics Belts</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We connect your Azadpur Mandi operations with high-growth wholesale hubs, food processing zones and distribution centers across North Delhi.
+        <div class="badge-light mb-3">Trade Ring</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Zones Linked Directly to Azadpur Dispatch Gates
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Geo-fencing tracks cold storages, freight bypass gates and hospitality buyers surrounding the Mandi perimeter.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {northCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        {azadpurCatchment.map((spot) => (
+          <div class="elevated-card rounded-2xl p-5 flex flex-col justify-between min-w-0">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
-              </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {c.desc}
-              </p>
+              <span class="inline-block px-2 py-0.5 rounded-md bg-amber-50 border border-amber-200 text-[10.5px] font-bold uppercase tracking-wider text-amber-700 mb-3">{spot.tag}</span>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-2 leading-snug">{spot.name}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{spot.detail}</p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center justify-between sm:justify-start gap-1.5 group/link transition-all">
-                <span class="leading-snug">{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </a>
-            </div>
+            <a href={spot.href} class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">
+              <span>{spot.label}</span>
+              <span>&rarr;</span>
+            </a>
           </div>
         ))}
       </div>
 
-      <!-- Sibling Zonal Digital Marketing Hubs Directory -->
-      <div class="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-slate-200/90">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
-            Explore North Delhi &amp; Other Delhi Zonal Digital Marketing Hubs
-          </h3>
-          <a href="/best-digital-marketing-agency-in-delhi/" class="min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">Best Digital Marketing Agency in Delhi</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {siblingZonalHubs.map((hub) => (
-            <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all group block">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block mb-1">{hub.zone}</span>
-              <div class="font-display font-bold text-sm sm:text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">
-                {hub.title}
-              </div>
-              <p class="text-xs text-slate-500 leading-relaxed">{hub.corridors}</p>
-            </a>
-          ))}
-        </div>
+      <div class="mt-10 pt-8 border-t border-slate-200/90 grid grid-cols-1 md:grid-cols-3 gap-4">
+        {zonalDirectory.map((hub) => (
+          <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all block">
+            <div class="font-display font-bold text-sm sm:text-base text-slate-900 mb-1">{hub.label}</div>
+            <p class="text-xs text-slate-500 leading-relaxed">{hub.note}</p>
+          </a>
+        ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- COLONY DEMAND SNAPSHOT -->
+  <section id="demand-snapshot" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Azadpur Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Trusted by Azadpur Agro Traders, Cold Chain Operators & Fleets</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Real performance metrics from commission agencies, ripening facilities and logistics operators across Pin 110033.
+        <div class="badge-dark mb-3">PIN 110033 Live Demand Board</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Azadpur Wholesale Demand &amp; Ad-Channel Board
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Active bulk queries spanning produce lots, cold-storage bays, ripening retainers, reefer backhauls and crate supply—aligned to conversion hooks and AI clarity.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950 text-white border-b border-slate-800">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-amber-300 w-[23%]">Trade Line</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-slate-300 w-[25%]">Sample Query &amp; Buyer</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-emerald-300 w-[24%]">Active Media Mix</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider text-brand-300 w-[28%]">Speed CRO &amp; AI Visibility</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-xs lg:text-sm">
+            {demandSnapshot.map((row, idx) => (
+              <tr class={idx % 2 === 0 ? 'bg-slate-900/75' : 'bg-slate-900/45'}>
+                <td class="py-4 px-5 font-display font-bold text-white align-top">{row.intent}</td>
+                <td class="py-4 px-5 text-slate-300 align-top">{row.query}</td>
+                <td class="py-4 px-5 text-emerald-200 font-medium align-top">{row.channels}</td>
+                <td class="py-4 px-5 text-slate-300 align-top">{row.croAngle}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {demandSnapshot.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5 min-w-0">
+            <h3 class="font-display font-bold text-white text-[15px] leading-snug">{row.intent}</h3>
+            <p class="text-xs text-slate-300"><strong class="text-slate-200">Query:</strong> {row.query}</p>
+            <p class="text-xs text-emerald-200"><strong class="text-emerald-300">Mix:</strong> {row.channels}</p>
+            <p class="text-xs text-slate-300"><strong class="text-brand-300">CRO / AI:</strong> {row.croAngle}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- 6 AUTHENTIC INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Growth Playbooks</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Sector Playbooks for Azadpur Commercial & Wholesale Operators</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Tailored digital acquisition frameworks designed for the unique operational demands of Asia largest agricultural wholesale marketplace.
+        <div class="badge-light mb-3">Six Agro-Trade Verticals</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Specialized Funnels Across Azadpur’s Wholesale Economy
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Focused solely on commission houses, cold rooms, ripening chambers, reefer trucks, crate makers and exotic produce desks.
         </p>
       </div>
 
@@ -1122,32 +805,14 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.sector}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{ind.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4">{ind.focus}</p>
             </div>
-
-            <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {ind.outcome}
-              </p>
+            <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Trade Upside</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1155,96 +820,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Client Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Verified Feedback from Azadpur Trade Leaders</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          How our digital growth frameworks transformed bulk trading volumes and cold chain utilization across Pin 110033.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Azadpur Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- 4-STAGE PROCESS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage Execution Model</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Four-Stage Wholesale Growth Implementation for Azadpur</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          A rigorous, data-driven rollout designed to establish dominant search visibility and institutional lead generation in 90 days.
+        <div class="badge-light mb-3">Deployment Pace</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          How Azadpur Campaigns Launch Ahead of Peak Crops
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Structured sprints align ad timing, dock video clips and WhatsApp chat desks seamlessly around live harvest waves.
         </p>
       </div>
 
@@ -1252,52 +837,41 @@ const dmAreaSchemaFAQ = JSON.stringify({
         {stages.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>{s.num}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{s.body}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION SECTION (INDIGO CONTRAST + GROWTH IMAGE)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding Commercial Enquiries</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Establish Your Azadpur Wholesale Enterprise as a Market Leader</h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="badge-dark mb-3.5 sm:mb-4">Booked Chambers &amp; Trucks</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Turn Peak Speed Into Steadier Annual Revenue
+          </h2>
+          <div class="space-y-4 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              In the fast-moving agricultural markets of Azadpur, traditional offline broker relationships are no longer sufficient to guarantee long-term profitability. Forward-thinking commission agents, cold storage owners and logistics operators are leveraging precision digital architecture to win direct, high-value corporate accounts.
+              Azadpur moves vast volumes daily, yet yards relying strictly on old shed contacts lose fresh supermarket accounts and return-load contracts to faster digital operators. Dawn-hour Call Ads, orchard-facing Reels and crisp WhatsApp arrival tickers keep capacity tight in every season.
             </p>
             <p>
-              At NK Digital Tech, we combine deep understanding of Azadpur commercial dynamics with enterprise-grade search architecture to ensure your enterprise dominates Google search, Google Maps and AI recommendation engines across Delhi NCR.
+              Add clear APMC credentials and fast mobile pages so both human trade buyers and modern AI search tools place your business first on their shortlist.
             </p>
           </div>
         </div>
-
-        <!-- Right 5 Columns: Unique Azadpur Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/dm-azadpur/digital-marketing-growth-azadpur.webp"
-              alt="Digital Marketing Company in Azadpur Reviewing Client Enquiry Growth"
+              alt="Tracking cold-storage and wholesale bookings growth in Azadpur"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1311,18 +885,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Azadpur FAQs</div>
+        <div class="badge-light mb-3">Trade Desk Answers</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions: Digital Marketing in Azadpur
+          Common Questions From Azadpur Traders &amp; Cold-Chain Owners
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Clear answers covering deliverables, timelines, AI search visibility, industrial B2B websites and monthly retainers across Azadpur (110033).
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear guidance on dawn dayparting, reefer backhaul ads, retail-shopper blocking, Maps gate pins and data control for PIN 110033.
         </p>
       </div>
 
@@ -1331,116 +903,90 @@ const dmAreaSchemaFAQ = JSON.stringify({
           <details class="elevated-card rounded-2xl group overflow-hidden" open={i === 0}>
             <summary class="flex items-start sm:items-center justify-between gap-2.5 sm:gap-4 px-3.5 sm:px-6 py-4 sm:py-5 min-h-[56px] active:bg-sky-50/60 transition-colors select-none">
               <div class="flex items-start sm:items-center gap-2.5 sm:gap-3.5 text-left min-w-0">
-                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                  0{i + 1}
-                </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">0{i + 1}</span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
-                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
-                </svg>
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {f.a}
-            </div>
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">{f.a}</div>
           </details>
         ))}
       </div>
     </div>
   </section>
 
-
+  <!-- RELATED LINKS (PRESERVED HREFS) -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Azadpur Growth Services</div>
+          <div class="badge-light mb-2">Connected Resources</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Web Design, SEO &amp; Industry Marketing in Azadpur
+            Azadpur Web Design, SEO &amp; Delhi Sector Guides
           </h2>
         </div>
-        <a href="/digital-marketing-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Digital Marketing Company in North Delhi &rarr;</a>
+        <a href="/digital-marketing-company-in-north-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">North Delhi Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/website-designing-company-in-azadpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Azadpur, Delhi</span>
+        <a href="/website-designing-company-in-azadpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Azadpur Website Designing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/seo-company-in-azadpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO Company in Azadpur, Delhi</span>
+        <a href="/seo-company-in-azadpur-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Azadpur SEO Services</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Hospitals-Healthcare/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Hospitals & Healthcare in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Hospitals-Healthcare/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Healthcare Growth Guide</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Hotels-Hospitality/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Hotels & Hospitality in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Hotels-Hospitality/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Hospitality Growth Guide</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Interior-Design-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Interior Design Studios in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Interior-Design-Business/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Interior Studios Growth Guide</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Law-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Law Firms & Advocates in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Law-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Law Firms Growth Guide</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
-      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
-        <div class="relative z-10 max-w-2xl mx-auto">
+      <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-amber-600 via-brand-700 to-emerald-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15">
+        <div class="max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Ready to Scale With a Trusted Digital Marketing Company in Azadpur?
+            Keep Cold Rooms Full &amp; Fleets Moving Through Azadpur
           </h2>
-
-          <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Book your free website, Google Map Pack and AI visibility audit across Azadpur New Fruit and Vegetable Mandi, GT Karnal Road Industrial Area, Panchwati, Adarsh Nagar and Kewal Park (110033).
+          <p class="text-amber-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
+            Book a practical review of dawn Call Ads, WhatsApp arrival tickers, orchard Reels and gate Maps pins for your PIN 110033 trade desk.
           </p>
-
-          <a
-            href="/contact-us/"
-            class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
-          >
-            <span>Request Your Azadpur Digital Audit</span>
-            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-            </svg>
+          <a href="/contact-us/" class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-amber-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all active:scale-95">
+            <span>Book Azadpur Growth Review</span>
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/></svg>
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
-  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)]">
     <div class="flex items-center gap-2 min-w-0">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl"
-      >
-        <span class="truncate">Free Azadpur Audit</span>
-        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-        </svg>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl">
+        <span class="truncate">Azadpur Trade Plan</span>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#demand-snapshot" class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0">
+        <span>Board</span>
       </a>
     </div>
   </div>
@@ -1451,19 +997,11 @@ const dmAreaSchemaFAQ = JSON.stringify({
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
       }
-      #locations,
-      #why-us,
-      #clients,
-      #industries,
-      #testimonials,
-      #process,
-      #faq {
+      #locations, #why-us, #demand-snapshot, #industries, #process, #faq {
         content-visibility: auto;
         contain-intrinsic-size: auto 720px;
       }
-      a,
-      button,
-      summary {
+      a, button, summary {
         touch-action: manipulation;
         -webkit-tap-highlight-color: transparent;
       }

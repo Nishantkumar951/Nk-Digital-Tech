@@ -3,592 +3,360 @@ import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
 const pageTitle = 'Digital Marketing Company in Malviya Nagar | NK Digital Tech';
-const pageDescription = 'Digital Marketing Company in Malviya Nagar, Delhi offering SEO, Google Maps ranking, AI search optimization, content marketing and website design for daily.';
+const pageDescription = 'Hyperlocal performance marketing for Malviya Nagar (110017) clinics, tuition hubs, interior showrooms, boutique gyms and cloud kitchens: 3 km Maps ads, Reels, WhatsApp ordering and CRO.';
 const pageCanonical = 'https://www.nkdigitaltech.net/digital-marketing-company-in-malviya-nagar-delhi/';
 
-const clients = [
+const demandBoard = [
   {
-    "name": "Shivalik Dental Implant Studio",
-    "sector": "Advanced Dental Implants & Cosmetic Smile Makeovers",
-    "region": "Shivalik Commercial Belt Malviya Nagar",
-    "logo": "/images/clients/vision.webp"
+    search: 'Kids dentist, dermatologist & pediatrician near Shivalik',
+    moment: 'Parents checking evening slot openings within 15 minutes of leaving school',
+    stack: '3 km Google Search • Maps promoted listing • WhatsApp slot confirm',
+    cro: 'Clean doctor timing badge, metro gate hint and one-tap callback widget.'
   },
   {
-    "name": "Apex Tech Solutions Malviya",
-    "sector": "Cloud SaaS Development & Custom Web Applications",
-    "region": "Corner Market Commercial Enclave",
-    "logo": "/images/clients/propertyways.webp"
+    search: 'Class 10–12 maths, coding & abacus tuition',
+    moment: 'Weekend research spikes right after unit tests and term reports',
+    stack: 'Parent-targeted Meta Lead Forms • Locality Call Ads • Demo reminder drips',
+    cro: 'Free trial-class RSVP form returning batch options instantly via WhatsApp.'
   },
   {
-    "name": "Malviya Tax & Audit Chambers",
-    "sector": "Statutory Corporate Audit, GST Advisory & Tax Planning",
-    "region": "Main Market Arcade Malviya Nagar",
-    "logo": "/images/clients/aangan.webp"
+    search: 'Modular kitchen & wardrobe quotes (Panchsheel belt)',
+    moment: 'Builder-floor owners comparing finishes, hinges and site-visit costs',
+    stack: 'Instagram walkthrough Reels • Budget-gated Meta ads • Retargeting carousels',
+    cro: 'Quick sq-ft estimator capturing phone number before showing ballpark tiers.'
   },
   {
-    "name": "FitPulse Wellness & Physio",
-    "sector": "Advanced Sports Physiotherapy & Postural Rehabilitation",
-    "region": "Geeta Bhawan Road Corridor",
-    "logo": "/images/clients/creative-academy.webp"
+    search: 'Strength gym, Pilates & transformation passes',
+    moment: 'Month-start resolutions and post-work commuters scrolling short videos',
+    stack: 'Geo-fenced Reels • First-week trial Meta offer • WhatsApp renewal pings',
+    cro: 'Single-screen trial pass claim avoiding heavy app downloads.'
   },
   {
-    "name": "South Delhi Boutique Realty",
-    "sector": "Residential Builder Floor Sales & Commercial Leasing",
-    "region": "Panchsheel Border Malviya Nagar",
-    "logo": "/images/clients/vp-infra.webp"
+    search: 'Homestyle tiffins, healthy bowls & late dessert boxes',
+    moment: 'Lunch-break and post-8 pm cravings skipping high marketplace surcharges',
+    stack: 'Meal-hour Instagram Reels • Click-to-WhatsApp menu • Broadcast combo drops',
+    cro: 'Lightweight direct-order menu preserving margin over delivery aggregators.'
   }
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Professional Services & Clinic SEO",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Search Engine Optimisation (SEO)",
-    "body": "We position Malviya Nagar dental practices, tech consultancies and Chartered Accountant firms at rank one on Google when South Delhi residents and business owners search for specialized healthcare, digital technology and financial advisory.",
-    "impact": "High-margin private patient consults, corporate IT contracts and recurring accounting retainers.",
-    "cta": "Best SEO Company in Malviya Nagar",
-    "href": "/seo-company-in-malviya-nagar-delhi/"
+    num: '01',
+    group: '3 km Radius Ads',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    badgeColor: 'text-brand-600 bg-sky-100/80',
+    title: 'Tight-Ring Google Search & Call Ads',
+    body: 'Why fund clicks from faraway suburbs? We draw surgical pin fences over Shivalik, Panchsheel border, Corner Market and Sheikh Sarai, firing Call Ads precisely when your phone line or delivery scooter can fulfill.',
+    impact: 'Cuts wasted impressions and raises neighborhood appointment show-ups.',
+    cta: 'Map My Ad Radius',
+    href: '/contact-us/'
   },
   {
-    "num": "02",
-    "category": "AI Local Sourcing Citations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "AI Overview & Perplexity Visibility",
-    "body": "When residents query Gemini or ChatGPT for top dental implant centers, trusted tax accountants or software developers in South Delhi, our structured schema ensures your business is cited as the primary recommendation.",
-    "impact": "Zero competition AI recommendations capturing high-trust local inquiries.",
-    "cta": "Dominate AI Local Search",
-    "href": "/seo-company-in-malviya-nagar-delhi/"
+    num: '02',
+    group: 'Thumb-Stop Reels',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>',
+    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    badgeColor: 'text-accent-600 bg-violet-100/80',
+    title: 'Meal-Hour & Trial-Pass Meta Reels',
+    body: 'Short vertical demos sell faster than stock posters. From sizzling cloud-kitchen bowls at 12:30 pm to hinge-slam kitchen tests and gym coach intros, we schedule Meta Reels squarely around resident scroll routines.',
+    impact: 'Affordable cost per trial pass, showroom booking and direct menu ping.',
+    cta: 'Script Local Reels',
+    href: '/contact-us/'
   },
   {
-    "num": "03",
-    "category": "Malviya Nagar Map Pack Dominance",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-600 bg-emerald-100/80",
-    "title": "Google Business Profile & Market Maps",
-    "body": "We dominate Google Maps across Shivalik, Malviya Nagar Main Market and Corner Market with verified building coordinates, parking directions and verified client reviews.",
-    "impact": "Direct clinic walk-ins, phone consultations and unquestioned market authority.",
-    "cta": "Dominate Malviya Nagar Map Pack",
-    "href": "/contact-us/"
+    num: '03',
+    group: 'Repeat Orders',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    badgeColor: 'text-emerald-600 bg-emerald-100/80',
+    title: 'WhatsApp Ordering & Recall Loops',
+    body: 'Retention keeps small neighborhood unit economics healthy. Automated WhatsApp menus, missed-call callbacks, dental checkup reminders, gym renewal offers and weekly tiffin broadcasts pull repeat revenue with minimal ad spend.',
+    impact: 'Turns single-visit buyers into recurring monthly subscribers.',
+    cta: 'Automate Retention',
+    href: '/contact-us/'
   },
   {
-    "num": "04",
-    "category": "High-Converting Practice Portals",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-rose-50 border-rose-200 text-rose-600",
-    "impactStyle": "bg-rose-50/80 border-rose-200/80 text-slate-800",
-    "badgeColor": "text-rose-600 bg-rose-100/80",
-    "title": "High-Speed Consultation Portals",
-    "body": "We build ultra-fast static web portals equipped with secure appointment booking desks, practitioner credential profiles and interactive cost estimation calculators.",
-    "impact": "Over 4.6x lift in verified consultation inquiries compared to traditional websites.",
-    "cta": "Explore Practice Web Design",
-    "href": "/contact-us/"
+    num: '04',
+    group: 'Street Visibility',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>',
+    iconStyle: 'bg-rose-50 border-rose-200 text-rose-600',
+    impactStyle: 'bg-rose-50/80 border-rose-200/80 text-slate-800',
+    badgeColor: 'text-rose-600 bg-rose-100/80',
+    title: 'Local Maps Ads & Market Lane Pins',
+    body: 'Main Market blocks and Shivalik turns trip up first-timers. Promoted map pins, sharp storefront photos, parking notes and active review prompts pull walk-ins straight from nearby metro gates.',
+    impact: 'Higher direction taps and phone rings ahead of adjacent rivals.',
+    cta: 'Fix Street Maps',
+    href: '/local-seo-services-in-delhi/'
   },
   {
-    "num": "05",
-    "category": "Local Authority & Professional PR",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-600 bg-amber-100/80",
-    "title": "Professional Authority & Practice PR",
-    "body": "We publish high-authority industry analyses covering healthcare innovations, tax compliance updates and software architecture best practices in leading trade publications, establishing your firm as an undisputed market authority.",
-    "impact": "Authoritative backlink profile from trade publications and professional associations.",
-    "cta": "Build Practice Authority",
-    "href": "/contact-us/"
+    num: '05',
+    group: 'Fast Landers',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    badgeColor: 'text-amber-600 bg-amber-100/80',
+    title: 'Thumb-Ready Menu & Trial CRO',
+    body: 'Busy parents and hungry commuters bounce after three seconds of spinning loaders. We deploy crisp single-purpose mobile pages featuring pricing clarity, trial pass claims, estimator sliders and one-tap chat.',
+    impact: 'Converts far more paid taps into actual booked slots or orders.',
+    cta: 'See Web Builds',
+    href: '/website-designing-company-in-malviya-nagar-delhi/'
   },
   {
-    "num": "06",
-    "category": "High-Intent Acquisition Funnels",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-600 bg-indigo-100/80",
-    "title": "Performance Marketing for Local Practices",
-    "body": "Precision Google Ads campaigns directed at South Delhi residents searching for specialized dental implants, tax filing and boutique software services.",
-    "impact": "Predictable stream of verified client consultations at optimal acquisition costs.",
-    "cta": "Scale Local Practice Inquiries",
-    "href": "/contact-us/"
+    num: '06',
+    group: 'AI Recommendations',
+    icon: '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    badgeColor: 'text-indigo-600 bg-indigo-100/80',
+    title: 'AI Discovery for Local Favorites',
+    body: 'New residents routinely ask ChatGPT or Google AI Overviews where to hire modular carpenters, join strength gyms or book pediatricians in 110017. Structured facts and review depth help your name surface organically.',
+    impact: 'Adds free high-trust inquiries alongside active paid funnels.',
+    cta: 'Explore Local SEO',
+    href: '/seo-company-in-malviya-nagar-delhi/'
   }
 ];
 
 const comparison = [
   {
-    "metric": "Search Targeting Strategy",
-    "oldWay": "Targeting generic national keywords that produce irrelevant inquiries from outside Delhi NCR.",
-    "newWay": "Ranking for specialized dental implants, cloud SaaS development and statutory audit in Malviya Nagar and Shivalik."
+    item: 'Geo-Fence Discipline',
+    oldWay: 'Spreads tiny budgets across all of Delhi NCR, diluting neighborhood frequency.',
+    newWay: 'Concentrates impressions tightly inside 3–5 km of Shivalik, Main Market and Panchsheel.'
   },
   {
-    "metric": "AI Sourcing Visibility",
-    "oldWay": "Zero structured data, leaving practices invisible to AI recommendation tools.",
-    "newWay": "Nested ProfessionalService and MedicalBusiness schema specifying certifications, practitioner bios and service areas."
+    item: 'Aggregator Fee Exposure',
+    oldWay: 'Funds marketplaces taking steep cuts off every kitchen dish or class booking.',
+    newWay: 'Drives direct WhatsApp menus, trial claims and recurring tiffin renewals.'
   },
   {
-    "metric": "Local Map Navigation",
-    "oldWay": "Generic map pins dropping clients into congested market lanes without landmark guidance.",
-    "newWay": "Pinpoint GPS directions guiding clients directly to specific commercial buildings, parking spots and metro exits."
+    item: 'Missed-Call Recovery',
+    oldWay: 'Busy clinic or gym desk misses lunch-hour rings and loses buyers forever.',
+    newWay: 'Automated instant text pings back every missed ring with booking choices.'
   },
   {
-    "metric": "Speed & Mobile Usability",
-    "oldWay": "bloated readymade templates taking 7 seconds to load on mobile connections in waiting rooms.",
-    "newWay": "Astro static architecture delivering instant page renders in under 550ms worldwide."
+    item: 'Creative Pacing',
+    oldWay: 'Runs the same static flyer graphic all quarter until neighbours scroll past.',
+    newWay: 'Swaps authentic staff clips, finish close-ups and offer tests every two weeks.'
   },
   {
-    "metric": "Appointment Booking Desk",
-    "oldWay": "Unmonitored contact forms that take 24 hours to respond while clients look elsewhere.",
-    "newWay": "Instant multi-channel booking routing consultation requests directly to front desks in 60 seconds."
+    item: 'Offer Qualification',
+    oldWay: 'Floods WhatsApp with freebie hunters asking zero-budget questions.',
+    newWay: 'Simple sq-ft, batch-class or plan-tier prompts filter real buyers cleanly.'
   },
   {
-    "metric": "Asset Ownership & Code Freedom",
-    "oldWay": "Agencies retaining domain rights and locking code to force monthly retainer renewals.",
-    "newWay": "100% full ownership of source code, domains, analytics and client databases transferred to you."
+    item: 'Asset Possession',
+    oldWay: 'Keeps phone lists, menus and ad manager logins chained to an agency.',
+    newWay: 'Every pixel, customer broadcast list and campaign account stays in your name.'
   }
 ];
 
-const southCorridors = [
+const adjacentAreas = [
   {
-    "hub": "Area 01",
-    "area": "Nehru Place",
-    "focus": "Digital Marketing Company in Nehru Place",
-    "pincode": "Pin 110019",
-    "desc": "Across Nehru Place corporate towers and IT hardware exchanges, we help SaaS companies, enterprise IT distributors, Chartered Accountants and B2B consultancies win page one rankings and ChatGPT citations.",
-    "cta": "Explore Nehru Place Digital Marketing",
-    "href": "/digital-marketing-company-in-nehru-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    dir: 'West Edge',
+    title: 'Saket',
+    pin: '110017',
+    note: 'Same PIN belt blending office-hour tiffin orders, fitness commuters and kitchen showroom visitors.',
+    href: '/digital-marketing-company-in-saket-delhi/'
   },
   {
-    "hub": "Area 02",
-    "area": "Okhla Industrial Estate",
-    "focus": "Digital Marketing Company in Okhla",
-    "pincode": "Pin 110020",
-    "desc": "Spanning Okhla Phases I, II and III, we architect B2B product catalogues, technical SEO and AI procurement visibility for garment exporters, SaaS studios, printing presses, packaging units and luxury auto showrooms.",
-    "cta": "Explore Okhla Digital Marketing",
-    "href": "/digital-marketing-company-in-okhla-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    dir: 'North-West',
+    title: 'Hauz Khas',
+    pin: '110016',
+    note: 'Young renters and startup teams fueling boutique gyms, clinics and specialty dessert drops.',
+    href: '/digital-marketing-company-in-hauz-khas-delhi/'
   },
   {
-    "hub": "Area 03",
-    "area": "Saket",
-    "focus": "Digital Marketing Company in Saket",
-    "pincode": "Pin 110017",
-    "desc": "Around Saket District Centre, Press Enclave Road and MGF Metropolitan, we build high converting search, map pack and AI citation funnels for corporate offices, law chambers, B2B consultancies and retail flagships.",
-    "cta": "Explore Saket Digital Marketing",
-    "href": "/digital-marketing-company-in-saket-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    dir: 'North Belt',
+    title: 'Green Park',
+    pin: '110016',
+    note: 'Adjacent family market for dental hygiene, dermatology and board-exam coaching crossovers.',
+    href: '/digital-marketing-company-in-green-park-delhi/'
   },
   {
-    "hub": "Area 04",
-    "area": "Greater Kailash (GK 1 & 2)",
-    "focus": "Digital Marketing Company in Greater Kailash",
-    "pincode": "Pin 110048",
-    "desc": "Across M Block and N Block markets, Pamposh Enclave and Masjid Moth, we position turnkey interior studios, CA chambers, luxury couture designers, wealth advisors and fine dining venues in the top three Map Pack.",
-    "cta": "Explore Greater Kailash Digital Marketing",
-    "href": "/digital-marketing-company-in-greater-kailash-delhi/",
-    "accent": "from-emerald-500 to-green-400"
-  },
-  {
-    "hub": "Area 05",
-    "area": "Hauz Khas",
-    "focus": "Digital Marketing Company in Hauz Khas",
-    "pincode": "Pin 110016",
-    "desc": "Along Aurobindo Marg, SDA Market and Hauz Khas Enclave, we help IIT JEE and GATE coaching academies, design studios, IT consultancies and hospitality brands capture daily organic calls and AI recommendations.",
-    "cta": "Explore Hauz Khas Digital Marketing",
-    "href": "/digital-marketing-company-in-hauz-khas-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
-  },
-  {
-    "hub": "Area 06",
-    "area": "Defence Colony",
-    "focus": "Digital Marketing Company in Defence Colony",
-    "pincode": "Pin 110024",
-    "desc": "For Senior Advocates, arbitration chambers, wealth advisory practices, luxury builder floor developers and fine dining venues in Defence Colony, we architect authoritative websites and entity verified SEO.",
-    "cta": "Explore Defence Colony Digital Marketing",
-    "href": "/digital-marketing-company-in-defence-colony-delhi/",
-    "accent": "from-violet-500 to-purple-400"
-  },
-  {
-    "hub": "Area 07",
-    "area": "Lajpat Nagar",
-    "focus": "Digital Marketing Company in Lajpat Nagar",
-    "pincode": "Pin 110024",
-    "desc": "Covering Central Market, Ring Road Phases I to IV and Amar Colony furniture/apparel lanes, we drive showroom walk ins and pan India D2C orders for bridal couture brands, jewellers, interior stores and B2B traders.",
-    "cta": "Explore Lajpat Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-lajpat-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Vasant Vihar",
-    "focus": "Digital Marketing Company in Vasant Vihar",
-    "pincode": "Pin 110057",
-    "desc": "Around Basant Lok Priory Market and diplomatic residential enclaves, we build discreet, high trust digital authority for embassy facing consultancies, luxury realtors, wealth advisory firms and bespoke architects.",
-    "cta": "Explore Vasant Vihar Digital Marketing",
-    "href": "/digital-marketing-company-in-vasant-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Jasola District Centre",
-    "focus": "Digital Marketing Company in Jasola",
-    "pincode": "Pin 110025",
-    "desc": "Across DLF Towers A & B, Baani Corporate One and Splendor Forum, we help multinational offices, EPC contractors, logistics firms, CA practices and commercial realtors capture B2B corporate enquiries.",
-    "cta": "Explore Jasola Digital Marketing",
-    "href": "/digital-marketing-company-in-jasola-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Malviya Nagar",
-    "focus": "Digital Marketing Company in Malviya Nagar",
-    "pincode": "Pin 110017",
-    "desc": "Serving Shivalik Road, Geetanjali Enclave and Sarvapriya Vihar, we deliver top three Google Map Pack rankings and fast inquiry portals for corporate consultancies, coaching centres, design studios and boutique retailers.",
-    "cta": "Explore Malviya Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-malviya-nagar-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Green Park",
-    "focus": "Digital Marketing Company in Green Park",
-    "pincode": "Pin 110016",
-    "desc": "Around Green Park Main Market, Yusuf Sarai and Gulmohar Park, we build B2B consulting SEO, architect portfolio sites and professional advisory funnels that generate daily phone consultations.",
-    "cta": "Explore Green Park Digital Marketing",
-    "href": "/digital-marketing-company-in-green-park-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Chhatarpur & MG Road",
-    "focus": "Digital Marketing Company in Chhatarpur",
-    "pincode": "Pin 110074",
-    "desc": "Along MG Road Design Mile, 100 Feet Road and Chhatarpur Farms, we build visual lookbooks, commission free wedding venue pages and luxury real estate funnels for marble galleries, interior flagships and resorts.",
-    "cta": "Explore Chhatarpur Digital Marketing",
-    "href": "/digital-marketing-company-in-chhatarpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
+    dir: 'East Side',
+    title: 'Greater Kailash',
+    pin: '110048',
+    note: 'Nearby residential block ideal for high-margin wardrobes, modular kitchens and home interiors.',
+    href: '/digital-marketing-company-in-greater-kailash-delhi/'
   }
-];
-
-const siblingZonalHubs = [
-  {
-    zone: 'South Delhi Parent Hub',
-    title: 'Digital Marketing Company in South Delhi',
-    corridors: 'Nehru Place, Okhla, Saket, Greater Kailash, Hauz Khas & Vasant Vihar',
-    href: '/digital-marketing-company-in-south-delhi/',
-  },
-  {
-    zone: 'West Delhi Hub',
-    title: 'Digital Marketing Company in West Delhi',
-    corridors: 'Rajouri Garden, Janakpuri, Dwarka, Kirti Nagar, Punjabi Bagh & Mayapuri',
-    href: '/digital-marketing-company-in-west-delhi/',
-  },
-  {
-    zone: 'North Delhi Hub',
-    title: 'Digital Marketing Company in North Delhi',
-    corridors: 'Netaji Subhash Place, Pitampura, Rohini, Model Town, Mukherjee Nagar & Wazirpur',
-    href: '/digital-marketing-company-in-north-delhi/',
-  },
 ];
 
 const industries = [
   {
-    "sector": "Advanced Dentistry",
-    "title": "Dental Implant Studios & Cosmetic Smile Makeovers",
-    "focus": "Visual smile makeover galleries, All-on-4 implant planning schema and porcelain veneer consultations.",
-    "outcome": "Captured high-value full-mouth rehabilitation cases from South Delhi and overseas (+120% High-Value Cases).",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
+    sector: 'Neighborhood Care',
+    title: 'Shivalik & Panchsheel Clinics',
+    focus: 'Evening-hour Search and Call Ads, Maps directions plus automated WhatsApp recall for dental, skin and pediatric checkups.',
+    outcome: 'Steadier weekday appointments without overpaying citywide.',
+    accentBorder: 'border-t-sky-500',
+    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>'
   },
   {
-    "sector": "Boutique Cloud Software",
-    "title": "Custom Web Application & SaaS Development Studios",
-    "focus": "Positioning full-stack cloud software architecture, API integrations and bespoke enterprise web development.",
-    "outcome": "Won multi-month software development contracts from funded startups and mid-market firms (14 New SaaS Mandates).",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    sector: 'After-School',
+    title: 'Tuition, Board & Coding Centers',
+    focus: 'Parent-targeted Meta Lead Forms, locality search ads and trial-class countdown reminders filling seasonal batches.',
+    outcome: 'Higher demo-to-enrolment yield at predictable cost.',
+    accentBorder: 'border-t-violet-500',
+    iconBg: 'bg-violet-50 text-accent-600 border-violet-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>'
   },
   {
-    "sector": "Corporate Tax & GST",
-    "title": "Chartered Accountants & Corporate Financial Advisors",
-    "focus": "High-authority positioning focusing on corporate statutory audits, GST litigation and business tax structuring.",
-    "outcome": "Onboarded corporate clients on recurring annual statutory audit retainers (26 Corporate Retainers).",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    sector: 'Home Upgrades',
+    title: 'Modular Kitchens & Interior Studios',
+    focus: 'Walkthrough Reels showing hardware details, sq-ft budget gating forms and showroom visit confirmations via WhatsApp.',
+    outcome: 'Fewer tire-kickers and richer turnkey kitchen pipelines.',
+    accentBorder: 'border-t-emerald-500',
+    iconBg: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>'
   },
   {
-    "sector": "Sports Physiotherapy",
-    "title": "Musculoskeletal Rehabilitation & Physical Therapy Clinics",
-    "focus": "Clinical outcome hubs detailing sports injury recovery, dry needling and spine decompression programs.",
-    "outcome": "Filled clinical treatment schedules with recurring physical rehabilitation sessions (+85% Regular Patients).",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
+    sector: 'Fitness',
+    title: 'Boutique Gyms, Pilates & CrossFit',
+    focus: 'Geo-fenced 7-day trial Meta campaigns, coach introduction Reels and renewal nudges cutting quarterly churn.',
+    outcome: 'Fuller morning batches and steadier annual memberships.',
+    accentBorder: 'border-t-amber-500',
+    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>'
   },
   {
-    "sector": "Boutique Real Estate",
-    "title": "Luxury Residential Builder Floors & Commercial Leasing",
-    "focus": "Targeted South Delhi real estate funnels for luxury builder floor sales in Shivalik and Malviya Nagar.",
-    "outcome": "Brokered high-value residential builder floor transactions across South Delhi (Rs 36 Cr Brokered).",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    sector: 'Food Delivery',
+    title: 'Cloud Kitchens, Tiffins & Bakeries',
+    focus: 'Dayparted lunch and dinner Reels directing taps straight into crisp WhatsApp menus and weekly combo broadcasts.',
+    outcome: 'Healthier per-order margin plus sticky repeat households.',
+    accentBorder: 'border-t-rose-500',
+    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>'
   },
   {
-    "sector": "Aesthetic Skincare",
-    "title": "Cosmetic Laser Clinics & Medical Grade Skincare Centers",
-    "focus": "Positioning US FDA-approved laser treatments, chemical peels and specialized acne scar revision protocols.",
-    "outcome": "Captured steady inflow of South Delhi residents for comprehensive clinical skin treatments (+115% Treatment Plans).",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z\"/></svg>"
-  },
-  {
-    "sector": "Artisanal Bakery & Cafes",
-    "title": "Gourmet Sourdough Bakeries & Specialty Coffee Hubs",
-    "focus": "Hyper-local search campaigns for artisanal sourdough bread, specialty coffee roasts and private cafe seating.",
-    "outcome": "Maintained packed cafe seating and steady daily takeaway orders (92% Table Occupancy).",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
-  },
-  {
-    "sector": "Modular Kitchen Interiors",
-    "title": "Bespoke Modular Kitchens & Luxury Wardrobe Studios",
-    "focus": "Technical kitchen layout guides, German hardware showcases and 3D architectural design desks.",
-    "outcome": "Supplied luxury modular kitchens and bespoke wardrobes to residential kothis across South Delhi (30 Turnkey Kitchens).",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
-  },
-  {
-    "sector": "Diagnostic Testing",
-    "title": "Preventive Health Checkup & Pathological Laboratories",
-    "focus": "Targeted local SEO for home sample collection, preventive full-body health checks and rapid blood testing.",
-    "outcome": "Scaled daily home sample collection bookings across South Delhi residential colonies (3.4x Daily Home Collections).",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
-  },
-  {
-    "sector": "Boutique Legal Defense",
-    "title": "Commercial Litigation & Property Dispute Advocates",
-    "focus": "Legal advisory for South Delhi property title verification, partition suits and commercial contract litigation.",
-    "outcome": "Retained by high-net-worth families for property partition and commercial disputes (18 High-Stake Retainers).",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  },
-  {
-    "sector": "Fitness & Martial Arts",
-    "title": "Boutique Functional Fitness Studios & Martial Arts Academies",
-    "focus": "Search campaigns for high-intensity functional training, Brazilian Jiu-Jitsu and private personal training.",
-    "outcome": "Enrolled dedicated fitness enthusiasts in annual membership programs (+90% Membership Growth).",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
-  },
-  {
-    "sector": "Commercial Signage",
-    "title": "Architectural LED Signage & Commercial Branding Studios",
-    "focus": "B2B search campaigns targeting 3D acrylic signs, commercial building branding and retail storefronts.",
-    "outcome": "Equipped commercial retail branding across Malviya Nagar and Saket high streets (48 Retail Projects).",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
-  }
-];
-
-const testimonials = [
-  {
-    "name": "Dr. Saurabh Malhotra",
-    "title": "Chief Dental Surgeon",
-    "company": "Shivalik Dental Implant Studio, Shivalik Belt",
-    "sector": "Advanced Dentistry",
-    "logo": "/images/clients/vision.webp",
-    "metrics": [
-      "+120% increase in full-mouth dental implant cases",
-      "Page one Google ranking for dental implants near Malviya Nagar",
-      "Sub-second mobile appointment booking portal with zero layout shift"
-    ],
-    "quote": "Practicing in Shivalik, we wanted to attract patients seeking full-mouth dental rehabilitation rather than routine checkups. NK Digital Tech rebuilt our clinical website and optimized our local search authority. We have experienced a 120% surge in high-value private implant cases."
-  },
-  {
-    "name": "Gaurav Aggarwal",
-    "title": "Co-Founder & Technology Lead",
-    "company": "Apex Tech Solutions Malviya, Corner Market",
-    "sector": "Boutique Cloud Software",
-    "logo": "/images/clients/propertyways.webp",
-    "metrics": [
-      "14 new SaaS and web development mandates secured",
-      "Top 3 Google Map ranking for custom software development South Delhi",
-      "Zero reliance on freelance bidding platforms"
-    ],
-    "quote": "As a boutique software studio, competing on freelance bidding websites depressed our profit margins. NK Digital Tech positioned our full-stack technical expertise on Google. We closed 14 long-term custom SaaS development projects with funded startups and enterprise clients."
-  },
-  {
-    "name": "CA Rajesh Juneja",
-    "title": "Senior Partner",
-    "company": "Malviya Tax & Audit Chambers, Main Market",
-    "sector": "Corporate Tax & GST",
-    "logo": "/images/clients/aangan.webp",
-    "metrics": [
-      "26 corporate statutory audit retainers signed in 10 months",
-      "Top 3 Map Pack ranking for Chartered Accountants in Malviya Nagar",
-      "Instant digital inquiry desk for corporate tax filings"
-    ],
-    "quote": "Corporate clients looking for reliable tax auditors research online credentials thoroughly. NK Digital Tech rebuilt our corporate advisory presence and dominated local search. We signed 26 new mid-market corporate clients on annual audit retainers."
+    sector: 'Local Services',
+    title: 'Home Repair, Security & Maintenance Pros',
+    focus: 'Urgent Call-Only Google terms, Maps pin strength and missed-call instant SMS routing rapid neighborhood quotes.',
+    outcome: 'Booked same-day visits inside a compact fuel radius.',
+    accentBorder: 'border-t-indigo-500',
+    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: '<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>'
   }
 ];
 
 const stages = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Practice Audit & Market Positioning",
-    "body": "Comprehensive review of your professional credentials, customer reviews, local GPS navigation and competitor search presence across Malviya Nagar.",
-    "duration": "Week 1 to 2",
-    "deliverable": "High-Intent Search Matrix • Malviya Nagar Competitor Audit • Practice Authority Blueprint",
-    "accent": "from-brand-500 to-sky-600"
+    num: 'Week 1–2',
+    step: '01',
+    title: 'Radius Mapping & Missed-Call Audit',
+    body: 'We tighten pin boundaries, scrub irrelevant citywide terms, fix Maps lane pins and plug tracking onto phone rings and WhatsApp clicks.',
+    accent: 'from-brand-500 to-sky-600'
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Sub-Second Practice Portal & Schema Architecture",
-    "body": "Developing an ultra-fast static website featuring practitioner credential profiles, treatment outcome galleries and nested ProfessionalService JSON-LD schema.",
-    "duration": "Week 3 to 4",
-    "deliverable": "Sub-Second Static Consultation Portal • Nested Professional Schema • Shivalik Gate & GPS Mapping",
-    "accent": "from-violet-500 to-purple-600"
+    num: 'Week 3–4',
+    step: '02',
+    title: 'Trial Landers, Menus & Reels Batch',
+    body: 'Short vertical hooks go into production alongside crisp one-screen landing pages built for rapid claims, estimators and direct food ordering.',
+    accent: 'from-violet-500 to-purple-600'
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "Search Dominance & Qualified Client Acquisition",
-    "body": "Launching targeted Google search campaigns, optimizing Malviya Nagar Map Pack visibility and initiating high-precision outreach to South Delhi residents.",
-    "duration": "Week 5 to 8",
-    "deliverable": "Top 3 Map Pack Placements • Qualified Client Lead Funnels • Professional Authority Publishing",
-    "accent": "from-emerald-500 to-teal-600"
+    num: 'Week 5–8',
+    step: '03',
+    title: 'Hour-Synced Launch & Offer Tuning',
+    body: 'Ads turn live around clinic evenings, lunch breaks and gym commute slots. Low-yield hooks swap out every fortnight in favour of winning calls to action.',
+    accent: 'from-emerald-500 to-teal-600'
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "Inquiry Desk Optimization & Capacity Scaling",
-    "body": "Refining client consultation booking forms, integrating instant CRM notifications for front desks and scaling high-margin specialized service lines.",
-    "duration": "Week 9 to 12",
-    "deliverable": "Closed-Loop Booking Tracking • Revenue Dashboards • Long-Term Client Pipelines",
-    "accent": "from-amber-500 to-orange-600"
+    num: 'Week 9–12',
+    step: '04',
+    title: 'Repeat Broadcasts & AI Discovery',
+    body: 'Opted-in buyers join lightweight WhatsApp reorder or renewal drips while structured neighborhood info pushes visibility inside AI search answers.',
+    accent: 'from-amber-500 to-orange-600'
   }
 ];
 
 const faqs = [
   {
-    "q": "How does digital marketing help a dental implant practice in Malviya Nagar or Shivalik?",
-    "a": "We optimize your website for high-intent search queries such as \"dental implants Shivalik\" and \"cosmetic smile makeover South Delhi\". By displaying clinical outcome galleries, doctor credentials and private appointment booking, we connect you directly with patients seeking specialized dental care."
+    q: 'Why shrink ad targeting down to a 3–5 km circle around Malviya Nagar?',
+    a: 'Parents driving kids to tuition, residents picking a gym or households ordering hot meals rarely cross the whole city. Concentrating spend closely over 110017 keeps ad frequency strong while eliminating clicks from neighbourhoods unlikely to ever convert.'
   },
   {
-    "q": "Can digital marketing help our software development studio attract enterprise clients?",
-    "a": "Yes. By targeting search queries used specifically by startup founders and enterprise CTOs (e.g. \"custom SaaS development Delhi\", \"cloud application developer South Delhi\"), our campaigns generate pre-qualified B2B tech development inquiries."
+    q: 'Can cloud kitchens really shift regulars off delivery apps onto WhatsApp?',
+    a: 'Start with meal-hour Instagram Reels plus flyers inside aggregator bags inviting customers to order direct for a complimentary dessert or combo savings. Once opt-ins sit in WhatsApp, weekly broadcasts convert at dramatically stronger unit margins.'
   },
   {
-    "q": "How do you drive footfall to our physical office or clinic from online searches?",
-    "a": "We combine Google Maps top-3 optimization, accurate landmark navigation, parking instructions and direct WhatsApp consultation desks, making it effortless for prospective clients to plan an appointment."
+    q: 'How do interior showrooms filter out low-budget window shoppers?',
+    a: 'Meta Lead Forms ask two quick questions—estimated kitchen length or room count and tentative handover month—before displaying showroom directions. Unqualified inquiries stay separated so designers spend site visits on genuine renovations.'
   },
   {
-    "q": "Why is Google Maps optimization critical for a business in Malviya Nagar?",
-    "a": "Malviya Nagar has distinct commercial sectors including Main Market, Corner Market and the Shivalik commercial belt. An optimized Google Business Profile ensures clients find your exact building, floor and entrance without getting delayed in neighborhood streets."
+    q: 'What happens if our reception misses a Google Call Ad during busy clinic hours?',
+    a: 'We enable missed-call auto-reply routing an instant WhatsApp note inviting the caller to pick morning or evening callback windows, keeping warm nearby patients from immediately dialing the next listing down.'
   },
   {
-    "q": "Do you create patient appointment booking and practitioner credential profiles?",
-    "a": "Yes. We build responsive consultation booking desks where prospective clients can view professional qualifications, procedure details and book appointments directly with your front desk."
+    q: 'Is a modest monthly budget enough to run both Google and Meta locally?',
+    a: 'When budgets are tight, pick the channel matching urgency first: Google Call and Search for clinics or home repairs, Meta Reels plus WhatsApp for gyms, interiors and cloud kitchens. Layer the second platform once cost per booking stabilizes.'
   },
   {
-    "q": "How long does it take for a Malviya Nagar business to see verified results?",
-    "a": "With targeted Google Ads and localized SEO optimization, most professional and clinical clients begin receiving verified consultation appointments within 30 to 45 days of campaign activation."
+    q: 'How fast do neighborhood campaigns show real footfall or orders?',
+    a: 'Call Ads and Click-to-WhatsApp drops generally deliver first phone calls and chats inside the opening 10 days. Creative rotation settles your lowest cost per trial or order around weeks 4 through 6.'
   },
   {
-    "q": "Do we own all website code, content and client databases completely?",
-    "a": "Yes, 100%. All source code, design assets, analytics accounts and customer databases are completely your property. We never charge ongoing licensing fees or restrict access to your assets."
-  },
-  {
-    "q": "What makes NK Digital Tech different from standard advertising agencies?",
-    "a": "We specialize in high-trust professional sectors including healthcare, enterprise software and financial advisory. We do not use frivolous consumer marketing; we focus strictly on professional authority, client trust and verified high-value consultation generation."
+    q: 'Will we own the customer phone lists and ad accounts outright?',
+    a: 'Yes. Every WhatsApp contact sheet, GA4 container, Meta pixel and Google Ads profile sits inside credentials your business controls directly with full export freedom.'
   }
 ];
 
 const trustStrip = [
-  "Shivalik & Malviya Nagar (Pin 110017)",
-  "Page One Professional & Clinic Rankings",
-  "Malviya Nagar Map Pack Top 3 Dominance",
-  "ChatGPT & Perplexity Local Citations",
-  "Google AI Overview Professional Schema",
-  "Sub-Second Mobile Consultation Portals",
-  "High-Intent Patient & Client Pipelines",
-  "100% Client Code & Customer Data Privacy"
+  'Shivalik, Panchsheel & Main Market (110017)',
+  '3–5 km Hyperlocal Ad Fencing',
+  'Meal-Hour & Trial-Pass Reels',
+  'Direct WhatsApp Menu Ordering',
+  'Missed-Call Recovery Loops',
+  'Repeat Subscription Growth'
 ];
 
 const dmAreaSchemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech: Digital Marketing Company in Malviya Nagar",
-  "url": "https://www.nkdigitaltech.net/digital-marketing-company-in-malviya-nagar-delhi/",
-  "logo": "https://www.nkdigitaltech.net/images/dm-malviya-nagar/hero-digital-marketing-company-malviya-nagar.webp",
-  "image": "https://www.nkdigitaltech.net/images/dm-malviya-nagar/hero-digital-marketing-company-malviya-nagar.webp",
-  "description": "NK Digital Tech is a premier Digital Marketing Company in Malviya Nagar (110017) delivering SEO, AI SEO, Google Map Packs, AEO, GEO and custom websites across Malviya Nagar Main Market, Shivalik Enclave, Geetanjali Enclave, Sarvapriya Vihar, Sarvodaya Enclave and Sheikh Sarai.",
-  "telephone": "+91-8052189051",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech: Hyperlocal Growth in Malviya Nagar',
+  url: pageCanonical,
+  logo: 'https://www.nkdigitaltech.net/images/dm-malviya-nagar/hero-digital-marketing-company-malviya-nagar.webp',
+  image: 'https://www.nkdigitaltech.net/images/dm-malviya-nagar/hero-digital-marketing-company-malviya-nagar.webp',
+  description: 'Hyperlocal performance marketing agency serving Malviya Nagar (110017) clinics, tuition hubs, modular kitchen showrooms, boutique gyms and cloud kitchens.',
+  telephone: '+91-8052189051',
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN'
   },
-  "areaServed": [
-    "Malviya Nagar",
-    "South Delhi",
-    "Nehru Place",
-    "Okhla",
-    "Saket",
-    "Greater Kailash",
-    "Hauz Khas",
-    "Defence Colony",
-    "Lajpat Nagar",
-    "Vasant Vihar",
-    "Jasola",
-    "Malviya Nagar",
-    "Green Park",
-    "Chhatarpur"
+  areaServed: [
+    'Malviya Nagar',
+    'Shivalik',
+    'Panchsheel Park',
+    'Geetanjali Enclave',
+    'Sarvapriya Vihar',
+    'South Delhi'
   ],
-  "serviceType": [
-    "Digital Marketing Services in Malviya Nagar",
-    "Search Engine Optimisation (SEO)",
-    "AI SEO & ChatGPT Citation Optimisation",
-    "Local SEO & Google Business Profile",
-    "Answer Engine Optimisation (AEO)",
-    "Generative Engine Optimisation (GEO)",
-    "Website Design and Development"
+  serviceType: [
+    'Hyperlocal Google Search and Call Ads',
+    'Instagram Reels for Local Retail and Gyms',
+    'WhatsApp Direct Ordering and Recall Flows',
+    'Local Maps Promoted Listings',
+    'Mobile Trial and Menu CRO',
+    'AI Local Brand Discovery'
   ]
 });
 
 const dmAreaSchemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
-    "@type": "Question",
-    "name": item.q,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": item.a
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a
     }
   }))
 });
@@ -601,27 +369,25 @@ const dmAreaSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/dm-malviya-nagar/hero-digital-marketing-company-malviya-nagar.webp"
   preloadImage="/images/dm-malviya-nagar/hero-digital-marketing-company-malviya-nagar.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={dmAreaSchemaLocalBusiness}
   customSchemaFAQ={dmAreaSchemaFAQ}
-  utilityTagline="Digital Marketing Company in Malviya Nagar • Shivalik Road, Geetanjali Enclave & South Delhi"
-  brandSubtitle="Malviya Nagar • Search, AI & Web Growth"
-  footerBio="Digital Marketing Company in Malviya Nagar (110017) helping local corporate offices, B2B enterprises, legal chambers, consultancies and luxury showrooms win Google rankings, Map Pack calls and AI citations."
+  utilityTagline="Neighborhood Growth Lab • Shivalik, Corner Market & Panchsheel • 110017"
+  brandSubtitle="Malviya Nagar • Hyperlocal Ads & Retention"
+  footerBio="Hyperlocal digital growth desk built for Malviya Nagar (110017) clinics, tuition academies, interior studios, gyms, cloud kitchens and local service operators."
   footerCoreDisciplines={[
-    { label: 'Digital Marketing Company in South Delhi', href: '/digital-marketing-company-in-south-delhi/' },
-    { label: 'SEO Company in Malviya Nagar', href: '/seo-company-in-malviya-nagar-delhi/' },
-    { label: 'Best Digital Marketing Agency in Delhi', href: '/best-digital-marketing-agency-in-delhi/' },
-    { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
-    { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
-    { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
-    { label: 'Website Designing Company in Malviya Nagar', href: '/website-designing-company-in-malviya-nagar-delhi/' },
-    { label: 'Website Development Company in South Delhi', href: '/website-development-company-in-south-delhi/' },
+    { label: 'South Delhi Hub Overview', href: '/digital-marketing-company-in-south-delhi/' },
+    { label: 'Malviya Nagar Local SEO', href: '/seo-company-in-malviya-nagar-delhi/' },
+    { label: 'Malviya Nagar Site Design', href: '/website-designing-company-in-malviya-nagar-delhi/' },
+    { label: 'Delhi Performance Desk', href: '/best-digital-marketing-agency-in-delhi/' },
+    { label: 'AI Discovery Optimization', href: '/ai-seo-company-in-delhi/' },
+    { label: 'Street Maps Marketing', href: '/local-seo-services-in-delhi/' },
   ]}
-  footerTagline="Digital Marketing Company in Malviya Nagar • full funnel Search & AI Growth"
+  footerTagline="Malviya Nagar Lab • 3 km Ads, Reels & WhatsApp Loops"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE MALVIYA NAGAR DM HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
@@ -630,35 +396,33 @@ const dmAreaSchemaFAQ = JSON.stringify({
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Shivalik Commercial Belt • Malviya Nagar Main Market • Corner Market • Pin 110017</span>
+            <span class="min-w-0 break-words">Shivalik Clinics • Tuition • Interiors • Gyms • Cloud Kitchens • 110017</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.62rem,6.5vw,2.35rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow break-words">
-            Digital Marketing Company <br />
-            <span class="gradient-text-light">in Malviya Nagar, Delhi</span>
+            Hyperlocal Digital Marketing <br />
+            <span class="gradient-text-light">Built for Malviya Nagar</span>
           </h1>
 
-          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Partner with a premier specialized <strong class="text-white font-semibold">Digital Marketing Company in Malviya Nagar</strong> built to convert local South Delhi residents, boutique tech enterprises and commercial shoppers into high-value consultations, specialized clinical treatments and long-term business contracts. We deliver page one Google rankings, top three Map Pack visibility across the Shivalik commercial belt and Malviya Nagar Main Market, ChatGPT and Gemini citations, and sub-second web platforms for Pin 110017 businesses.
+          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal">
+            In a dense residential pocket like 110017, big citywide ad blasts burn cash fast. Tight 3 km Google Call Ads, meal-hour and trial-pass Reels, direct WhatsApp ordering, promoted street-lane Maps pins, fast thumb-ready landing pages and AI visibility put steady daily revenue into Shivalik, Panchsheel and Main Market businesses.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Your Malviya Nagar Growth Audit</span>
+              <span>Check My 3 km Ad Plan</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Our Six Core Services</span>
+              <span>Browse Revenue Playbook</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -670,13 +434,12 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Malviya Nagar DM Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/dm-malviya-nagar/hero-digital-marketing-company-malviya-nagar.webp"
-                alt="Digital Marketing Company in Malviya Nagar Strategists Reviewing Enterprise Search and AI Analytics"
+                alt="Team monitoring hyperlocal ad radius, WhatsApp menu pings and gym trial claims in Malviya Nagar"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -688,14 +451,14 @@ const dmAreaSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Local Tech & Clinical Practice Scale</span>
+                <span class="text-xs font-bold text-white">Unit-Economics First</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Enterprise &amp; HNI Leads
+                  Direct Repeat Retention
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left] leading-relaxed">
-                Scaling boutique technology consultancies, aesthetic dental clinics, Chartered Accountant firms and specialized retail across Malviya Nagar.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Engineered for neighborhood repeat spend across Shivalik, Corner Market and Panchsheel.
               </p>
             </div>
           </div>
@@ -704,45 +467,41 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Malviya Nagar Commercial &amp; Luxury Growth Partner</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Neighborhood Cash-Flow Engine</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Malviya Nagar Enterprises &amp; Flagships Choose Our <span class="gradient-text-dark">Digital Marketing Company</span>
+            Small Radius, <span class="gradient-text-dark">High Repeat Frequency</span>
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              Malviya Nagar (110017) together with Shivalik Enclave, Geetanjali Enclave, Sarvapriya Vihar and Panchsheel Park is a thriving South Delhi hub for real estate developers, professional advisories, test prep academies and retail studios. Local residents and corporate clients search Google Maps, Google Search and ChatGPT every day to find trusted providers in Malviya Nagar.
+              Businesses along Shivalik Road, Corner Market and Geetanjali thrive on convenience and habit. A family living three blocks away picks the clinic showing open evening slots, signs up at the gym offering an effortless trial pass, and reorders dinner from whichever kitchen sits one tap inside WhatsApp.
             </p>
             <p>
-              As your dedicated <strong>Digital Marketing Company in Malviya Nagar</strong> backed by our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">Digital Marketing Company in South Delhi</a> hub and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Best Digital Marketing Agency in Delhi</a> team, NK Digital Tech optimises your Google Business Profile, builds sub second service pages and implements AEO schema to deliver consistent phone enquiries.
+              Supported by our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">South Delhi team</a>, we cut away wasted cross-city clicks so your budget repeatedly hits ready households right outside your door—building stickier monthly sales at lower cost.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Malviya Nagar Strategist</span>
+              <span>Chat With a Local Buyer</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>Compare Our Execution Model</span>
+            <a href="#demand-snapshot" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
+              <span>Open Demand Board</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Malviya Nagar Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/dm-malviya-nagar/digital-marketing-team-malviya-nagar.webp"
-              alt="Digital Marketing Agency in Malviya Nagar Team Designing Enterprise and Luxury Growth Funnels"
+              alt="Strategists configuring 3 km geo-fenced ads and WhatsApp broadcast sequences"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -753,10 +512,10 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '4.3x', label: 'Qualified Pipeline Lift', sub: 'Across Malviya Nagar (110017)' },
-              { val: '90 Days', label: 'Sprint Architecture', sub: 'Biweekly executive reviews' },
-              { val: 'Top 3', label: 'Map Pack Authority', sub: 'Shivalik, Geetanjali & Sarvapriya' },
-              { val: '100%', label: 'Asset Ownership', sub: 'You own code & analytics' },
+              { val: '3–5 km', label: 'Tight Ad Ring', sub: 'Zero cross-city spill' },
+              { val: '2x / Mo', label: 'Hook Rotation', sub: 'Keeps CPMs lean' },
+              { val: 'Auto', label: 'Missed-Call Ping', sub: 'Recovers busy rings' },
+              { val: 'Yours', label: 'Customer Lists', sub: 'Exportable anytime' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -770,51 +529,53 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC PROBLEM -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>The Local Market Evolution</span>
+            <span>Hyperlocal Leak Audit</span>
           </div>
 
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Are Casual Neighborhood Referrals Constraining Your Malviya Nagar Growth?</h2>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Three Quiet Leaks Eating Small Local Ad Budgets
+          </h2>
 
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            <p>Relying exclusively on casual neighborhood walk-ins leaves your practice vulnerable to seasonal downturns and aggressive new commercial entrants who capture high-margin clients online. When South Delhi residents search for the best dental implant specialist, software developer or tax consultant near Malviya Nagar, does your practice appear in the top three Google results, or are you invisible to prospective clients?</p>
-            <p>Our digital growth framework transforms your Malviya Nagar enterprise into an undisputed destination of choice, driving a steady stream of verified high-value client appointments and corporate advisory retainers.</p>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+            <p>
+              First, broad pins send delivery ads way past profitable rider range. Second, peak-hour rings go unanswered while trainers coach classes or dentists see patients. Third, zero remarketing forces owners to pay cold acquisition fees twice for the exact same customer.
+            </p>
+            <p>
+              Our neighborhood loop plugs all three simultaneously—pinning radius, catching dropped rings instantly and bringing opted-in buyers back through lightweight WhatsApp drops.
+            </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Execution Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Conventional Retainer Agency</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Aesthetics Without Pipeline</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">One-Shot Ad Spending</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">No Repeat Loop</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Casual Referral Trap</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Over-reliance on word-of-mouth recommendations, unpredictable patient scheduling, and zero digital presence among new residents moving into South Delhi.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Citywide Waste &amp; Cold Churn</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Wide location targets, static graphics, unanswered phone rings and steep marketplace commissions squeezing profit per order.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech Architecture</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Enterprise RFQs &amp; HNI Consultations</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">Neighborhood Flywheel</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">Sticky Retention</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Predictable Client Pipeline</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Pre-scheduled private consultations, high-margin specialized service retainers, dominant Google rankings and 100% proprietary digital asset ownership.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Direct Orders &amp; Renewals</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Surgical 3 km Search and Reels ads feeding automated WhatsApp menus, trial confirmations and recurring membership reminders.
             </p>
           </div>
         </div>
@@ -822,26 +583,24 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Integrated Growth Pillars</div>
+          <div class="badge-light mb-3">Revenue Playbook</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Comprehensive Digital Marketing Services in Malviya Nagar
+            Six Performance Tools Built for 110017 Unit Economics
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Six precision professional marketing pillars designed to maximize private client bookings, win corporate advisory retainers and establish market leadership across Malviya Nagar.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Built to drive quicker calls, trial claims, direct food drops, interior site visits and repeat monthly renewals.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/dm-malviya-nagar/technical-digital-marketing-malviya-nagar.webp"
-              alt="Digital Marketing Company in Malviya Nagar specialists Optimising Structured Data and Web Performance"
+              alt="Local campaign dashboard comparing cost per order and WhatsApp repeat volume"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -853,7 +612,6 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -863,20 +621,13 @@ const dmAreaSchemaFAQ = JSON.stringify({
                   <Fragment set:html={s.icon} />
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>
-                    {s.category}
-                  </span>
+                  <span class={`text-[10.5px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md ${s.badgeColor}`}>{s.group}</span>
                   <span class="font-display font-black text-base sm:text-lg text-slate-300">{s.num}</span>
                 </div>
               </div>
 
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{s.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">{s.body}</p>
             </div>
 
             <div>
@@ -885,11 +636,9 @@ const dmAreaSchemaFAQ = JSON.stringify({
                   <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                   </svg>
-                  <span>Malviya Nagar Impact</span>
+                  <span>Local Advantage</span>
                 </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {s.impact}
-                </p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">{s.impact}</p>
               </div>
 
               <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
@@ -905,46 +654,38 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent architecture</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Strategic Contrast: Generic Marketing Agencies vs. NK Digital Tech in Malviya Nagar</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">Generic agencies create decorative social media posts that provide zero professional credibility to a specialized dental practice or Chartered Accountant firm.</p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">NK Digital Tech builds institutional professional search funnels designed specifically for practitioner authority, client trust and verified consultation generation.</p>
+        <div class="badge-light mb-3">Playbook Contrast</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Old Ad Playbook vs. Tight Hyperlocal Execution
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Six practical shifts that squeeze substantially more repeat sales out of neighborhood budgets.
+        </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Malviya Nagar Agency
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Malviya Nagar
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Focus Area</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Old Ad Playbook</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Hyperlocal Engine</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.item}</td>
                 <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
                   <div class="flex items-start gap-2.5">
                     <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
                     </svg>
-                    <span>{row.typical}</span>
+                    <span>{row.oldWay}</span>
                   </div>
                 </td>
                 <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
@@ -952,7 +693,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
                     <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                     </svg>
-                    <span>{row.nk}</span>
+                    <span>{row.newWay}</span>
                   </div>
                 </td>
               </tr>
@@ -961,28 +702,17 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
-            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
+            <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.item}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Malviya Nagar Agency</p>
-              </div>
-              <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Old Ad Playbook</p>
+              <p class="text-xs text-slate-700 leading-relaxed">{row.oldWay}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Malviya Nagar</p>
-              </div>
-              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Hyperlocal Engine</p>
+              <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.newWay}</p>
             </div>
           </div>
         ))}
@@ -990,127 +720,102 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: 12 SOUTH DELHI COMMERCIAL CORRIDORS COVERAGE
-  ===================================================================== -->
+  <!-- ADJACENT AREAS -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">12 South Delhi Micro-Markets</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Connecting Malviya Nagar Leaders to South Delhi Corridors</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We position your Malviya Nagar enterprise to attract clients across Malviya Nagar, Shivalik, Saket, Hauz Khas, Panchsheel and Greater Kailash.
-        </p>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8 sm:mb-12">
+        <div class="max-w-2xl">
+          <div class="badge-light mb-3">Delivery &amp; Walk-In Circle</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight">
+            Bordering Pockets Worth Adding Once 110017 Saturates
+          </h2>
+        </div>
+        <a href="/digital-marketing-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 whitespace-nowrap">South Delhi Parent Page &rarr;</a>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {southCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        {adjacentAreas.map((item) => (
+          <a href={item.href} class="elevated-card rounded-2xl p-5 flex flex-col justify-between hover:border-brand-400 transition-all group no-underline">
             <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">{item.dir}</span>
+                <span class="text-[11px] font-semibold text-slate-500">PIN {item.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-lg text-slate-900 group-hover:text-brand-600 transition-colors mb-2">{item.title}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{item.note}</p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center justify-between sm:justify-start gap-1.5 group/link transition-all">
-                <span class="leading-snug">{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </a>
-            </div>
-          </div>
+            <span class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-brand-600 inline-flex items-center gap-1.5">
+              View Radius Notes &rarr;
+            </span>
+          </a>
         ))}
-      </div>
-
-      <!-- Sibling Zonal Digital Marketing Hubs Directory -->
-      <div class="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-slate-200/90">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
-            Explore South Delhi &amp; Other Delhi Zonal Digital Marketing Hubs
-          </h3>
-          <a href="/best-digital-marketing-agency-in-delhi/" class="min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">Best Digital Marketing Agency in Delhi</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {siblingZonalHubs.map((hub) => (
-            <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all group block">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block mb-1">{hub.zone}</span>
-              <div class="font-display font-bold text-sm sm:text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">
-                {hub.title}
-              </div>
-              <p class="text-xs text-slate-500 leading-relaxed">{hub.corridors}</p>
-            </a>
-          ))}
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- COLONY PAID & ORGANIC DEMAND SNAPSHOT -->
+  <section id="demand-snapshot" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Malviya Nagar Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Trusted by Malviya Nagar Clinicians, Technologists & Advisors</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Real performance metrics from dental implantologists, software studios and CA firms across Pin 110017.
+        <div class="badge-dark mb-3">Demand Board • PIN 110017</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Active Buyer Demand Board: Malviya Nagar
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Real residential moments powering clinic Call Ads, tuition forms, kitchen walkthroughs, gym trials and dinner WhatsApp pings across 110017.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-950/60">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-900/95 text-slate-200 border-b border-slate-700/80">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[24%]">Neighborhood Query</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[24%] border-l border-slate-800">Buying Moment</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[25%] border-l border-slate-800">Active Stack</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[27%] border-l border-slate-800">Conversion Hook</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm">
+            {demandBoard.map((row) => (
+              <tr class="hover:bg-slate-900/60 transition-colors">
+                <td class="py-4 px-5 font-display font-bold text-white align-top">{row.search}</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800/80 align-top">{row.moment}</td>
+                <td class="py-4 px-5 text-brand-300 font-medium border-l border-slate-800/80 align-top">{row.stack}</td>
+                <td class="py-4 px-5 text-emerald-200 border-l border-slate-800/80 align-top">{row.cro}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {demandBoard.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5">
+            <h3 class="font-display font-bold text-white text-[15px] leading-snug">{row.search}</h3>
+            <p class="text-xs text-slate-300 leading-relaxed"><strong class="text-slate-100">Moment:</strong> {row.moment}</p>
+            <p class="text-xs text-brand-300 leading-relaxed"><strong class="text-slate-100">Stack:</strong> {row.stack}</p>
+            <div class="rounded-xl bg-slate-900/80 border border-slate-700/80 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 mb-1">Conversion Hook</p>
+              <p class="text-xs text-slate-200 leading-relaxed">{row.cro}</p>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- 6 INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Growth Playbooks</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Sector Playbooks for Malviya Nagar Professional & Retail Hubs</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Tailored digital acquisition frameworks designed for the high-trust requirements of Malviya Nagar premier business clusters.
+        <div class="badge-light mb-3">Core Local Categories</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Six Everyday Businesses Powering Malviya Nagar
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Hands-on ad and retention templates shaped strictly for clinics, classes, home upgrades, gyms, kitchens and local pros.
         </p>
       </div>
 
@@ -1122,32 +827,20 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.sector}</span>
               </div>
 
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">{ind.title}</h3>
 
               <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {ind.focus}
-                </p>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">Tactical Focus</p>
+                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{ind.focus}</p>
               </div>
             </div>
 
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Unit Gain</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1155,96 +848,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Client Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Verified Outcomes from Malviya Nagar Business Leaders</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          How our digital growth frameworks transformed professional appointments and revenue in Pin 110017.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Malviya Nagar Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- 4 STAGES -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage Execution Model</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Four-Stage Professional Acceleration Framework for Malviya Nagar</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          A systematic execution roadmap designed to deliver verified client appointments and long-term advisory retainers.
+        <div class="badge-light mb-3">Deployment Timeline</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Twelve Weeks from Wasted Spend to Repeat Demand
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear milestones prioritizing live phone rings, Reels testing and direct repeat orders ahead of vanity dashboards.
         </p>
       </div>
 
@@ -1252,52 +865,42 @@ const dmAreaSchemaFAQ = JSON.stringify({
         {stages.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
-              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
-              </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>{s.num}</span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{s.body}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION SECTION (INDIGO CONTRAST + GROWTH IMAGE)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding Commercial &amp; Luxury Pipeline</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Establish Your Malviya Nagar Enterprise as a Market Leader</h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="badge-dark mb-3.5 sm:mb-4">Win Your Block First</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Turn Passing Neighbours into Habitual Customers
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              In a thriving South Delhi hub like Malviya Nagar, relying on casual word-of-mouth recommendations limits your business to unpredictable volumes and missed commercial opportunities. Forward-thinking clinicians, software founders and financial advisors in Malviya Nagar are leveraging strategic search architecture to attract discerning private and corporate clients.
+              You rarely need half the city to keep a neighborhood clinic, kitchen, studio or gym full. Owning one tight radius well—with clean Search ads, authentic Reels, quick WhatsApp responses and regular check-in reminders—beats spreading cash thin every single month.
             </p>
             <p>
-              At NK Digital Tech, we combine deep professional domain expertise with advanced search architecture to ensure your Malviya Nagar practice dominates Google search, Google Maps and AI recommendation engines across Delhi NCR.
+              Start inside 110017, measure cost per real booking honestly, and expand into neighbouring blocks only once profit per order clears your target.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Malviya Nagar Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/dm-malviya-nagar/digital-marketing-growth-malviya-nagar.webp"
-              alt="Digital Marketing Company in Malviya Nagar Reviewing Client Pipeline and Revenue Growth"
+              alt="Neighborhood business owners reviewing steady repeat WhatsApp order growth"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1311,18 +914,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Malviya Nagar FAQs</div>
+        <div class="badge-light mb-3">Local Ad Questions</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions: Digital Marketing in Malviya Nagar
+          Straight Answers on Radius Ads, Reels &amp; Retention in 110017
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Direct answers covering deliverables, timelines, AI search citations, custom web architecture and monthly retainers across Malviya Nagar (110017).
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Everything needed before kicking off tight hyperlocal growth around Shivalik, Panchsheel and Main Market.
         </p>
       </div>
 
@@ -1334,9 +935,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                   0{i + 1}
                 </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1344,77 +943,71 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {f.a}
-            </div>
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">{f.a}</div>
           </details>
         ))}
       </div>
     </div>
   </section>
 
-
+  <!-- RELATED LOCAL SERVICES (preserved exact hrefs) -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Malviya Nagar Growth Services</div>
+          <div class="badge-light mb-2">Useful Next Stops</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Web Design, SEO &amp; Industry Marketing in Malviya Nagar
+            Malviya Nagar Design, Search &amp; Vertical Guides
           </h2>
         </div>
-        <a href="/digital-marketing-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Digital Marketing Company in South Delhi &rarr;</a>
+        <a href="/digital-marketing-company-in-south-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline flex-shrink-0">South Delhi Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
-        <a href="/website-designing-company-in-malviya-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Malviya Nagar, Delhi</span>
+        <a href="/website-designing-company-in-malviya-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Malviya Nagar Website Builds</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/seo-company-in-malviya-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO Company in Malviya Nagar, Delhi</span>
+        <a href="/seo-company-in-malviya-nagar-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Malviya Nagar SEO Services</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Accounting-Financial-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Accounting & Financial Firms in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Accounting-Financial-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">CA &amp; Financial Advisory Ads</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Construction Companies in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Remodelling &amp; Builder Funnels</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Ecommerce-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Ecommerce Businesses in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Ecommerce-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Online Store &amp; Menu Sales</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
-        <a href="/best-digital-marketing-agency-in-delhi/Educational-Institutes/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Educational Institutes in Delhi</span>
+        <a href="/best-digital-marketing-agency-in-delhi/Educational-Institutes/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
+          <span class="truncate">Tuition &amp; Class Lead Ads</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
       <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
         <div class="relative z-10 max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Ready to Scale With a Premier Digital Marketing Company in Malviya Nagar?
+            Lock Down Every High-Intent Street Block in 110017
           </h2>
-
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Schedule your free website, Google Map Pack and AI visibility audit across Malviya Nagar Main Market, Shivalik Enclave, Geetanjali Enclave, Sarvapriya Vihar, Sarvodaya Enclave and Sheikh Sarai (110017).
+            Tell us your business category and rider or walk-in range to get a lean 3 km ad blueprint covering Google Call Ads, Reels hooks and WhatsApp retention loops.
           </p>
-
           <a
             href="/contact-us/"
             class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
           >
-            <span>Request Your Malviya Nagar Digital Audit</span>
+            <span>Get My 3 km Blueprint</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1424,23 +1017,17 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
+  <!-- Mobile Sticky Bar -->
   <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
     <div class="flex items-center gap-2 min-w-0">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl"
-      >
-        <span class="truncate">Free Malviya Nagar Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl">
+        <span class="truncate">Get 3 km Blueprint</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Playbook</span>
       </a>
     </div>
   </div>
@@ -1453,9 +1040,8 @@ const dmAreaSchemaFAQ = JSON.stringify({
       }
       #locations,
       #why-us,
-      #clients,
+      #demand-snapshot,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;

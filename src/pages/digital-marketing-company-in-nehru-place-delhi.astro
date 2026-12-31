@@ -2,595 +2,384 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = 'Digital Marketing Company in Nehru Place | NK Digital Tech';
-const pageDescription = 'Digital Marketing Company in Nehru Place, Delhi offering SEO, Google Maps ranking, AI search optimization, content marketing and website design for daily leads.';
+const pageTitle = 'Performance Digital Marketing in Nehru Place | NK Digital Tech';
+const pageDescription = 'Full-funnel digital marketing in Nehru Place (110019) built for IT hardware desks, server suppliers, SaaS integrators and B2B repair labs: Google Ads, Maps, Meta, WhatsApp CRO and AI discovery.';
 const pageCanonical = 'https://www.nkdigitaltech.net/digital-marketing-company-in-nehru-place-delhi/';
 
-const clients = [
+const trustStrip = [
+  'PIN 110019 IT Trade Desk Ads',
+  'GCLID-Synced Server RFQ Funnels',
+  'Call-Only B2B Repair Campaigns',
+  'Negative-Keyword Retail Filtering',
+  'WhatsApp Quote Follow-Up Flows',
+  'Local Maps Tower Pin Ads',
+  'Landing-Page CRO Split Testing',
+  'AI Brand Shortlist Visibility',
+];
+
+const demandSnapshot = [
   {
-    "name": "ServerCore Infotech Solutions",
-    "sector": "Enterprise Server Racks, HPC Clusters & Networking",
-    "region": "International Trade Tower Nehru Place",
-    "logo": "/images/clients/vision.webp"
+    trigger: 'rack server dealer bulk quote nehru place',
+    segment: 'IT Heads & Data-Center Buyers',
+    channels: 'Google Exact Search Ads • LinkedIn Account Targeting • Call Extensions',
+    croAngle: 'Dedicated BOQ upload landing page with rack-unit dropdowns and 15-minute callback SLA timer; Product + Offer schema feeds AI vendor comparisons.',
   },
   {
-    "name": "CloudScale Software Licensing",
-    "sector": "Microsoft 365, AWS & Cyber Security SaaS Distribution",
-    "region": "Eros Corporate Tower Complex",
-    "logo": "/images/clients/propertyways.webp"
+    trigger: 'corporate laptop leasing 50+ units south delhi',
+    segment: 'Startup Founders & Admin Managers',
+    channels: 'Google Search + RLSA • Instagram Reels Demo Clips • WhatsApp Drip',
+    croAngle: 'Lease-vs-buy calculator gated behind work email so retail single-laptop shoppers self-filter before sales touches the ticket.',
   },
   {
-    "name": "PrimeChip Refurbished Laptops",
-    "sector": "Commercial Enterprise Laptop Leasing & Bulk Refurbishment",
-    "region": "Devika Tower Commercial Enclave",
-    "logo": "/images/clients/aangan.webp"
+    trigger: 'chip level motherboard repair b2b amc delhi',
+    segment: 'Multi-Office Operations & Facility Leads',
+    channels: 'Google Call-Only Ads • Local Maps Promoted Pins • Search Retargeting',
+    croAngle: 'Fault-ticket micro-form routed directly to Nehru Place desk engineers; FAQ snippet markup surfaces SLA turnaround inside AI answers.',
   },
   {
-    "name": "Nehru Place AMC Networks",
-    "sector": "Corporate IT Infrastructure Annual Maintenance Contracts",
-    "region": "Modi Tower Business Center",
-    "logo": "/images/clients/creative-academy.webp"
+    trigger: 'microsoft 365 firewall renewal partner 110019',
+    segment: 'CIOs, Finance Controllers & Compliance Teams',
+    channels: 'LinkedIn InMail • Google High-Intent Search • YouTube In-Stream Remarketing',
+    croAngle: 'Side-by-side GST billing and migration checklist page paired with AI-cited case summaries proving OEM partner standing.',
   },
   {
-    "name": "Apex Component Importers",
-    "sector": "Industrial Electronic Chips & Motherboard Distribution",
-    "region": "Chiranjiv Tower Nehru Place",
-    "logo": "/images/clients/vp-infra.webp"
-  }
+    trigger: 'bulk cctv biometric access control integrator',
+    segment: 'Commercial Fit-Out Contractors & Procurement',
+    channels: 'Meta Lead Form Ads (Qualified) • WhatsApp Catalog Broadcast • Display Remarketing',
+    croAngle: 'Site-survey booking widget capturing camera counts and tower address, cutting idle back-and-forth before quotation dispatch.',
+  },
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Enterprise IT Hardware & SaaS SEO",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Search Engine Optimisation (SEO)",
-    "body": "We position IT hardware distributors, server specialists and cloud software providers at rank one on Google when corporate CTOs, IT procurement directors and startup founders search for volume hardware supply and enterprise licensing.",
-    "impact": "High-value enterprise RFQs, annual IT maintenance retainers and bulk hardware purchase orders.",
-    "cta": "Best SEO Company in Nehru Place",
-    "href": "/seo-company-in-nehru-place-delhi/"
+    num: '01',
+    category: 'High-Intent Search',
+    badgeColor: 'text-brand-600 bg-sky-100/80',
+    iconStyle: 'bg-sky-50 border-sky-200 text-brand-600',
+    impactStyle: 'bg-sky-50/80 border-sky-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>`,
+    title: 'Google Search & Call-Only IT Desk Ads',
+    body: 'We architect tightly clustered exact- and phrase-match campaigns around part numbers, OEM brands, bulk laptop fleets and SLA repair queries while aggressively blocking walk-in retail keyboard, charger and cracked-screen clicks.',
+    impact: 'Every rupee funds procurement-grade calls and BOQ enquiries instead of student troubleshooting traffic.',
+    cta: 'Audit Wasted Ad Spend',
+    href: '/contact-us/',
   },
   {
-    "num": "02",
-    "category": "AI Enterprise Sourcing Citations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "AI Overview & Perplexity Visibility",
-    "body": "When enterprise IT directors query Gemini or ChatGPT for authorized Cisco network partners, Dell server suppliers or Microsoft cloud solution providers in Delhi NCR, our structured schema ensures your firm is cited as the primary vendor.",
-    "impact": "Zero competition AI recommendations capturing lucrative corporate IT vendor selections.",
-    "cta": "Dominate AI Tech Search",
-    "href": "/seo-company-in-nehru-place-delhi/"
+    num: '02',
+    category: 'Social Demand Gen',
+    badgeColor: 'text-accent-600 bg-violet-100/80',
+    iconStyle: 'bg-violet-50 border-violet-200 text-accent-600',
+    impactStyle: 'bg-violet-50/80 border-violet-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>`,
+    title: 'Instagram Reels, Meta Lead Ads & LinkedIn ABM',
+    body: 'Short diagnostic bench walkthroughs, unboxing reels of enterprise racks and carousel licensing explainers capture IT heads scrolling off-hours, paired with LinkedIn matched-audience ads serving CFOs and VP-IT buyers across Delhi.',
+    impact: 'Turns passive awareness among office tech decision-makers into warm RFQs during renewal season.',
+    cta: 'Plan Social Funnel Mix',
+    href: '/contact-us/',
   },
   {
-    "num": "03",
-    "category": "Nehru Place Commercial Map Pack Dominance",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-600 bg-emerald-100/80",
-    "title": "Google Business Profile & Tower Maps",
-    "body": "We dominate Google Maps across Nehru Place commercial towers, guiding corporate purchasing managers and IT technicians directly to your office suite or warehouse showroom with verified floor-level directions.",
-    "impact": "Direct corporate walk-ins, phone inquiries and verified supplier credibility.",
-    "cta": "Dominate Nehru Place Map Pack",
-    "href": "/contact-us/"
+    num: '03',
+    category: 'WhatsApp Automation',
+    badgeColor: 'text-emerald-700 bg-emerald-100/80',
+    iconStyle: 'bg-emerald-50 border-emerald-200 text-emerald-600',
+    impactStyle: 'bg-emerald-50/80 border-emerald-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>`,
+    title: 'WhatsApp Retargeting & Quote Recovery',
+    body: 'Hardware quotes stall when buyers compare three distributors simultaneously. Automated WhatsApp Business cadences send stock-hold reminders, warranty PDFs and alternate SKU specs at hour 4, day 2 and day 6.',
+    impact: 'Recovers undecided procurement tickets that never answer follow-up cold calls.',
+    cta: 'Launch WhatsApp Flows',
+    href: '/contact-us/',
   },
   {
-    "num": "04",
-    "category": "B2B Tech Catalog & Portal Architecture",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-rose-50 border-rose-200 text-rose-600",
-    "impactStyle": "bg-rose-50/80 border-rose-200/80 text-slate-800",
-    "badgeColor": "text-rose-600 bg-rose-100/80",
-    "title": "High-Speed B2B Tech Portals",
-    "body": "We build ultra-fast, mobile-first product specification portals featuring live hardware inventory feeds, component compatibility filters and instant quote calculators.",
-    "impact": "Over 4.7x lift in corporate quotation requests compared to traditional static websites.",
-    "cta": "Explore Tech Web Architecture",
-    "href": "/contact-us/"
+    num: '04',
+    category: 'Tower Map Promos',
+    badgeColor: 'text-amber-700 bg-amber-100/80',
+    iconStyle: 'bg-amber-50 border-amber-200 text-amber-600',
+    impactStyle: 'bg-amber-50/80 border-amber-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>`,
+    title: 'Promoted Local Maps & Tower Pin Extensions',
+    body: 'Promoted map pins place your suite above competing dealers around Eros Corporate Tower, Chiranjiv Tower and Devika Tower, paired with floor directions, verified GST badges and tap-to-call business hours.',
+    impact: 'Captures urgent walk-in technicians and courier-pickup corporate buyers searching within 5 km.',
+    cta: 'Activate Map Pack Ads',
+    href: '/contact-us/',
   },
   {
-    "num": "05",
-    "category": "Cybersecurity & Tech Authority PR",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-600 bg-amber-100/80",
-    "title": "Technology Authority & Partner PR",
-    "body": "We highlight your OEM partner accreditations (Intel, Microsoft, Cisco, HP, Dell) through high-authority digital publications, establishing unmatched institutional trust for enterprise tenders.",
-    "impact": "Authoritative backlink profile and top tier corporate credibility for government and MNC contracts.",
-    "cta": "Build Enterprise IT Authority",
-    "href": "/contact-us/"
+    num: '05',
+    category: 'Conversion Engineering',
+    badgeColor: 'text-rose-700 bg-rose-100/80',
+    iconStyle: 'bg-rose-50 border-rose-200 text-rose-600',
+    impactStyle: 'bg-rose-50/80 border-rose-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
+    title: 'Landing-Page CRO & Offline GCLID Feedback',
+    body: 'Every ad group hits a dedicated sub-second page matched to the exact hardware tier or SaaS SKU searched. Heatmap reviews, A/B headline tests and CRM-to-Google-Ads GCLID imports train bidding algorithms on closed invoices.',
+    impact: 'Lowers cost-per-qualified-BOQ steadily by feeding real purchase value back to the ad engine.',
+    cta: 'Explore CRO Architecture',
+    href: '/website-designing-company-in-nehru-place-delhi/',
   },
   {
-    "num": "06",
-    "category": "High-Intent Enterprise Tech Funnels",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-600 bg-indigo-100/80",
-    "title": "Performance Marketing for IT Contracts",
-    "body": "Precision Google Ads and LinkedIn B2B campaigns directed at CIOs, IT heads and procurement managers across Delhi NCR searching for urgent server hardware, cloud migrations and enterprise AMC contracts.",
-    "impact": "Consistent pipeline of verified corporate RFQs at optimal acquisition costs.",
-    "cta": "Scale B2B Tech Inquiries",
-    "href": "/contact-us/"
-  }
+    num: '06',
+    category: 'AI Brand Discovery',
+    badgeColor: 'text-indigo-700 bg-indigo-100/80',
+    iconStyle: 'bg-indigo-50 border-indigo-200 text-indigo-600',
+    impactStyle: 'bg-indigo-50/80 border-indigo-200/80 text-slate-800',
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
+    title: 'AI Overview & LLM Paid-Plus-Organic Surround',
+    body: 'Buyers cross-check paid ads inside ChatGPT, Gemini and Perplexity before issuing purchase orders. We pair brand-authority mentions, OEM tier citations and FAQ schema with branded search capture so your firm stays endorsed everywhere.',
+    impact: 'Shortens procurement verification cycles when IT teams validate shortlisted vendors in AI chats.',
+    cta: 'Explore Nehru Place SEO',
+    href: '/seo-company-in-nehru-place-delhi/',
+  },
 ];
 
 const comparison = [
   {
-    "metric": "Enterprise IT Search Focus",
-    "typical": "Chasing consumer laptop repair keywords that bring college students asking for basic keyboard replacements.",
-    "nk": "Ranking for 100-node server cluster setups, enterprise firewall licensing and corporate AMC retainers. - Attracts corporate procurement heads and enterprise IT decision-makers."
+    metric: 'Search-Term Hygiene',
+    typical: 'Broad-match bidding drains budget on single-RAM upgrades, gaming queries and student price checks.',
+    nk: 'Strict negative lists plus exact SKUs isolate commercial bulk orders, renewals and enterprise SLAs.',
   },
   {
-    "metric": "AI Sourcing Visibility",
-    "typical": "Zero structured data, leaving IT distributors invisible to AI-powered corporate procurement tools.",
-    "nk": "Nested ComputerStore and ITService schema detailing OEM authorizations, inventory lines and warranty terms. - Secures primary recommendation when enterprise teams query AI search engines."
+    metric: 'Conversion Measurement',
+    typical: 'Optimizing for raw clicks or vanity form fills without distinguishing spam from GST-billed buyers.',
+    nk: 'Offline GCLID feedback pushes actual quoted rupee value back into Google bidding weekly.',
   },
   {
-    "metric": "Nehru Place Tower Navigation",
-    "typical": "Generic pin dropping visitors in crowded plaza parking lots without tower or floor information.",
-    "nk": "Precise tower name, gate access, floor number and office suite directions on Google Maps. - Enables seamless corporate client visits and supplier audit meetings."
+    metric: 'Creative Format Velocity',
+    typical: 'Static stock-photo banners recycled for months until click-through rates collapse.',
+    nk: 'Biweekly Meta Reels filmed on repair benches, server builds and stock arrivals paired with refresh testing.',
   },
   {
-    "metric": "Portal Speed & Tech Usability",
-    "typical": "Bloated e-commerce templates taking 8 seconds to load heavy spec sheets on mobile devices.",
-    "nk": "Astro static architecture delivering instant spec sheet lookups in under 550ms. - IT managers download technical whitepapers and spec sheets instantly."
+    metric: 'Follow-Up Latency',
+    typical: 'Web leads wait in an inbox until next afternoon while rival desks send quotes in minutes.',
+    nk: 'Instant WhatsApp triage triggers part-number confirmations and technician scheduling under 90 seconds.',
   },
   {
-    "metric": "Technical RFQ Qualification",
-    "typical": "Generic contact forms that fail to capture server configuration, processor specs or user seat counts.",
-    "nk": "Interactive B2B configurators capturing exact component specs, deployment timelines and budget tiers. - Pre-qualified enterprise technical inquiries ready for immediate commercial bidding."
+    metric: 'Landing-Page Message Match',
+    typical: 'Sending every ad click straight to a slow multi-menu homepage.',
+    nk: 'Dedicated fast campaign landers tailored per product family with MOQ selectors and SLA strips.',
   },
   {
-    "metric": "Asset Ownership & Code Freedom",
-    "typical": "Agencies retaining hosting access and locking product databases to force ongoing monthly fees.",
-    "nk": "100% full ownership of source code, domains, analytics and buyer databases transferred to you. - Complete corporate independence and data sovereignty."
-  }
+    metric: 'AI-Assisted Buyer Confidence',
+    typical: 'Paid ads operate in a silo while AI answer tools fail to recognize your brand.',
+    nk: 'Structured partner mentions and review velocity lift close rates whenever buyers prompt AI shortlists.',
+  },
 ];
 
-const southCorridors = [
+const catchmentZones = [
   {
-    "hub": "Area 01",
-    "area": "Nehru Place",
-    "focus": "Digital Marketing Company in Nehru Place",
-    "pincode": "Pin 110019",
-    "desc": "Across Nehru Place corporate towers and IT hardware exchanges, we help SaaS companies, enterprise IT distributors, Chartered Accountants and B2B consultancies win page one rankings and ChatGPT citations.",
-    "cta": "Explore Nehru Place Digital Marketing",
-    "href": "/digital-marketing-company-in-nehru-place-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    tag: 'Primary Core',
+    area: 'Nehru Place Towers',
+    pin: '110019',
+    note: 'Pin-drop search and map ads spanning Eros Corporate Tower, Chiranjiv Tower, Hemkunt Chambers and Bajaj House.',
+    href: '/digital-marketing-company-in-nehru-place-delhi/',
+    label: 'Nehru Place Performance Hub',
+    accent: 'from-brand-500 to-sky-400',
   },
   {
-    "hub": "Area 02",
-    "area": "Okhla Industrial Estate",
-    "focus": "Digital Marketing Company in Okhla",
-    "pincode": "Pin 110020",
-    "desc": "Spanning Okhla Phases I, II and III, we architect B2B product catalogues, technical SEO and AI procurement visibility for garment exporters, SaaS studios, printing presses, packaging units and luxury auto showrooms.",
-    "cta": "Explore Okhla Digital Marketing",
-    "href": "/digital-marketing-company-in-okhla-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    tag: 'Adjacent IT & OEM',
+    area: 'Okhla Phases 1–3',
+    pin: '110020',
+    note: 'Cross-corridor remarketing reaching factory IT heads, ERP buyers and OEM plant teams along Maa Anandmayee Marg.',
+    href: '/digital-marketing-company-in-okhla-delhi/',
+    label: 'Okhla DM Campaigns',
+    accent: 'from-violet-500 to-purple-400',
   },
   {
-    "hub": "Area 03",
-    "area": "Saket",
-    "focus": "Digital Marketing Company in Saket",
-    "pincode": "Pin 110017",
-    "desc": "Around Saket District Centre, Press Enclave Road and MGF Metropolitan, we build high converting search, map pack and AI citation funnels for corporate offices, law chambers, B2B consultancies and retail flagships.",
-    "cta": "Explore Saket Digital Marketing",
-    "href": "/digital-marketing-company-in-saket-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    tag: 'Corporate Demand',
+    area: 'Jasola District Centre',
+    pin: '110025',
+    note: 'Account-based LinkedIn and Google search coverage targeting regional headquarters inside DLF and Splendor towers.',
+    href: '/digital-marketing-company-in-jasola-delhi/',
+    label: 'Jasola DM Campaigns',
+    accent: 'from-emerald-500 to-teal-400',
   },
   {
-    "hub": "Area 04",
-    "area": "Greater Kailash (GK 1 & 2)",
-    "focus": "Digital Marketing Company in Greater Kailash",
-    "pincode": "Pin 110048",
-    "desc": "Across M Block and N Block markets, Pamposh Enclave and Masjid Moth, we position turnkey interior studios, CA chambers, luxury couture designers, wealth advisors and fine dining venues in the top three Map Pack.",
-    "cta": "Explore Greater Kailash Digital Marketing",
-    "href": "/digital-marketing-company-in-greater-kailash-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    tag: 'Executive Belt',
+    area: 'Saket Business District',
+    pin: '110017',
+    note: 'Retargeting office fit-out managers and law chambers upgrading laptops, unified Wi-Fi and cloud backups.',
+    href: '/digital-marketing-company-in-saket-delhi/',
+    label: 'Saket DM Campaigns',
+    accent: 'from-amber-500 to-orange-400',
   },
   {
-    "hub": "Area 05",
-    "area": "Hauz Khas",
-    "focus": "Digital Marketing Company in Hauz Khas",
-    "pincode": "Pin 110016",
-    "desc": "Along Aurobindo Marg, SDA Market and Hauz Khas Enclave, we help IIT JEE and GATE coaching academies, design studios, IT consultancies and hospitality brands capture daily organic calls and AI recommendations.",
-    "cta": "Explore Hauz Khas Digital Marketing",
-    "href": "/digital-marketing-company-in-hauz-khas-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    tag: 'Advisory & Retail',
+    area: 'Greater Kailash 1 & 2',
+    pin: '110048',
+    note: 'High-ticket home-office workstations, networking upgrades and boutique firm AMC campaigns near M Block.',
+    href: '/digital-marketing-company-in-greater-kailash-delhi/',
+    label: 'GK Performance Hub',
+    accent: 'from-rose-500 to-pink-400',
   },
   {
-    "hub": "Area 06",
-    "area": "Defence Colony",
-    "focus": "Digital Marketing Company in Defence Colony",
-    "pincode": "Pin 110024",
-    "desc": "For Senior Advocates, arbitration chambers, wealth advisory practices, luxury builder floor developers and fine dining venues in Defence Colony, we architect authoritative websites and entity verified SEO.",
-    "cta": "Explore Defence Colony Digital Marketing",
-    "href": "/digital-marketing-company-in-defence-colony-delhi/",
-    "accent": "from-violet-500 to-purple-400"
-  },
-  {
-    "hub": "Area 07",
-    "area": "Lajpat Nagar",
-    "focus": "Digital Marketing Company in Lajpat Nagar",
-    "pincode": "Pin 110024",
-    "desc": "Covering Central Market, Ring Road Phases I to IV and Amar Colony furniture/apparel lanes, we drive showroom walk ins and pan India D2C orders for bridal couture brands, jewellers, interior stores and B2B traders.",
-    "cta": "Explore Lajpat Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-lajpat-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Vasant Vihar",
-    "focus": "Digital Marketing Company in Vasant Vihar",
-    "pincode": "Pin 110057",
-    "desc": "Around Basant Lok Priory Market and diplomatic residential enclaves, we build discreet, high trust digital authority for embassy facing consultancies, luxury realtors, wealth advisory firms and bespoke architects.",
-    "cta": "Explore Vasant Vihar Digital Marketing",
-    "href": "/digital-marketing-company-in-vasant-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Jasola District Centre",
-    "focus": "Digital Marketing Company in Jasola",
-    "pincode": "Pin 110025",
-    "desc": "Across DLF Towers A & B, Baani Corporate One and Splendor Forum, we help multinational offices, EPC contractors, logistics firms, CA practices and commercial realtors capture B2B corporate enquiries.",
-    "cta": "Explore Jasola Digital Marketing",
-    "href": "/digital-marketing-company-in-jasola-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Malviya Nagar",
-    "focus": "Digital Marketing Company in Malviya Nagar",
-    "pincode": "Pin 110017",
-    "desc": "Serving Shivalik Road, Geetanjali Enclave and Sarvapriya Vihar, we deliver top three Google Map Pack rankings and fast inquiry portals for corporate consultancies, coaching centres, design studios and boutique retailers.",
-    "cta": "Explore Malviya Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-malviya-nagar-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Green Park",
-    "focus": "Digital Marketing Company in Green Park",
-    "pincode": "Pin 110016",
-    "desc": "Around Green Park Main Market, Yusuf Sarai and Gulmohar Park, we build B2B consulting SEO, architect portfolio sites and professional advisory funnels that generate daily phone consultations.",
-    "cta": "Explore Green Park Digital Marketing",
-    "href": "/digital-marketing-company-in-green-park-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Chhatarpur & MG Road",
-    "focus": "Digital Marketing Company in Chhatarpur",
-    "pincode": "Pin 110074",
-    "desc": "Along MG Road Design Mile, 100 Feet Road and Chhatarpur Farms, we build visual lookbooks, commission free wedding venue pages and luxury real estate funnels for marble galleries, interior flagships and resorts.",
-    "cta": "Explore Chhatarpur Digital Marketing",
-    "href": "/digital-marketing-company-in-chhatarpur-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
-];
-
-const siblingZonalHubs = [
-  {
-    zone: 'South Delhi Parent Hub',
-    title: 'Digital Marketing Company in South Delhi',
-    corridors: 'Nehru Place, Okhla, Saket, Greater Kailash, Hauz Khas & Vasant Vihar',
-    href: '/digital-marketing-company-in-south-delhi/',
-  },
-  {
-    zone: 'West Delhi Hub',
-    title: 'Digital Marketing Company in West Delhi',
-    corridors: 'Rajouri Garden, Janakpuri, Dwarka, Kirti Nagar, Punjabi Bagh & Mayapuri',
-    href: '/digital-marketing-company-in-west-delhi/',
-  },
-  {
-    zone: 'North Delhi Hub',
-    title: 'Digital Marketing Company in North Delhi',
-    corridors: 'Netaji Subhash Place, Pitampura, Rohini, Model Town, Mukherjee Nagar & Wazirpur',
-    href: '/digital-marketing-company-in-north-delhi/',
+    tag: 'Central Trade',
+    area: 'Lajpat Nagar & Ring Road',
+    pin: '110024',
+    note: 'POS billing terminals, thermal printers and CCTV upgrade lead ads aimed at fast-growing retail clusters.',
+    href: '/digital-marketing-company-in-lajpat-nagar-delhi/',
+    label: 'Lajpat Nagar DM Campaigns',
+    accent: 'from-cyan-500 to-blue-400',
   },
 ];
 
 const industries = [
   {
-    "sector": "Data Center & Servers",
-    "title": "Enterprise Server Racks & Networking Hardware",
-    "focus": "Server distributors face intense price competition from online marketplaces on standard box models. Targeted B2B SEO ranking for custom HPC clusters, enterprise rack configurations and Cisco networking supply.",
-    "outcome": "Supplied enterprise server infrastructure to fintech startups and corporate data centers. (Rs 18 Cr RFQs)",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    sector: 'Server & Storage Desks',
+    title: 'Enterprise Rack Servers, NAS & Networking Hardware',
+    focus: 'Exact-match SKU bidding and LinkedIn outreach aimed at IT heads specifying Dell, HP, Lenovo or Cisco configurations, complete with BOQ upload funnels.',
+    outcome: 'Lifts average deal ticket size by filtering single-unit shoppers away from rack-scale tenders.',
+    accentBorder: 'border-t-sky-500',
+    iconBg: 'bg-sky-50 text-brand-600 border-sky-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2"/></svg>`,
   },
   {
-    "sector": "Cloud & Cyber Security",
-    "title": "Cloud Software Licensing & SaaS Resellers",
-    "focus": "Software resellers struggle to stand out from direct Microsoft, AWS and Google Cloud sales channels. Positioning local deployment support, GST billing compliance and bundled IT security advisory.",
-    "outcome": "Onboarded 45 mid-market corporate clients on recurring annual Microsoft 365 and security retainers. (+140% Seat Licenses)",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    sector: 'Cloud & Security SaaS',
+    title: 'System Integrators, ERP Partners & Licensing Resellers',
+    focus: 'Intent-layered Google Search plus gated renewal-audit magnets driving Microsoft 365, endpoint security, Tally-on-cloud and firewall demos.',
+    outcome: 'Builds recurring annual seat renewals instead of one-off margin-thin software drops.',
+    accentBorder: 'border-t-violet-500',
+    iconBg: 'bg-violet-50 text-accent-600 border-violet-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>`,
   },
   {
-    "sector": "Hardware Leasing",
-    "title": "Refurbished Corporate Laptops & Leasing Fleets",
-    "focus": "Leasing companies face skepticism regarding battery health, cosmetic condition and warranty support. Detailed diagnostic reporting hubs, grade-A certification schema and corporate trial fleet programs.",
-    "outcome": "Secured recurring laptop leasing contracts with fast-growing BPOs and software developers. (1,200 Laptops Deployed)",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
+    sector: 'B2B Repair & Diagnostics',
+    title: 'Chip-Level Repair Labs & Corporate AMC Specialists',
+    focus: 'Day-parted call-only ads during weekday business hours, promoted map pins and WhatsApp drop-off ticketing targeted at office admin managers.',
+    outcome: 'Fills bench slots with multi-device corporate breakdowns and signed annual maintenance plans.',
+    accentBorder: 'border-t-emerald-500',
+    iconBg: 'bg-emerald-50 text-emerald-600 border-emerald-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/></svg>`,
   },
   {
-    "sector": "IT Maintenance Contracts",
-    "title": "Corporate IT Infrastructure AMC Providers",
-    "focus": "AMC specialists struggle to win lucrative corporate contracts beyond informal neighborhood offices. B2B search campaigns highlighting SLA-backed 2-hour response guarantees, certified technicians and spare banks.",
-    "outcome": "Signed comprehensive annual IT maintenance contracts with corporate towers in Saket and Jasola. (38 New AMC Mandates)",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
+    sector: 'Fleet Refurbishment',
+    title: 'Bulk Refurbished Laptops & Commercial Leasing Houses',
+    focus: 'Video Reels showcasing grading benches and battery health reports, paired with work-email-gated quote calculators on Google and Meta.',
+    outcome: 'Secures 20-to-200-unit deployment contracts from BPOs, agencies and fast-scaling teams.',
+    accentBorder: 'border-t-amber-500',
+    iconBg: 'bg-amber-50 text-amber-600 border-amber-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
   },
   {
-    "sector": "Component Distribution",
-    "title": "Electronic Components & Microcontroller Importers",
-    "focus": "Component distributors struggle to reach IoT startups and electronics manufacturers directly. Technical component database SEO with searchable part numbers, datasheets and reel-quantity pricing.",
-    "outcome": "Supplied specialized microcontrollers and passive components to automotive electronics makers. (4.5x Bulk Inquiries)",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    sector: 'Security & Surveillance',
+    title: 'IP CCTV, Access Control & Structured Cabling Vendors',
+    focus: 'Geo-fenced Meta and Search lead flows aimed at facility managers opening new offices across South Delhi and Noida Expressway.',
+    outcome: 'Delivers site-survey bookings complete with floor count, camera scope and cabling timelines.',
+    accentBorder: 'border-t-rose-500',
+    iconBg: 'bg-rose-50 text-rose-600 border-rose-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>`,
   },
   {
-    "sector": "Physical Security",
-    "title": "Commercial CCTV & Access Control Integrators",
-    "focus": "Security integrators face price undercutting from unorganized local CCTV technicians. High-authority positioning focusing on enterprise biometric access, AI video analytics and multi-floor installations.",
-    "outcome": "Equipped commercial office floors across Okhla and Nehru Place with integrated security systems. (22 Corporate Installations)",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
+    sector: 'Data Recovery & Power',
+    title: 'RAID Recovery Labs, Online UPS & Commercial Plotters',
+    focus: 'Emergency high-bid search capture for crashed servers and outage-driven UPS replacements, backed by trust-heavy NDA landing strips.',
+    outcome: 'Converts high-urgency enterprise breakdowns at peak margin with zero broker discount.',
+    accentBorder: 'border-t-indigo-500',
+    iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
   },
-  {
-    "sector": "Data Recovery",
-    "title": "Data Recovery & Forensic Storage Labs",
-    "focus": "Recovery labs face customer hesitation regarding data confidentiality and success rates. Cleanroom ISO certification marketing, non-disclosure agreement guarantees and enterprise RAID recovery case studies.",
-    "outcome": "Won urgent server RAID recovery mandates from leading corporate law and financial firms. (+90% High-Value Cases)",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
-  },
-  {
-    "sector": "Printing Hardware",
-    "title": "Large-Format Commercial Printers & Plotters",
-    "focus": "Plotter dealers face long sales cycles with architectural firms and technical consultancies. Targeted search ads highlighting cost-per-print savings, on-site installation and free consumable bundles.",
-    "outcome": "Supplied high-precision CAD plotters to top architectural studios across South Delhi. (28 Plotters Sold)",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
-  },
-  {
-    "sector": "Commercial Real Estate",
-    "title": "Commercial Office Space Leasing & Coworking",
-    "focus": "Office brokers struggle with prolonged vacancy periods in aging Nehru Place commercial towers. Precision B2B real estate funnels targeting tech startups and CA chambers seeking plug-and-play office floors.",
-    "outcome": "Achieved full occupancy with creditworthy corporate and professional service tenants. (65,000 Sq Ft Leased)",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  },
-  {
-    "sector": "Retail Automation",
-    "title": "Point of Sale (POS) Hardware & Retail Barcoding",
-    "focus": "POS suppliers struggle to reach regional retail chains expanding across North India. Industrial search optimization for thermal receipt printers, 2D barcode scanners and cloud POS terminals.",
-    "outcome": "Rolled out barcode and billing hardware across 120 retail apparel stores. (+80% Terminal Deployments)",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
-  },
-  {
-    "sector": "Power Solutions",
-    "title": "Industrial Power Backup & Online UPS Systems",
-    "focus": "UPS providers face commoditization against low-cost domestic inverter brands. Technical authority campaigns detailing 3-phase modular UPS, lithium-ion battery banks and zero-transfer-time specs.",
-    "outcome": "Supplied high-capacity modular UPS units to healthcare diagnostics and server rooms. (16 Data Center Installs)",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>"
-  },
-  {
-    "sector": "Software Compliance",
-    "title": "IT Compliance, Licensing Audit & Legal Defense",
-    "focus": "Consultants struggle to reach companies facing sudden software vendor audit notices. High-intent search campaigns targeting software SAM compliance, BSA audit defense and license true-up advisory.",
-    "outcome": "Successfully defended mid-market corporations in software compliance reconciliation. (32 Audit Engagements)",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  }
-];
-
-const testimonials = [
-  {
-    "name": "Raman Sood",
-    "title": "Managing Director",
-    "company": "ServerCore Infotech Solutions, International Trade Tower",
-    "sector": "Enterprise IT Distribution",
-    "logo": "/images/clients/vision.webp",
-    "metrics": [
-      "Rs 18 Cr Enterprise Hardware Deals",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "As an enterprise server hardware distributor in International Trade Tower, we were tired of competing for retail scraps in the plaza. NK Digital Tech built our enterprise spec portal and ranked us at the top of Google for server rack procurement. We recently closed an 18 Crore infrastructure supply deal with a leading fintech group."
-  },
-  {
-    "name": "Pooja Sethi",
-    "title": "Vice President of Sales",
-    "company": "CloudScale Software Licensing, Eros Corporate Tower",
-    "sector": "Cloud Software & Cybersecurity",
-    "logo": "/images/clients/propertyways.webp",
-    "metrics": [
-      "+140% Surge in Seat Licensing Retainers",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "We were looking to expand our Microsoft 365 and cloud cybersecurity licensing business beyond our existing referral circle. NK Digital Tech launched targeted search funnels that positioned our deployment expertise. We signed 45 new corporate annual retainers within six months."
-  },
-  {
-    "name": "Gaurav Narula",
-    "title": "Founder & CEO",
-    "company": "PrimeChip Refurbished Laptops, Devika Tower",
-    "sector": "IT Hardware Leasing",
-    "logo": "/images/clients/aangan.webp",
-    "metrics": [
-      "1,200 Laptops Deployed on Long-Term Leases",
-      "Dominant page one Google rankings across Delhi NCR",
-      "Sub-second mobile loading speed with zero layout shift"
-    ],
-    "quote": "Our refurbished commercial laptop leasing business had immense inventory but limited corporate outreach. NK Digital Tech built our spec catalog and optimized our Google presence. We leased over 1,200 enterprise laptops to growing tech companies across Delhi NCR."
-  }
 ];
 
 const stages = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Technology Landscape Audit & Competitor Mapping",
-    "body": "Comprehensive technical review of your digital presence, OEM accreditations, commercial tower GPS mapping and search dynamics across Nehru Place commercial corridors.",
-    "duration": "Week 1 to 2",
-    "deliverable": "Enterprise IT Keyword Matrix • Nehru Place Tower Competitor Audit • OEM Credibility Blueprint",
-    "accent": "from-brand-500 to-sky-600"
+    num: 'Phase 01',
+    step: '01',
+    title: 'Search-Term Forensics & Ad-Account Hygiene',
+    body: 'Week 1–2 audits past spend, mines search-term logs for retail leakage, builds SKU-level negative keyword walls and verifies GCLID plus WhatsApp tracking pixels.',
+    accent: 'from-brand-500 to-sky-600',
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Sub-Second Portal & B2B Tech Schema Architecture",
-    "body": "Developing a lightning-fast static website featuring searchable product spec sheets, component compatibility matrices and nested corporate IT JSON-LD schema.",
-    "duration": "Week 3 to 4",
-    "deliverable": "Sub-Second Static Tech Portal • B2B Tech Schema Markup • Tower Office GPS Mapping",
-    "accent": "from-violet-500 to-purple-600"
+    num: 'Phase 02',
+    step: '02',
+    title: 'Campaign Landers, Creative Reels & Tower Map Pins',
+    body: 'Week 3–4 ships fast dedicated landers per hardware/SaaS vertical, records authentic bench/rack Reels and configures promoted Google Map pins with exact floor directions.',
+    accent: 'from-violet-500 to-purple-600',
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "Corporate Search Dominance & Lead Funnel Rollout",
-    "body": "Launching targeted Google search campaigns, dominating Nehru Place Map Pack visibility and initiating high-precision B2B outreach to corporate IT heads.",
-    "duration": "Week 5 to 8",
-    "deliverable": "Top 3 Map Pack Placements • Corporate IT Lead Funnels • Technical Whitepaper Series",
-    "accent": "from-emerald-500 to-teal-600"
+    num: 'Phase 03',
+    step: '03',
+    title: 'Multi-Channel Launch & WhatsApp Follow-Up Live',
+    body: 'Week 5–8 activates Search, Call-Only, LinkedIn ABM and Meta retargeting concurrently while automated WhatsApp cadences catch stalled quotation requests.',
+    accent: 'from-emerald-500 to-teal-600',
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "RFQ Optimization & Retainer Scaling",
-    "body": "Refining hardware quotation request forms, integrating instant CRM notifications for sales desks and scaling high-margin recurring IT services and leasing lines.",
-    "duration": "Week 9 to 12",
-    "deliverable": "Closed-Loop RFQ Tracking • Recurring Contract Dashboards • Long-Term Corporate Pipelines",
-    "accent": "from-amber-500 to-orange-600"
-  }
+    num: 'Phase 04',
+    step: '04',
+    title: 'Closed-Invoice Bidding & AI Surround Expansion',
+    body: 'Week 9–12 pushes actual invoice values back into ad algorithms, prunes low-margin SKUs, tests headline variants and amplifies AI shortlist citations.',
+    accent: 'from-amber-500 to-orange-600',
+  },
 ];
 
 const faqs = [
   {
-    "q": "How does digital marketing help an IT hardware distributor in Nehru Place?",
-    "a": "We optimize your website for high-intent corporate search queries such as \"enterprise server supplier Delhi\" and \"commercial laptop leasing Nehru Place\". By displaying OEM certifications, inventory sheets and corporate payment terms, we deliver qualified RFQs directly to your sales desk."
+    q: 'How do paid ads keep single-laptop repair shoppers from wasting a Nehru Place B2B budget?',
+    a: 'We separate B2B ad groups from retail queries using layered negative lists (e.g., free, cheap, keyboard sticker, hinge price), schedule call-only ads during weekday corporate hours, and add MOQ or work-email fields on quote pages so low-ticket requests self-filter.',
   },
   {
-    "q": "Can digital marketing help us transition from retail sales to corporate contracts?",
-    "a": "Yes. By targeting search queries used specifically by corporate IT heads, CIOs and procurement managers, our campaigns bypass retail consumers and focus exclusively on volume corporate orders and recurring AMC retainers."
+    q: 'What monthly ad budget works best for an IT hardware or SaaS integrator in PIN 110019?',
+    a: 'Most Nehru Place suppliers test two high-margin verticals on ₹50,000–₹90,000 per month across Google Search, Call-Only and WhatsApp remarketing before scaling winning SKUs into LinkedIn account-based targeting once cost-per-qualified-RFQ stabilizes.',
   },
   {
-    "q": "How do you filter out individuals looking for retail consumer computer repairs?",
-    "a": "We use negative keyword matching in campaigns and mandate corporate minimum order quantities (MOQs) and company email verification in website inquiry forms, ensuring your team only deals with legitimate business buyers."
+    q: 'Should we run Meta and Instagram Reels for enterprise server or software sales?',
+    a: 'Yes—primarily as remarketing and warm discovery. IT heads who read a datasheet on Tuesday frequently see your rack-build Reel, bench-testing clip or migration case card on Instagram over the weekend, driving stronger return-visit close rates.',
   },
   {
-    "q": "Why is Google Maps optimization critical for an office inside a Nehru Place commercial tower?",
-    "a": "Nehru Place has dozens of multi-story commercial towers that can be confusing to navigate. A fully optimized Google Business Profile provides exact tower names, gate entrances, floor numbers and parking advice, making client visits effortless."
+    q: 'How does WhatsApp retargeting improve hardware quote conversion?',
+    a: 'Procurement desks rarely commit on quote number one. Automated WhatsApp templates follow up with stock-hold windows, OEM warranty terms and GST proforma readiness, bringing silent leads back to the conversation without manual desk chasing.',
   },
   {
-    "q": "Do you create searchable product databases and spec sheets?",
-    "a": "Yes. We build high-speed, searchable catalog portals where corporate buyers can look up part numbers, verify technical specifications and request bulk quotations with a single click."
+    q: 'Why combine offline GCLID conversion imports with Google Ads?',
+    a: 'Without CRM feedback, Google optimizes toward whoever submits a form easiest—often students or brokers. Importing closed-BOQ rupee values trains Smart Bidding to chase buyers who actually sign purchase orders.',
   },
   {
-    "q": "How quickly can a Nehru Place IT firm start receiving verified corporate RFQs?",
-    "a": "With targeted Google Ads and localized SEO optimization, most corporate IT clients begin receiving verified B2B procurement inquiries within 30 to 45 days of campaign activation."
+    q: 'How does this page differ from your Nehru Place SEO and Web Design offerings?',
+    a: 'This growth program centers on immediate paid-plus-organic customer acquisition—Google Search/Call Ads, Meta Reels, LinkedIn ABM, WhatsApp automation, Maps ads and CRO split tests. Dedicated SEO architecture and custom SKU site builds live on our linked Nehru Place service pages.',
   },
   {
-    "q": "Do we own all website code, content and lead databases completely?",
-    "a": "Yes, 100%. We transfer complete ownership of all digital assets, source code repositories, analytics accounts and lead databases to you upon project deployment."
+    q: 'Do we keep full administrative control over ad accounts, pixels and lead lists?',
+    a: 'Yes. Every Google Ads account, Meta Business Manager, LinkedIn Campaign Manager, GA4 property, GCLID sheet and landing page lives directly under your corporate login with zero lock-in.',
   },
-  {
-    "q": "What makes NK Digital Tech different from standard advertising agencies?",
-    "a": "We understand the IT hardware and enterprise software industry. We do not waste your budget on consumer social media; we focus strictly on B2B tech SEO, corporate procurement funnels and verified RFQ generation."
-  }
-];
-
-const trustStrip = [
-  "Nehru Place Commercial Hub (Pin 110019)",
-  "Page One IT Hardware & Cloud Rankings",
-  "Nehru Place Map Pack Top 3 Dominance",
-  "ChatGPT & Perplexity B2B Tech Citations",
-  "Google AI Overview Enterprise Schema",
-  "Sub-Second Mobile Tech Spec Portals",
-  "Pan-India B2B IT Procurement Pipelines",
-  "100% Client Code & Vendor Data Privacy"
 ];
 
 const dmAreaSchemaLocalBusiness = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "NK Digital Tech: Digital Marketing Company in Nehru Place",
-  "url": "https://www.nkdigitaltech.net/digital-marketing-company-in-nehru-place-delhi/",
-  "logo": "https://www.nkdigitaltech.net/images/dm-nehru-place/hero-digital-marketing-company-nehru-place.webp",
-  "image": "https://www.nkdigitaltech.net/images/dm-nehru-place/hero-digital-marketing-company-nehru-place.webp",
-  "description": "NK Digital Tech is a premier Digital Marketing Company in Nehru Place (110019) delivering SEO, AI SEO, Google Map Packs, AEO, GEO and custom websites across Eros Corporate Tower, International Trade Tower, Chiranjiv Tower, Devika Tower, Hemkunt Chambers and Kalkaji Link.",
-  "telephone": "+91-8052189051",
-  "email": "nkdigitaltech1@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Khazana Complex, Aashiana Colony",
-    "addressLocality": "Lucknow",
-    "addressRegion": "Uttar Pradesh",
-    "postalCode": "226012",
-    "addressCountry": "IN"
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'NK Digital Tech: Digital Marketing Company in Nehru Place',
+  url: 'https://www.nkdigitaltech.net/digital-marketing-company-in-nehru-place-delhi/',
+  logo: 'https://www.nkdigitaltech.net/images/dm-nehru-place/hero-digital-marketing-company-nehru-place.webp',
+  image: 'https://www.nkdigitaltech.net/images/dm-nehru-place/hero-digital-marketing-company-nehru-place.webp',
+  description: 'Full-funnel digital marketing company in Nehru Place (110019) running Google Search & Call Ads, Meta Reels, LinkedIn ABM, WhatsApp retargeting, Local Maps ads, CRO landers and AI brand discovery for IT hardware desks, SaaS integrators and B2B repair labs.',
+  telephone: '+91-8052189051',
+  email: 'nkdigitaltech1@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Khazana Complex, Aashiana Colony',
+    addressLocality: 'Lucknow',
+    addressRegion: 'Uttar Pradesh',
+    postalCode: '226012',
+    addressCountry: 'IN',
   },
-  "areaServed": [
-    "Nehru Place",
-    "South Delhi",
-    "Nehru Place",
-    "Okhla",
-    "Saket",
-    "Greater Kailash",
-    "Hauz Khas",
-    "Defence Colony",
-    "Lajpat Nagar",
-    "Vasant Vihar",
-    "Jasola",
-    "Malviya Nagar",
-    "Green Park",
-    "Chhatarpur"
+  areaServed: ['Nehru Place', 'Okhla', 'Jasola', 'Saket', 'Greater Kailash', 'Lajpat Nagar', 'South Delhi'],
+  serviceType: [
+    'Google Search and Call-Only Ads',
+    'Meta and Instagram Reels Lead Generation',
+    'WhatsApp Retargeting Automation',
+    'Local Maps Promoted Pin Campaigns',
+    'Landing-Page CRO and GCLID Tracking',
+    'AI Brand Discovery and Organic Synergy',
   ],
-  "serviceType": [
-    "Digital Marketing Services in Nehru Place",
-    "Search Engine Optimisation (SEO)",
-    "AI SEO & ChatGPT Citation Optimisation",
-    "Local SEO & Google Business Profile",
-    "Answer Engine Optimisation (AEO)",
-    "Generative Engine Optimisation (GEO)",
-    "Website Design and Development"
-  ]
 });
 
 const dmAreaSchemaFAQ = JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
-    "@type": "Question",
-    "name": item.q,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": item.a
-    }
-  }))
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a,
+    },
+  })),
 });
 ---
 
@@ -601,11 +390,13 @@ const dmAreaSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/dm-nehru-place/hero-digital-marketing-company-nehru-place.webp"
   preloadImage="/images/dm-nehru-place/hero-digital-marketing-company-nehru-place.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={dmAreaSchemaLocalBusiness}
   customSchemaFAQ={dmAreaSchemaFAQ}
-  utilityTagline="Digital Marketing Company in Nehru Place • Eros Corporate Tower, International Trade Tower & South Delhi"
-  brandSubtitle="Nehru Place • Search, AI & Web Growth"
-  footerBio="Digital Marketing Company in Nehru Place (110019) helping local corporate offices, B2B enterprises, legal chambers, consultancies and luxury showrooms win Google rankings, Map Pack calls and AI citations."
+  utilityTagline="Performance DM Desk • Nehru Place (110019) IT Trade, SaaS & Repair Growth"
+  brandSubtitle="Nehru Place • Paid & CRO Growth"
+  footerBio="Performance marketing team serving Nehru Place (110019) IT hardware distributors, SaaS integrators, fleet lessors and corporate repair labs via Google Ads, Maps, Meta Reels, WhatsApp CRO and AI discovery."
   footerCoreDisciplines={[
     { label: 'Digital Marketing Company in South Delhi', href: '/digital-marketing-company-in-south-delhi/' },
     { label: 'SEO Company in Nehru Place', href: '/seo-company-in-nehru-place-delhi/' },
@@ -616,12 +407,10 @@ const dmAreaSchemaFAQ = JSON.stringify({
     { label: 'Website Designing Company in Nehru Place', href: '/website-designing-company-in-nehru-place-delhi/' },
     { label: 'Website Development Company in South Delhi', href: '/website-development-company-in-south-delhi/' },
   ]}
-  footerTagline="Digital Marketing Company in Nehru Place • full funnel Search & AI Growth"
+  footerTagline="Nehru Place Performance Growth • Ads, CRO & WhatsApp Funnels"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE NEHRU PLACE DM HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
@@ -630,11 +419,10 @@ const dmAreaSchemaFAQ = JSON.stringify({
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">Eros Corporate Tower • International Trade Tower • Devika Tower • Pin 110019</span>
+            <span class="min-w-0 break-words">PIN 110019 • Bajaj House • Chiranjiv Tower • Eros Corporate • Hemkunt Chambers</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.62rem,6.5vw,2.35rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow break-words">
@@ -642,23 +430,22 @@ const dmAreaSchemaFAQ = JSON.stringify({
             <span class="gradient-text-light">in Nehru Place, Delhi</span>
           </h1>
 
-          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Partner with a premier corporate <strong class="text-white font-semibold">Digital Marketing Company in Nehru Place</strong> built to convert enterprise IT hardware inquiries, cloud software mandates and corporate tech procurement into verified purchase orders and long-term annual retainers. We deliver page one Google rankings, top three Map Pack visibility across Nehru Place commercial towers, Perplexity and Gemini citations, and sub-second B2B tech portals for Pin 110019 vendors.
+          <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left">
+            Turn search clicks into signed purchase orders inside South Delhi’s busiest hardware exchange. Our <strong class="text-white font-semibold">full-funnel performance team</strong> pairs exact-match Google Search &amp; Call-Only Ads, LinkedIn account lists, Meta Reels, WhatsApp quote recovery, promoted tower Maps pins and CRO landing pages built strictly for servers, SaaS resellers and B2B repair desks across 110019.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Your Nehru Place Tech SEO Audit</span>
+              <span>Book an Ad-Spend &amp; CRO Audit</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Our Six Core Services</span>
+              <span>See All 6 Growth Channels</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -670,13 +457,12 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Nehru Place DM Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/dm-nehru-place/hero-digital-marketing-company-nehru-place.webp"
-                alt="Digital Marketing Company in Nehru Place Strategists Reviewing Enterprise Search and AI Analytics"
+                alt="Nehru Place IT trade performance marketing dashboard showing Google Ads and RFQ tracking"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -688,14 +474,14 @@ const dmAreaSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">IT Hardware & Enterprise Tech Scale</span>
+                <span class="text-xs font-bold text-white">B2B IT Demand Engine</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Enterprise &amp; HNI Leads
+                  GCLID + WhatsApp Tracked
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left] leading-relaxed">
-                Scaling IT hardware distributors, cloud software licensing houses, corporate AMC providers and commercial office developers across Nehru Place towers.
+              <p class="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                Built for rack server dealers, cloud licensing partners, refurbished laptop fleets and weekday chip-level repair benches.
               </p>
             </div>
           </div>
@@ -704,45 +490,41 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Nehru Place Commercial &amp; Luxury Growth Partner</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Full-Funnel Revenue Engineering</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Nehru Place Enterprises &amp; Flagships Choose Our <span class="gradient-text-dark">Digital Marketing Company</span>
+            Capturing Procurement Velocity Across <span class="gradient-text-dark">Nehru Place’s Digital Desk</span>
           </h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              Nehru Place (110019) is South Delhi’s premier commercial and IT hub across Eros Corporate Tower, International Trade Tower, Chiranjiv Tower and Devika Tower, where SaaS companies, IT hardware suppliers and CA firms compete for corporate contracts. When procurement heads and business owners search for service partners in Nehru Place, they rely on Google Search, Google Maps and AI answer engines.
+              Walk any floor between Vishal Bhawan, Devika Tower and Modicorp Plaza and you see hundreds of vendors quoting nearly identical hardware specs. Margins vanish when leads arrive solely through price-comparison walk-ins. High-performing resellers intercept corporate buyers earlier—when an IT head searches rack availability on Google, watches a diagnostic Reel at lunch, or verifies authorised partners inside ChatGPT.
             </p>
             <p>
-              As your dedicated <strong>Digital Marketing Company in Nehru Place</strong> backed by our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">Digital Marketing Company in South Delhi</a> hub and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Best Digital Marketing Agency in Delhi</a> team, NK Digital Tech executes technical SEO, Google Business Profile optimisation, structured AI schema and fast web design to turn search visibility into daily phone calls and B2B enquiries.
+              Coordinated with our <a href="/digital-marketing-company-in-south-delhi/" class="text-brand-600 font-semibold">South Delhi Digital Marketing hub</a> and <a href="/best-digital-marketing-agency-in-delhi/" class="text-brand-600 font-semibold">Delhi performance team</a>, NK Digital Tech stitches paid media, automated WhatsApp follow-up, promoted Map Pack pins and rapid landing-page experiments into one measurable RFQ machine.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Nehru Place Strategist</span>
+              <span>Request Campaign Blueprint</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>Compare Our Execution Model</span>
+            <a href="#demand-snapshot" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
+              <span>Inspect Demand Snapshot</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Nehru Place Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/dm-nehru-place/digital-marketing-team-nehru-place.webp"
-              alt="Digital Marketing Agency in Nehru Place Team Designing Enterprise and Luxury Growth Funnels"
+              alt="Performance media strategists reviewing Nehru Place B2B hardware ad funnels"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -753,10 +535,10 @@ const dmAreaSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '4.3x', label: 'Qualified Pipeline Lift', sub: 'Across Nehru Place (110019)' },
-              { val: '90 Days', label: 'Sprint Architecture', sub: 'Biweekly executive reviews' },
-              { val: 'Top 3', label: 'Map Pack Authority', sub: 'Eros, ITT & Nehru Place Towers' },
-              { val: '100%', label: 'Asset Ownership', sub: 'You own code & analytics' },
+              { val: '< 90s', label: 'WhatsApp First Ping', sub: 'Automated SKU triage' },
+              { val: '100%', label: 'Negative-List Hygiene', sub: 'Blocks retail junk clicks' },
+              { val: '6 Channels', label: 'Unified Attribution', sub: 'Ads, Maps, Reels & AI' },
+              { val: 'Zero Lock', label: 'Client-Owned Accounts', sub: 'Your pixels & CRM sheets' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -770,51 +552,53 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
             <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
             </svg>
-            <span>The Enterprise IT Transition</span>
+            <span>Budget Leakage Diagnosis</span>
           </div>
 
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Are Traditional Retail Methods Limiting Your Nehru Place Growth?</h2>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Where Nehru Place Ad Budgets Quietly Burn Cash
+          </h2>
 
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            <p>Relying exclusively on plaza footfall and low-margin retail trading leaves your business vulnerable to price wars and razor-thin retail margins. When multinational corporations search for authorized server suppliers, firewall specialists or corporate laptop fleets in South Delhi, does your Nehru Place firm appear in the top three Google results, or are you invisible to enterprise procurement teams?</p>
-            <p>Our digital growth framework transforms your Nehru Place enterprise into a recognized corporate technology partner, generating a predictable stream of verified high-value enterprise RFQs.</p>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+            <p>
+              Most local hardware accounts run single-campaign Performance Max setups with no negative keyword fences. That buys hundreds of phone calls asking for ₹400 adapters, pirated OS installs or warranty swaps for items bought elsewhere—leaving sales reps exhausted before noon.
+            </p>
+            <p>
+              Splitting retail noise away from GST-billed corporate buyers, pairing fast quote landers with WhatsApp reminders and importing real invoice figures into bidding fixes lead quality within weeks rather than quarters.
+            </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Execution Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Conventional Retainer Agency</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Aesthetics Without Pipeline</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Leaky Boosted Setup</span>
+              <span class="text-[11px] sm:text-xs text-slate-400">High Noise • Thin Margins</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Plaza Commodity Squeeze</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Competing on razor-thin margins with retail shops, absorbing credit delays, and wasting time on low-value consumer repair requests.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Unfiltered Calls &amp; Slow Quoting</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Broad match pulls consumer repair walk-ins; leads land inside crowded email boxes without automated SKU triage or remarketing.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
             <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech Architecture</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Enterprise RFQs &amp; HNI Consultations</span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">Structured Growth Engine</span>
+              <span class="text-[11px] sm:text-xs text-brand-300">GCLID • MOQ • SLA</span>
             </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">The Corporate Technology Pipeline</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Direct supply contracts with multinational corporations, upfront advance terms, dominant Google rankings and high-margin recurring retainers.
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Closed-Loop Corporate Pipeline</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              SKU-isolated ads, day-parted call extensions, WhatsApp quote recovery and invoice-backed Smart Bidding focused strictly on bulk tickets.
             </p>
           </div>
         </div>
@@ -822,26 +606,24 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Integrated Growth Pillars</div>
+          <div class="badge-light mb-3">Full-Funnel Growth Stack</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Comprehensive Digital Marketing Services in Nehru Place
+            Six Performance Channels Engineered for Nehru Place
           </h2>
-          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Six precision corporate IT marketing pillars designed to expand enterprise supply volumes, secure lucrative corporate retainers and establish market leadership across Nehru Place.
+          <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+            Built to drive qualified IT calls, BOQ submissions, Maps walks and repeat AMC retainers—complementing separate SEO and web-design work.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/dm-nehru-place/technical-digital-marketing-nehru-place.webp"
-              alt="Digital Marketing Company in Nehru Place specialists Optimising Structured Data and Web Performance"
+              alt="Google Ads conversion optimization and CRO tracking setup for Nehru Place IT suppliers"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -853,7 +635,6 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -874,7 +655,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 {s.title}
               </h3>
 
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">
                 {s.body}
               </p>
             </div>
@@ -885,9 +666,9 @@ const dmAreaSchemaFAQ = JSON.stringify({
                   <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                   </svg>
-                  <span>Nehru Place Impact</span>
+                  <span>Revenue Effect</span>
                 </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+                <p class="text-xs text-slate-700 leading-relaxed font-medium">
                   {s.impact}
                 </p>
               </div>
@@ -905,40 +686,32 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent architecture</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Strategic Contrast: Generic Marketing Agencies vs. NK Digital Tech in Nehru Place</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">Generic agencies create frivolous social media posts that offer zero commercial value to an IT hardware distributor or enterprise software licensing firm.</p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">NK Digital Tech builds institutional B2B tech search funnels designed specifically for corporate IT procurement, OEM partner verifications and high-value hardware RFQs.</p>
+        <div class="badge-light mb-3">Execution Benchmark</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Ordinary Ad Vendors vs. Our Nehru Place Growth Desk
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Six measurable levers that separate vanity impression counts from GST-billed corporate IT purchase orders.
+        </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Nehru Place Agency
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Nehru Place
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Growth Lever</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Typical Boosted Campaign</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">NK Digital Tech Execution</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.metric}</td>
                 <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
                   <div class="flex items-start gap-2.5">
                     <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -961,27 +734,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
             <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Nehru Place Agency</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Typical Boosted Campaign</p>
               <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Nehru Place</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">NK Digital Tech Execution</p>
               <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
             </div>
           </div>
@@ -990,127 +752,111 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: 12 SOUTH DELHI COMMERCIAL CORRIDORS COVERAGE
-  ===================================================================== -->
+  <!-- CATCHMENT CORRIDORS (DE-DUPLICATED) -->
   <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">12 South Delhi Micro-Markets</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Connecting Nehru Place Tech Leaders to NCR Corporate Hubs</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We position your Nehru Place enterprise to win high-value corporate IT mandates across Gurugram, Noida and South Delhi business districts.
+        <div class="badge-light mb-3">Geo-Fence Ad Radius</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Key Buyer Pockets Linked to Nehru Place Campaigns
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Precision bid adjustments route stronger budgets into the six surrounding commercial pockets generating recurring corporate IT orders.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {southCorridors.map((c) => (
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {catchmentZones.map((c) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
             <div>
               <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
+                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">{c.tag}</span>
+                <span class="text-[11px] font-semibold text-slate-500">PIN {c.pin}</span>
               </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {c.desc}
-              </p>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1.5 leading-snug">{c.area}</h3>
+              <p class="text-slate-600 text-[13px] leading-relaxed">{c.note}</p>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center justify-between sm:justify-start gap-1.5 group/link transition-all">
-                <span class="leading-snug">{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <a href={c.href} class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 hover:text-brand-700">
+                <span>{c.label}</span>
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
         ))}
       </div>
 
-      <!-- Sibling Zonal Digital Marketing Hubs Directory -->
-      <div class="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-slate-200/90">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
-            Explore South Delhi &amp; Other Delhi Zonal Digital Marketing Hubs
-          </h3>
-          <a href="/best-digital-marketing-agency-in-delhi/" class="min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">Best Digital Marketing Agency in Delhi</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {siblingZonalHubs.map((hub) => (
-            <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all group block">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block mb-1">{hub.zone}</span>
-              <div class="font-display font-bold text-sm sm:text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">
-                {hub.title}
-              </div>
-              <p class="text-xs text-slate-500 leading-relaxed">{hub.corridors}</p>
-            </a>
-          ))}
-        </div>
+      <div class="mt-10 pt-8 border-t border-slate-200/90 flex flex-wrap items-center gap-3 text-xs sm:text-sm">
+        <span class="font-bold text-slate-800">Wider Delhi Performance Hubs:</span>
+        <a href="/digital-marketing-company-in-south-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-brand-600 hover:border-brand-400">South Delhi</a>
+        <a href="/digital-marketing-company-in-west-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-brand-600 hover:border-brand-400">West Delhi</a>
+        <a href="/digital-marketing-company-in-north-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-brand-600 hover:border-brand-400">North Delhi</a>
+        <a href="/best-digital-marketing-agency-in-delhi/" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 font-semibold text-slate-700 hover:border-brand-400">All Delhi Overview</a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- DEMAND SNAPSHOT (REPLACES FAKE CLIENTS) -->
+  <section id="demand-snapshot" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Nehru Place Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Trusted by Nehru Place IT Distributors & Software Houses</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Real performance metrics from hardware distributors, cloud resellers and AMC specialists across Pin 110019.
+        <div class="badge-dark mb-3">PIN 110019 • Paid &amp; Organic Demand Snapshot</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          How High-Intent IT Buyers Search &amp; Convert Around Nehru Place
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
+          Five realistic commercial triggers mapping exact channel pairing, WhatsApp follow-up and CRO/AI visibility angles inside PIN 110019.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-700/80 shadow-2xl bg-slate-900/90">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-slate-950 text-slate-200 border-b border-slate-800">
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[24%]">Buyer Query / Trigger</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[18%] border-l border-slate-800">Target Audience</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[26%] border-l border-slate-800">Channel Mix</th>
+              <th class="py-4 px-5 text-xs font-bold uppercase tracking-wider w-[32%] border-l border-slate-800">CRO &amp; AI Visibility Angle</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-sm text-slate-200">
+            {demandSnapshot.map((item) => (
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="py-4 px-5 font-semibold text-sky-300">“{item.trigger}”</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800">{item.segment}</td>
+                <td class="py-4 px-5 text-emerald-300 font-medium border-l border-slate-800">{item.channels}</td>
+                <td class="py-4 px-5 text-slate-200 border-l border-slate-800 leading-relaxed">{item.croAngle}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="md:hidden space-y-3.5">
+        {demandSnapshot.map((item) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5">
+            <p class="text-xs font-bold text-sky-300 leading-snug">“{item.trigger}”</p>
+            <div class="text-[11px] text-slate-300"><strong class="text-white">Audience:</strong> {item.segment}</div>
+            <div class="text-[11px] text-emerald-300"><strong class="text-white">Channels:</strong> {item.channels}</div>
+            <div class="text-[11px] text-slate-200 pt-2 border-t border-slate-800 leading-relaxed"><strong class="text-brand-300">CRO &amp; AI:</strong> {item.croAngle}</div>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- INDUSTRIES (6 AUTHENTIC SECTORS) -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Growth Playbooks</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Sector Playbooks for Nehru Place IT & Corporate Enterprises</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Tailored digital acquisition frameworks designed specifically for the unique commercial demands of Asia largest technology hub.
+        <div class="badge-light mb-3">Six Core Trade Verticals</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Campaign Playbooks Built for Nehru Place Specialists
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Focused strictly on hardware desks, software integrators, fleet lessors, security vendors and SLA repair labs inside PIN 110019.
         </p>
       </div>
 
@@ -1122,32 +868,15 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.sector}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">{ind.title}</h3>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">Ad &amp; Funnel Priority</p>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-5">{ind.focus}</p>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Commercial Target</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1155,96 +884,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Client Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Verified Feedback from Nehru Place Technology Leaders</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          How our digital growth frameworks transformed corporate tech sales across Pin 110019.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Nehru Place Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- PROCESS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage Execution Model</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Four-Stage Technology Growth Framework for Nehru Place</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          A rigorous, data-driven rollout designed to establish dominant search visibility and corporate lead generation in 90 days.
+        <div class="badge-light mb-3">90-Day Rollout Cadence</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          How We Launch &amp; Scale Nehru Place Campaigns
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Weekly negative-list tuning, creative refreshes and CRM feedback loops keep acquisition cost dropping across the first quarter.
         </p>
       </div>
 
@@ -1255,49 +904,41 @@ const dmAreaSchemaFAQ = JSON.stringify({
               <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
                 {s.num}
               </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {s.body}
-            </p>
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed">{s.body}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION SECTION (INDIGO CONTRAST + GROWTH IMAGE)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding Commercial &amp; Luxury Pipeline</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Establish Your Nehru Place Enterprise as a Corporate Technology Leader</h2>
-          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+          <div class="badge-dark mb-3.5 sm:mb-4">Outperform Discount Wars</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Own the Entire Procurement Journey Inside 110019
+          </h2>
+          <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed">
             <p>
-              In an increasingly sophisticated corporate technology market, relying solely on plaza footfall and informal trading networks limits your enterprise to razor-thin margins and low-value retail customers. Forward-thinking IT distributors, software resellers and AMC providers in Nehru Place are using strategic search architecture to win lucrative corporate accounts.
+              Hardware buyers rarely choose the cheapest listing anymore—they pick the vendor that answers fastest, proves genuine OEM authorisation and stays visible across Search, Maps, Instagram Reels and AI answers during board approval.
             </p>
             <p>
-              At NK Digital Tech, we combine deep technology industry domain expertise with advanced search architecture to ensure your Nehru Place enterprise dominates Google search, Google Maps and AI procurement engines across Delhi NCR.
+              Let NK Digital Tech tighten your ad spend, deploy WhatsApp quotation recovery and align every campaign landing page with real corporate margin targets.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Nehru Place Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/dm-nehru-place/digital-marketing-growth-nehru-place.webp"
-              alt="Digital Marketing Company in Nehru Place Reviewing Client Pipeline and Revenue Growth"
+              alt="Revenue pipeline growth chart from Nehru Place paid search and CRO campaigns"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1311,18 +952,16 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Nehru Place FAQs</div>
+        <div class="badge-light mb-3">Campaign FAQs</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions: Digital Marketing in Nehru Place
+          Questions IT Suppliers Ask Before Launching Paid Growth
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Direct answers covering deliverables, timelines, AI search citations, custom web architecture and monthly retainers across Nehru Place (110019).
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed">
+          Clear answers on budgets, retail filtering, WhatsApp flows, GCLID tracking and account ownership for Nehru Place (110019).
         </p>
       </div>
 
@@ -1344,7 +983,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100">
               {f.a}
             </div>
           </details>
@@ -1353,7 +992,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
+  <!-- RELATED LOCAL SERVICES (PRESERVED VERBATIM LINKS) -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
@@ -1375,7 +1014,7 @@ const dmAreaSchemaFAQ = JSON.stringify({
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Accounting-Financial-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Accounting & Financial Firms in Delhi</span>
+          <span class="truncate">Digital Marketing for Accounting &amp; Financial Firms in Delhi</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
@@ -1394,27 +1033,25 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
       <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
         <div class="relative z-10 max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Ready to Scale With a Premier Digital Marketing Company in Nehru Place?
+            Stop Paying for Retail Clicks on a Corporate IT Desk
           </h2>
 
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Schedule your free website, Google Map Pack and AI visibility audit across Eros Corporate Tower, International Trade Tower, Chiranjiv Tower, Devika Tower, Hemkunt Chambers and Kalkaji Link (110019).
+            Claim a free teardown of your Google Ads search terms, tower Map Pack placement, Meta remarketing gaps and WhatsApp quote flow for PIN 110019.
           </p>
 
           <a
             href="/contact-us/"
             class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
           >
-            <span>Request Your Nehru Place Digital Audit</span>
+            <span>Book Your 110019 Ad Teardown</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1424,48 +1061,31 @@ const dmAreaSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
+  <!-- Mobile Sticky Bottom CTA -->
   <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
     <div class="flex items-center gap-2 min-w-0">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl"
-      >
-        <span class="truncate">Free Nehru Place Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl">
+        <span class="truncate">110019 Ad Audit</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Channels</span>
       </a>
     </div>
   </div>
 
   <style>
     @media (max-width: 639px) {
-      .glass-card {
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-      }
       #locations,
       #why-us,
-      #clients,
+      #demand-snapshot,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;
         contain-intrinsic-size: auto 720px;
-      }
-      a,
-      button,
-      summary {
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
       }
     }
   </style>

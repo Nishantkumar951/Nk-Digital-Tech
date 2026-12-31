@@ -2,534 +2,365 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/global.css';
 
-const pageTitle = "Digital Marketing Company in Vikaspuri | NK Digital Tech";
-const pageDescription = 'Digital Marketing Company in Vikaspuri, Delhi offering SEO, Google Maps ranking, AI search optimization, content marketing and website design for daily leads.';
+const pageTitle = "Digital Marketing Company in Vikaspuri, Delhi | Local Ads & Calls | NK Digital Tech";
+const pageDescription = "Full-funnel digital marketing company in Vikaspuri (110018) helping CBSE schools, nursing clinics, residential markets, realty brokers and home-service teams scale via Call Ads, Reels, WhatsApp booking, Maps Ads and AI visibility.";
 const pageCanonical = "https://www.nkdigitaltech.net/digital-marketing-company-in-vikaspuri-delhi/";
 
-const clients = [
+const localDemandMatrix = [
   {
-    "name": "Vikaspuri Tax & Legal Chambers",
-    "sector": "Corporate Audit, GST Litigation & Trademark Filing",
-    "region": "Community Centre Commercial Complex",
-    "logo": "/images/clients/vision.webp"
+    need: "AC gas refill, painting or pest control today",
+    urgency: "Same-day technician dispatch",
+    tactic: "Call-Only Search + Maps Promoted Listing",
+    landingMove: "Starting rate strip + instant doorstep-slot picker",
+    aiReadiness: "Service schema covering PIN 110018 coverage & warranty"
   },
   {
-    "name": "Champions Sports & Martial Arts",
-    "sector": "Cricket, Badminton, Skating & Taekwondo Coaching",
-    "region": "PVR Complex Sports Corridor",
-    "logo": "/images/clients/creative-academy.webp"
+    need: "Nursing clinic & maternity OPD in H/G Block",
+    urgency: "Immediate evening consultation",
+    tactic: "Hyper-Local Search + GBP Call Tracking",
+    landingMove: "Doctor timing grid + single-tap emergency phone bar",
+    aiReadiness: "Verified clinic hours & department lists for assistants"
   },
   {
-    "name": "Vikas Diagnostic & Imaging Centre",
-    "sector": "Digital X-Ray, 4D Ultrasound & Pathology Lab",
-    "region": "H-Block Main Commercial Road",
-    "logo": "/images/clients/aangan.webp"
+    need: "CBSE school & playschool admissions Vikaspuri",
+    urgency: "Term enrollment shortlisting",
+    tactic: "Meta Parent Reels + WhatsApp Prospectus Flow",
+    landingMove: "Class-age selector opening instant campus-visit dates",
+    aiReadiness: "Structured fee bands & transport route summaries"
   },
   {
-    "name": "Vogue Living Furnishings",
-    "sector": "Curtains, Luxury Upholstery & Wooden Flooring",
-    "region": "Outer Ring Road Commercial Belt",
-    "logo": "/images/clients/propertyways.webp"
+    need: "3 BHK builder floor & DDA flat near PVR Complex",
+    urgency: "Weekend family site inspection",
+    tactic: "Facebook Lead Ads + Remarketing Video Tours",
+    landingMove: "Budget-bucket buttons filtering cash vs loan buyers",
+    aiReadiness: "Neighbourhood block notes indexed for AI answers"
   },
   {
-    "name": "Global Vista Education",
-    "sector": "Study Abroad Counseling & IELTS Coaching",
-    "region": "Near Vikaspuri Metro Junction",
-    "logo": "/images/clients/vp-infra.webp"
+    need: "Optical store, clinic pharmacy or market retail offer",
+    urgency: "Walk-in footfall this weekend",
+    tactic: "Store-Visit Map Ads + Geo-Fenced Stories",
+    landingMove: "Redeemable voucher card routing straight to Maps",
+    aiReadiness: "Updated LocalBusiness attributes & customer Q&As"
   }
 ];
 
 const services = [
   {
-    "num": "01",
-    "category": "Professional Services & Sports SEO",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z\"/></svg>",
-    "iconStyle": "bg-sky-50 border-sky-200 text-brand-600",
-    "impactStyle": "bg-sky-50/80 border-sky-200/80 text-slate-800",
-    "badgeColor": "text-brand-600 bg-sky-100/80",
-    "title": "Search Engine Optimisation (SEO)",
-    "body": "We optimize corporate advisory pages, sports coaching program portals and diagnostic test matrices for Vikaspuri consultancies, academies and clinics to secure page one Google rankings across West Delhi.",
-    "impact": "High-intent corporate mandates, student sports trial bookings and diagnostic appointments across Pin 110018.",
-    "cta": "Best SEO Company in Vikaspuri",
-    "href": "/seo-company-in-vikaspuri-delhi/"
+    num: "01",
+    category: "Call-First Google Ads",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>`,
+    iconStyle: "bg-sky-50 border-sky-200 text-brand-600",
+    impactStyle: "bg-sky-50/80 border-sky-200/80 text-slate-800",
+    badgeColor: "text-brand-600 bg-sky-100/80",
+    title: "Emergency & Neighbourhood PPC",
+    body: "Bid tight around Blocks A to M, Shankar Chowk, Bodella, and Hastsal so urgent repair requests, nursing-home calls, and broker inquiries land on your phone line before distant aggregators respond.",
+    impact: "Lower cost per dispatched technician, OPD token, or viewing appointment inside 110018.",
+    cta: "Check Vikaspuri SEO Link",
+    href: "/seo-company-in-vikaspuri-delhi/"
   },
   {
-    "num": "02",
-    "category": "AI Advisory & Health Recommendations",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\"/></svg>",
-    "iconStyle": "bg-violet-50 border-violet-200 text-accent-600",
-    "impactStyle": "bg-violet-50/80 border-violet-200/80 text-slate-800",
-    "badgeColor": "text-accent-600 bg-violet-100/80",
-    "title": "AI SEO & Generative Search Visibility",
-    "body": "We publish machine-readable tax audit checklists, sports batch schedules and LocalBusiness schema so ChatGPT, Gemini and Google AI Overviews cite your Vikaspuri business when residents search for top local professionals.",
-    "impact": "Persistent inclusion in conversational AI answers when families and business owners evaluate West Delhi services.",
-    "cta": "AI SEO Company in Delhi",
-    "href": "/ai-seo-company-in-delhi/"
+    num: "02",
+    category: "Meta Geo-Fenced Reels",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z"/></svg>`,
+    iconStyle: "bg-violet-50 border-violet-200 text-accent-600",
+    impactStyle: "bg-violet-50/80 border-violet-200/80 text-slate-800",
+    badgeColor: "text-accent-600 bg-violet-100/80",
+    title: "Carousel & Short-Video Local Ads",
+    body: "Reaching parents, homeowners, and shoppers within three kilometres of PVR Complex using crisp painting time-lapses, classroom tour snippets, flat walkthroughs, and store promos.",
+    impact: "Memorable neighbourhood recall turning passive scrollers into direct callers and visitors.",
+    cta: "Delhi Performance Agency",
+    href: "/best-digital-marketing-agency-in-delhi/"
   },
   {
-    "num": "03",
-    "category": "PVR Complex & Community Centre Maps",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M15 11a3 3 0 11-6 0 3 3 0 016 0z\"/></svg>",
-    "iconStyle": "bg-emerald-50 border-emerald-200 text-emerald-600",
-    "impactStyle": "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
-    "badgeColor": "text-emerald-700 bg-emerald-100/80",
-    "title": "Local SEO & Google Business Profile",
-    "body": "We calibrate Google Business Profiles with accurate office coordinates, geotagged clinic and facility photos, updated schedules and automated review acquisition across PVR Complex and Community Centre.",
-    "impact": "Top three Google Map Pack placement driving navigation requests, telephone inquiries and walk-in consultations across Pin 110018.",
-    "cta": "Local SEO Services in Delhi",
-    "href": "/local-seo-services-in-delhi/"
+    num: "03",
+    category: "WhatsApp Job Desk",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>`,
+    iconStyle: "bg-emerald-50 border-emerald-200 text-emerald-600",
+    impactStyle: "bg-emerald-50/80 border-emerald-200/80 text-slate-800",
+    badgeColor: "text-emerald-700 bg-emerald-100/80",
+    title: "Photo-Estimate & Slot Confirmations",
+    body: "Homeowners snap a leaky wall or dusty AC unit straight into WhatsApp; quick menus gather block numbers, preferred timing, and share confirmed arrival messages automatically.",
+    impact: "Rapid quote turnaround keeping local households from ringing three backup vendors.",
+    cta: "Start Automated Flow",
+    href: "/contact-us/"
   },
   {
-    "num": "04",
-    "category": "Position Zero Answer Cards",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>",
-    "iconStyle": "bg-amber-50 border-amber-200 text-amber-600",
-    "impactStyle": "bg-amber-50/80 border-amber-200/80 text-slate-800",
-    "badgeColor": "text-amber-700 bg-amber-100/80",
-    "title": "Answer Engine Optimisation (AEO)",
-    "body": "We author concise 45 to 60 word answer cards, GST filing deadline charts and sports coaching fee schema that capture Google Position Zero snippets for competitive local queries.",
-    "impact": "Direct answer authority that builds instant consumer confidence before prospective clients evaluate competitors.",
-    "cta": "AEO Services in Delhi",
-    "href": "/aeo-services-in-delhi/"
+    num: "04",
+    category: "Maps & Review Velocity",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>`,
+    iconStyle: "bg-amber-50 border-amber-200 text-amber-600",
+    impactStyle: "bg-amber-50/80 border-amber-200/80 text-slate-800",
+    badgeColor: "text-amber-700 bg-amber-100/80",
+    title: "Promoted Map Pins & Reputation Boost",
+    body: "Combining sponsored map visibility around Community Centre and H-Block Market with simple post-visit review SMS nudges lifts star ratings and click-to-direction rates together.",
+    impact: "Trusted local authority drawing walk-in shoppers and emergency clinic visits every week.",
+    cta: "Local SEO Options",
+    href: "/local-seo-services-in-delhi/"
   },
   {
-    "num": "05",
-    "category": "Generative Knowledge Authority",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"/></svg>",
-    "iconStyle": "bg-indigo-50 border-indigo-200 text-indigo-600",
-    "impactStyle": "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
-    "badgeColor": "text-indigo-700 bg-indigo-100/80",
-    "title": "Generative Engine Optimisation (GEO)",
-    "body": "We author comprehensive corporate tax whitepapers, athletic training guides, llms.txt discovery manifests and local directory citations that anchor your Vikaspuri brand within LLMs.",
-    "impact": "Dominant citation frequency in Perplexity, Claude, ChatGPT and Gemini when local buyers research specialized services.",
-    "cta": "GEO Services in Delhi",
-    "href": "/geo-services-in-delhi/"
+    num: "05",
+    category: "Mobile Offer Pages",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>`,
+    iconStyle: "bg-indigo-50 border-indigo-200 text-indigo-600",
+    impactStyle: "bg-indigo-50/80 border-indigo-200/80 text-slate-800",
+    badgeColor: "text-indigo-700 bg-indigo-100/80",
+    title: "Tap-to-Call Landing Pages & Split Tests",
+    body: "Zero fluff, crisp starting tariffs, block-level service badges, and sticky bottom call strips built for commuters opening ads on mid-range Android devices over 4G.",
+    impact: "More completed bookings from every paid click without redesigning your entire website.",
+    cta: "View Web Build Services",
+    href: "/website-development-company-in-delhi/"
   },
   {
-    "num": "06",
-    "category": "Sub-Second Consultation Portals",
-    "icon": "<svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\"/></svg>",
-    "iconStyle": "bg-cyan-50 border-cyan-200 text-cyan-700",
-    "impactStyle": "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
-    "badgeColor": "text-cyan-700 bg-cyan-100/80",
-    "title": "Website Design & Development",
-    "body": "Our developers build ultra-fast corporate portals, sports trial booking engines and diagnostic sample request platforms that pass Core Web Vitals with zero layout shift on mobile data.",
-    "impact": "Sub-second page speeds that convert mobile browsers into confirmed appointments and trial bookings.",
-    "cta": "Website Development Company in Delhi",
-    "href": "/website-development-company-in-delhi/"
+    num: "06",
+    category: "AI Assistant Discovery",
+    icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+    iconStyle: "bg-cyan-50 border-cyan-200 text-cyan-700",
+    impactStyle: "bg-cyan-50/80 border-cyan-200/80 text-slate-800",
+    badgeColor: "text-cyan-700 bg-cyan-100/80",
+    title: "AEO & GEO Structuring for Local Trust",
+    body: "Concise Q&A facts, transparent service charges, verified clinic schedules, and entity markup helping Google AI Overviews, Perplexity, and ChatGPT surface Vikaspuri leaders cleanly.",
+    impact: "Bonus organic discovery whenever neighbours ask phones to shortlist nearby providers.",
+    cta: "GEO Services in Delhi",
+    href: "/geo-services-in-delhi/"
   }
 ];
 
 const comparison = [
   {
-    "metric": "Account Leadership",
-    "typical": "Junior coordinators running generic social media posts across consumer brands",
-    "nk": "Senior digital marketing practitioners directing search architecture, web speed and map visibility"
+    metric: "Specialist Involvement",
+    typical: "Hands-off junior executives juggling dozens of unrelated accounts",
+    nk: "Hands-on campaign engineers tuning keywords, ad copy, and map bids weekly"
   },
   {
-    "metric": "Measurable Focus",
-    "typical": "Vanity impressions, social likes and irrelevant consumer traffic metrics",
-    "nk": "Verified CA retainers, sports batch enrollments, clinic appointments and direct phone calls"
+    metric: "Cost-Per-Booked-Job Focus",
+    typical: "Monthly PDF reports celebrating impressions without call totals",
+    nk: "Tracked reception calls, WhatsApp photo quotes, and confirmed site visits"
   },
   {
-    "metric": "AI Search Readiness",
-    "typical": "Keyword stuffing tactics that conversational AI models ignore or flag as spam",
-    "nk": "Structured AEO answer blocks, ProfessionalService/Medical JSON-LD schema and llms.txt integration"
+    metric: "Geo-Fence Discipline",
+    typical: "City-wide targeting leaking budget into far-off NCR suburbs",
+    nk: "Strict presence radius hugging Vikaspuri, Janakpuri, and nearby pockets"
   },
   {
-    "metric": "Mobile Performance",
-    "typical": "heavy readymade themes with uncompressed images that take over 4 seconds to load",
-    "nk": "Custom semantic HTML architected in-house for sub-second mobile page loads"
+    metric: "Mobile Tap-to-Call UX",
+    typical: "Sending urgent callers into slow brochure pages with tiny links",
+    nk: "Lightweight offer views putting phone and WhatsApp controls front and centre"
   },
   {
-    "metric": "Hyper-Local Targeting",
-    "typical": "Generic city marketing that misses PVR Complex vs Community Centre dynamics",
-    "nk": "Dedicated funnels built for PVR Complex retail, Community Centre offices and residential blocks"
+    metric: "AI Answer Footprint",
+    typical: "Outdated listings missing service pricing and structured hours",
+    nk: "Up-to-date schema facts letting AI assistants quote your business accurately"
   },
   {
-    "metric": "Asset Ownership",
-    "typical": "Agency retains administrative locks over hosting, code or Google Business profiles",
-    "nk": "You hold 100% administrative ownership of your website, analytics and Google assets"
+    metric: "Ownership & Portability",
+    typical: "Restricted logins preventing you from viewing raw search-term logs",
+    nk: "Unrestricted client control over ad spend accounts, pixels, and reports"
   }
 ];
 
-const westCorridors = [
+const nearbyLinks = [
   {
-    "hub": "Area 01",
-    "area": "Rajouri Garden",
-    "focus": "Digital Marketing Company in Rajouri Garden",
-    "pincode": "Pin 110027",
-    "desc": "For bridal couture flagships, fine jewellery showrooms, corporate consultancies and builder floor developers around Rajouri Garden Main Market and Ring Road, we drive top three Map Pack footfall and AI search citations.",
-    "cta": "Explore Rajouri Garden Digital Marketing",
-    "href": "/digital-marketing-company-in-rajouri-garden-delhi/",
-    "accent": "from-brand-500 to-sky-400"
+    hub: "Border 01",
+    area: "Janakpuri",
+    pincode: "110058",
+    note: "District Centre advisors, visa desks & corporate lead ads.",
+    href: "/digital-marketing-company-in-janakpuri-delhi/",
+    cta: "Janakpuri DM",
+    accent: "from-sky-500 to-brand-500"
   },
   {
-    "hub": "Area 02",
-    "area": "Janakpuri",
-    "focus": "Digital Marketing Company in Janakpuri",
-    "pincode": "Pin 110058",
-    "desc": "Centered on Janakpuri District Centre, we help Chartered Accountant chambers, overseas study visa consultants, IELTS academies and IT firms capture daily organic enquiries and consultation calls.",
-    "cta": "Explore Janakpuri Digital Marketing",
-    "href": "/digital-marketing-company-in-janakpuri-delhi/",
-    "accent": "from-accent-500 to-violet-400"
+    hub: "Border 02",
+    area: "Uttam Nagar",
+    pincode: "110059",
+    note: "Affordable flats, coaching institutes & packers/movers.",
+    href: "/digital-marketing-company-in-uttam-nagar-delhi/",
+    cta: "Uttam Nagar DM",
+    accent: "from-emerald-500 to-teal-400"
   },
   {
-    "hub": "Area 03",
-    "area": "Dwarka Sub-City",
-    "focus": "Digital Marketing Company in Dwarka",
-    "pincode": "Pin 110075",
-    "desc": "Covering Sectors 1 to 23 and Ramphal Chowk Sector 7, we build local map dominance, fast corporate websites and AI visibility for B2B service firms, CGHS property advisors, District Court lawyers and schools.",
-    "cta": "Explore Dwarka Digital Marketing",
-    "href": "/digital-marketing-company-in-dwarka-delhi/",
-    "accent": "from-cyan-500 to-teal-400"
+    hub: "Border 03",
+    area: "Tilak Nagar",
+    pincode: "110018",
+    note: "Jail Road furniture stores, PTE coaching & local retail.",
+    href: "/digital-marketing-company-in-tilak-nagar-delhi/",
+    cta: "Tilak Nagar DM",
+    accent: "from-amber-500 to-orange-400"
   },
   {
-    "hub": "Area 04",
-    "area": "Kirti Nagar",
-    "focus": "Digital Marketing Company in Kirti Nagar",
-    "pincode": "Pin 110015",
-    "desc": "In India’s largest furniture and interior design hub, we build fast visual lookbooks, modular kitchen cost guides, Map Pack authority and B2B timber/marble SEO across WHS Kirti Nagar and Rama Road.",
-    "cta": "Explore Kirti Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-kirti-nagar-delhi/",
-    "accent": "from-emerald-500 to-green-400"
+    hub: "Border 04",
+    area: "Paschim Vihar",
+    pincode: "110063",
+    note: "Banquets, labs, interiors & family clinics along ORR.",
+    href: "/digital-marketing-company-in-paschim-vihar-delhi/",
+    cta: "Paschim Vihar DM",
+    accent: "from-violet-500 to-purple-400"
   },
   {
-    "hub": "Area 05",
-    "area": "Punjabi Bagh",
-    "focus": "Digital Marketing Company in Punjabi Bagh",
-    "pincode": "Pin 110026",
-    "desc": "Along Club Road, Central Market and Rohtak Road, we position luxury builder floor promoters, turnkey architects, wealth CAs, corporate advisory practices and hospitality brands for high ticket client enquiries.",
-    "cta": "Explore Punjabi Bagh Digital Marketing",
-    "href": "/digital-marketing-company-in-punjabi-bagh-delhi/",
-    "accent": "from-indigo-500 to-blue-400"
+    hub: "Border 05",
+    area: "Dwarka",
+    pincode: "110075",
+    note: "Hospital corridors, schools, hotels & aviation academies.",
+    href: "/digital-marketing-company-in-dwarka-delhi/",
+    cta: "Dwarka DM",
+    accent: "from-cyan-500 to-blue-400"
   },
   {
-    "hub": "Area 06",
-    "area": "Mayapuri Industrial Area",
-    "focus": "Digital Marketing Company in Mayapuri",
-    "pincode": "Pin 110064",
-    "desc": "For CNC machinery plants, auto component manufacturers, metal stockists and offset packaging presses in Mayapuri Phases 1 and 2, we build searchable HTML specification catalogues that generate B2B RFQs.",
-    "cta": "Explore Mayapuri Digital Marketing",
-    "href": "/digital-marketing-company-in-mayapuri-delhi/",
-    "accent": "from-violet-500 to-purple-400"
-  },
-  {
-    "hub": "Area 07",
-    "area": "Patel Nagar",
-    "focus": "Digital Marketing Company in Patel Nagar",
-    "pincode": "Pin 110008",
-    "desc": "Serving East, West and South Patel Nagar, we help competitive coaching institutes, CA practices, coworking hubs and B2B offices rank on Google page one and inside ChatGPT and Gemini answers.",
-    "cta": "Explore Patel Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-patel-nagar-delhi/",
-    "accent": "from-amber-500 to-orange-400"
-  },
-  {
-    "hub": "Area 08",
-    "area": "Paschim Vihar",
-    "focus": "Digital Marketing Company in Paschim Vihar",
-    "pincode": "Pin 110063",
-    "desc": "Across Jwala Heri Market, Sunder Vihar and Meera Bagh, we deliver local map pack top three rankings, conversion websites and AI citations for CA chambers, builder floor developers and interior studios.",
-    "cta": "Explore Paschim Vihar Digital Marketing",
-    "href": "/digital-marketing-company-in-paschim-vihar-delhi/",
-    "accent": "from-teal-500 to-emerald-400"
-  },
-  {
-    "hub": "Area 09",
-    "area": "Tilak Nagar",
-    "focus": "Digital Marketing Company in Tilak Nagar",
-    "pincode": "Pin 110018",
-    "desc": "Along Jail Road furniture markets and Tilak Nagar commercial lanes, we grow modular furniture studios, IELTS/PTE coaching centres, visa consultants and CA chambers with high intent search funnels.",
-    "cta": "Explore Tilak Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-tilak-nagar-delhi/",
-    "accent": "from-rose-500 to-pink-400"
-  },
-  {
-    "hub": "Area 10",
-    "area": "Naraina Industrial Area",
-    "focus": "Digital Marketing Company in Naraina",
-    "pincode": "Pin 110028",
-    "desc": "Across Naraina Phases 1 and 2, we architect B2B industrial websites, technical specification SEO and AI procurement visibility for steel traders, electronics OEMs, garment exporters and packaging plants.",
-    "cta": "Explore Naraina Digital Marketing",
-    "href": "/digital-marketing-company-in-naraina-delhi/",
-    "accent": "from-sky-500 to-cyan-400"
-  },
-  {
-    "hub": "Area 11",
-    "area": "Vikaspuri",
-    "focus": "Digital Marketing Company in Vikaspuri",
-    "pincode": "Pin 110018",
-    "desc": "Around Shankar Chowk and PVR Complex, we help IT & ERP consultancies, foundation coaching academies, CGHS property consultants and turnkey contractors capture daily neighbourhood calls.",
-    "cta": "Explore Vikaspuri Digital Marketing",
-    "href": "/digital-marketing-company-in-vikaspuri-delhi/",
-    "accent": "from-blue-500 to-indigo-400"
-  },
-  {
-    "hub": "Area 12",
-    "area": "Uttam Nagar",
-    "focus": "Digital Marketing Company in Uttam Nagar",
-    "pincode": "Pin 110059",
-    "desc": "Along Najafgarh Road from Uttam Nagar East to West, we build fast lead capture pages and Google Map Pack authority for builder floor developers, home loan DSAs, computer institutes and hardware dealers.",
-    "cta": "Explore Uttam Nagar Digital Marketing",
-    "href": "/digital-marketing-company-in-uttam-nagar-delhi/",
-    "accent": "from-fuchsia-500 to-rose-400"
-  }
-];
-
-const siblingZonalHubs = [
-  {
-    "zone": "West Delhi Parent Hub",
-    "title": "Digital Marketing Company in West Delhi",
-    "corridors": "Complete West Delhi Hub: All 12 Commercial & Industrial Corridors",
-    "href": "/digital-marketing-company-in-west-delhi/"
-  },
-  {
-    "zone": "East Delhi Hub",
-    "title": "Digital Marketing Company in East Delhi",
-    "corridors": "Laxmi Nagar, Preet Vihar, Mayur Vihar, Patparganj, Karkardooma & Nirman Vihar",
-    "href": "/digital-marketing-company-in-east-delhi/"
-  },
-  {
-    "zone": "South Delhi Hub",
-    "title": "Digital Marketing Company in South Delhi",
-    "corridors": "Nehru Place, Okhla, Saket, Greater Kailash, Hauz Khas & Vasant Vihar",
-    "href": "/digital-marketing-company-in-south-delhi/"
+    hub: "Zone Index",
+    area: "West Delhi",
+    pincode: "12 Areas",
+    note: "Overarching paid media, maps & AI discovery network.",
+    href: "/digital-marketing-company-in-west-delhi/",
+    cta: "West Delhi Hub",
+    accent: "from-indigo-500 to-sky-400"
   }
 ];
 
 const industries = [
   {
-    "sector": "Corporate Taxation",
-    "title": "Chartered Accountants & Corporate Tax Advisory",
-    "focus": "AccountingService schema, statutory audit landing pages, GST advisory funnels and top three Map Pack rankings for CA practices in Community Centre.",
-    "outcome": "High-value monthly corporate tax retainers, transfer pricing mandates and company formation clients.",
-    "accentBorder": "border-t-violet-500",
-    "iconBg": "bg-violet-50 text-accent-600 border-violet-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z\"/></svg>"
+    sector: "School Admissions",
+    title: "CBSE Schools & Neighbourhood Playschools",
+    focus: "Parent-targeted Instagram walkthroughs, age-cutoff landing pages, and WhatsApp prospectus follow-ups timed tightly around nursery registration windows.",
+    outcome: "Filled classroom tours and steady inquiry queues across Vikaspuri blocks.",
+    accentBorder: "border-t-sky-500",
+    iconBg: "bg-sky-50 text-brand-600 border-sky-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>`
   },
   {
-    "sector": "Sports & Martial Arts",
-    "title": "Cricket, Taekwondo, Badminton & Skating Academies",
-    "focus": "Coach credential showcases, batch schedule matrices, trial session booking funnels and local search dominance near PVR Complex.",
-    "outcome": "High volume of student walk-ins, paid weekend trial sessions and quarterly academy enrollments.",
-    "accentBorder": "border-t-sky-500",
-    "iconBg": "bg-sky-50 text-brand-600 border-sky-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
+    sector: "Primary Medicine",
+    title: "Nursing Homes & Family Clinics",
+    focus: "Call-first Google ads during outpatient hours, promoted map listings near H-Block, and transparent department schedules eliminating reception friction.",
+    outcome: "Dependable daily OPD calls, maternity checkups, and repeat local patients.",
+    accentBorder: "border-t-rose-500",
+    iconBg: "bg-rose-50 text-rose-600 border-rose-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10"/></svg>`
   },
   {
-    "sector": "Diagnostics & Pathology",
-    "title": "Diagnostic Imaging, 4D Ultrasound & Blood Testing",
-    "focus": "Preventive health checkup packages, home blood collection booking engines and neighborhood map pack optimization in H-Block.",
-    "outcome": "Predictable home sample collection bookings and specialized ultrasound/radiology appointments.",
-    "accentBorder": "border-t-rose-500",
-    "iconBg": "bg-rose-50 text-rose-600 border-rose-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
+    sector: "Local Retail",
+    title: "Residential Markets, Optical & Specialty Shops",
+    focus: "Radius-restricted map ads and weekend story offers pushing nearby residents straight to PVR Complex, Community Centre, and block-market counters.",
+    outcome: "Repeat store traffic without discounting margins on broad delivery apps.",
+    accentBorder: "border-t-amber-500",
+    iconBg: "bg-amber-50 text-amber-600 border-amber-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>`
   },
   {
-    "sector": "Luxury Home Furnishings",
-    "title": "Curtains, Upholstery, Wooden Flooring & Blinds",
-    "focus": "Fabric texture galleries, motorization system guides and neighborhood map pack optimization across Vikaspuri Outer Ring Road.",
-    "outcome": "Home consultation bookings, window treatment measurements and bespoke upholstery contracts.",
-    "accentBorder": "border-t-amber-500",
-    "iconBg": "bg-amber-50 text-amber-600 border-amber-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z\"/></svg>"
+    sector: "Property Brokerage",
+    title: "Builder Floors & DDA Resale Realty",
+    focus: "Meta lead ads segmented by room count and budget, paired with instant WhatsApp floorplan replies and video remarketing for hesitant buyers.",
+    outcome: "Verified weekend family visits rather than duplicate brokerage leads.",
+    accentBorder: "border-t-emerald-500",
+    iconBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3"/></svg>`
   },
   {
-    "sector": "Study Abroad & IELTS",
-    "title": "Overseas Education & Student Visa Consultancies",
-    "focus": "Country-specific intake guides (Canada, UK, Australia), IELTS score requirements tables and automated WhatsApp counseling funnels near Vikaspuri Metro.",
-    "outcome": "Consistent walk-in student inquiries, visa filing registrations and study abroad demo sessions.",
-    "accentBorder": "border-t-cyan-500",
-    "iconBg": "bg-cyan-50 text-cyan-700 border-cyan-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222\"/></svg>"
+    sector: "Doorstep Repairs",
+    title: "AC, Pest Control, Painting & Home Services",
+    focus: "Exact-match emergency bidding, WhatsApp photo-estimate buttons, and post-job review prompts accelerating repeat seasonal service bookings.",
+    outcome: "Higher daily dispatch density per technician route across PIN 110018.",
+    accentBorder: "border-t-cyan-500",
+    iconBg: "bg-cyan-50 text-cyan-700 border-cyan-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>`
   },
   {
-    "sector": "Cosmetic Dentistry",
-    "title": "Dental Implant Clinics & Orthodontic Studios",
-    "focus": "Smile makeover galleries, dental implant pricing tables and local patient review acceleration in Vikaspuri.",
-    "outcome": "Daily cosmetic dentistry inquiries, root canal bookings and clear aligner consultations.",
-    "accentBorder": "border-t-teal-500",
-    "iconBg": "bg-teal-50 text-teal-600 border-teal-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2zM12 7v10m-5-5h10\"/></svg>"
-  },
-  {
-    "sector": "Corporate Law & IPR",
-    "title": "Advocates, Trademark Attorneys & Legal Chambers",
-    "focus": "Practice area landing pages, LegalService schema, civil litigation guides for legal chambers in Community Centre.",
-    "outcome": "Retainer agreements with Delhi NCR businesses, trademark filings and civil litigation briefs.",
-    "accentBorder": "border-t-indigo-500",
-    "iconBg": "bg-indigo-50 text-indigo-600 border-indigo-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3\"/></svg>"
-  },
-  {
-    "sector": "Residential Realty",
-    "title": "DDA SFS Flats, Builder Floors & Property Brokers",
-    "focus": "Society-level microsites, verified floorplan showcases and local real estate SEO for property brokers in Vikaspuri.",
-    "outcome": "Steady buyer site visits, verified floor sale mandates and corporate leasing inquiries.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4\"/></svg>"
-  },
-  {
-    "sector": "Opticals & Eye Clinics",
-    "title": "Designer Optical Frames & Contact Lens Studios",
-    "focus": "Designer frame catalogues, computerized eye testing booking funnels and local review generation in Vikaspuri.",
-    "outcome": "Daily optical showroom footfall, prescription lens sales and contact lens renewals.",
-    "accentBorder": "border-t-blue-500",
-    "iconBg": "bg-blue-50 text-blue-600 border-blue-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z\"/></svg>"
-  },
-  {
-    "sector": "Fitness & Gyms",
-    "title": "Gymnasiums, CrossFit Studios & Aerobics Centers",
-    "focus": "Monthly membership pricing cards, trainer credentials and Google Business review acceleration near PVR Complex.",
-    "outcome": "Daily free-trial signups, annual fitness memberships and personal training packages.",
-    "accentBorder": "border-t-red-500",
-    "iconBg": "bg-red-50 text-red-600 border-red-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z\"/></svg>"
-  },
-  {
-    "sector": "Dining & Cafes",
-    "title": "Casual Dining, Bakeries & Multicuisine Restaurants",
-    "focus": "Digital visual menus, party catering packages and Google Map optimization for food establishments in Vikaspuri.",
-    "outcome": "Weekend table reservations, bulk celebration cake orders and direct food delivery calls.",
-    "accentBorder": "border-t-orange-500",
-    "iconBg": "bg-orange-50 text-orange-600 border-orange-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253\"/></svg>"
-  },
-  {
-    "sector": "Unisex Salons & Spa",
-    "title": "Hair Studios, Bridal Makeup & Wellness Spas",
-    "focus": "Bridal makeover package pricing cards, service menu visualizers and local map pack optimization in H-Block.",
-    "outcome": "Weekend salon appointments, bridal makeup package bookings and regular grooming clients.",
-    "accentBorder": "border-t-emerald-500",
-    "iconBg": "bg-emerald-50 text-emerald-600 border-emerald-200",
-    "icon": "<svg class=\"w-5 h-5 sm:w-6 sm:h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z\"/></svg>"
-  }
-];
-
-const testimonials = [
-  {
-    "name": "Sunil Grover",
-    "title": "Senior Partner",
-    "company": "Vikaspuri Tax & Legal Chambers",
-    "sector": "Corporate Law & Taxation, Community Centre",
-    "logo": "/images/clients/vision.webp",
-    "metrics": [
-      "230% increase in corporate tax audit inquiries",
-      "Top 3 ranking for CA firms and GST litigation in West Delhi",
-      "0.45 second mobile website load time with zero layout shift"
-    ],
-    "quote": "Community Centre Vikaspuri is full of professional practices. NK Digital Tech rebuilt our corporate website and optimized our local map authority. We now receive regular inquiries from established manufacturing companies and startups looking for tax retainers."
-  },
-  {
-    "name": "Coach Rajeev Verma",
-    "title": "Head Coach & Founder",
-    "company": "Champions Sports & Martial Arts",
-    "sector": "Sports Training, PVR Complex",
-    "logo": "/images/clients/creative-academy.webp",
-    "metrics": [
-      "320% growth in weekend trial registrations via Google Maps",
-      "Position Zero answer snippets for sports coaching in West Delhi",
-      "Direct AI recommendations in ChatGPT when parents search local coaching"
-    ],
-    "quote": "NK Digital Tech transformed our academy's outreach. By structuring our batch schedules and coaching credentials into semantic schema, they made our facility the top recommended sports academy across Vikaspuri and Janakpuri residential groups."
+    sector: "Fitness & Coaching",
+    title: "Gyms, Sports Clubs & Tuition Studios",
+    focus: "Trial-pass Instagram Reels, batch-start reminders over WhatsApp, and map pack visibility near residential apartments and schools.",
+    outcome: "Reliable monthly trial signups converting smoothly into recurring memberships.",
+    accentBorder: "border-t-indigo-500",
+    iconBg: "bg-indigo-50 text-indigo-600 border-indigo-200",
+    icon: `<svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`
   }
 ];
 
 const stages = [
   {
-    "num": "Stage 01",
-    "step": "01",
-    "title": "Vikaspuri Market & Competitor Audit",
-    "body": "We audit your mobile loading speed, review profiles and local keyword rankings across PVR Complex, Community Centre and H-Block, benchmarking top competitors in Pin 110018.",
-    "duration": "Week 1",
-    "deliverable": "Comprehensive Technical Audit & Local Growth Roadmap",
-    "accent": "from-brand-500 to-sky-600"
+    num: "Step 01",
+    step: "1",
+    title: "Local Audit & Call-Tracking Wiring",
+    body: "Mapping service radius boundaries around Shankar Chowk, PVR Complex, and residential blocks while installing dynamic call numbers and pixel checks.",
+    duration: "Week 1",
+    deliverable: "Verified Tracking Sheet & Negative Keyword Pack",
+    accent: "from-brand-500 to-sky-600"
   },
   {
-    "num": "Stage 02",
-    "step": "02",
-    "title": "Mobile Speed Optimization & Schema Deployment",
-    "body": "We structure web assets, deploy ProfessionalService/Medical schema, compress high-resolution media and configure caching so your site opens in under 0.6 seconds on mobile networks.",
-    "duration": "Weeks 2 to 3",
-    "deliverable": "Passing Core Web Vitals & Sub-Second Mobile Architecture",
-    "accent": "from-emerald-500 to-teal-600"
+    num: "Step 02",
+    step: "2",
+    title: "Call Ads, Maps & Fast Landing Launch",
+    body: "Switching on urgent search groups, promoted map pins, and streamlined offer pages calibrated for fast 4G tap-to-call conversion.",
+    duration: "Week 2",
+    deliverable: "Live PPC Suite & Mobile Offer Page",
+    accent: "from-emerald-500 to-teal-600"
   },
   {
-    "num": "Stage 03",
-    "step": "03",
-    "title": "Google Business Profile & Map Pack Optimization",
-    "body": "We calibrate GPS coordinates, align directory NAP listings, upload high-resolution media and automate authentic client review collection across Vikaspuri.",
-    "duration": "Weeks 3 to 4",
-    "deliverable": "Top 3 Google Map Pack Presence & Local Citation Audit",
-    "accent": "from-amber-500 to-orange-600"
+    num: "Step 03",
+    step: "3",
+    title: "Meta Reels & WhatsApp Photo Intake",
+    body: "Deploying short video ads across nearby pin codes backed by automated WhatsApp replies capturing address block, issue photo, or preferred slot.",
+    duration: "Week 3",
+    deliverable: "Geo-Fenced Reels Set & Active Chat Menu",
+    accent: "from-amber-500 to-orange-600"
   },
   {
-    "num": "Stage 04",
-    "step": "04",
-    "title": "AEO Answer Snippets & AI Model Citation",
-    "body": "We author 45 to 60 word answer cards, structured service matrices and deploy llms.txt manifests so conversational AI tools quote your Vikaspuri firm as an industry leader.",
-    "duration": "Weeks 5 to 6",
-    "deliverable": "Triple JSON-LD Schema & AI Recommendation Footprint",
-    "accent": "from-indigo-500 to-violet-600"
+    num: "Step 04",
+    step: "4",
+    title: "Dispatch Tuning, CRO & AI Indexing",
+    body: "Trimming pricey queries, promoting winning creatives, lifting star reviews, and structuring Q&A schema so AI assistants highlight your business.",
+    duration: "Week 4+",
+    deliverable: "Weekly Call-Cost Tracker & AI Discovery Audit",
+    accent: "from-indigo-500 to-violet-600"
   }
 ];
 
 const faqs = [
   {
-    "q": "Why is NK Digital Tech the leading Digital Marketing Company in Vikaspuri?",
-    "a": "NK Digital Tech is the leading Digital Marketing Company in Vikaspuri because we deliver verified business outcomes: corporate tax retainers, sports coaching registrations, clinic consultations and retail inquiries across Pin 110018. We unite technical SEO, Google Map Pack dominance, AI search visibility (AEO & GEO) and fast web development under one accountable in-house team."
+    q: "How do home-service businesses inside Vikaspuri beat big aggregator apps on Google?",
+    a: "Aggregators charge high per-lead commissions and rotate jobs across multiple technicians. Running tightly geo-fenced Call Ads around PIN 110018 paired with fast WhatsApp photo quotes, verified map reviews, and clear starting tariffs puts customers directly on your own phone line."
   },
   {
-    "q": "Which commercial corridors in Vikaspuri do your digital marketing services cover?",
-    "a": "Our digital marketing services cover PVR Vikaspuri Complex, Community Centre, H-Block, Outer Ring Road commercial strip, DG-Block and all adjacent West Delhi hubs."
+    q: "Can small residential-market shops run ads profitably without huge monthly spend?",
+    a: "Yes. Shrinking radius targeting to two or three kilometres around PVR Complex and Community Centre prevents wasted impressions. Focused Map Ads and weekend Instagram Stories convert footfall cost-effectively even on modest starter budgets."
   },
   {
-    "q": "How do you get Vikaspuri professional firms and academies recommended on ChatGPT and Google AI Overviews?",
-    "a": "AI search platforms reference websites that publish concise 45 to 60 word answers, clear pricing tables, ProfessionalService or EducationalOrganization JSON-LD schema and consistent local citations. We integrate all of these technical layers directly into your Vikaspuri website."
+    q: "Which works better for Vikaspuri nursing clinics—Google Ads or Instagram Reels?",
+    a: "Google Search and promoted Map pins capture immediate outpatient urgency today, while Instagram Reels build familiarity around doctors, maternity care, and diagnostic packages so families remember you first later."
   },
   {
-    "q": "How quickly can our Vikaspuri firm or academy expect an increase in inquiries?",
-    "a": "Google Business Profile enhancements and mobile speed optimizations typically yield measurable increases in phone calls and directions within four to eight weeks. Competitive page one organic rankings and generative AI recommendations compound over three to six months."
+    q: "How do you screen out fake or far-away inquiries for builder floor brokers?",
+    a: "We apply strict presence-only location pins, budget-range tap buttons inside Meta forms, and instant WhatsApp prompts asking for preferred block and move-in timeframe before alerting your sales desk."
   },
   {
-    "q": "Can you build custom websites for Vikaspuri consultancies and sports academies?",
-    "a": "Yes. Our web specialists build ultra-fast corporate portals, sports trial booking engines and diagnostic sample request platforms that pass Core Web Vitals and turn visitors into direct phone and WhatsApp inquiries."
+    q: "When do measurable phone calls begin arriving after starting?",
+    a: "Tracking setup and page deployment finish in week one. Once ads approve in week two, live phone inquiries and WhatsApp messages generally start within two to three days, stabilising in cost efficiency over the first 30 to 45 days."
   },
   {
-    "q": "What is the monthly retainer for digital marketing services in Vikaspuri?",
-    "a": "Our Vikaspuri digital marketing retainers generally range from ₹15,000 to ₹50,000+ per month based on local competition, target service verticals, and whether custom web development is included."
+    q: "Do I retain ownership of my Google Business Profile, ads account, and landing page?",
+    a: "Always. Every account sits under your own credentials with card billing straight to Google or Meta. You keep 100% access to historical data, creative assets, and audience pixels."
   },
   {
-    "q": "How is NK Digital Tech different from standard digital marketing agencies in West Delhi?",
-    "a": "Unlike agencies that deliver opaque monthly PDFs with vanity social impressions, we provide 100% code and analytics ownership, direct access to senior practitioners and transparent tracking focused on real appointments and phone calls."
-  },
-  {
-    "q": "Do you help Vikaspuri businesses rank in the top three of Google Maps?",
-    "a": "Yes. We calibrate local categories, fix directory NAP inconsistencies and accelerate verified customer feedback to secure and maintain top three Google Map Pack placement across West Delhi."
+    q: "How do you help Vikaspuri businesses show up in ChatGPT or Gemini answers?",
+    a: "We publish clean HTML service facts, transparent starting rates, exact opening hours, and consistent entity markup alongside strong local reviews so conversational assistants trust and surface your firm."
   }
 ];
 
 const trustStrip = [
-  "PVR Complex & Community Centre (Pin 110018)",
-  "Page One CA & Healthcare Rankings",
-  "Vikaspuri Map Pack Top 3 Dominance",
-  "ChatGPT & Gemini Local Citations",
-  "Google AI Overview Medical Schema",
-  "Sub-Second Mobile Consultation Portals",
-  "Sports Academy Admission Funnels",
-  "100% Client Code & Asset Ownership"
+  "PIN 110018 Tight Geo-Fencing",
+  "Same-Day Service Call Ads",
+  "CBSE School Admission Reels",
+  "WhatsApp Photo-Quote Intake",
+  "PVR & H-Block Map Pack Ads",
+  "4G Tap-to-Call Offer Pages",
+  "AI Answer & Entity Readiness",
+  "Full Client Asset Ownership"
 ];
 
 const dmVikaspuriSchemaLocalBusiness = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "NK Digital Tech: Digital Marketing Company in Vikaspuri",
+  "name": "NK Digital Tech — Performance Digital Marketing in Vikaspuri",
   "url": "https://www.nkdigitaltech.net/digital-marketing-company-in-vikaspuri-delhi/",
   "logo": "https://www.nkdigitaltech.net/images/dm-vikaspuri/hero-digital-marketing-company-vikaspuri.webp",
   "image": "https://www.nkdigitaltech.net/images/dm-vikaspuri/hero-digital-marketing-company-vikaspuri.webp",
-  "description": "NK Digital Tech is a trusted Digital Marketing Company in Vikaspuri offering SEO, AI SEO, Google Map Packs, AEO, GEO and web development for steady leads.",
+  "description": pageDescription,
   "telephone": "+91-8052189051",
   "email": "nkdigitaltech1@gmail.com",
   "address": {
@@ -542,35 +373,33 @@ const dmVikaspuriSchemaLocalBusiness = JSON.stringify({
   },
   "areaServed": [
     "Vikaspuri",
-    "Shankar Chowk Vikaspuri",
     "PVR Complex Vikaspuri",
-    "Blocks A to M Vikaspuri",
-    "Kesho Pur",
+    "Shankar Chowk",
+    "Community Centre Vikaspuri",
     "Bodella",
     "Hastsal",
-    "Outer Ring Road Vikaspuri",
+    "Keshopur",
     "West Delhi"
   ],
   "serviceType": [
-    "Digital Marketing Services in Vikaspuri",
-    "Search Engine Optimisation (SEO)",
-    "AI SEO & ChatGPT Citation Optimisation",
-    "Local SEO & Google Business Profile",
-    "Answer Engine Optimisation (AEO)",
-    "Generative Engine Optimisation (GEO)",
-    "Website Design and Development"
+    "Call-First Google Search Ads",
+    "Meta Geo-Fenced Reels Ads",
+    "WhatsApp Booking Automation",
+    "Local Map Pack Advertising",
+    "Mobile Offer Page CRO",
+    "AI Brand Discovery (AEO & GEO)"
   ]
 });
 
 const dmVikaspuriSchemaFAQ = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": faqs.map((item) => ({
+  "mainEntity": faqs.map((f) => ({
     "@type": "Question",
-    "name": item.q,
+    "name": f.q,
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": item.a
+      "text": f.a
     }
   }))
 });
@@ -583,15 +412,17 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
   ogImage="https://www.nkdigitaltech.net/images/dm-vikaspuri/hero-digital-marketing-company-vikaspuri.webp"
   preloadImage="/images/dm-vikaspuri/hero-digital-marketing-company-vikaspuri.webp"
   hideLocationsNav={false}
+  hideClientsNav={true}
+  hideTestimonialsNav={true}
   customSchemaLocalBusiness={dmVikaspuriSchemaLocalBusiness}
   customSchemaFAQ={dmVikaspuriSchemaFAQ}
-  utilityTagline="Digital Marketing Company in Vikaspuri • Shankar Chowk, PVR Commercial Complex & Outer Ring Road (Pin 110018)"
-  brandSubtitle="Vikaspuri • Search, AI & Web Growth"
-  footerBio="Digital Marketing Company in Vikaspuri helping showrooms, corporate consultancies, coaching academies, builder floor developers and B2B factories win Google rankings, Map Pack calls and AI citations."
+  utilityTagline="Vikaspuri 110018 • Call Ads, Reels, WhatsApp Booking & Local Maps"
+  brandSubtitle="Vikaspuri • Calls & Dispatch Growth"
+  footerBio="Accountable performance marketing for Vikaspuri schools, nursing clinics, block markets, realty advisors and doorstep home-service teams across PIN 110018."
   footerCoreDisciplines={[
     { label: 'Best Digital Marketing Agency in Delhi', href: '/best-digital-marketing-agency-in-delhi/' },
     { label: 'Digital Marketing Company in West Delhi', href: '/digital-marketing-company-in-west-delhi/' },
-    { label: 'Best SEO Company in Vikaspuri', href: '/seo-company-in-vikaspuri-delhi/' },
+    { label: 'SEO Company in Vikaspuri', href: '/seo-company-in-vikaspuri-delhi/' },
     { label: 'AI SEO Company in Delhi', href: '/ai-seo-company-in-delhi/' },
     { label: 'Local SEO Services in Delhi', href: '/local-seo-services-in-delhi/' },
     { label: 'AEO Services in Delhi', href: '/aeo-services-in-delhi/' },
@@ -599,12 +430,10 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     { label: 'Website Designing Company in Vikaspuri', href: '/website-designing-company-in-vikaspuri-delhi/' },
     { label: 'Website Development Company in West Delhi', href: '/website-development-company-in-west-delhi/' },
   ]}
-  footerTagline="Digital Marketing Company in Vikaspuri • full funnel Search & AI Growth"
+  footerTagline="Vikaspuri 110018 • Paid Search, WhatsApp Intake & AI Discovery"
 >
 
-  <!-- =====================================================================
-       SECTION 1: HERO (DARK SURFACE WITH UNIQUE VIKASPURI DM HERO IMAGE)
-  ===================================================================== -->
+  <!-- HERO -->
   <section class="relative surface-dark overflow-hidden pt-5 pb-9 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-800/80">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="absolute inset-0 mesh-glow pointer-events-none"></div>
@@ -613,35 +442,33 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns: Headline & CTA -->
         <div class="lg:col-span-7 text-left min-w-0">
           <div class="badge-dark mb-3 sm:mb-6 py-1.5 px-2.5 sm:px-3.5">
             <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping flex-shrink-0"></span>
-            <span class="min-w-0 break-words">PVR Complex • Community Centre • H-Block • Pin 110018</span>
+            <span class="min-w-0 break-words">Residential Markets • Schools • Nursing Clinics • PIN 110018</span>
           </div>
 
           <h1 class="font-display text-[clamp(1.62rem,6.5vw,2.35rem)] sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15] sm:leading-[1.1] mb-3.5 sm:mb-6 text-glow break-words">
-            Digital Marketing Company <br />
-            <span class="gradient-text-light">in Vikaspuri, Delhi</span>
+            Neighbourhood Growth Engine <br />
+            <span class="gradient-text-light">for Vikaspuri Businesses</span>
           </h1>
 
           <p class="text-[13.5px] sm:text-base md:text-lg text-slate-300 leading-[1.68] sm:leading-relaxed mb-5 sm:mb-8 font-normal text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Partner with a premier <strong class="text-white font-semibold">Digital Marketing Company in Vikaspuri</strong> built to convert corporate accounting mandates, sports academy registrations and diagnostic clinic inquiries into daily verified appointments and phone calls. We deliver page one Google rankings, top three Map Pack visibility, ChatGPT and Gemini citations, and sub-second websites across PVR Complex, Community Centre and Outer Ring Road.
+            When residents around PVR Complex, H-Block, or Bodella search for a clinic, CBSE school, property dealer, or doorstep AC technician, speed wins the job. Our <strong class="text-white font-semibold">digital marketing company in Vikaspuri</strong> pairs call-first Google Ads, geo-fenced Reels, WhatsApp photo-quote desks, promoted Map pins, fast offer pages, and AI-ready facts for steady neighbourhood revenue.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-4 mb-5 sm:mb-10">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[50px] text-[13.5px] sm:text-base px-4 sm:px-8 py-3.5 sm:py-4">
-              <span>Claim Your Vikaspuri Growth Audit</span>
+              <span>Audit My Local Ad Radius</span>
               <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
             <a href="#services" class="btn-secondary-dark w-full sm:w-auto min-h-[48px] text-[13.5px] sm:text-base px-4 sm:px-7 py-3.5 sm:py-4">
-              <span>Explore Our Six Core Services</span>
+              <span>View Growth Channels</span>
             </a>
           </div>
 
-          <!-- Trust Verification Strip -->
           <div class="pt-4 sm:pt-6 border-t border-slate-800/80">
             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-2">
               {trustStrip.map((item) => (
@@ -653,13 +480,12 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Vikaspuri DM Hero Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl shadow-brand-500/15 bg-slate-900 group">
             <div class="relative">
               <img
                 src="/images/dm-vikaspuri/hero-digital-marketing-company-vikaspuri.webp"
-                alt="Digital Marketing Company in Vikaspuri Strategists Reviewing Search Rankings and Map Pack Growth"
+                alt="Marketing team monitoring Vikaspuri call ads and neighbourhood map traffic"
                 width="960"
                 height="540"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -671,14 +497,14 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
             </div>
             <div class="relative sm:absolute sm:bottom-4 sm:left-4 sm:right-4 glass-card border-t sm:border border-slate-800 sm:rounded-2xl p-3.5 sm:p-4">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                <span class="text-xs font-bold text-white">Vikaspuri Healthcare & Professional Growth</span>
+                <span class="text-xs font-bold text-white">Map-to-Doorstep Speed</span>
                 <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-                  Verified Daily Enquiries
+                  PIN 110018 Radius
                 </span>
               </div>
-              <p class="text-[11px] sm:text-xs text-slate-300 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left] leading-relaxed">
-                Scaling Vikaspuri chartered accountancy practices, sports academies, diagnostic pathology labs and home furnishing studios across PVR Complex and Community Centre.
+              <p class="text-[11px] sm:text-xs text-slate-300 text-left leading-relaxed">
+                Built to turn urgent family needs, school tours, and property searches into direct booked phone slots.
               </p>
             </div>
           </div>
@@ -687,42 +513,41 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 2: INTRODUCTION (CRISP WHITE CONTRAST SECTION + TEAM IMAGE)
-  ===================================================================== -->
+  <!-- INTRO -->
   <section class="relative surface-white overflow-hidden py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3.5 sm:mb-4">Pin 110018 Commercial Growth Partner</div>
+          <div class="badge-light mb-3.5 sm:mb-4">Repeat Household Economy</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
-            Why Vikaspuri IT Consultancies, Academies &amp; Property Advisors Choose Our <span class="gradient-text-dark">Digital Marketing Company</span>
+            Winning Everyday Decisions Across <span class="gradient-text-dark">Vikaspuri Blocks &amp; Markets</span>
           </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-700 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
             <p>
-              Centered around Shankar Chowk, the PVR Commercial Complex and Blocks A through M, Vikaspuri is a thriving residential and commercial hub for IT and ERP consultancies, competitive exam coaching academies, CGHS society property advisors, CA firms and turnkey interior contractors. Before residents or corporate clients make a call, they check Google Map Packs, read reviews and consult AI assistants. As a trusted <strong>Digital Marketing Company in Vikaspuri</strong> backed by our <a href="/digital-marketing-company-in-west-delhi/" class="text-brand-600 font-semibold">Digital Marketing Company in West Delhi</a> hub, NK Digital Tech positions your business first across every search channel.
+              Unlike transient highway strips, Vikaspuri thrives on word-of-mouth families who stay for decades—calling the same trusted AC mechanic, revisiting nearby clinics, sending children to neighbourhood CBSE schools, and shopping block markets around PVR Complex every weekend.
+            </p>
+            <p>
+              Connected to our <a href="/digital-marketing-company-in-west-delhi/" class="text-brand-600 font-semibold">West Delhi performance hub</a>, we blend immediate paid call volume with compounding local review trust and AI-assistant visibility so your first-time buyer turns into a repeat household account.
             </p>
           </div>
           <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
             <a href="/contact-us/" class="btn-primary w-full sm:w-auto min-h-[48px]">
-              <span>Speak With a Vikaspuri Strategist</span>
+              <span>Talk With Our Team</span>
               <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
               </svg>
             </a>
-            <a href="#why-us" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
-              <span>Compare Our Execution Model</span>
+            <a href="#demand-snapshot" class="btn-secondary-light w-full sm:w-auto min-h-[48px]">
+              <span>See Local Demand Matrix</span>
             </a>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Vikaspuri Team Image + Stats -->
         <div class="lg:col-span-5 space-y-4 sm:space-y-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
             <img
               src="/images/dm-vikaspuri/digital-marketing-team-vikaspuri.webp"
-              alt="Digital Marketing Agency in Vikaspuri Team Planning 90 day Growth Sprints"
+              alt="Vikaspuri digital marketing specialists configuring call extensions and Reels"
               width="800"
               height="533"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -733,10 +558,10 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
           </div>
           <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
-              { val: '3.8x', label: 'Inbound Enquiry Lift', sub: 'Across Pin 110018 corridors' },
-              { val: '90 Days', label: 'Sprint Roadmap', sub: 'Biweekly milestone reviews' },
-              { val: 'Top 3', label: 'Google Map Focus', sub: 'Shankar Chowk & PVR Complex' },
-              { val: '100%', label: 'Asset Ownership', sub: 'You own code & analytics' },
+              { val: '110018', label: 'Primary Pin', sub: 'Blocks A–M & markets' },
+              { val: '3 km', label: 'Tight Ad Ring', sub: 'Zero NCR waste' },
+              { val: 'Tap/Call', label: 'Intake Mode', sub: 'Built for 4G phones' },
+              { val: 'Direct', label: 'Lead Ownership', sub: 'No shared aggregators' },
             ].map((stat) => (
               <div class="elevated-card rounded-xl sm:rounded-2xl p-3 sm:p-4 min-w-0 flex flex-col justify-between">
                 <div class="font-display font-black text-[1.1rem] sm:text-2xl text-brand-600 mb-0.5 leading-tight break-words">{stat.val}</div>
@@ -750,51 +575,44 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 3: PROBLEM STATEMENT (DEEP INDIGO DARK CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- DIAGNOSTIC -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
           <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider sm:tracking-widest bg-amber-500/10 border border-amber-500/30 text-amber-300 max-w-full leading-snug mb-4 sm:mb-5">
-            <svg class="w-4 h-4 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-            </svg>
-            <span>Why Vikaspuri Leads Leak</span>
+            <span>Lead-Loss Breakdown</span>
           </div>
 
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Why Legacy Vikaspuri Professional Firms, Sports Academies & Clinics Lose Premium Clients</h2>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Three Quiet Mistakes Costing Vikaspuri Service Providers Calls
+          </h2>
 
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            <p>Even if your accounting firm in Community Centre or your sports academy near PVR Complex has operated for over a decade, modern residents and business owners compare credentials, facility photos and Google reviews online before making a commitment.</p>
-            <p>Most Vikaspuri websites lose potential clients because mobile pages take too long to open, fee schedules or doctor lists sit locked inside unindexed PDFs, and map listings lack structured business schema. We transform your web presence into an automated client acquisition engine.</p>
+            <p>
+              First, leaving Delhi-wide ad radii turned on drains budgets on neighbourhoods technicians refuse to drive into. Second, relying strictly on marketplace apps teaches residents to shop solely on coupons instead of trusting your name. Third, slow callbacks lose impatient homeowners within five minutes.
+            </p>
+            <p>
+              Tightly scoped call ads, automated WhatsApp greetings capturing block details right away, and verified Google reviews solve all three bottlenecks at once.
+            </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Execution Comparison Cards -->
         <div class="lg:col-span-5 space-y-3.5 sm:space-y-4 min-w-0">
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-rose-500">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-rose-400">Typical Local Vendor</span>
-              <span class="text-[11px] sm:text-xs text-slate-400">Traffic Without Walk ins</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Slow Mobile Pages, Heavy PDFs & Weak Map Signals</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Fails to appear when residents and professionals across Vikaspuri check Google Map Packs or ask conversational AI tools for advice.
+            <span class="text-[11px] font-bold uppercase tracking-wider text-rose-400 block mb-1.5">Unfiltered Setup</span>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Wide Radius, Slow Reply &amp; App Fees</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left">
+              Sends outside-area clicks to clunky forms while competitors lock the booking on WhatsApp first.
             </p>
           </div>
 
           <div class="glass-card rounded-xl sm:rounded-2xl p-4 sm:p-6 border-l-4 border-l-emerald-400">
-            <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
-              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400">NK Digital Tech System</span>
-              <span class="text-[11px] sm:text-xs text-brand-300">Daily Calls &amp; Showroom Visits</span>
-            </div>
-            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">Sub-Second HTML, Local Map Dominance & AI Citations</h3>
-            <p class="text-xs text-slate-300 leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              Unites fast mobile code, verified Google Business Profiles, ProfessionalService schema and structured AEO tables that convert searchers into clients.
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 block mb-1.5">Calibrated Dispatch</span>
+            <h3 class="font-display font-bold text-[15px] sm:text-base text-white mb-2 leading-snug">3 km Focus, Instant Quote Menus &amp; Direct Reviews</h3>
+            <p class="text-xs text-slate-300 leading-relaxed text-left">
+              Filters buyers accurately before your phone rings and builds repeat neighbourhood word of mouth.
             </p>
           </div>
         </div>
@@ -802,26 +620,24 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 4: SERVICES (LIGHT COOL ALABASTER CONTRAST + TECHNICAL IMAGE)
-  ===================================================================== -->
+  <!-- SERVICES -->
   <section id="services" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-center mb-9 sm:mb-16">
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-light mb-3">Six Integrated Growth Pillars</div>
+          <div class="badge-light mb-3">Six Practical Levers</div>
           <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-            Complete Digital Marketing Services in Vikaspuri
+            Local Performance Marketing Built for Vikaspuri
           </h2>
           <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-            Our digital marketing services in Vikaspuri combine organic SEO, Google Business Profile growth, AEO Services in Delhi, GEO Services in Delhi and conversion-focused web development so your brand dominates every search touchpoint in Pin 110018.
+            Everything tuned toward one outcome: ringing phones, WhatsApp photo inquiries, showroom visits, and higher visibility when neighbours ask AI apps for help.
           </p>
         </div>
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-white">
             <img
               src="/images/dm-vikaspuri/technical-digital-marketing-vikaspuri.webp"
-              alt="Digital Marketing Company in Vikaspuri specialists Optimising Web Speed and AI Schema"
+              alt="Engineers refining mobile call pages and map visibility for Vikaspuri"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -833,7 +649,6 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
         </div>
       </div>
 
-      <!-- 3 Columns x 2 Rows Grid Layout -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-7">
         {services.map((s) => (
           <div class="elevated-card rounded-2xl p-4 sm:p-7 flex flex-col justify-between group sm:hover:-translate-y-1 min-w-0">
@@ -850,13 +665,8 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
                 </div>
               </div>
 
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">
-                {s.title}
-              </h3>
-
-              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {s.body}
-              </p>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug group-hover:text-brand-600 transition-colors">{s.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6 text-left">{s.body}</p>
             </div>
 
             <div>
@@ -865,11 +675,9 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
                   <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
                   </svg>
-                  <span>Vikaspuri Impact</span>
+                  <span>Local Effect</span>
                 </div>
-                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {s.impact}
-                </p>
+                <p class="text-xs text-slate-700 leading-relaxed font-medium text-left">{s.impact}</p>
               </div>
 
               <a href={s.href} class="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-2 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 px-3.5 sm:px-0 py-2.5 min-h-[46px] sm:min-h-0 text-xs font-bold text-brand-600 hover:text-brand-700 group-hover:gap-3 transition-all">
@@ -885,83 +693,50 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 5: WHY NK DIGITAL TECH (CRISP WHITE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- COMPARISON -->
   <section id="why-us" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">Transparent Execution</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Why NK Digital Tech Is the Preferred Digital Marketing Partner in Vikaspuri</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed mb-4 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">Choosing a Digital Marketing Company in Vikaspuri comes down to who executes the campaign and how success is quantified. At NK Digital Tech, senior search specialists manage your campaign directly while you keep 100% ownership of every digital asset.</p>
-        <p class="text-slate-700 font-semibold text-xs sm:text-sm">Compare our Vikaspuri operating model against a typical local vendor:</p>
+        <div class="badge-light mb-3">Why Work With Us</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Comparing Real Dispatch Results Against Standard Vendors
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Clear accountability across every ad rupee spent inside PIN 110018.
+        </p>
       </div>
 
-      <!-- Desktop Comparison Matrix -->
       <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-slate-900 text-white">
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">
-                Evaluation Factor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">
-                Typical Vikaspuri Vendor
-              </th>
-              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">
-                NK Digital Tech Vikaspuri
-              </th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-slate-300 w-1/4">Criteria</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-rose-300 w-[37.5%] border-l border-slate-800">Typical Operator</th>
+              <th class="py-5 px-6 text-xs font-bold uppercase tracking-widest text-brand-300 w-[37.5%] border-l border-slate-800 bg-slate-950">Our Team</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-200 text-sm">
             {comparison.map((row, idx) => (
               <tr class={idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/80'}>
-                <td class="py-5 px-6 font-display font-bold text-slate-900">
-                  {row.metric}
-                </td>
-                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-rose-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    <span>{row.typical}</span>
-                  </div>
-                </td>
-                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">
-                  <div class="flex items-start gap-2.5">
-                    <svg class="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    <span>{row.nk}</span>
-                  </div>
-                </td>
+                <td class="py-5 px-6 font-display font-bold text-slate-900">{row.metric}</td>
+                <td class="py-5 px-6 text-slate-600 border-l border-slate-200">{row.typical}</td>
+                <td class="py-5 px-6 text-slate-900 font-medium border-l border-slate-200 bg-sky-50/40">{row.nk}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
 
-      <!-- Mobile Comparison Cards -->
       <div class="md:hidden space-y-3.5">
         {comparison.map((row) => (
           <div class="elevated-card rounded-2xl p-4 space-y-2.5 min-w-0">
             <h3 class="font-display font-bold text-slate-900 text-[15px] leading-snug pb-2 border-b border-slate-100">{row.metric}</h3>
             <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-rose-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600">Typical Vikaspuri Vendor</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-rose-600 mb-1">Typical Operator</p>
               <p class="text-xs text-slate-700 leading-relaxed">{row.typical}</p>
             </div>
             <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
-              <div class="flex items-center gap-1.5 mb-1">
-                <svg class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                </svg>
-                <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600">NK Digital Tech Vikaspuri</p>
-              </div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-brand-600 mb-1">Our Team</p>
               <p class="text-xs text-slate-900 font-semibold leading-relaxed">{row.nk}</p>
             </div>
           </div>
@@ -970,127 +745,83 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 6: 12 WEST DELHI COMMERCIAL CORRIDORS COVERAGE
-  ===================================================================== -->
-  <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
-    <div class="max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-light mb-3">12 West Delhi Micro-Markets</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Vikaspuri & Neighbouring West Delhi Commercial Corridors We Serve</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Alongside our deep commercial campaigns in Vikaspuri (PVR Complex, Community Centre & H-Block), we architect localized search, map and web funnels across all 12 West Delhi business hubs.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
-        {westCorridors.map((c) => (
-          <div class="elevated-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0">
-            <div>
-              <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3.5`}></div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200 text-[11px] font-bold uppercase tracking-wider text-brand-600">
-                  {c.hub}
-                </span>
-                <span class="text-[11px] font-semibold text-slate-500">
-                  {c.pincode}
-                </span>
-              </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 mb-1 leading-snug">
-                {c.area}
-              </h3>
-              <p class="text-xs font-bold text-brand-600 mb-2">{c.focus}</p>
-              <p class="text-slate-600 text-[13px] leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {c.desc}
-              </p>
-            </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-              <a href={c.href} class="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-3 sm:px-0 py-2 sm:py-0 rounded-xl sm:rounded-none bg-slate-50 active:bg-sky-50 sm:bg-transparent border border-slate-200/80 sm:border-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center justify-between sm:justify-start gap-1.5 group/link transition-all">
-                <span class="leading-snug">{c.cta}</span>
-                <svg class="w-3.5 h-3.5 flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        ))}
-      </div>
-
-      <!-- Sibling Zonal Digital Marketing Hubs Directory -->
-      <div class="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-slate-200/90">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-          <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">
-            Explore West Delhi &amp; Other Delhi Zonal Digital Marketing Hubs
-          </h3>
-          <a href="/best-digital-marketing-agency-in-delhi/" class="min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 text-xs font-bold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1.5">Best Digital Marketing Agency in Delhi</a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {siblingZonalHubs.map((hub) => (
-            <a href={hub.href} class="elevated-card rounded-xl p-4 hover:border-brand-400 transition-all group block">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block mb-1">{hub.zone}</span>
-              <div class="font-display font-bold text-sm sm:text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">
-                {hub.title}
-              </div>
-              <p class="text-xs text-slate-500 leading-relaxed">{hub.corridors}</p>
-            </a>
-          ))}
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       SECTION 7: OUR CLIENTS (DARK INDIGO CONTRAST SECTION)
-  ===================================================================== -->
-  <section id="clients" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
+  <!-- DEMAND SNAPSHOT -->
+  <section id="demand-snapshot" class="relative surface-indigo scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-14 text-left sm:text-center">
-        <div class="badge-dark mb-3">Vikaspuri Track Record</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Vikaspuri Brands Scaling Through Search & AI Visibility</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          From corporate CA firms and athletic training academies to diagnostic pathology centers and furnishing studios across Pin 110018, Vikaspuri enterprises rely on NK Digital Tech.
+        <div class="badge-dark mb-3">PIN 110018 Snapshot</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Vikaspuri Paid &amp; Organic Demand Snapshot
+        </h2>
+        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Five everyday search and feed triggers showing exact channel pairings, mobile conversion hooks, and AI signals.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-5">
-        {clients.map((client) => (
-          <div class="glass-card rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center group sm:hover:-translate-y-1 last:col-span-2 sm:last:col-span-1 min-w-0">
-            <div class="w-full max-w-[200px] sm:max-w-none mx-auto h-14 sm:h-20 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-2.5 sm:p-4 mb-2.5 sm:mb-4 shadow-sm">
-              <img
-                src={client.logo}
-                alt={`${client.name} Logo`}
-                width="130"
-                height="48"
-                class="max-h-9 sm:max-h-12 w-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
+      <div class="hidden lg:block overflow-hidden rounded-2xl border border-slate-700/80 bg-slate-950/70 shadow-2xl">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-slate-900 text-slate-200 border-b border-slate-800">
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest">Resident Need</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">Urgency</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">Media Tactic</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">Mobile CRO Move</th>
+              <th class="py-4 px-5 text-[11px] font-bold uppercase tracking-widest border-l border-slate-800">AI Discovery Layer</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/80">
+            {localDemandMatrix.map((row) => (
+              <tr class="hover:bg-slate-900/50 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">{row.need}</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800/80">{row.urgency}</td>
+                <td class="py-4 px-5 text-brand-300 font-medium border-l border-slate-800/80">{row.tactic}</td>
+                <td class="py-4 px-5 text-slate-300 border-l border-slate-800/80">{row.landingMove}</td>
+                <td class="py-4 px-5 text-emerald-300 border-l border-slate-800/80">{row.aiReadiness}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="lg:hidden space-y-3.5">
+        {localDemandMatrix.map((row) => (
+          <div class="glass-card rounded-2xl p-4 space-y-2.5 min-w-0">
+            <h3 class="font-display font-bold text-white text-[15px] leading-snug">{row.need}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">Urgency</span>
+                <span class="text-slate-200">{row.urgency}</span>
+              </div>
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-brand-400 mb-0.5">Tactic</span>
+                <span class="text-slate-200">{row.tactic}</span>
+              </div>
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-amber-300 mb-0.5">CRO Move</span>
+                <span class="text-slate-200">{row.landingMove}</span>
+              </div>
+              <div class="rounded-lg bg-slate-900/80 border border-slate-800 p-2.5">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-emerald-400 mb-0.5">AI Layer</span>
+                <span class="text-slate-200">{row.aiReadiness}</span>
+              </div>
             </div>
-            <h3 class="font-display font-bold text-sm sm:text-base text-white mb-1">{client.name}</h3>
-            <p class="text-[11px] sm:text-xs text-slate-300 leading-snug mb-2.5 sm:mb-3 flex-grow">{client.sector}</p>
-            <span class="w-full sm:w-auto inline-flex items-center justify-center gap-1 text-[10px] sm:text-[11px] font-semibold text-brand-300 bg-brand-500/15 border border-brand-500/30 px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-md leading-tight max-w-full">
-              <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-              </svg>
-              <span class="text-center leading-tight break-words">{client.region}</span>
-            </span>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 8: INDUSTRIES (LIGHT SLATE CONTRAST SECTION - 12 SECTORS)
-  ===================================================================== -->
+  <!-- 6 INDUSTRIES -->
   <section id="industries" class="relative surface-slate overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Sector Specific Growth Playbooks</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Twelve Vikaspuri Business Sectors We Help Rank & Convert</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We tailor our digital marketing services in Vikaspuri around the exact corporate tax deadlines, sports holiday camp registrations, healthcare checkup seasons and home renovation cycles of twelve key business sectors.
+        <div class="badge-light mb-3">Six Neighbourhood Verticals</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Industries We Scale Inside Vikaspuri
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Focused paid and local strategies matched to real family buying rhythms across PIN 110018.
         </p>
       </div>
 
@@ -1102,32 +833,14 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
                 <div class={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center flex-shrink-0 ${ind.iconBg}`}>
                   <Fragment set:html={ind.icon} />
                 </div>
-                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">
-                  {ind.sector}
-                </span>
+                <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">{ind.sector}</span>
               </div>
-
-              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 sm:mb-4 leading-snug">
-                {ind.title}
-              </h3>
-
-              <div class="mb-4 sm:mb-5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-1.5">
-                  Campaign Priority
-                </p>
-                <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                  {ind.focus}
-                </p>
-              </div>
+              <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-3 leading-snug">{ind.title}</h3>
+              <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-5 text-left">{ind.focus}</p>
             </div>
-
             <div class="rounded-xl bg-emerald-50/70 border border-emerald-200/80 p-3.5 sm:p-4">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">
-                Business Outcome
-              </p>
-              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                {ind.outcome}
-              </p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Result Target</p>
+              <p class="text-slate-800 text-xs font-medium leading-relaxed text-left">{ind.outcome}</p>
             </div>
           </div>
         ))}
@@ -1135,96 +848,42 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 9: TESTIMONIALS (DEEP NAVY CONTRAST SECTION - 2x2 GRID)
-  ===================================================================== -->
-  <section id="testimonials" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
-    <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
-    <div class="absolute inset-0 mesh-glow pointer-events-none opacity-60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-dark mb-3">Verified Client Outcomes</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">Feedback From Vikaspuri Consultancies, Sports Academies & Clinics</h2>
-        <p class="text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Verified retainer growth, sports enrollment surges and AI citations reported by organizational leaders across PVR Complex and Community Centre.
-        </p>
+  <!-- NEARBY LINKS -->
+  <section id="locations" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-16 px-4 sm:px-6 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-7 sm:mb-10 text-left">
+        <div class="badge-light mb-2.5">Connected Pockets</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.3rem,5vw,1.65rem)] sm:text-3xl text-slate-900 tracking-tight leading-snug">
+          Nearby West Delhi Areas Bordering Vikaspuri
+        </h2>
       </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-7">
-        {testimonials.map((t) => (
-          <div class="glass-card rounded-2xl p-4 sm:p-8 flex flex-col justify-between sm:hover:-translate-y-1 min-w-0">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-5">
-                <div class="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map(() => (
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                  ))}
-                </div>
-                <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-md">
-                  Vikaspuri Partner
-                </span>
-              </div>
-
-              <p class="text-slate-200 text-[13.5px] sm:text-base leading-relaxed italic mb-5 sm:mb-6 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-                "{t.quote}"
-              </p>
-
-              <div class="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 sm:p-4 mb-5 sm:mb-6">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-brand-400 mb-2 sm:mb-2.5">
-                  Recorded Results
-                </p>
-                <ul class="space-y-2">
-                  {t.metrics.map((m) => (
-                    <li class="flex items-start gap-2 text-xs text-slate-300 font-medium leading-snug">
-                      <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
-                      </svg>
-                      <span>{m}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5">
+        {nearbyLinks.map((c) => (
+          <a href={c.href} class="elevated-card rounded-2xl p-4 sm:p-5 hover:border-brand-400 transition-all group block min-w-0">
+            <div class={`h-1 w-full bg-gradient-to-r ${c.accent} rounded-full mb-3`}></div>
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span class="text-[10.5px] font-bold uppercase tracking-wider text-brand-600">{c.hub}</span>
+              <span class="text-[11px] font-semibold text-slate-500">{c.pincode}</span>
             </div>
-
-            <div class="flex items-center gap-3.5 sm:gap-4 pt-3.5 sm:pt-4 border-t border-slate-800">
-              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
-                <img
-                  src={t.logo}
-                  alt={`${t.company} Logo`}
-                  width="48"
-                  height="48"
-                  class="max-h-8 sm:max-h-10 w-auto object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="min-w-0">
-                <h3 class="font-display font-bold text-white text-sm sm:text-base leading-snug">{t.name}</h3>
-                <p class="text-xs text-slate-300 leading-snug">
-                  {t.title}, <strong class="text-brand-400 font-semibold">{t.company}</strong>
-                </p>
-                <p class="text-[10.5px] sm:text-[11px] text-slate-400 mt-0.5 leading-snug">{t.sector}</p>
-              </div>
-            </div>
-          </div>
+            <h3 class="font-display font-bold text-base text-slate-900 group-hover:text-brand-600 transition-colors mb-1">{c.area}</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-2.5">{c.note}</p>
+            <span class="text-xs font-bold text-brand-600 inline-flex items-center gap-1">{c.cta} &rarr;</span>
+          </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 10: HOW WE WORK (CRISP WHITE CONTRAST SECTION - 4 STAGES)
-  ===================================================================== -->
+  <!-- 4 STEPS -->
   <section id="process" class="relative surface-white overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-3xl mx-auto mb-9 sm:mb-16 text-left sm:text-center">
-        <div class="badge-light mb-3">Four Stage Execution Model</div>
-        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">How We Launch & Scale Your Vikaspuri Digital Marketing Campaign</h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          We execute in structured 90-day sprints, resolving mobile speed bottlenecks and local map rankings first while building compounding page one rankings and AI citations across Pin 110018.
+        <div class="badge-light mb-3">Launch Calendar</div>
+        <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
+          Four Practical Steps to Predictable Local Calls
+        </h2>
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Rapid weekly execution taking campaigns live without dragging through months of theory.
         </p>
       </div>
 
@@ -1233,17 +892,14 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
           <div class="elevated-card rounded-2xl p-4 sm:p-8 relative overflow-hidden group sm:hover:-translate-y-1 min-w-0">
             <div class="flex items-center justify-between gap-4 mb-3.5 sm:mb-5">
               <span class={`inline-flex items-center px-2.5 sm:px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${s.accent}`}>
-                {s.num}
+                {s.num} • {s.duration}
               </span>
-              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">
-                {s.step}
-              </span>
+              <span class="font-display font-black text-3xl sm:text-4xl text-slate-200 group-hover:text-slate-300 transition-colors">{s.step}</span>
             </div>
-            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">
-              {s.title}
-            </h3>
-            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-              {s.body}
+            <h3 class="font-display font-bold text-[17px] sm:text-xl text-slate-900 mb-2.5 sm:mb-3 leading-snug">{s.title}</h3>
+            <p class="text-slate-600 text-[13px] sm:text-sm leading-relaxed mb-3 text-left">{s.body}</p>
+            <p class="text-xs font-semibold text-brand-700 bg-sky-50 border border-sky-200/70 rounded-lg px-3 py-2">
+              Milestone: {s.deliverable}
             </p>
           </div>
         ))}
@@ -1251,33 +907,31 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 11: CONCLUSION SECTION (INDIGO CONTRAST + GROWTH IMAGE)
-  ===================================================================== -->
+  <!-- CONCLUSION -->
   <section class="relative surface-indigo py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-800/80 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-12 items-center">
-        <!-- Left 7 Columns -->
         <div class="lg:col-span-7 min-w-0">
-          <div class="badge-dark mb-3.5 sm:mb-4">Compounding Commercial Enquiries</div>
-          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">Scale Your Business With a Trusted Digital Marketing Company in Vikaspuri</h2>
+          <div class="badge-dark mb-3.5 sm:mb-4">Stay First on Every Block</div>
+          <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-white tracking-tight leading-[1.22] sm:leading-tight mb-4 sm:mb-6">
+            Turn Everyday Vikaspuri Searches Into Loyal Family Customers
+          </h2>
           <div class="space-y-4 sm:space-y-5 text-slate-300 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
             <p>
-              Winning consistent corporate retainers, sports academy registrations and diagnostic clinic appointments across Vikaspuri (PVR Complex & Community Centre) demands more than casual social media postings. Every day, professionals and families across Pin 110018 search Google, inspect Google Map listings and consult ChatGPT before making a decision.
+              Relying only on walk-by visibility leaves phones silent whenever newer competitors buy the top sponsored map pin. Owning call ads, local video feeds, fast WhatsApp quote desks, and verified review momentum protects your share across Blocks A through M.
             </p>
             <p>
-              When you choose NK Digital Tech as your <strong>Digital Marketing Company in Vikaspuri</strong>, our senior search strategists and <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Website Development Company in Delhi</a> specialists upgrade your web speed, service pages, local citations and structured data directly. Book your free Vikaspuri growth audit today.
+              Partner with practitioners backed by our <a href="/website-development-company-in-delhi/" class="text-sky-300 font-semibold">Delhi web engineering team</a>—every pixel, ad account, and lead spreadsheet stays strictly yours.
             </p>
           </div>
         </div>
 
-        <!-- Right 5 Columns: Unique Vikaspuri Growth Image -->
         <div class="lg:col-span-5 min-w-0">
           <div class="rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-900">
             <img
               src="/images/dm-vikaspuri/digital-marketing-growth-vikaspuri.webp"
-              alt="Digital Marketing Company in Vikaspuri Reviewing Client Lead Growth"
+              alt="Reviewing Vikaspuri phone inquiries and map direction growth"
               width="800"
               height="450"
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1291,18 +945,16 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 12: FAQ (LIGHT COOL SLATE CONTRAST SECTION)
-  ===================================================================== -->
+  <!-- FAQ -->
   <section id="faq" class="relative surface-cool overflow-hidden scroll-mt-16 sm:scroll-mt-20 py-10 sm:py-20 lg:py-24 px-4 sm:px-6 border-b border-slate-200">
     <div class="max-w-4xl mx-auto">
       <div class="text-left sm:text-center mb-9 sm:mb-14">
-        <div class="badge-light mb-3">Vikaspuri FAQs</div>
+        <div class="badge-light mb-3">Vikaspuri Q&amp;A</div>
         <h2 class="font-display font-extrabold text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl lg:text-4xl text-slate-900 tracking-tight leading-[1.22] sm:leading-tight mb-3 sm:mb-4">
-          Frequently Asked Questions: Digital Marketing in Vikaspuri
+          Practical Answers Before Launching Local Ads
         </h2>
-        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
-          Direct answers covering deliverables, timelines, AI search visibility, website speed and monthly retainers across Vikaspuri (Pin 110018).
+        <p class="text-slate-600 text-[13.5px] sm:text-base leading-relaxed text-left sm:text-center">
+          Everything you need to know about budgets, aggregator freedom, lead filtering, and AI listings.
         </p>
       </div>
 
@@ -1314,9 +966,7 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
                 <span class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-50 border border-sky-200 text-brand-600 font-display font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                   0{i + 1}
                 </span>
-                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">
-                  {f.q}
-                </span>
+                <span class="font-display font-bold text-slate-900 text-[14px] sm:text-base md:text-lg leading-[1.4] sm:leading-snug break-words">{f.q}</span>
               </div>
               <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-slate-200 text-slate-600 flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1324,7 +974,7 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
                 </svg>
               </span>
             </summary>
-            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left sm:text-justify sm:hyphens-auto sm:[text-align-last:left]">
+            <div class="px-3.5 sm:px-6 pb-4 sm:pb-6 pt-3 text-slate-600 text-[13.5px] sm:text-sm md:text-base leading-[1.68] sm:leading-relaxed border-t border-slate-100 text-left">
               {f.a}
             </div>
           </details>
@@ -1333,68 +983,66 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-
+  <!-- RELATED LOCAL SERVICES -->
   <section id="related-local-services" class="relative surface-white py-10 sm:py-14 px-4 sm:px-6 border-b border-slate-200 overflow-hidden">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
         <div class="min-w-0">
-          <div class="badge-light mb-2">Vikaspuri Growth Services</div>
+          <div class="badge-light mb-2">Vikaspuri Links</div>
           <h2 class="font-display font-extrabold text-[clamp(1.22rem,4.5vw,1.6rem)] sm:text-2xl text-slate-900 tracking-tight leading-snug">
-            Related Web Design, SEO &amp; Industry Marketing in Vikaspuri
+            Companion Web Design, SEO &amp; Industry Guides
           </h2>
         </div>
-        <a href="/digital-marketing-company-in-west-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">Digital Marketing Company in West Delhi &rarr;</a>
+        <a href="/digital-marketing-company-in-west-delhi/" class="text-xs sm:text-sm font-bold text-brand-600 hover:text-brand-700 no-underline hover:no-underline flex-shrink-0">West Delhi Hub &rarr;</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5">
         <a href="/website-designing-company-in-vikaspuri-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Website Designing Company in Vikaspuri, Delhi</span>
+          <span class="truncate">Website Designing in Vikaspuri</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/seo-company-in-vikaspuri-delhi/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">SEO Company in Vikaspuri, Delhi</span>
+          <span class="truncate">SEO Company in Vikaspuri</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Accounting-Financial-Firms/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Accounting & Financial Firms in Delhi</span>
+          <span class="truncate">Accounting &amp; Financial Marketing</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Construction-Companies/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Construction Companies in Delhi</span>
+          <span class="truncate">Construction Firms Growth</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Ecommerce-Businesses/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Ecommerce Businesses in Delhi</span>
+          <span class="truncate">Ecommerce Marketing Delhi</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
         <a href="/best-digital-marketing-agency-in-delhi/Educational-Institutes/" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-brand-400 hover:text-brand-700 text-slate-700 text-xs sm:text-[13px] font-semibold no-underline hover:no-underline transition-all shadow-sm flex items-center justify-between gap-2 min-w-0">
-          <span class="truncate">Digital Marketing for Educational Institutes in Delhi</span>
+          <span class="truncate">Educational Institutes Growth</span>
           <span class="text-brand-500 flex-shrink-0">&rarr;</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       SECTION 13: CALL TO ACTION BANNER (LAST SECTION)
-  ===================================================================== -->
+  <!-- CTA -->
   <section id="contact" class="relative surface-dark scroll-mt-16 sm:scroll-mt-20 pt-10 pb-12 sm:py-16 lg:py-20 px-4 sm:px-6 overflow-hidden">
     <div class="absolute inset-0 grid-pattern-dark pointer-events-none"></div>
     <div class="relative z-10 max-w-5xl mx-auto">
       <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-600 via-brand-700 to-accent-700 p-6 sm:p-10 md:p-12 text-center text-white shadow-2xl border border-white/15 relative overflow-hidden">
         <div class="relative z-10 max-w-2xl mx-auto">
           <h2 class="font-display font-black text-[clamp(1.34rem,5.3vw,1.75rem)] sm:text-3xl md:text-4xl text-white tracking-tight leading-[1.22] sm:leading-snug mb-3 sm:mb-4">
-            Ready to Scale With a Trusted Digital Marketing Company in Vikaspuri?
+            Want Steadier Calls From Blocks Inside 110018?
           </h2>
 
           <p class="text-sky-50 text-[13px] sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8">
-            Schedule your free website, Google Map Pack and AI visibility audit across Shankar Chowk, PVR Commercial Complex & Outer Ring Road (Pin 110018).
+            Request a focused audit of your call ads, WhatsApp flow, mobile landing speed, and promoted Google Maps placement.
           </p>
 
           <a
             href="/contact-us/"
             class="inline-flex w-full sm:w-auto min-h-[48px] items-center justify-center gap-2 sm:gap-3 px-4 sm:px-8 py-3.5 sm:py-4 rounded-xl bg-white text-slate-950 hover:bg-sky-50 font-display font-bold text-[13.5px] sm:text-base shadow-xl transition-all duration-300 active:scale-95 text-center leading-snug"
           >
-            <span>Request Your Vikaspuri Digital Audit</span>
+            <span>Book My 110018 Review</span>
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-brand-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
             </svg>
@@ -1404,23 +1052,16 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
     </div>
   </section>
 
-  <!-- Mobile Sticky Bottom Quick Action Bar -->
   <div class="mobile-sticky-cta sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#050a14]/95 backdrop-blur-xl border-t border-slate-800 px-3 pt-2.5 pb-[max(0.7rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(0,0,0,0.45)] transition-all duration-200">
     <div class="flex items-center gap-2 min-w-0">
-      <a
-        href="/contact-us/"
-        class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl"
-      >
-        <span class="truncate">Free Vikaspuri Audit</span>
+      <a href="/contact-us/" class="btn-primary flex-1 min-w-0 min-h-[48px] py-2.5 px-3 text-[12px] font-bold rounded-xl">
+        <span class="truncate">110018 Call Audit</span>
         <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
         </svg>
       </a>
-      <a
-        href="#services"
-        class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap"
-      >
-        <span>Services</span>
+      <a href="#services" class="btn-secondary-dark min-h-[48px] py-2.5 px-3.5 text-[12px] font-semibold rounded-xl flex-shrink-0 whitespace-nowrap">
+        <span>Levers</span>
       </a>
     </div>
   </div>
@@ -1433,9 +1074,8 @@ const dmVikaspuriSchemaFAQ = JSON.stringify({
       }
       #locations,
       #why-us,
-      #clients,
+      #demand-snapshot,
       #industries,
-      #testimonials,
       #process,
       #faq {
         content-visibility: auto;
